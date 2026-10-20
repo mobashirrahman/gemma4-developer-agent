@@ -1,0 +1,9 @@
+Using Python 3.12.3 environment at: .venv-train
+Resolved 1 package in 74ms
+Downloading torchao (6.6MiB)
+ Downloaded torchao
+Prepared 1 package in 220ms
+Uninstalled 1 package in 12ms
+Installed 1 package in 9ms
+ - torchao==0.18.0
+ + torchao==0.13.0

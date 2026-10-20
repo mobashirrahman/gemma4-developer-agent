@@ -1,0 +1,16 @@
+{
+  "topic": {
+    "id": 744099,
+    "title": "Does the time between submitting and the scoring include queue time?",
+    "url": "/competitions/gemma-4-developer-agent/discussion/744099",
+    "postDate": "2026-09-28T16:59:09.757789100Z",
+    "authorName": "Oleksii Zhukov",
+    "authorUrl": "https://www.kaggle.com/zhukovoleksiy",
+    "votes": 1,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Hi, hosts. I got two timing questions, since many of us plan our per-task budgets around the 12-hour limit.</p>\n<ol>\n<li><p>When a submission takes many hours to show a score, is part of that time spent waiting in a queue, or is almost all of it the scoring run itself? Several threads mention long waits for the 4x L4 machines. Some of my submissions took close to 12 hours from Submit to score, much longer than I expected, so I can't tell how close they came to the limit.</p></li>\n<li><p>Does the 12-hour limit start when the scoring run starts, or when we click Submit? In other words, can a long queue wait count against the limit?</p></li>\n</ol>\n<p>Thanks!</p>"
+  },
+  "comments": [],
+  "next_page_token": ""
+}

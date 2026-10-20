@@ -1,0 +1,70 @@
+{
+  "dataset": "rajrajak99/gemma-4-tfd-agentic-trajectories",
+  "decision": "exclude_from_training",
+  "files": {
+    "cleaned_swegemma_trajectories.jsonl": {
+      "rows": 50,
+      "sha256": "81204b6db399047dd754aec04c75f5503dcfc8cba1e78f0ff68582105d656bfb",
+      "tools": {
+        "search_similar_code": 50,
+        "view_file": 50,
+        "create_reproducer": 50,
+        "edit_file_replace": 50,
+        "verify_fix": 50
+      },
+      "unsupported_tools": [
+        "create_reproducer",
+        "edit_file_replace",
+        "verify_fix",
+        "view_file"
+      ]
+    },
+    "tfd_agent_trajectories.jsonl": {
+      "rows": 50,
+      "sha256": "4b4b3e6f750facc73cd05687a25e6d344405d335a2ec6cc716bcdc850c3457e6",
+      "tools": {
+        "search_code": 50,
+        "view_file": 50,
+        "create_reproducer": 50,
+        "edit_file_replace": 50,
+        "verify_fix": 50
+      },
+      "unsupported_tools": [
+        "create_reproducer",
+        "edit_file_replace",
+        "search_code",
+        "verify_fix",
+        "view_file"
+      ]
+    },
+    "gemma4_tfd_trajectories/tfd_eval_benchmark.jsonl": {
+      "rows": 20,
+      "sha256": "2646f8a4befbadc03e83b96f868f17ee567201234696fb8edad4b88a958ccf74",
+      "tools": {},
+      "unsupported_tools": []
+    },
+    "gemma4_tfd_trajectories/tfd_trajectories_train.jsonl": {
+      "rows": 30,
+      "sha256": "a3de3c576f90003348b9f3c66c7d6c488504a73380b17f8b34f0bf56ecf1d577",
+      "tools": {
+        "search_code": 30,
+        "create_reproducer": 30,
+        "edit_file_replace": 30,
+        "verify_fix": 30
+      },
+      "unsupported_tools": [
+        "create_reproducer",
+        "edit_file_replace",
+        "search_code",
+        "verify_fix"
+      ]
+    }
+  },
+  "evidence": [
+    "tfd_eval_benchmark.jsonl uses incomplete diff headers and placeholder additions such as \"# surgical guard 1\".",
+    "tfd_trajectories_train.jsonl reproducer contains a pass-only function, followed by a claimed failing observation.",
+    "Trajectory tools include search_code, view_file, create_reproducer, edit_file_replace and verify_fix; these are not competition tools.",
+    "No base commits, executable repository snapshots, or replay logs accompany the claimed outcomes.",
+    "Raw text chat tokens differ from the current official Gemma 4 template; tokenize with the serving model template before any training."
+  ]
+}

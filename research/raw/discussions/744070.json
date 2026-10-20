@@ -1,0 +1,25 @@
+{
+  "topic": {
+    "id": 744070,
+    "title": "Can the scoring server load Gemma 4 LoRA adapters?",
+    "url": "/competitions/gemma-4-developer-agent/discussion/744070",
+    "postDate": "2026-09-28T14:36:22.378071200Z",
+    "authorName": "clustifier",
+    "authorUrl": "https://www.kaggle.com/clustifier",
+    "votes": 1,
+    "commentCount": 1,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>The rules explicitly permit PEFT LoRA adapters on <code>gemma-4-31b-it-qat-w4a16-ct</code>, but the published wheelhouse contains vLLM 0.19.1. Starting that required model with the sample's <code>adapter: main_lora</code> produces <code>ValueError: Gemma4ForConditionalGeneration does not support LoRA yet</code> before inference. vLLM's tagged 0.19.1 implementation does not implement <code>SupportsLoRA</code> for this class. Does the private scoring service use a different vLLM build or another adapter-serving path? Could you confirm a minimal adapter-bearing sample can be scored, or publish a compatible wheelhouse? This determines whether LoRA training is usable for this track.</p>"
+  },
+  "comments": [
+    {
+      "id": 3529575,
+      "authorName": "Ryan Holbrook",
+      "postDate": "2026-09-28T14:48:48.127Z",
+      "content": "<p>We're using a patched version of vLLM 0.19, updated in the wheelhouse recently. You might try re-downloading or updating your wheelhouse dataset if you haven't recently. The <a href=\"https://www.kaggle.com/code/ryanholbrook/getting-started-gemma-4-developer-agent\" target=\"_blank\">getting started</a> notebook appears to show it working.</p>",
+      "votes": 1
+    }
+  ],
+  "next_page_token": ""
+}

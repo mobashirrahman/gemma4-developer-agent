@@ -1,0 +1,92 @@
+{
+  "task_id": "httpx_3672",
+  "repo": "encode/httpx",
+  "source_files": 32,
+  "gold_existing_source_files": [
+    "src/ahttpx/_parsers.py",
+    "src/ahttpx/_pool.py",
+    "src/ahttpx/_server.py",
+    "src/httpx/_network.py",
+    "src/httpx/_parsers.py",
+    "src/httpx/_pool.py",
+    "src/httpx/_server.py"
+  ],
+  "eligible": true,
+  "identifier_count": 5,
+  "identifiers": [
+    "HTTPParser",
+    "keep_alive",
+    "complete",
+    "reset",
+    "KeyboardException"
+  ],
+  "seconds": 0.036718324990943074,
+  "rankings": {
+    "first_identifier": {
+      "top10": [
+        "src/ahttpx/__init__.py",
+        "src/ahttpx/_parsers.py",
+        "src/ahttpx/_pool.py",
+        "src/ahttpx/_server.py",
+        "src/httpx/__init__.py",
+        "src/httpx/_parsers.py",
+        "src/httpx/_pool.py",
+        "src/httpx/_server.py"
+      ],
+      "hit@1": false,
+      "hit@5": true,
+      "hit@10": true
+    },
+    "identifier_counts": {
+      "top10": [
+        "src/ahttpx/_parsers.py",
+        "src/httpx/_parsers.py",
+        "src/ahttpx/_pool.py",
+        "src/httpx/_pool.py",
+        "src/ahttpx/_server.py",
+        "src/httpx/_server.py",
+        "src/ahttpx/__init__.py",
+        "src/ahttpx/_streams.py",
+        "src/ahttpx/_urlparse.py",
+        "src/httpx/__init__.py"
+      ],
+      "hit@1": true,
+      "hit@5": true,
+      "hit@10": true
+    },
+    "bm25": {
+      "top10": [
+        "src/httpx/_parsers.py",
+        "src/ahttpx/_parsers.py",
+        "src/httpx/_server.py",
+        "src/ahttpx/_server.py",
+        "src/httpx/_pool.py",
+        "src/ahttpx/_pool.py",
+        "src/httpx/_response.py",
+        "src/ahttpx/_response.py",
+        "src/httpx/_network.py",
+        "src/ahttpx/_urlparse.py"
+      ],
+      "hit@1": true,
+      "hit@5": true,
+      "hit@10": true
+    },
+    "fusion": {
+      "top10": [
+        "src/ahttpx/_parsers.py",
+        "src/httpx/_parsers.py",
+        "src/ahttpx/_pool.py",
+        "src/httpx/_server.py",
+        "src/ahttpx/_server.py",
+        "src/httpx/_pool.py",
+        "src/ahttpx/__init__.py",
+        "src/ahttpx/_urlparse.py",
+        "src/httpx/_network.py",
+        "src/httpx/__init__.py"
+      ],
+      "hit@1": true,
+      "hit@5": true,
+      "hit@10": true
+    }
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "task_id": "fastapi_14077",
+  "repo": "fastapi/fastapi",
+  "source_files": 739,
+  "gold_existing_source_files": [
+    "docs_src/handling_errors/tutorial005.py",
+    "fastapi/exception_handlers.py",
+    "fastapi/openapi/utils.py"
+  ],
+  "eligible": true,
+  "identifier_count": 3,
+  "identifiers": [
+    "HTTP_422_UNPROCESSABLE_CONTENT",
+    "HTTP_422_UNPROCESSABLE_ENTITY",
+    "FastAPI"
+  ],
+  "seconds": 1.3825060380622745,
+  "rankings": {
+    "first_identifier": {
+      "top10": [],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    },
+    "identifier_counts": {
+      "top10": [
+        "docs_src/app_testing/tutorial004.py",
+        "docs_src/events/tutorial003.py",
+        "docs_src/handling_errors/tutorial005.py",
+        "docs_src/path_operation_advanced_configuration/tutorial002.py",
+        "docs_src/schema_extra_example/tutorial005.py",
+        "docs_src/schema_extra_example/tutorial005_an.py",
+        "docs_src/schema_extra_example/tutorial005_an_py310.py",
+        "docs_src/schema_extra_example/tutorial005_an_py39.py",
+        "docs_src/schema_extra_example/tutorial005_py310.py",
+        "docs_src/sub_applications/tutorial001.py"
+      ],
+      "hit@1": false,
+      "hit@5": true,
+      "hit@10": true
+    },
+    "bm25": {
+      "top10": [
+        "fastapi/openapi/utils.py",
+        "fastapi/params.py",
+        "fastapi/datastructures.py",
+        "fastapi/security/oauth2.py",
+        "fastapi/param_functions.py",
+        "fastapi/exception_handlers.py",
+        "fastapi/utils.py",
+        "fastapi/applications.py",
+        "fastapi/routing.py",
+        "fastapi/security/api_key.py"
+      ],
+      "hit@1": true,
+      "hit@5": true,
+      "hit@10": true
+    },
+    "fusion": {
+      "top10": [
+        "fastapi/datastructures.py",
+        "fastapi/params.py",
+        "fastapi/applications.py",
+        "fastapi/param_functions.py",
+        "fastapi/security/oauth2.py",
+        "fastapi/routing.py",
+        "fastapi/security/api_key.py",
+        "docs_src/handling_errors/tutorial005.py",
+        "fastapi/security/http.py",
+        "fastapi/exceptions.py"
+      ],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": true
+    }
+  }
+}

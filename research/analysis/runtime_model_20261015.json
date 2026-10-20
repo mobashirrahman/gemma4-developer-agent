@@ -1,0 +1,21 @@
+{
+  "source": "gemma-4-paired-edit-recovery inference records (31B, two Rich tasks, four runs)",
+  "observed_agent_seconds": [
+    193.9,
+    136.1,
+    436.9,
+    483.2
+  ],
+  "median_agent_seconds": 315.4,
+  "projections": {
+    "120_tasks_at_8min_cap_hours_before_setup": 16.0,
+    "120_tasks_at_5min_cap_hours_before_setup": 10.0,
+    "120_tasks_at_observed_median_hours": 10.5
+  },
+  "implications": [
+    "The 12-hour scoring limit cannot absorb a universal 8-minute cap (16 h before setup).",
+    "At a 5-minute cap the worst case is 10 h, leaving room for setup within 12 h.",
+    "Observed median (5.3 min) is close to the 5-minute alternative; the queued budget sweep measures whether the shorter cap costs resolution."
+  ],
+  "caveats": "n=4 runs on two tasks; 12B screen, shortlist screen and the budget sweep will update this model."
+}

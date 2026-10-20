@@ -1,0 +1,30 @@
+{
+  "topic": {
+    "id": 748756,
+    "title": "How are you generating high-quality training data",
+    "url": "/competitions/gemma-4-developer-agent/discussion/748756",
+    "postDate": "2026-10-13T01:22:53.425517200Z",
+    "authorName": "Shoto",
+    "authorUrl": "https://www.kaggle.com/bloodymonday",
+    "votes": 3,
+    "commentCount": 2,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Hi everyone!</p>\n<p>I\u2019m currently exploring how to generate high-quality training data. One challenge I\u2019ve been thinking about is that having a correct patch doesn\u2019t necessarily tell us how an agent should navigate the repository, select tools, or decide what to do next. I\u2019m considering several approaches:</p>\n<ul>\n<li>LLM-generated trajectories: Using stronger models as teachers.</li>\n<li>Programmatic supervision: Deriving training signals from reference patches, repository graphs, and tests.</li>\n<li>Graph RL: Learning navigation policies through exploration, rewards, or expert feedback.</li>\n</ul>\n<p>I\u2019d really appreciate any insights.</p>\n<p>Thanks!</p>"
+  },
+  "comments": [
+    {
+      "id": 3538342,
+      "authorName": "hsiaosuan",
+      "postDate": "2026-10-14T02:13:42.907Z",
+      "content": "<p>I think both rejection-sampled traces from the Gemma model + a few stronger teacher distills can make the model less verbose and self-doubting. Then we do RL on the SFT checkpoint to improve solving accuracy that's our team's plan. </p>"
+    },
+    {
+      "id": 3538190,
+      "authorName": "Aneesh Lade",
+      "postDate": "2026-10-13T20:10:51.693Z",
+      "content": "<p>I am also trying to understand this. One thing i thought about is using gemma 31 B  model in the harness and generate the data and obvio for fine tuning i am planing to do all my initial exp on smaller model  but the issue over here is i am unable to get what to do if 31B model doesn't solve a lot of task which is actually possible, also online rl in the provided env is i dont think so possible so afaik there is only one way that is generate trajectories, the rejection and then fine tuning. PLZ enlighten me if I am wrong. </p>"
+    }
+  ],
+  "next_page_token": ""
+}

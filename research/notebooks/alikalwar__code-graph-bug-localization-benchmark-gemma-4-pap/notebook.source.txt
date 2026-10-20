@@ -1,0 +1,105 @@
+# Where Is the Bug? A Code-Graph Localization Benchmark for Local Coding Agents
+
+**Paper Track companion notebook** for the Google Gemma 4 Developer Agent competition. Everything here runs on CPU in a few minutes and needs no model.
+
+**Idea.** A small coding agent on consumer hardware spends most of its 32k context and tool budget finding *where* to edit. We turn the 129 public tasks into a fault-localization benchmark: for each task we map the reference patch to the call-graph node(s) it changes (the *gold edit site*), then measure how well three cheap, model-free signals an agent already has access to can rank that node.
+
+**Signal A, keyword retrieval:** TF-IDF over function source, queried with the bug report.
+
+**Signal B, provided embeddings:** cosine similarity to symbols mentioned in the report (the same lookup `search_similar_code` performs offline).
+
+**Signal C, call-graph distance:** hops from mentioned symbols in the provided AST/call graph (what `get_code_neighbors` exposes).
+
+**Fusion:** reciprocal-rank fusion of A, B and C.
+
+**Outputs.** `localization_results.csv` (per-task gold-site counts, Hit@k for every signal, hop distance, candidate-set size, patch size and an easy/medium/hard label) and `figures.png`.
+
+**Headline numbers (117 tasks with a gold node in the graph).** Keyword Hit@5 = 14.5%, embeddings 25.6%, fused 30.8%. The edit site lies within 2 hops of a mentioned symbol in 47.9% of tasks, while the 2-hop neighbourhood shrinks the search from about 3,200 functions to a median of 80.
+
+Author: Ali Hassan (AI engineer, Cyberbeak).
+
+import json, glob, os, numpy as np, pandas as pd
+B='/kaggle/input/competitions/gemma-4-developer-agent/'
+tasks=[json.loads(l) for l in open(B+'tasks.jsonl')]
+print(len(tasks))
+
+B='/kaggle/input/competitions/gemma-4-developer-agent/'
+gf=sorted(os.listdir(B+'graphs'))
+ef=sorted(os.listdir(B+'embeddings'))
+print(len(gf),gf[:6],gf[-3:])
+print(len(ef),ef[:4])
+print(tasks[0]['instance_id'],tasks[0]['base_commit'])
+print(len(tasks),[t['instance_id'] for t in tasks[:8]])
+
+import re, networkx as nx
+from sklearn.feature_extraction.text import TfidfVectorizer
+from sklearn.metrics.pairwise import cosine_similarity
+gname=lambda t: t['instance_id'].rsplit('_',1)[0]+'_'+t['base_commit']
+removed=lambda p: [l[1:].strip() for l in p.split('\n') if l.startswith('-') and not l.startswith('---') and len(l[1:].strip())>12]
+hdrs=lambda p: re.findall(r'^@@[^@]*@@\s*(?:async\s+)?(?:def|class)\s+(\w+)',p,flags=re.M)
+gold=lambda t,g: {n['id'] for n in g['nodes'] if 'test' not in n['id'].lower() and (any(r in n['text'] for r in removed(t['patch'])) or any(n['id'].split('.')[-1]==h for h in hdrs(t['patch'])))}
+toks=lambda s: set(re.findall(r'[A-Za-z_][A-Za-z0-9_]{3,}',s))
+seeds=lambda T,g: {n['id'] for n in g['nodes'] if n['id'].split('.')[-1] in T and 'test' not in n['id'].lower()}
+print('ok')
+
+def ev(t): g=json.load(open(B+'graphs/'+gname(t)+'.json')); q=t['problem_statement']+' '+t['hints_text']; ids=[n['id'] for n in g['nodes']]; Go=gold(t,g); Sx=[s for s in seeds(toks(q),g)]; Gx=nx.Graph([(e['source'],e['target']) for e in g['edges']]); Sx=[s for s in Sx if s in Gx]; L=nx.multi_source_dijkstra_path_length(Gx,Sx) if Sx else {}; M=TfidfVectorizer(token_pattern=r'[A-Za-z_][A-Za-z0-9_]+',sublinear_tf=True).fit_transform([n['id']+' '+n['text'] for n in g['nodes']]+[q]); sim=cosine_similarity(M[-1],M[:-1])[0]; order=[ids[i] for i in np.argsort(-sim)]; z=np.load(B+'embeddings/'+gname(t)+'.npz'); E={k:z[k] for k in z.files}; ie=[i for i in ids if i in E]; A=np.array([E[i] for i in ie]); A=A/(np.linalg.norm(A,axis=1,keepdims=True)+1e-9); sv=[E[s]/(np.linalg.norm(E[s])+1e-9) for s in Sx if s in E]; es=(A@np.array(sv).T).max(axis=1) if sv else np.zeros(len(ie)); eorder=[ie[i] for i in np.argsort(-es)]; r=lambda lst,k: int(any(x in Go for x in lst[:k])); d=min([L.get(x,99) for x in Go]) if Go else -1; return dict(id=t['instance_id'],repo=t['repo'],nodes=len(ids),gold=len(Go),seeds=len(Sx),dist=d,t1=r(order,1),t5=r(order,5),t10=r(order,10),t20=r(order,20),e1=r(eorder,1),e5=r(eorder,5),e10=r(eorder,10),e20=r(eorder,20),h1=int(d<=1 and d>=0),h2=int(d<=2 and d>=0),h3=int(d<=3 and d>=0),c2=sum(v<=2 for v in L.values()),patchlines=t['patch'].count('\n'))
+
+print(ev(tasks[1]))
+print(ev(tasks[2]))
+
+res=[ev(t) for t in tasks if os.path.exists(B+'graphs/'+gname(t)+'.json')]
+df=pd.DataFrame(res)
+df.to_csv('localization_results.csv',index=False)
+v=df[df.gold>0]
+print('tasks analysed',len(df),'with gold node in graph',len(v))
+print(v[['t1','t5','t10','t20','e1','e5','e10','e20','h1','h2','h3']].mean().round(3))
+print(v.groupby('repo')[['t5','t20','e20','h2']].mean().round(3))
+print('seed hit rate',(v.seeds>0).mean().round(3),'median candidate set size at 2 hops',v.c2.median(),'median graph nodes',v.nodes.median())
+print(v.dist.replace(99,np.nan).describe())
+
+def fuse(t): g=json.load(open(B+'graphs/'+gname(t)+'.json')); q=t['problem_statement']+' '+t['hints_text']; ids=[n['id'] for n in g['nodes']]; Go=gold(t,g); Sx=list(seeds(toks(q),g)); Gx=nx.Graph([(e['source'],e['target']) for e in g['edges']]); Sx=[s for s in Sx if s in Gx]; L=nx.multi_source_dijkstra_path_length(Gx,Sx) if Sx else {}; M=TfidfVectorizer(token_pattern=r'[A-Za-z_][A-Za-z0-9_]+',sublinear_tf=True).fit_transform([n['id']+' '+n['text'] for n in g['nodes']]+[q]); sim=cosine_similarity(M[-1],M[:-1])[0]; z=np.load(B+'embeddings/'+gname(t)+'.npz'); E={k:z[k] for k in z.files}; sv=[E[s]/(np.linalg.norm(E[s])+1e-9) for s in Sx if s in E]; es=np.array([ (max(float(np.dot(E[i]/(np.linalg.norm(E[i])+1e-9),v)) for v in sv) if (sv and i in E) else 0.0) for i in ids]); gs=np.array([1.0/(1+L.get(i,99)) for i in ids]); rk=lambda a: np.argsort(np.argsort(-a))+1; R=1/(60+rk(sim))+1/(60+rk(es))+1/(60+rk(gs)); forder=[ids[i] for i in np.argsort(-R)]; r=lambda lst,k: int(any(x in Go for x in lst[:k])); return dict(id=t['instance_id'],f1=r(forder,1),f5=r(forder,5),f10=r(forder,10),f20=r(forder,20),gold=len(Go))
+
+fr=pd.DataFrame([fuse(t) for t in tasks if os.path.exists(B+'graphs/'+gname(t)+'.json')])
+fv=fr[fr.gold>0]
+print('fused ranker (keywords + embeddings + graph distance), n=',len(fv))
+print(fv[['f1','f5','f10','f20']].mean().round(3))
+df=df.merge(fr[['id','f1','f5','f10','f20']],on='id')
+df['difficulty']=np.where(df.f5==1,'easy',np.where(df.f20==1,'medium','hard'))
+print(df.difficulty.value_counts())
+print(df.groupby('repo').difficulty.value_counts().unstack(fill_value=0))
+df.to_csv('localization_results.csv',index=False)
+
+import matplotlib.pyplot as plt
+v=df[df.gold>0]
+ks=[1,5,10,20]
+fig,ax=plt.subplots(1,3,figsize=(16,4.5))
+ax[0].plot(ks,[v['t%d'%k].mean() for k in ks],'o-',label='Keyword (TF-IDF)')
+ax[0].plot(ks,[v['e%d'%k].mean() for k in ks],'s-',label='Provided embeddings')
+ax[0].plot(ks,[v['f%d'%k].mean() for k in ks],'^-',label='Fused (RRF)')
+ax[0].set_xlabel('k'); ax[0].set_ylabel('Hit@k'); ax[0].set_title('Edit-site retrieval, n=%d'%len(v)); ax[0].legend(); ax[0].grid(alpha=.3)
+ax[1].bar(['1 hop','2 hops','3 hops'],[v.h1.mean(),v.h2.mean(),v.h3.mean()],color='#4c72b0')
+ax[1].set_ylabel('Share of tasks with edit site reached'); ax[1].set_title('Call-graph expansion from mentioned symbols'); ax[1].grid(axis='y',alpha=.3)
+dd=df.groupby('repo').difficulty.value_counts().unstack(fill_value=0)[['easy','medium','hard']]
+dd.plot(kind='bar',stacked=True,ax=ax[2],color=['#55a868','#dd8452','#c44e52'])
+ax[2].set_title('Localization difficulty by repository'); ax[2].set_xlabel(''); ax[2].tick_params(axis='x',rotation=15)
+plt.tight_layout(); plt.savefig('figures.png',dpi=150); plt.show()
+print('candidate set: whole repo median %d nodes vs 2-hop neighbourhood median %d'%(v.nodes.median(),v.c2.median()))
+print(v.groupby('difficulty')[['patchlines','seeds','gold']].median())
+
+def rank3(t): g=json.load(open(B+'graphs/'+gname(t)+'.json')); q=t['problem_statement']+' '+t['hints_text']; ids=[n['id'] for n in g['nodes']]; Go=gold(t,g); Sx=list(seeds(toks(q),g)); Gx=nx.Graph([(e['source'],e['target']) for e in g['edges']]); Sx=[s for s in Sx if s in Gx]; L=nx.multi_source_dijkstra_path_length(Gx,Sx) if Sx else {}; M=TfidfVectorizer(token_pattern=r'[A-Za-z_][A-Za-z0-9_]+',sublinear_tf=True).fit_transform([n['id']+' '+n['text'] for n in g['nodes']]+[q]); sim=cosine_similarity(M[-1],M[:-1])[0]; z=np.load(B+'embeddings/'+gname(t)+'.npz'); E={k:z[k] for k in z.files}; sv=[E[s]/(np.linalg.norm(E[s])+1e-9) for s in Sx if s in E]; es=np.array([(max(float(np.dot(E[i]/(np.linalg.norm(E[i])+1e-9),v)) for v in sv) if (sv and i in E) else 0.0) for i in ids]); gs=np.array([1.0/(1+L.get(i,99)) for i in ids]); rk=lambda a: np.argsort(np.argsort(-a))+1; T=toks(q); exact=int(any(x.split('.')[-1] in T for x in Go)); return ids,Go,rk(sim),rk(es),rk(gs),exact
+
+rr=lambda rs: 1/(60+rs)
+hit=lambda ids,Go,score,k: int(any(ids[i] in Go for i in np.argsort(-score)[:k]))
+rng=np.random.default_rng(0)
+boot=lambda x: (100*x.mean(),100*np.percentile([x[rng.integers(0,len(x),len(x))].mean() for _ in range(2000)],2.5),100*np.percentile([x[rng.integers(0,len(x),len(x))].mean() for _ in range(2000)],97.5))
+def row(t): ids,Go,r1,r2,r3,exact=rank3(t); return None if not Go else dict(id=t['instance_id'],exact=exact,n=len(ids),g=len(Go),rnd5=min(1,5*len(Go)/len(ids)),rnd20=min(1,20*len(Go)/len(ids)),kw_e5=hit(ids,Go,rr(r1)+rr(r2),5),kw_g5=hit(ids,Go,rr(r1)+rr(r3),5),e_g5=hit(ids,Go,rr(r2)+rr(r3),5),all5=hit(ids,Go,rr(r1)+rr(r2)+rr(r3),5),kw_e20=hit(ids,Go,rr(r1)+rr(r2),20),kw_g20=hit(ids,Go,rr(r1)+rr(r3),20),e_g20=hit(ids,Go,rr(r2)+rr(r3),20),all20=hit(ids,Go,rr(r1)+rr(r2)+rr(r3),20))
+
+ab=pd.DataFrame([r for r in (row(t) for t in tasks if os.path.exists(B+'graphs/'+gname(t)+'.json')) if r])
+print('n =',len(ab))
+print('exact gold function name appears in report: %.1f%%'%(100*ab.exact.mean()))
+print('random baseline expected Hit@5 %.1f%%  Hit@20 %.1f%%'%(100*ab.rnd5.mean(),100*ab.rnd20.mean()))
+print('pairwise fusion ablation (Hit@5 / Hit@20):')
+print('\n'.join('  %-6s %.1f%% / %.1f%%'%(a[:-1],100*ab[a].mean(),100*ab[b].mean()) for a,b in [('kw_e5','kw_e20'),('kw_g5','kw_g20'),('e_g5','e_g20'),('all5','all20')]))
+print('95% bootstrap CIs (2000 resamples):')
+print('\n'.join('  %-4s %.1f%% [%.1f, %.1f]'%((c,)+boot(v[c].values)) for c in ['t5','e5','f5','t20','e20','f20','h1','h2','h3']))
+ab.to_csv('ablation_results.csv',index=False)

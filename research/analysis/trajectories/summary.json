@@ -1,0 +1,19 @@
+{
+  "created_at": "2026-10-15T06:43:39.016277+00:00",
+  "traces_total": 4,
+  "traces_resolved": 4,
+  "tasks": [
+    "rich_2725",
+    "rich_3278"
+  ],
+  "tool_calls": {
+    "run_command": 40,
+    "read_file": 17,
+    "write_file": 11,
+    "edit_file": 20,
+    "submit_patch": 6,
+    "get_status": 1
+  },
+  "tokens_total_resolved": 979578,
+  "note": "Message-format plumbing only; masking and chat-template rendering happen at training time. Repository overlap across tasks is not deduplicated here."
+}

@@ -1,0 +1,60 @@
+{
+  "task_id": "fastapi_11355",
+  "repo": "fastapi/fastapi",
+  "source_files": 763,
+  "gold_existing_source_files": [
+    "fastapi/dependencies/utils.py"
+  ],
+  "eligible": true,
+  "identifier_count": 0,
+  "identifiers": [],
+  "seconds": 1.3860228599514812,
+  "rankings": {
+    "first_identifier": {
+      "top10": [],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    },
+    "identifier_counts": {
+      "top10": [],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    },
+    "bm25": {
+      "top10": [
+        "scripts/playwright/separate_openapi_schemas/image05.py",
+        "fastapi/concurrency.py",
+        "fastapi/dependencies/utils.py",
+        "docs_src/response_directly/tutorial002.py",
+        "docs_src/openapi_webhooks/tutorial001.py",
+        "scripts/playwright/header_param_models/image01.py",
+        "scripts/playwright/request_form_models/image01.py",
+        "scripts/playwright/query_param_models/image01.py",
+        "scripts/playwright/separate_openapi_schemas/image02.py",
+        "scripts/playwright/sql_databases/image01.py"
+      ],
+      "hit@1": false,
+      "hit@5": true,
+      "hit@10": true
+    },
+    "fusion": {
+      "top10": [
+        "scripts/playwright/separate_openapi_schemas/image05.py",
+        "fastapi/concurrency.py",
+        "fastapi/dependencies/utils.py",
+        "docs_src/response_directly/tutorial002.py",
+        "docs_src/openapi_webhooks/tutorial001.py",
+        "scripts/playwright/header_param_models/image01.py",
+        "scripts/playwright/request_form_models/image01.py",
+        "scripts/playwright/query_param_models/image01.py",
+        "scripts/playwright/separate_openapi_schemas/image02.py",
+        "scripts/playwright/sql_databases/image01.py"
+      ],
+      "hit@1": false,
+      "hit@5": true,
+      "hit@10": true
+    }
+  }
+}

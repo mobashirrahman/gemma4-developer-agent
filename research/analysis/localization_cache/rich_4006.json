@@ -1,0 +1,66 @@
+{
+  "task_id": "rich_4006",
+  "repo": "Textualize/rich",
+  "source_files": 146,
+  "gold_existing_source_files": [
+    "rich/cells.py"
+  ],
+  "eligible": true,
+  "identifier_count": 1,
+  "identifiers": [
+    "split_graphemes"
+  ],
+  "seconds": 0.39176619285717607,
+  "rankings": {
+    "first_identifier": {
+      "top10": [
+        "rich/cells.py"
+      ],
+      "hit@1": true,
+      "hit@5": true,
+      "hit@10": true
+    },
+    "identifier_counts": {
+      "top10": [
+        "rich/cells.py"
+      ],
+      "hit@1": true,
+      "hit@5": true,
+      "hit@10": true
+    },
+    "bm25": {
+      "top10": [
+        "rich/protocol.py",
+        "rich/cells.py",
+        "rich/_loop.py",
+        "rich/screen.py",
+        "rich/_wrap.py",
+        "rich/live_render.py",
+        "rich/prompt.py",
+        "rich/box.py",
+        "rich/tree.py",
+        "rich/markdown.py"
+      ],
+      "hit@1": false,
+      "hit@5": true,
+      "hit@10": true
+    },
+    "fusion": {
+      "top10": [
+        "rich/cells.py",
+        "rich/protocol.py",
+        "rich/_loop.py",
+        "rich/screen.py",
+        "rich/_wrap.py",
+        "rich/live_render.py",
+        "rich/prompt.py",
+        "rich/box.py",
+        "rich/tree.py",
+        "rich/markdown.py"
+      ],
+      "hit@1": true,
+      "hit@5": true,
+      "hit@10": true
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "topic": {
+    "id": 746523,
+    "title": "How are you guys dealing with infinite agentic loops?",
+    "url": "/competitions/gemma-4-developer-agent/discussion/746523",
+    "postDate": "2026-10-07T13:09:13.762510Z",
+    "authorName": "Pranjal",
+    "authorUrl": "https://www.kaggle.com/kitn19",
+    "commentCount": 3,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Is there a way here that we can overcome agents calling same tool again and again over 10 times? In some cases, over 30 times and getting the same result and yet not changing their tool call without fine-tuning?</p>"
+  },
+  "comments": [
+    {
+      "id": 3534158,
+      "authorName": "Chhitiz Tripathi",
+      "postDate": "2026-10-07T13:55:45.037Z",
+      "content": "<p>I tried putting hard caps on iterations , also if caching is working fine it shouldn't do the  same tool again.</p>",
+      "votes": 1
+    },
+    {
+      "id": 3534144,
+      "authorName": "TwangyGarlic449",
+      "postDate": "2026-10-07T13:33:43.623Z",
+      "content": "<p>I'd imagine you could increase the temperature to fix that.</p>",
+      "votes": 1
+    },
+    {
+      "id": 3534178,
+      "authorName": "Sukhendu Sain",
+      "postDate": "2026-10-07T14:31:45.930Z",
+      "content": "<ul>\n<li>Outsource some of the commands run to watched sub-agents</li>\n<li>Create a skill, or a watchdog script which flags such things</li>\n</ul>"
+    }
+  ],
+  "next_page_token": ""
+}

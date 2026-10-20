@@ -1,0 +1,83 @@
+{
+  "task_id": "fastapi_14986",
+  "repo": "fastapi/fastapi",
+  "source_files": 508,
+  "gold_existing_source_files": [
+    "fastapi/applications.py",
+    "fastapi/openapi/docs.py"
+  ],
+  "eligible": true,
+  "identifier_count": 3,
+  "identifiers": [
+    "root_path",
+    "forwarded",
+    "OpenAPI"
+  ],
+  "seconds": 1.5535533498041332,
+  "rankings": {
+    "first_identifier": {
+      "top10": [
+        "docs_src/behind_a_proxy/tutorial001_py310.py",
+        "docs_src/behind_a_proxy/tutorial002_py310.py",
+        "docs_src/behind_a_proxy/tutorial003_py310.py",
+        "docs_src/behind_a_proxy/tutorial004_py310.py",
+        "fastapi/applications.py",
+        "fastapi/routing.py"
+      ],
+      "hit@1": false,
+      "hit@5": true,
+      "hit@10": true
+    },
+    "identifier_counts": {
+      "top10": [
+        "fastapi/applications.py",
+        "fastapi/routing.py",
+        "docs_src/behind_a_proxy/tutorial002_py310.py",
+        "docs_src/behind_a_proxy/tutorial003_py310.py",
+        "docs_src/behind_a_proxy/tutorial004_py310.py",
+        "fastapi/openapi/docs.py",
+        "fastapi/openapi/models.py",
+        "fastapi/openapi/utils.py",
+        "fastapi/param_functions.py",
+        "fastapi/params.py"
+      ],
+      "hit@1": true,
+      "hit@5": true,
+      "hit@10": true
+    },
+    "bm25": {
+      "top10": [
+        "fastapi/openapi/docs.py",
+        "fastapi/applications.py",
+        "fastapi/param_functions.py",
+        "fastapi/encoders.py",
+        "fastapi/security/oauth2.py",
+        "fastapi/routing.py",
+        "fastapi/openapi/models.py",
+        "fastapi/security/open_id_connect_url.py",
+        "docs_src/openapi_callbacks/tutorial001_py310.py",
+        "fastapi/datastructures.py"
+      ],
+      "hit@1": true,
+      "hit@5": true,
+      "hit@10": true
+    },
+    "fusion": {
+      "top10": [
+        "fastapi/applications.py",
+        "fastapi/openapi/docs.py",
+        "fastapi/routing.py",
+        "fastapi/param_functions.py",
+        "fastapi/openapi/models.py",
+        "fastapi/security/oauth2.py",
+        "fastapi/openapi/utils.py",
+        "fastapi/security/open_id_connect_url.py",
+        "fastapi/security/api_key.py",
+        "docs_src/behind_a_proxy/tutorial003_py310.py"
+      ],
+      "hit@1": true,
+      "hit@5": true,
+      "hit@10": true
+    }
+  }
+}

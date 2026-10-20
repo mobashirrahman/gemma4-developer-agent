@@ -1,0 +1,25 @@
+{
+  "topic": {
+    "id": 743817,
+    "title": "Task Verification Question",
+    "url": "/competitions/gemma-4-developer-agent/discussion/743817",
+    "postDate": "2026-09-27T08:11:45.042487100Z",
+    "authorName": "Jean-Claude Paquin",
+    "authorUrl": "https://www.kaggle.com/jcrpaquin",
+    "votes": 1,
+    "commentCount": 1,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>It says in <code>Data &gt; Dataset Generation &amp; Verification Pipeline</code> that:</p>\n<blockquote>\n  <p>Near Completion with Frontier Models: For the test set, we check that a larger frontier model can pass the case or get within a single test case of passing.</p>\n</blockquote>\n<p>One of the training tasks is <a href=\"https://github.com/fastapi/fastapi/pull/15661\" target=\"_blank\">fastapi/fastapi#15661</a>. This task essentially requires the model to guess the exact file name and API surface that the tests require. Given the competition restrictions, there's no reasonable way for this task to be completed successfully. Without the ability to see the test imports or the referenced PR from <a href=\"https://github.com/fastapi/asyncer/pull/608\" target=\"_blank\">fastapi/asyncer#608</a> it's not possible to know what the test is expecting.</p>\n<p>Were frontier models run using the same harness and restrictions when doing task validation? Could the tasks be re-reviewed for feasibility in case other, similar issues exist in the train/val/test sets?</p>"
+  },
+  "comments": [
+    {
+      "id": 3529102,
+      "authorName": "Ryan Holbrook",
+      "postDate": "2026-09-27T10:58:17.303Z",
+      "content": "<p>We did much more extensive reviewing and editing of the test tasks than the training tasks. \"Impossible\" tasks like you've described are one of the things we checked for. We also checked that a failing test case for the frontier model's patch was something it could have gotten correct with the information given. Unfortunately, time and resource constraints meant that we weren't able to do the same kind of review for the training set.</p>",
+      "votes": 1
+    }
+  ],
+  "next_page_token": ""
+}

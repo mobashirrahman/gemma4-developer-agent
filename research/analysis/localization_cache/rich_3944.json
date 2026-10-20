@@ -1,0 +1,46 @@
+{
+  "task_id": "rich_3944",
+  "repo": "Textualize/rich",
+  "source_files": 146,
+  "gold_existing_source_files": [
+    "rich/cells.py"
+  ],
+  "eligible": true,
+  "identifier_count": 0,
+  "identifiers": [],
+  "seconds": 0.5870762930717319,
+  "rankings": {
+    "first_identifier": {
+      "top10": [],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    },
+    "identifier_counts": {
+      "top10": [],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    },
+    "bm25": {
+      "top10": [
+        "rich/box.py",
+        "rich/panel.py",
+        "rich/table.py"
+      ],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    },
+    "fusion": {
+      "top10": [
+        "rich/box.py",
+        "rich/panel.py",
+        "rich/table.py"
+      ],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    }
+  }
+}

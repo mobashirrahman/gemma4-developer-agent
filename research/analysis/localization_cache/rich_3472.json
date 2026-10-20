@@ -1,0 +1,58 @@
+{
+  "task_id": "rich_3472",
+  "repo": "Textualize/rich",
+  "source_files": 124,
+  "gold_existing_source_files": [
+    "rich/pretty.py"
+  ],
+  "eligible": true,
+  "identifier_count": 0,
+  "identifiers": [],
+  "seconds": 0.5267499950714409,
+  "rankings": {
+    "first_identifier": {
+      "top10": [],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    },
+    "identifier_counts": {
+      "top10": [],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    },
+    "bm25": {
+      "top10": [
+        "rich/pretty.py",
+        "rich/errors.py",
+        "rich/traceback.py",
+        "rich/_windows.py",
+        "examples/top_lite_simulator.py",
+        "rich/_ratio.py",
+        "rich/table.py",
+        "rich/progress.py",
+        "rich/console.py"
+      ],
+      "hit@1": true,
+      "hit@5": true,
+      "hit@10": true
+    },
+    "fusion": {
+      "top10": [
+        "rich/pretty.py",
+        "rich/errors.py",
+        "rich/traceback.py",
+        "rich/_windows.py",
+        "examples/top_lite_simulator.py",
+        "rich/_ratio.py",
+        "rich/table.py",
+        "rich/progress.py",
+        "rich/console.py"
+      ],
+      "hit@1": true,
+      "hit@5": true,
+      "hit@10": true
+    }
+  }
+}

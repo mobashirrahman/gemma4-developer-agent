@@ -1,0 +1,61 @@
+{
+  "task_id": "rich_3938",
+  "repo": "Textualize/rich",
+  "source_files": 146,
+  "gold_existing_source_files": [
+    "rich/console.py",
+    "rich/segment.py"
+  ],
+  "eligible": true,
+  "identifier_count": 0,
+  "identifiers": [],
+  "seconds": 0.6036804020404816,
+  "rankings": {
+    "first_identifier": {
+      "top10": [],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    },
+    "identifier_counts": {
+      "top10": [],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    },
+    "bm25": {
+      "top10": [
+        "rich/syntax.py",
+        "benchmarks/benchmarks.py",
+        "rich/_export_format.py",
+        "rich/style.py",
+        "rich/screen.py",
+        "rich/console.py",
+        "examples/log.py",
+        "rich/_win32_console.py",
+        "rich/terminal_theme.py",
+        "rich/align.py"
+      ],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": true
+    },
+    "fusion": {
+      "top10": [
+        "rich/syntax.py",
+        "benchmarks/benchmarks.py",
+        "rich/_export_format.py",
+        "rich/style.py",
+        "rich/screen.py",
+        "rich/console.py",
+        "examples/log.py",
+        "rich/_win32_console.py",
+        "rich/terminal_theme.py",
+        "rich/align.py"
+      ],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": true
+    }
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "task_id": "rich_3518",
+  "repo": "Textualize/rich",
+  "source_files": 124,
+  "gold_existing_source_files": [
+    "rich/table.py"
+  ],
+  "eligible": true,
+  "identifier_count": 1,
+  "identifiers": [
+    "add_row"
+  ],
+  "seconds": 0.5423455629497766,
+  "rankings": {
+    "first_identifier": {
+      "top10": [
+        "benchmarks/benchmarks.py",
+        "examples/attrs.py",
+        "examples/export.py",
+        "examples/fullscreen.py",
+        "examples/live_progress.py",
+        "examples/print_calendar.py",
+        "examples/save_table_svg.py",
+        "examples/table.py",
+        "examples/table_movie.py",
+        "examples/top_lite_simulator.py"
+      ],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    },
+    "identifier_counts": {
+      "top10": [
+        "benchmarks/benchmarks.py",
+        "examples/export.py",
+        "examples/fullscreen.py",
+        "examples/save_table_svg.py",
+        "examples/table.py",
+        "rich/__main__.py",
+        "rich/_inspect.py",
+        "rich/columns.py",
+        "rich/table.py",
+        "rich/tree.py"
+      ],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": true
+    },
+    "bm25": {
+      "top10": [
+        "rich/table.py",
+        "rich/tree.py",
+        "rich/columns.py",
+        "examples/table_movie.py",
+        "examples/print_calendar.py",
+        "rich/box.py",
+        "rich/__main__.py",
+        "rich/spinner.py",
+        "rich/palette.py",
+        "rich/layout.py"
+      ],
+      "hit@1": true,
+      "hit@5": true,
+      "hit@10": true
+    },
+    "fusion": {
+      "top10": [
+        "rich/table.py",
+        "rich/columns.py",
+        "rich/tree.py",
+        "rich/__main__.py",
+        "examples/export.py",
+        "benchmarks/benchmarks.py",
+        "examples/save_table_svg.py",
+        "examples/table.py",
+        "rich/box.py",
+        "examples/fullscreen.py"
+      ],
+      "hit@1": true,
+      "hit@5": true,
+      "hit@10": true
+    }
+  }
+}

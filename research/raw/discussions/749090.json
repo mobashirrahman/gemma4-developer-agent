@@ -1,0 +1,30 @@
+{
+  "topic": {
+    "id": 749090,
+    "title": "Can't submit for more than a day",
+    "url": "/competitions/gemma-4-developer-agent/discussion/749090",
+    "postDate": "2026-10-13T23:43:58.964746Z",
+    "authorName": "Nick Knyazev",
+    "authorUrl": "https://www.kaggle.com/rumata",
+    "votes": -1,
+    "commentCount": 2,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>As somehow submission check still ongoing for more than 24 hours, I couldn't submit other predictions. It in worst-case scenario should be abandoned after 12h, isn't it? \nDid anyone else experienced the same problem? Any ideas how it can be solved?</p>"
+  },
+  "comments": [
+    {
+      "id": 3538421,
+      "authorName": "Syurolh",
+      "postDate": "2026-10-14T06:57:16.047Z",
+      "content": "<p>Currently, your submissions will be queued for more than 12 hours.</p>"
+    },
+    {
+      "id": 3538318,
+      "authorName": "Yuankun Zou",
+      "postDate": "2026-10-14T01:18:17Z",
+      "content": "<p>I have encountered exactly the same thing.</p>"
+    }
+  ],
+  "next_page_token": ""
+}

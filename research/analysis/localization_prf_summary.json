@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-10-15T10:27:13.458900+00:00",
+  "dev": {
+    "n": 128,
+    "title": {
+      "hit@1": 0.359,
+      "hit@5": 0.695
+    },
+    "title_prf_k3": {
+      "hit@1": 0.336,
+      "hit@5": 0.664
+    },
+    "title_prf_k5": {
+      "hit@1": 0.32,
+      "hit@5": 0.656
+    },
+    "full": {
+      "hit@1": 0.391,
+      "hit@5": 0.727
+    }
+  },
+  "swebench": {
+    "n": 57,
+    "title": {
+      "hit@1": 0.421,
+      "hit@5": 0.684
+    },
+    "title_prf_k3": {
+      "hit@1": 0.404,
+      "hit@5": 0.684
+    },
+    "title_prf_k5": {
+      "hit@1": 0.386,
+      "hit@5": 0.702
+    }
+  },
+  "note": "PRF = top-k files from the title-only ranking, expansion terms weighted by frequency rank and global IDF; labels after ranking. Query-regime experiment, not a resolution estimate.",
+  "seconds": 174.8
+}

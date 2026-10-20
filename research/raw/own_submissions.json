@@ -1,0 +1,44 @@
+[
+  {
+    "ref": 57253584,
+    "totalBytes": 4248,
+    "date": "2026-10-16T03:43:47.127Z",
+    "description": "Codex deep-research optimized prompt v2 (GPT-6.1-sol, reasoning max); prompt-only variant of baseline 57085975; archive SHA 0f356d25c7427a80ced754b8e4b157c2c0a23707eb30ee41b5aa5aa2354ccb64",
+    "fileName": "submission.zip",
+    "submittedBy": "mdmobashirrahman",
+    "submittedByRef": "mdmobashirrahman",
+    "teamName": "Md Mobashir Rahman",
+    "url": "/submissions/57253584/57253584.raw",
+    "status": "SubmissionStatus.PENDING",
+    "publicScore": "",
+    "privateScore": ""
+  },
+  {
+    "ref": 57220391,
+    "totalBytes": 0,
+    "date": "2026-10-15T06:57:00.217Z",
+    "description": "SuperAgent prompt protocol (original: matterhorn3838; identical repackaging: jvnhonglei). Prompt-only variant of baseline 57085975; archive SHA 8dfd2bf8ddfbcc84182c024358a55fd3556fbc89345b4688f383d93f5b9c10b1",
+    "fileName": "submission.zip",
+    "submittedBy": "mdmobashirrahman",
+    "submittedByRef": "mdmobashirrahman",
+    "teamName": "Md Mobashir Rahman",
+    "url": "/submissions/57220391/57220391.raw",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "0.10",
+    "privateScore": ""
+  },
+  {
+    "ref": 57085975,
+    "totalBytes": 103064,
+    "date": "2026-10-11T21:31:52.710Z",
+    "description": "Initial reproduced Budget-Fit single-agent baseline, exact published archive hash, no adapters",
+    "fileName": "submission.zip",
+    "publicScore": "0.18",
+    "status": "SubmissionStatus.COMPLETE",
+    "submittedBy": "mdmobashirrahman",
+    "submittedByRef": "mdmobashirrahman",
+    "teamName": "Md Mobashir Rahman",
+    "url": "/submissions/57085975/57085975.raw",
+    "privateScore": ""
+  }
+]

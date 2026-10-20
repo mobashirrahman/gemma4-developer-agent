@@ -1,0 +1,36 @@
+{
+  "topic": {
+    "id": 749191,
+    "title": "Question about LoRA",
+    "url": "/competitions/gemma-4-developer-agent/discussion/749191",
+    "postDate": "2026-10-14T08:12:06.062174Z",
+    "authorName": "Nir Aberman",
+    "authorUrl": "https://www.kaggle.com/niraberman",
+    "commentCount": 3,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p><a href=\"/Ryan\" target=\"_blank\">@Ryan</a> Holbrook - LoRA bundles fail to start on 4xL4 under the official VllmServer path</p>\n<p>Setup: adk_submission VllmServer (unmodified build_cmd), gemma-4-31b-it-qat-w4a16-ct/2, ONE adapter, rank 16,\nTP=4, max-model-len 32768, gpu-memory-utilization 0.8. Command built by VllmServer:\n  \u2026 --enable-lora --max-loras 1 --max-lora-rank 16 --lora-modules main_lora=\u2026/adapters/main_lora\nWeights and KV cache load fine (~25 min), then every attempt fails with:\n  RuntimeError: CUDA out of memory occurred when warming up sampler with 256 dummy requests.\n  Please try lowering <code>max_num_seqs</code> or <code>gpu_memory_utilization</code>.\nReproduced 3 times (8 adapters x r128, 2 x r16, 1 x r16). The same base bundle without LoRA starts and scores normally.</p>\n<p>Questions:</p>\n<ol>\n<li>What GPU and gpu_memory_utilization does the scoring server use? Is it the same VllmServer.build_cmd?</li>\n<li>Has any LoRA submission actually started and scored on the current scorer?</li>\n<li>build_cmd does not pass --max-num-seqs; could it be exposed (or lowered when --enable-lora is set)?\nThanks!</li>\n</ol>"
+  },
+  "comments": [
+    {
+      "id": 3538452,
+      "authorName": "DECEM",
+      "postDate": "2026-10-14T08:21:40.600Z",
+      "content": "<p>In my experiment, adding lora resulted in 11% slower decoding</p>",
+      "votes": 1
+    },
+    {
+      "id": 3538858,
+      "authorName": "Cam-Mark",
+      "postDate": "2026-10-14T21:47:20.943Z",
+      "content": "<p><a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a>, an independent reproduction of Nir's report, in case it helps.</p>\n<p>Setup: our own notebook on Kaggle 4\u00d7 L4, wheelhouse of 2026-10-12 (swegemma 0.2.11, vLLM 0.19.1), the unmodified VllmServer path at gpu_memory_utilization 0.80, TP 4, max_model_len 32768, gemma-4-31b-it-qat-w4a16-ct/2. One adapter, rank 16, LoRA on q/k/v/o/gate/up/down of all 60 text layers (820 tensors, 245 MB). VllmServer builds --enable-lora --max-loras 1 --max-lora-rank 16 from it. We left VLLM_MEMORY_PROFILER_ESTIMATE_CUDAGRAPHS unset (the Getting Started notebook sets it to 1).</p>\n<p>Result: same failure. Weights and KV cache load (45,488 tokens), CUDA graph capture finishes (\"took 4.49 GiB\"), then:</p>\n<p>RuntimeError: Worker failed with error 'CUDA out of memory occurred when warming up sampler with 256 dummy requests. Please try lowering <code>max_num_seqs</code> or <code>gpu_memory_utilization</code> \u2026'\nServerStartupError: Inference server did not become healthy within 1200s.</p>\n<p>One data point the other way: a submission of ours with a tiny adapter (rank 4, a single layer, lora_B = 0, like the sample submission) was scored normally on 10-12. So small adapters seem to start, and full-size ones don't.</p>\n<p>Questions:</p>\n<ol>\n<li>Does the scorer set VLLM_MEMORY_PROFILER_ESTIMATE_CUDAGRAPHS=1, as the Getting Started notebook does? If yes, rank-16 adapters should start (at the cost of KV cache: Nir measured 27,712 tokens).</li>\n<li>If not, is a fix for build_cmd planned (e.g. Nir's cudagraph_specialize_lora: false or a lower --max-num-seqs when --enable-lora is set)?</li>\n<li>Until then, is there a size limit we should stay under for an adapter to be safe?</li>\n</ol>\n<p>Thanks!</p>"
+    },
+    {
+      "id": 3538457,
+      "authorName": "Nir Aberman",
+      "postDate": "2026-10-14T08:54:54.107Z",
+      "content": "<p>Follow-up: root cause found and three one-line fixes verified.</p>\n<p>Root cause (vllm 0.19.1 source, gpu_worker.py / cudagraph_dispatcher.py): with --enable-lora,\ncudagraph_specialize_lora=True captures CUDA graphs twice (no-lora + lora), and graph memory is NOT counted in the\nKV budget unless VLLM_MEMORY_PROFILER_ESTIMATE_CUDAGRAPHS=1. The extra ~4.5 GiB/GPU eats the 20% headroom, so the\nsampler warmup (which runs after graph capture) OOMs. The base model has one graph set and fits.</p>\n<p>Same build_cmd, same single r16 adapter, each config in an isolated process group with GPUs verified free first.\nAll three start cleanly and serve the adapter:\n  A) env VLLM_MEMORY_PROFILER_ESTIMATE_CUDAGRAPHS=1              -&gt; graphs 4.49 GiB (now budgeted), KV 27,712 tokens\n  B) --compilation-config '{\"cudagraph_specialize_lora\": false}' -&gt; graphs 2.41 GiB, KV 45,440 tokens\n  C) --max-num-seqs 64                                           -&gt; graphs 1.50 GiB, KV 48,384 tokens</p>\n<p>Questions:</p>\n<ol>\n<li>Does the scorer run this same build_cmd with gpu 0.80 on 4xL4? If yes, LoRA submissions currently fail at startup.</li>\n<li>Could B (smallest change) be added to build_cmd when --enable-lora is set?\nFull logs available on request.</li>\n</ol>"
+    }
+  ],
+  "next_page_token": ""
+}

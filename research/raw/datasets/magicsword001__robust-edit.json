@@ -1,0 +1,99 @@
+{
+  "datasetFiles": [
+    {
+      "name": "LICENSE.txt",
+      "creationDate": "2026-10-08T07:17:26.865Z",
+      "totalBytes": 11358
+    },
+    {
+      "name": "README.md",
+      "creationDate": "2026-10-08T07:17:26.951Z",
+      "totalBytes": 8307
+    },
+    {
+      "name": "example/agent.yaml",
+      "creationDate": "2026-10-08T07:17:27.022Z",
+      "totalBytes": 479
+    },
+    {
+      "name": "example/configs/sampling.yaml",
+      "creationDate": "2026-10-08T07:17:27.085Z",
+      "totalBytes": 129
+    },
+    {
+      "name": "example/configs/setup_sampling.yaml",
+      "creationDate": "2026-10-08T07:17:27.082Z",
+      "totalBytes": 227
+    },
+    {
+      "name": "example/eval_config.yaml",
+      "creationDate": "2026-10-08T07:17:27.125Z",
+      "totalBytes": 97
+    },
+    {
+      "name": "example/prompts/setup.md",
+      "creationDate": "2026-10-08T07:17:27.167Z",
+      "totalBytes": 340
+    },
+    {
+      "name": "example/prompts/solver.md",
+      "creationDate": "2026-10-08T07:17:27.115Z",
+      "totalBytes": 1909
+    },
+    {
+      "name": "example/skills/robust-edit/SKILL.md",
+      "creationDate": "2026-10-08T07:17:27.081Z",
+      "totalBytes": 1393
+    },
+    {
+      "name": "example/skills/robust-edit/scripts/edit_tool.py",
+      "creationDate": "2026-10-08T07:17:27.061Z",
+      "totalBytes": 18187
+    },
+    {
+      "name": "example/skills/robust-edit/scripts/setup.py",
+      "creationDate": "2026-10-08T07:17:27.073Z",
+      "totalBytes": 2349
+    },
+    {
+      "name": "example/skills/robust-edit/scripts/setup_protect_tests.py",
+      "creationDate": "2026-10-08T07:17:27.048Z",
+      "totalBytes": 3327
+    },
+    {
+      "name": "example/sub_agents/setup.yaml",
+      "creationDate": "2026-10-08T07:17:27.046Z",
+      "totalBytes": 734
+    },
+    {
+      "name": "example/sub_agents/solver.yaml",
+      "creationDate": "2026-10-08T07:17:27.035Z",
+      "totalBytes": 556
+    },
+    {
+      "name": "skills/robust-edit/SKILL.md",
+      "creationDate": "2026-10-08T07:17:27.053Z",
+      "totalBytes": 1393
+    },
+    {
+      "name": "skills/robust-edit/scripts/edit_tool.py",
+      "creationDate": "2026-10-08T07:17:27.130Z",
+      "totalBytes": 18187
+    },
+    {
+      "name": "skills/robust-edit/scripts/setup.py",
+      "creationDate": "2026-10-08T07:17:27.106Z",
+      "totalBytes": 2349
+    },
+    {
+      "name": "skills/robust-edit/scripts/setup_protect_tests.py",
+      "creationDate": "2026-10-08T07:17:27.094Z",
+      "totalBytes": 3327
+    },
+    {
+      "name": "tests/test_edit_tool.py",
+      "creationDate": "2026-10-08T07:17:27.027Z",
+      "totalBytes": 10959
+    }
+  ]
+}

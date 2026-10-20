@@ -1,0 +1,85 @@
+{
+  "task_id": "fastapi_9425",
+  "repo": "fastapi/fastapi",
+  "source_files": 739,
+  "gold_existing_source_files": [
+    "fastapi/dependencies/utils.py"
+  ],
+  "eligible": true,
+  "identifier_count": 2,
+  "identifiers": [
+    "None",
+    "Content"
+  ],
+  "seconds": 1.4485298371873796,
+  "rankings": {
+    "first_identifier": {
+      "top10": [
+        "docs_src/additional_responses/tutorial002.py",
+        "docs_src/additional_responses/tutorial004.py",
+        "docs_src/additional_status_codes/tutorial001.py",
+        "docs_src/additional_status_codes/tutorial001_an.py",
+        "docs_src/additional_status_codes/tutorial001_an_py310.py",
+        "docs_src/additional_status_codes/tutorial001_an_py39.py",
+        "docs_src/additional_status_codes/tutorial001_py310.py",
+        "docs_src/app_testing/app_b/main.py",
+        "docs_src/app_testing/app_b_an/main.py",
+        "docs_src/app_testing/app_b_an_py310/main.py"
+      ],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    },
+    "identifier_counts": {
+      "top10": [
+        "scripts/translate.py",
+        "fastapi/openapi/models.py",
+        "docs_src/additional_status_codes/tutorial001.py",
+        "docs_src/additional_status_codes/tutorial001_an.py",
+        "docs_src/additional_status_codes/tutorial001_an_py310.py",
+        "docs_src/additional_status_codes/tutorial001_an_py39.py",
+        "docs_src/additional_status_codes/tutorial001_py310.py",
+        "docs_src/body/tutorial001.py",
+        "docs_src/body/tutorial001_py310.py",
+        "docs_src/body/tutorial002.py"
+      ],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    },
+    "bm25": {
+      "top10": [
+        "fastapi/openapi/utils.py",
+        "docs_src/additional_status_codes/tutorial001_py310.py",
+        "docs_src/additional_status_codes/tutorial001_an_py310.py",
+        "docs_src/additional_status_codes/tutorial001.py",
+        "docs_src/additional_status_codes/tutorial001_an_py39.py",
+        "docs_src/additional_status_codes/tutorial001_an.py",
+        "fastapi/_compat.py",
+        "fastapi/routing.py",
+        "fastapi/responses.py",
+        "fastapi/utils.py"
+      ],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    },
+    "fusion": {
+      "top10": [
+        "docs_src/additional_status_codes/tutorial001.py",
+        "docs_src/additional_status_codes/tutorial001_an_py310.py",
+        "docs_src/additional_status_codes/tutorial001_py310.py",
+        "docs_src/additional_status_codes/tutorial001_an.py",
+        "docs_src/additional_status_codes/tutorial001_an_py39.py",
+        "fastapi/openapi/models.py",
+        "scripts/translate.py",
+        "fastapi/openapi/utils.py",
+        "docs_src/body/tutorial001_py310.py",
+        "docs_src/body/tutorial001.py"
+      ],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "control_drift": 0.125,
+  "threshold": 1.25,
+  "aligned_max_delta": null,
+  "missing_token_drop_lower_bound": 4.892128348353708,
+  "base_repeat_top20_equal": true,
+  "zero_top20_equal": true,
+  "pass": true,
+  "scope": "First-token effect diagnostic; not a quality test, and not proof of private-scoring equivalence."
+}

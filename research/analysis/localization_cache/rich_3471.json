@@ -1,0 +1,68 @@
+{
+  "task_id": "rich_3471",
+  "repo": "Textualize/rich",
+  "source_files": 124,
+  "gold_existing_source_files": [
+    "rich/text.py"
+  ],
+  "eligible": true,
+  "identifier_count": 1,
+  "identifiers": [
+    "append_tokens"
+  ],
+  "seconds": 0.5424137520603836,
+  "rankings": {
+    "first_identifier": {
+      "top10": [
+        "rich/syntax.py",
+        "rich/text.py"
+      ],
+      "hit@1": false,
+      "hit@5": true,
+      "hit@10": true
+    },
+    "identifier_counts": {
+      "top10": [
+        "rich/syntax.py",
+        "rich/text.py"
+      ],
+      "hit@1": false,
+      "hit@5": true,
+      "hit@10": true
+    },
+    "bm25": {
+      "top10": [
+        "rich/layout.py",
+        "rich/syntax.py",
+        "rich/_ratio.py",
+        "rich/traceback.py",
+        "examples/exception.py",
+        "rich/errors.py",
+        "rich/_null_file.py",
+        "examples/recursive_error.py",
+        "rich/_fileno.py",
+        "rich/repr.py"
+      ],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    },
+    "fusion": {
+      "top10": [
+        "rich/syntax.py",
+        "rich/text.py",
+        "rich/layout.py",
+        "rich/_ratio.py",
+        "rich/traceback.py",
+        "examples/exception.py",
+        "rich/errors.py",
+        "rich/_null_file.py",
+        "examples/recursive_error.py",
+        "rich/_fileno.py"
+      ],
+      "hit@1": false,
+      "hit@5": true,
+      "hit@10": true
+    }
+  }
+}

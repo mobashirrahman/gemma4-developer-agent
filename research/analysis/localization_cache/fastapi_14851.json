@@ -1,0 +1,86 @@
+{
+  "task_id": "fastapi_14851",
+  "repo": "fastapi/fastapi",
+  "source_files": 685,
+  "gold_existing_source_files": [
+    "fastapi/routing.py"
+  ],
+  "eligible": true,
+  "identifier_count": 3,
+  "identifiers": [
+    "on_event",
+    "lifespan",
+    "FastAPI"
+  ],
+  "seconds": 1.5289026310201734,
+  "rankings": {
+    "first_identifier": {
+      "top10": [
+        "docs_src/app_testing/tutorial003_py39.py",
+        "docs_src/events/tutorial001_py39.py",
+        "docs_src/events/tutorial002_py39.py",
+        "docs_src/sql_databases/tutorial001_an_py310.py",
+        "docs_src/sql_databases/tutorial001_an_py39.py",
+        "docs_src/sql_databases/tutorial001_py310.py",
+        "docs_src/sql_databases/tutorial001_py39.py",
+        "docs_src/sql_databases/tutorial002_an_py310.py",
+        "docs_src/sql_databases/tutorial002_an_py39.py",
+        "docs_src/sql_databases/tutorial002_py310.py"
+      ],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    },
+    "identifier_counts": {
+      "top10": [
+        "fastapi/applications.py",
+        "fastapi/routing.py",
+        "docs_src/app_testing/tutorial004_py39.py",
+        "docs_src/events/tutorial003_py39.py",
+        "docs_src/app_testing/tutorial003_py39.py",
+        "docs_src/events/tutorial001_py39.py",
+        "docs_src/events/tutorial002_py39.py",
+        "docs_src/path_operation_advanced_configuration/tutorial002_py39.py",
+        "docs_src/schema_extra_example/tutorial005_an_py310.py",
+        "docs_src/schema_extra_example/tutorial005_an_py39.py"
+      ],
+      "hit@1": false,
+      "hit@5": true,
+      "hit@10": true
+    },
+    "bm25": {
+      "top10": [
+        "fastapi/param_functions.py",
+        "fastapi/security/open_id_connect_url.py",
+        "fastapi/responses.py",
+        "fastapi/applications.py",
+        "docs_src/app_testing/tutorial004_py39.py",
+        "docs_src/events/tutorial003_py39.py",
+        "fastapi/routing.py",
+        "fastapi/utils.py",
+        "docs_src/response_cookies/tutorial002_py39.py",
+        "docs_src/response_cookies/tutorial001_py39.py"
+      ],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": true
+    },
+    "fusion": {
+      "top10": [
+        "fastapi/applications.py",
+        "docs_src/app_testing/tutorial004_py39.py",
+        "fastapi/routing.py",
+        "docs_src/events/tutorial003_py39.py",
+        "docs_src/events/tutorial001_py39.py",
+        "docs_src/events/tutorial002_py39.py",
+        "fastapi/param_functions.py",
+        "docs_src/app_testing/tutorial003_py39.py",
+        "fastapi/datastructures.py",
+        "fastapi/openapi/docs.py"
+      ],
+      "hit@1": false,
+      "hit@5": true,
+      "hit@10": true
+    }
+  }
+}

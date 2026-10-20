@@ -1,0 +1,85 @@
+{
+  "task_id": "rich_3061",
+  "repo": "Textualize/rich",
+  "source_files": 124,
+  "gold_existing_source_files": [
+    "rich/text.py"
+  ],
+  "eligible": true,
+  "identifier_count": 2,
+  "identifiers": [
+    "Text",
+    "extend_tabs"
+  ],
+  "seconds": 0.4504248849116266,
+  "rankings": {
+    "first_identifier": {
+      "top10": [
+        "benchmarks/benchmarks.py",
+        "examples/attrs.py",
+        "examples/layout.py",
+        "examples/listdir.py",
+        "examples/print_calendar.py",
+        "examples/spinners.py",
+        "examples/table_movie.py",
+        "examples/tree.py",
+        "rich/__main__.py",
+        "rich/_inspect.py"
+      ],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    },
+    "identifier_counts": {
+      "top10": [
+        "benchmarks/benchmarks.py",
+        "examples/layout.py",
+        "examples/tree.py",
+        "rich/__main__.py",
+        "rich/_inspect.py",
+        "rich/_log_render.py",
+        "rich/abc.py",
+        "rich/ansi.py",
+        "rich/color.py",
+        "rich/console.py"
+      ],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    },
+    "bm25": {
+      "top10": [
+        "rich/text.py",
+        "rich/console.py",
+        "rich/containers.py",
+        "rich/segment.py",
+        "rich/syntax.py",
+        "rich/_export_format.py",
+        "rich/control.py",
+        "rich/rule.py",
+        "rich/table.py",
+        "rich/errors.py"
+      ],
+      "hit@1": true,
+      "hit@5": true,
+      "hit@10": true
+    },
+    "fusion": {
+      "top10": [
+        "rich/console.py",
+        "rich/containers.py",
+        "rich/text.py",
+        "rich/segment.py",
+        "rich/syntax.py",
+        "rich/markup.py",
+        "rich/rule.py",
+        "rich/_inspect.py",
+        "rich/panel.py",
+        "rich/markdown.py"
+      ],
+      "hit@1": false,
+      "hit@5": true,
+      "hit@10": true
+    }
+  }
+}

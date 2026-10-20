@@ -1,0 +1,48 @@
+{
+  "checked_at": "2026-10-15T06:34:14.640021+00:00",
+  "config": {
+    "model": "unsloth/gemma-4-E2B-it",
+    "competition_model": "gemma-4-e2b-it-qat-w4a16-ct",
+    "load_in_4bit": true,
+    "dtype": "float16",
+    "full_finetuning": false,
+    "finetune_vision_layers": false,
+    "finetune_language_layers": true,
+    "finetune_attention_modules": true,
+    "finetune_mlp_modules": true,
+    "max_seq_length": 512,
+    "per_device_train_batch_size": 1,
+    "gradient_accumulation_steps": 8,
+    "gradient_checkpointing": "unsloth",
+    "lora_rank": 8,
+    "lora_alpha": 8,
+    "lora_dropout": 0,
+    "learning_rate": 0.0001,
+    "warmup_steps": 5,
+    "max_steps": 20,
+    "optim": "adamw_8bit",
+    "seed": 3407,
+    "export": "peft_safetensors_only"
+  },
+  "text_only": true,
+  "fp32_mix": true,
+  "steps_planned": 1,
+  "model_loaded": true,
+  "training_step_tested": true,
+  "gpu_free_bytes_before": 8134787072,
+  "gpu_total_bytes": 8352038912,
+  "load_seconds": 15.833308152854443,
+  "gpu_peak_allocated_after_load": 7973042688,
+  "trainable_parameters": 12079104,
+  "losses": [
+    7.5155253410339355
+  ],
+  "loss_finite": true,
+  "step_seconds": [
+    42.954481590073556
+  ],
+  "gpu_peak_allocated_after_steps": 3399845376,
+  "gpu_peak_reserved_after_steps": 3672113152,
+  "gpu_free_bytes_after": 4403953664,
+  "total_seconds": 63.654988975962624
+}

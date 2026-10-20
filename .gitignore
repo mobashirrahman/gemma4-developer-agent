@@ -1,0 +1,14 @@
+.venv/
+.venv-*/
+data/
+models/
+outputs/
+__pycache__/
+*.pyc
+.env
+kaggle.json
+access_token
+unsloth_compiled_cache/
+.opencode/
+.ipynb_checkpoints/
+*.egg-info/

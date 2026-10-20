@@ -1,0 +1,1 @@
+Archive shell from verracodeguacas/gemma-4-agent-budget-fit-single-agent (Apache-2.0). System prompt sourced from configs/optimized_prompt_v2.md. Codex gpt-6.1-sol (reasoning max) deep-research draft; provenance: research/raw/codex_prompt_optimization.md Unscored candidate.

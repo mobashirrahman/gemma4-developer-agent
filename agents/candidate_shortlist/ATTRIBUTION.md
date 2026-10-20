@@ -1,0 +1,1 @@
+Derived from verracodeguacas/gemma-4-agent-budget-fit-single-agent (Apache-2.0). Uses the SequentialAgent skill setup pattern demonstrated by magicsword001/robust-edit (Apache-2.0); no editor or test-protection code copied. Localize helper is original work, Python standard library only. This candidate is unscored and its setup/tool adoption has not been tested with a model.

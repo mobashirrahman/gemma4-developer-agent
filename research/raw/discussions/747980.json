@@ -1,0 +1,16 @@
+{
+  "topic": {
+    "id": 747980,
+    "title": "How often does the first grep hit find the file the fix touches? (all 129 public tasks)",
+    "url": "/competitions/gemma-4-developer-agent/discussion/747980",
+    "postDate": "2026-10-10T05:01:42.266Z",
+    "authorName": "Hitarth Jain",
+    "authorUrl": "https://www.kaggle.com/hitarthjain0",
+    "votes": 1,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Every strong public bundle here tells the agent some version of \"grep for the most specific string, read the hit, edit by call 12\". I wanted to know how often that first hit is actually the right file, so I checked it against the reference patches without running the model.</p>\n<p>On the 128 tasks that edit an existing source file:</p>\n<ul>\n<li>The top identifier-grep hit is a file the gold patch edits 30% of the time.</li>\n<li>Fusing grep with plain BM25 over the issue text gets 34% at top-1, 61% in the top 5, 74% in the top 10.</li>\n<li>35 of 128 issues contain no code identifier at all. A lot of them are merged-PR titles plus a link the sandbox can't open. rich_4077 is the whole of \"proxy isatty / Fixes #4041\".</li>\n<li>requests is easy (92% top-5). rich is the hard one (48%).</li>\n</ul>\n<p>The practical bit: listing candidates before reading any (git grep -c across a few tokens, sorted) covers roughly twice as many tasks as reading the first hit. And on the ~40% where no lexical shortlist contains the gold file, a hard \"edit by call 12\" rule is probably forcing edits into the wrong place. I haven't scored a bundle built on this yet, so treat that part as a hypothesis.</p>\n<p>Caveat: the scored tasks come from other repos, and the gold file isn't the only place a passing fix can go.</p>\n<p>Notebook with the code and per-repo numbers: <a href=\"https://www.kaggle.com/code/hitarthjain0/gemma-4-agent-can-grep-find-the-bug\" target=\"_blank\">https://www.kaggle.com/code/hitarthjain0/gemma-4-agent-can-grep-find-the-bug</a></p>\n<p>If anyone has run a \"list candidates first\" step locally, I'd like to know if it moved your resolve rate.</p>"
+  },
+  "comments": [],
+  "next_page_token": ""
+}

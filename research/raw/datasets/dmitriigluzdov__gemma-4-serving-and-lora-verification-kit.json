@@ -1,0 +1,169 @@
+{
+  "datasetFiles": [
+    {
+      "name": "LICENSE.txt",
+      "creationDate": "2026-10-11T02:04:22.438Z",
+      "totalBytes": 306
+    },
+    {
+      "name": "README.md",
+      "creationDate": "2026-10-11T02:04:22.945Z",
+      "totalBytes": 19504
+    },
+    {
+      "name": "all_config_eval.csv",
+      "creationDate": "2026-10-11T02:04:22.858Z",
+      "totalBytes": 71670
+    },
+    {
+      "name": "build_agent_bundle.py",
+      "creationDate": "2026-10-11T02:04:22.253Z",
+      "totalBytes": 1194
+    },
+    {
+      "name": "candidate_compilation.json",
+      "creationDate": "2026-10-11T02:04:22.756Z",
+      "totalBytes": 5441
+    },
+    {
+      "name": "candidate_compilation_20261011.json",
+      "creationDate": "2026-10-11T02:04:22.754Z",
+      "totalBytes": 1172
+    },
+    {
+      "name": "candidate_runtime_scenarios.csv",
+      "creationDate": "2026-10-11T02:04:22.848Z",
+      "totalBytes": 559
+    },
+    {
+      "name": "candidate_sources.json",
+      "creationDate": "2026-10-11T02:04:22.362Z",
+      "totalBytes": 41514
+    },
+    {
+      "name": "config_ablation_summary.csv",
+      "creationDate": "2026-10-11T02:04:22.904Z",
+      "totalBytes": 1330
+    },
+    {
+      "name": "cover.png",
+      "creationDate": "2026-10-11T02:04:22.410Z",
+      "totalBytes": 59901
+    },
+    {
+      "name": "data_dictionary.json",
+      "creationDate": "2026-10-11T02:04:22.403Z",
+      "totalBytes": 15482
+    },
+    {
+      "name": "evaluation_coverage.json",
+      "creationDate": "2026-10-11T02:04:22.751Z",
+      "totalBytes": 4242
+    },
+    {
+      "name": "example_adapter_tensor_audit.csv",
+      "creationDate": "2026-10-11T02:04:22.877Z",
+      "totalBytes": 1538
+    },
+    {
+      "name": "external_trajectory_assessment.json",
+      "creationDate": "2026-10-11T02:04:22.763Z",
+      "totalBytes": 999
+    },
+    {
+      "name": "gate_measurements.csv",
+      "creationDate": "2026-10-11T02:04:22.894Z",
+      "totalBytes": 636
+    },
+    {
+      "name": "gate_result.json",
+      "creationDate": "2026-10-11T02:04:22.788Z",
+      "totalBytes": 1662
+    },
+    {
+      "name": "lb_submission_history.csv",
+      "creationDate": "2026-10-11T02:04:22.858Z",
+      "totalBytes": 2721
+    },
+    {
+      "name": "local_paired_eval.csv",
+      "creationDate": "2026-10-11T02:04:22.881Z",
+      "totalBytes": 11248
+    },
+    {
+      "name": "make_synthetic_adapter.py",
+      "creationDate": "2026-10-11T02:04:22.401Z",
+      "totalBytes": 2720
+    },
+    {
+      "name": "manifest.json",
+      "creationDate": "2026-10-11T02:04:22.849Z",
+      "totalBytes": 5226
+    },
+    {
+      "name": "official_wheel_hashes.csv",
+      "creationDate": "2026-10-11T02:04:22.949Z",
+      "totalBytes": 807
+    },
+    {
+      "name": "paired_comparisons.csv",
+      "creationDate": "2026-10-11T02:04:22.918Z",
+      "totalBytes": 1816
+    },
+    {
+      "name": "paired_eval_protocol.json",
+      "creationDate": "2026-10-11T02:04:22.785Z",
+      "totalBytes": 3713
+    },
+    {
+      "name": "probe_adapter_effect.py",
+      "creationDate": "2026-10-11T02:04:22.783Z",
+      "totalBytes": 3909
+    },
+    {
+      "name": "probe_top20.json",
+      "creationDate": "2026-10-11T02:04:22.868Z",
+      "totalBytes": 6229
+    },
+    {
+      "name": "public_agent_catalogue.csv",
+      "creationDate": "2026-10-11T02:04:22.914Z",
+      "totalBytes": 16128
+    },
+    {
+      "name": "requirements-frozen.txt",
+      "creationDate": "2026-10-11T02:04:22.798Z",
+      "totalBytes": 5815
+    },
+    {
+      "name": "serve_official.py",
+      "creationDate": "2026-10-11T02:04:22.849Z",
+      "totalBytes": 1629
+    },
+    {
+      "name": "served_prompt_checks.csv",
+      "creationDate": "2026-10-11T02:04:22.991Z",
+      "totalBytes": 440
+    },
+    {
+      "name": "served_render_reference.py",
+      "creationDate": "2026-10-11T02:04:22.877Z",
+      "totalBytes": 4340
+    },
+    {
+      "name": "source_lineage.json",
+      "creationDate": "2026-10-11T02:04:22.857Z",
+      "totalBytes": 10833
+    },
+    {
+      "name": "task_difficulty.csv",
+      "creationDate": "2026-10-11T02:04:22.960Z",
+      "totalBytes": 8916
+    },
+    {
+      "name": "time_budget_calculator.csv",
+      "creationDate": "2026-10-11T02:04:22.929Z",
+      "totalBytes": 3608
+    }
+  ]
+}

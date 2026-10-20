@@ -1,0 +1,25 @@
+{
+  "snapshot": "/scratch/mdra00001/cache/huggingface/hub/models--unsloth--gemma-4-E2B-it/snapshots/d36bdd3855c82a6a1a23f7c459b749f5724ae75d",
+  "records": 200,
+  "renders": [
+    {
+      "instance_id": "django-money__django-money.835c1ab8.func_pm_ctrl_shuffle__viqnyl9u",
+      "status": "ok",
+      "tokens": 14269,
+      "chars": 47728
+    },
+    {
+      "instance_id": "marshmallow-code__apispec.8b421526.func_pm_remove_assign__kdkrbg6a",
+      "status": "ok",
+      "tokens": 11533,
+      "chars": 37301
+    },
+    {
+      "instance_id": "mozillazg__python-pinyin.e42dede5.func_pm_remove_assign__vn346ybe",
+      "status": "ok",
+      "tokens": 51648,
+      "chars": 129296
+    }
+  ],
+  "tokens_all_records_estimate": 5473601
+}

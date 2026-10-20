@@ -1,0 +1,14 @@
+{
+  "compiled_agent": "swe_agent",
+  "models": [
+    "gemma-4-31b-it-qat-w4a16-ct"
+  ],
+  "compiler": "adk-submission 0.2.13",
+  "google_adk": "1.36.1",
+  "scope": "Official schema/compiler with placeholder host tools; no model inference or score measured",
+  "sha256": "7148b331d1ae417e48c56487a4c600b318f9d9ded5c390423e083548b406e27d",
+  "bytes": 2215,
+  "source": "verracodeguacas/gemma-4-agent-budget-fit-single-agent",
+  "variant": "development",
+  "public_score_evidence": "Unscored experiment; rebuilt from current sources (previous archive 2ab5709d0f)"
+}

@@ -1,0 +1,39 @@
+{
+  "topic": {
+    "id": 747915,
+    "title": "Suggestion: Temporarily Pause Gemma 4 for 24 Days to Address the L4x4 Shortage",
+    "url": "/competitions/gemma-4-developer-agent/discussion/747915",
+    "postDate": "2026-10-09T23:05:33.583Z",
+    "authorName": "Tony Li",
+    "authorUrl": "https://www.kaggle.com/tonylica",
+    "votes": 24,
+    "commentCount": 3,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Background : <a href=\"https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/747519\" target=\"_blank\">https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/747519</a></p>\n<p>Thanks to the Kaggle team for working on this!</p>\n<p>Would it make sense to temporarily pause the <strong>Google Gemma 4 Developer Agent Competition</strong> for 24 days, let <strong>ARC-AGI-2</strong> finish, and then resume Gemma 4 with its deadline extended accordingly?</p>\n<p>This could allow both competitions to have sufficient L4x4 capacity, rather than having both struggle with extremely long queues and limited or reduced submissions.</p>\n<p>I think staggering the two competitions would be a better solution for everyone.</p>\n<p><img src=\"https://www.googleapis.com/download/storage/v1/b/kaggle-forum-message-attachments/o/inbox%2F22938014%2F26b886070638ee267ce8d789bab6a787%2F1.png?generation=1791587119497012&amp;alt=media\" alt=\"\"></p>"
+  },
+  "comments": [
+    {
+      "id": 3536645,
+      "authorName": "Syurolh",
+      "postDate": "2026-10-10T22:41:39.430Z",
+      "content": "<p>I agree with this idea, we can rent GPUs for experiment, but we can't see the correlation between local improvement and LB improvement if we can't get the LB result promptly. This slows our iteration.</p>",
+      "votes": 1
+    },
+    {
+      "id": 3536359,
+      "authorName": "parthenos",
+      "postDate": "2026-10-10T07:27:36.357Z",
+      "content": "<p>or atleast make 1 submission per 3 days (as ssuggested by <a href=\"https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/747519#3536017\" target=\"_blank\">1</a> ) till the arc 2 completes</p>",
+      "votes": 2
+    },
+    {
+      "id": 3536290,
+      "authorName": "Russell Kirk",
+      "postDate": "2026-10-10T03:35:28.113Z",
+      "content": "<p>We don't know their other obligations or constraints, but I like the idea too if it's possible!</p>",
+      "votes": 1
+    }
+  ],
+  "next_page_token": ""
+}

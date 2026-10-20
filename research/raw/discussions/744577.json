@@ -1,0 +1,32 @@
+{
+  "topic": {
+    "id": 744577,
+    "title": "ONLY ONE search_similar_code call can blow your context up",
+    "url": "/competitions/gemma-4-developer-agent/discussion/744577",
+    "postDate": "2026-09-30T11:02:21.025882600Z",
+    "authorName": "Whisper Last",
+    "authorUrl": "https://www.kaggle.com/whisperlast",
+    "votes": 1,
+    "commentCount": 2,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>While going through our local runs (official swegemma 0.2.7 + vLLM 0.19.1) we found that a single <code>search_similar_code</code> call can end a task on the spot. Sharing it here in case it saves someone a few lost tasks, plus a small question for the organizers at the end.</p>\n<p><strong>What happens</strong></p>\n<p><code>run_command</code> and <code>read_file</code> cut their output at 5,000 characters, but <code>search_similar_code</code> returns the full source of each of its k (default 10) nodes with no limit. On FastAPI a few nodes are huge because the parameter docs live in the code: <code>fastapi.applications.FastAPI</code> is about 130,000 characters and <code>fastapi.routing.APIRouter</code> about 110,000. If one of them lands in the top 10, the tool response alone is bigger than the 32,768-token context, and the next model request fails with <code>ContextWindowExceededError</code>, which ends the task.</p>\n<p>Across 246 <code>search_similar_code</code> calls in our runs:</p>\n<table>\n<thead>\n<tr>\n<th>response size</th>\n<th>calls</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>&gt; 5,000 chars</td>\n<td>107</td>\n</tr>\n<tr>\n<td>&gt; 20,000 chars</td>\n<td>21</td>\n</tr>\n<tr>\n<td>&gt; 50,000 chars</td>\n<td>11</td>\n</tr>\n<tr>\n<td>&gt; 100,000 chars</td>\n<td>6</td>\n</tr>\n</tbody>\n</table>\n<p>All 6 calls above 100k characters ended their task with <code>ContextWindowExceededError</code> (queries <code>APIRoute</code>, <code>FastAPI</code>, <code>APIRouter</code>, and <code>Body</code> three times). Note that the query does not have to name the big class: <code>Body</code> returned <code>APIRouter</code> first.</p>\n<p><strong>If you use the graph tools</strong></p>\n<ul>\n<li>Query specific function or method names rather than broad class names (<code>FastAPI</code>, <code>APIRouter</code>, <code>Body</code>, …).</li>\n<li><code>k</code> only limits the number of results, not the size of one node, so a smaller <code>k</code> does not fully protect you.</li>\n<li><code>get_code_neighbors</code> returns node names only, without code (in our few calls the responses stayed under 400 characters), so it looks like a safer first step.</li>\n</ul>\n<p><strong>Question for the organizers</strong></p>\n<p>Would it fit the design to cap the <code>code</code> field per result (say the first 1,500-2,000 characters, with a note that it was cut) or to apply the same <code>max_stdout_chars</code> limit as the other tools? We don't know whether the hidden repositories contain classes of this size, so it may matter more or less there. <a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a> </p>\n<p>Thanks for the tools - the graph neighbours in particular have been handy.</p>"
+  },
+  "comments": [
+    {
+      "id": 3530710,
+      "authorName": "Ryan Holbrook",
+      "postDate": "2026-09-30T18:33:13.853Z",
+      "content": "<p>Thanks for the heads up. I will limit to <code>max_stdout_chars</code> like other tools. Glad you're liking the graph tools!</p>",
+      "replies": [
+        {
+          "id": 3530724,
+          "authorName": "RISHAV KUMAR",
+          "postDate": "2026-09-30T19:06:50.233Z",
+          "content": "<p>How we can limit in our local setup ?</p>"
+        }
+      ]
+    }
+  ],
+  "next_page_token": ""
+}

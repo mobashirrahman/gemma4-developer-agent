@@ -1,0 +1,60 @@
+{
+  "task_id": "rich_3782",
+  "repo": "Textualize/rich",
+  "source_files": 124,
+  "gold_existing_source_files": [
+    "rich/syntax.py"
+  ],
+  "eligible": true,
+  "identifier_count": 0,
+  "identifiers": [],
+  "seconds": 0.5314253801479936,
+  "rankings": {
+    "first_identifier": {
+      "top10": [],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    },
+    "identifier_counts": {
+      "top10": [],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    },
+    "bm25": {
+      "top10": [
+        "rich/syntax.py",
+        "examples/fullscreen.py",
+        "rich/__main__.py",
+        "rich/markdown.py",
+        "rich/traceback.py",
+        "rich/segment.py",
+        "rich/markup.py",
+        "benchmarks/benchmarks.py",
+        "rich/tree.py",
+        "rich/padding.py"
+      ],
+      "hit@1": true,
+      "hit@5": true,
+      "hit@10": true
+    },
+    "fusion": {
+      "top10": [
+        "rich/syntax.py",
+        "examples/fullscreen.py",
+        "rich/__main__.py",
+        "rich/markdown.py",
+        "rich/traceback.py",
+        "rich/segment.py",
+        "rich/markup.py",
+        "benchmarks/benchmarks.py",
+        "rich/tree.py",
+        "rich/padding.py"
+      ],
+      "hit@1": true,
+      "hit@5": true,
+      "hit@10": true
+    }
+  }
+}

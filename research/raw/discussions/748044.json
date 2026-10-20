@@ -1,0 +1,46 @@
+{
+  "topic": {
+    "id": 748044,
+    "title": "Submission stuck in Pending for 35+ hours, which blocks the next submission",
+    "url": "/competitions/gemma-4-developer-agent/discussion/748044",
+    "postDate": "2026-10-10T10:55:11.373Z",
+    "authorName": "Nikolce ",
+    "authorUrl": "https://www.kaggle.com/nikolce",
+    "votes": -1,
+    "commentCount": 4,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Hi all and hosts,</p>\n<p>One of our submissions (ref 56979858) has been in Pending since 2026-10-09 00:05 UTC, which is about 35 hours now. Our earlier submissions usually finished within 11–15 hours.</p>\n<p>Because a team can only have one pending submission at a time, every new submission since then has been rejected with \"400 FAILED_PRECONDITION: Your team already has 1 pending submissions\". We're losing a daily slot each day this continues.</p>\n<p>Two more things we've noticed this week:</p>\n<ul>\n<li>Two earlier submissions (refs 56894307 and 56925310) first showed Kaggle Error after about 15 hours. Then, a day or two later, they received normal scores without any change on our side.\nHow long a submission takes to score seems to vary a lot from day to day.</li>\n</ul>\n<p>Questions:</p>\n<ol>\n<li>Is anyone else seeing submissions stay pending for a day or more, or errors that later turn into scores?</li>\n<li>Hosts: could you check whether ref 56979858 is stuck in the queue? We're happy to have it cancelled so our next submission can run.</li>\n<li>Is there an expected maximum scoring time we should plan around before the deadline?</li>\n</ol>\n<p>Thanks!</p>"
+  },
+  "comments": [
+    {
+      "id": 3536503,
+      "authorName": "Yurnero",
+      "postDate": "2026-10-10T14:54:26.137Z",
+      "content": "<blockquote>\n  <p>Is anyone else seeing submissions stay pending for a day or more, or errors that later turn into scores?</p>\n</blockquote>\n<p>We have like 100+ messages on a forum about that for 3-4 days. You clearly use discussions, since you posted this. Please, can you just read them~~~</p>\n<blockquote>\n  <p>Hosts: could you check whether ref 56979858 is stuck in the queue? We're happy to have it cancelled so our next submission can run.</p>\n</blockquote>\n<p>What is the point? Why bother submitting at all? If you know that your current submission is certainly better, it means that you have set some sort of a decent validation. </p>\n<p>The reason we got this queue is mostly because ppl do not care in general. They have the right to submit once a day and they use it. Most of the submissions are not well thought or not being used to test some diverse ideas — I have been doing that in a lot of competitions. If we, as a community, will care more about our subs, we wont have queues like that</p>",
+      "votes": -2
+    },
+    {
+      "id": 3536496,
+      "authorName": "vovshvl",
+      "postDate": "2026-10-10T14:31:57.267Z",
+      "content": "<p>Same here my submission has been running for 44 hours </p>",
+      "votes": -2
+    },
+    {
+      "id": 3536456,
+      "authorName": "argszeroreg",
+      "postDate": "2026-10-10T12:46:03.430Z",
+      "content": "<p>Same here. <a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a> -- our submission 56971184 (submission.zip, 2026-10-08 20:14:58Z) has been PENDING ~40.5h with no score and no error, and the pending-limit now rejects every new submission (\"Your team already has 1 pending submissions; please wait for one to finish scoring.\") even though today's daily allowance is unused.</p>\n<p>It is a resubmission of 56926696, which already COMPLETED at 0.15, so cancelling/resetting 56971184 costs us nothing and we keep our best score. Could you please cancel it and release the pending slot, or include it in the next mass rescore?</p>\n<p>Thanks!</p>",
+      "votes": -2
+    },
+    {
+      "id": 3536430,
+      "authorName": "Lostx",
+      "postDate": "2026-10-10T11:09:41.140Z",
+      "content": "<p>yes same here almost 30hrs.</p>",
+      "votes": -2
+    }
+  ],
+  "next_page_token": ""
+}

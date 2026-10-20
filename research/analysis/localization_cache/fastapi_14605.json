@@ -1,0 +1,68 @@
+{
+  "task_id": "fastapi_14605",
+  "repo": "fastapi/fastapi",
+  "source_files": 690,
+  "gold_existing_source_files": [
+    "fastapi/dependencies/utils.py",
+    "fastapi/exceptions.py",
+    "fastapi/openapi/utils.py",
+    "fastapi/params.py",
+    "fastapi/routing.py",
+    "fastapi/temp_pydantic_v1_params.py",
+    "fastapi/utils.py"
+  ],
+  "eligible": true,
+  "identifier_count": 1,
+  "identifiers": [
+    "FastAPIDeprecationWarning"
+  ],
+  "seconds": 1.3355352249927819,
+  "rankings": {
+    "first_identifier": {
+      "top10": [],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    },
+    "identifier_counts": {
+      "top10": [],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    },
+    "bm25": {
+      "top10": [
+        "fastapi/temp_pydantic_v1_params.py",
+        "fastapi/params.py",
+        "fastapi/_compat/v1.py",
+        "fastapi/applications.py",
+        "fastapi/routing.py",
+        "fastapi/utils.py",
+        "fastapi/encoders.py",
+        "fastapi/param_functions.py",
+        "docs_src/extending_openapi/tutorial001_py39.py",
+        "fastapi/_compat/v2.py"
+      ],
+      "hit@1": true,
+      "hit@5": true,
+      "hit@10": true
+    },
+    "fusion": {
+      "top10": [
+        "fastapi/temp_pydantic_v1_params.py",
+        "fastapi/params.py",
+        "fastapi/_compat/v1.py",
+        "fastapi/applications.py",
+        "fastapi/routing.py",
+        "fastapi/utils.py",
+        "fastapi/encoders.py",
+        "fastapi/param_functions.py",
+        "docs_src/extending_openapi/tutorial001_py39.py",
+        "fastapi/_compat/v2.py"
+      ],
+      "hit@1": true,
+      "hit@5": true,
+      "hit@10": true
+    }
+  }
+}

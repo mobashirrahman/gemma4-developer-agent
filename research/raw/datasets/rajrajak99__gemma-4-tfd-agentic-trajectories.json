@@ -1,0 +1,39 @@
+{
+  "datasetFiles": [
+    {
+      "name": "README.md",
+      "creationDate": "2026-10-01T13:50:37.362Z",
+      "totalBytes": 1067
+    },
+    {
+      "name": "cleaned_swegemma_trajectories.jsonl",
+      "creationDate": "2026-10-01T13:50:37.139Z",
+      "totalBytes": 134160
+    },
+    {
+      "name": "gemma4_tfd_trajectories/README.md",
+      "creationDate": "2026-10-01T13:50:37.257Z",
+      "totalBytes": 6701
+    },
+    {
+      "name": "gemma4_tfd_trajectories/benchmark_summary.csv",
+      "creationDate": "2026-10-01T13:50:37.280Z",
+      "totalBytes": 9462
+    },
+    {
+      "name": "gemma4_tfd_trajectories/tfd_eval_benchmark.jsonl",
+      "creationDate": "2026-10-01T13:50:37.281Z",
+      "totalBytes": 8964
+    },
+    {
+      "name": "gemma4_tfd_trajectories/tfd_trajectories_train.jsonl",
+      "creationDate": "2026-10-01T13:50:37.281Z",
+      "totalBytes": 70563
+    },
+    {
+      "name": "tfd_agent_trajectories.jsonl",
+      "creationDate": "2026-10-01T13:50:37.095Z",
+      "totalBytes": 133760
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "fetched_at": "2026-10-11T21:30:05.315224+00:00",
+  "quota": {
+    "quotaRefreshTime": "2026-10-17T00:00:00.000Z",
+    "gpuQuota": {
+      "timeUsed": "28542.197423.0s",
+      "timeReserved": "0s",
+      "totalTimeAllowed": "21600s",
+      "minimumTimeAllowed": "21600s",
+      "hasEverRun": true
+    },
+    "tpuQuota": {
+      "timeUsed": "0s",
+      "timeReserved": "0s",
+      "totalTimeAllowed": "72000s",
+      "minimumTimeAllowed": "72000s"
+    }
+  }
+}

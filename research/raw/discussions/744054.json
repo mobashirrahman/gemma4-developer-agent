@@ -1,0 +1,81 @@
+{
+  "topic": {
+    "id": 744054,
+    "title": "L4 ×4 session queued for 13 hours—still hasn’t started",
+    "url": "/competitions/gemma-4-developer-agent/discussion/744054",
+    "postDate": "2026-09-28T13:02:11.083735400Z",
+    "authorName": "Tiangang Zhang",
+    "authorUrl": "https://www.kaggle.com/ztggtz",
+    "votes": 5,
+    "commentCount": 9,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>My L4 ×4 session has been queued for over 13 hours and still hasn’t started. This is extremely frustrating and makes me wonder whether it’s realistic to participate in this competition using only the resources Kaggle provides.</p>"
+  },
+  "comments": [
+    {
+      "id": 3529539,
+      "authorName": "Shivam_2212",
+      "postDate": "2026-09-28T13:08:33.583Z",
+      "content": "<p>I'm pretty sure that's the issue will everyone. And going on at this rate for 2 months sounds pretty unrealistic tbh, its very frustrating. Hopefully they do something about this</p>",
+      "votes": 4
+    },
+    {
+      "id": 3529540,
+      "authorName": "lucian kucera",
+      "postDate": "2026-09-28T13:11:59.450Z",
+      "content": "<p>No it isn't realistiic to participate in kaggle competitions using only kaggle resources. I would recommend renting RTX-PRO-6000-MAX-Q from <a href=\"https://vast.ai/pricing/gpu/RTX-PRO-6000-MAX-Q\" target=\"_blank\">vast.ai</a>. I do this for this competition and rent it for two months for nonstop training and experimenting, its only about 1000$ usd a month for nonstop training. So if ur competative i would invest at least 2k usd.</p>",
+      "votes": -2,
+      "replies": [
+        {
+          "id": 3529564,
+          "authorName": "rdeschamps",
+          "postDate": "2026-09-28T14:14:52.477Z",
+          "content": "<p>I have 4x3090 locally that I use for training / evaluating.  However for my workflow I submit my latest notebook with a very small target task set to ensure that it executes properly before submitting my full notebook against the competition.  It's been in queue for the last 12 hours, lol.</p>"
+        },
+        {
+          "id": 3529585,
+          "authorName": "Rashid Khazeiynasab",
+          "postDate": "2026-09-28T15:11:44.447Z",
+          "content": "<p>is this a promo for vast.ai or are you being serious? I estimated I'd need $300 for renting GPU if I wanted to do the training myself. Almost gave up until realized we have 4xL4 for this competition.</p>",
+          "replies": [
+            {
+              "id": 3529628,
+              "authorName": "lucian kucera",
+              "postDate": "2026-09-28T16:54:12.513Z",
+              "content": "<p>bro its not promo, just i asked gemini and it told me they have cheapest gpus. So iam unbiased.</p>",
+              "votes": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3529750,
+      "authorName": "YusufMo",
+      "postDate": "2026-09-28T21:48:57.213Z",
+      "content": "<p>Same here, queued for 24 hours without starting</p>"
+    },
+    {
+      "id": 3529584,
+      "authorName": "Rashid Khazeiynasab",
+      "postDate": "2026-09-28T15:07:59.400Z",
+      "content": "<p>how do I know for when it's queued? I only see it as queued in active events, not for when</p>",
+      "replies": [
+        {
+          "id": 3529676,
+          "authorName": "Connor Tynan",
+          "postDate": "2026-09-28T18:29:46.713Z",
+          "content": "<p>It doesn't tell you. You just queue until you don't</p>"
+        }
+      ]
+    },
+    {
+      "id": 3529561,
+      "authorName": "RISHAV KUMAR",
+      "postDate": "2026-09-28T14:07:17.347Z",
+      "content": "<p>facing the same issue </p>"
+    }
+  ],
+  "next_page_token": ""
+}

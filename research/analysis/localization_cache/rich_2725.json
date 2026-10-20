@@ -1,0 +1,60 @@
+{
+  "task_id": "rich_2725",
+  "repo": "Textualize/rich",
+  "source_files": 124,
+  "gold_existing_source_files": [
+    "rich/table.py"
+  ],
+  "eligible": true,
+  "identifier_count": 0,
+  "identifiers": [],
+  "seconds": 0.5159670328721404,
+  "rankings": {
+    "first_identifier": {
+      "top10": [],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    },
+    "identifier_counts": {
+      "top10": [],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    },
+    "bm25": {
+      "top10": [
+        "rich/markdown.py",
+        "rich/box.py",
+        "examples/table_movie.py",
+        "rich/table.py",
+        "rich/__main__.py",
+        "examples/print_calendar.py",
+        "examples/top_lite_simulator.py",
+        "rich/columns.py",
+        "rich/live.py",
+        "examples/table.py"
+      ],
+      "hit@1": false,
+      "hit@5": true,
+      "hit@10": true
+    },
+    "fusion": {
+      "top10": [
+        "rich/markdown.py",
+        "rich/box.py",
+        "examples/table_movie.py",
+        "rich/table.py",
+        "rich/__main__.py",
+        "examples/print_calendar.py",
+        "examples/top_lite_simulator.py",
+        "rich/columns.py",
+        "rich/live.py",
+        "examples/table.py"
+      ],
+      "hit@1": false,
+      "hit@5": true,
+      "hit@10": true
+    }
+  }
+}

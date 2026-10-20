@@ -1,0 +1,60 @@
+{
+  "task_id": "fastapi_5624",
+  "repo": "fastapi/fastapi",
+  "source_files": 763,
+  "gold_existing_source_files": [
+    "fastapi/dependencies/utils.py"
+  ],
+  "eligible": true,
+  "identifier_count": 0,
+  "identifiers": [],
+  "seconds": 1.7430052838753909,
+  "rankings": {
+    "first_identifier": {
+      "top10": [],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    },
+    "identifier_counts": {
+      "top10": [],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    },
+    "bm25": {
+      "top10": [
+        "docs_src/security/tutorial005_py310.py",
+        "docs_src/security/tutorial005_an_py310.py",
+        "docs_src/security/tutorial005_py39.py",
+        "docs_src/security/tutorial005.py",
+        "docs_src/security/tutorial005_an_py39.py",
+        "docs_src/security/tutorial005_an.py",
+        "fastapi/dependencies/models.py",
+        "fastapi/security/oauth2.py",
+        "fastapi/middleware/asyncexitstack.py",
+        "fastapi/dependencies/utils.py"
+      ],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": true
+    },
+    "fusion": {
+      "top10": [
+        "docs_src/security/tutorial005_py310.py",
+        "docs_src/security/tutorial005_an_py310.py",
+        "docs_src/security/tutorial005_py39.py",
+        "docs_src/security/tutorial005.py",
+        "docs_src/security/tutorial005_an_py39.py",
+        "docs_src/security/tutorial005_an.py",
+        "fastapi/dependencies/models.py",
+        "fastapi/security/oauth2.py",
+        "fastapi/middleware/asyncexitstack.py",
+        "fastapi/dependencies/utils.py"
+      ],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": true
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "compiled_agent": "swe_agent",
+  "models": [
+    "gemma-4-31b-it-qat-w4a16-ct"
+  ],
+  "compiler": "adk-submission 0.2.13",
+  "google_adk": "1.36.1",
+  "scope": "Official schema/compiler with placeholder host tools; no model inference or score measured",
+  "sha256": "602ee8f0069bf292c6a2b76861979f06cb62a612e1139769a2e40842a0b0fd27",
+  "bytes": 3450,
+  "source": "verracodeguacas/gemma-4-agent-budget-fit-single-agent (shell); system prompt optimized by opencode-go/gpt-6-luna",
+  "variant": "optimized_prompt",
+  "public_score_evidence": "Unscored prompt-only candidate; identical archive to baseline 57085975 except prompts/system.md. Designed against measured failure modes (never-edit, right-file-wrong-fix, rejected-edit streaks, src/ imports). Awaiting paired-screen measurement."
+}

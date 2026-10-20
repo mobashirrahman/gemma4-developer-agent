@@ -1,0 +1,16 @@
+{
+  "topic": {
+    "id": 746336,
+    "title": "Possible server hang in vLLM 0.19.1’s Gemma 4 tool parser",
+    "url": "/competitions/gemma-4-developer-agent/discussion/746336",
+    "postDate": "2026-10-06T20:39:34.194547700Z",
+    "authorName": "Simranjeet Singh",
+    "authorUrl": "https://www.kaggle.com/simranjeetsingh5",
+    "votes": 1,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>During local evaluation with the competition’s vLLM 0.19.1 wheel, our server froze three times. The API process used 100% of one CPU core while memory kept growing. The GPU was idle, and the server stopped responding- even to <code>/v1/models</code>.</p>\n<p><strong>Cause:</strong> In <code>gemma4_tool_parser.py</code>, the array parser can get stuck if it encounters a closing bracket where it expects an array value. It keeps adding empty items without moving forward, eventually blocking the API server.\nSee: <a href=\"https://github.com/vllm-project/vllm/blob/75efe07cd527ca1a5eeaa196b51b3a9a32c00692/vllm/tool_parsers/gemma4_tool_parser.py\" target=\"_blank\">vllm/tool_parsers/gemma4_tool_parser.py</a></p>\n<p><strong>Example:</strong> <code>_parse_gemma4_array(\"a]\")</code> reproduces the hang.</p>\n<p>Malformed tool calls from Gemma can trigger this when a tool expects an array argument. In our setup, the affected argument was <code>args</code> in ADK’s <code>run_skill_script</code>, which is used by skills. In a fuzz test, about 10% of malformed arrays caused a hang.</p>\n<p><strong>Why it matters:</strong> The scorer runs tasks one after another on the same vLLM server. If a task triggers this bug, it could block that task and all later ones.</p>\n<p><strong>Our Workaround:</strong> Avoid array-valued tool arguments.</p>\n<p>Newer vLLM versions include a check that can break out of the stuck loop, but the scorer uses version 0.19.1.</p>"
+  },
+  "comments": [],
+  "next_page_token": ""
+}

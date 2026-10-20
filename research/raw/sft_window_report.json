@@ -1,0 +1,17 @@
+{
+  "windows": 137,
+  "trajectories": 30,
+  "tokens_total": 1084257,
+  "trainable_tokens_total": 169121,
+  "over_budget_windows": 10,
+  "tool_response_tokens_masked": 786884,
+  "regex_mismatch_windows": 1,
+  "context_prepended_windows": 108,
+  "skipped": 0,
+  "dropped_no_supervision": 1,
+  "window_size_median": 7150,
+  "window_size_p90": 8179,
+  "mean_mask_fraction": 0.19,
+  "method": "Exchange-unit packing with masked user context for continuation windows; exact char-span masks (model turns minus nested tool responses) mapped via token offsets.",
+  "note": "Sample windowing plumbing; no training."
+}

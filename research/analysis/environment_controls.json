@@ -1,0 +1,200 @@
+{
+  "checked_at": "2026-10-11T22:13:24.749855+00:00",
+  "initial_valid": 5,
+  "valid_after_documented_repair": 9,
+  "candidate_tasks": 10,
+  "rows": [
+    {
+      "task_id": "rich_3777",
+      "original_valid": true,
+      "src_repair_valid": null,
+      "original_gold": {
+        "resolved": true,
+        "exit_code": 0,
+        "error": null
+      },
+      "original_empty": {
+        "resolved": false,
+        "exit_code": 1,
+        "error": null
+      }
+    },
+    {
+      "task_id": "rich_3180",
+      "original_valid": true,
+      "src_repair_valid": null,
+      "original_gold": {
+        "resolved": true,
+        "exit_code": 0,
+        "error": null
+      },
+      "original_empty": {
+        "resolved": false,
+        "exit_code": 1,
+        "error": null
+      }
+    },
+    {
+      "task_id": "rich_3105",
+      "original_valid": true,
+      "src_repair_valid": null,
+      "original_gold": {
+        "resolved": true,
+        "exit_code": 0,
+        "error": null
+      },
+      "original_empty": {
+        "resolved": false,
+        "exit_code": 1,
+        "error": null
+      }
+    },
+    {
+      "task_id": "httpx_3672",
+      "original_valid": false,
+      "src_repair_valid": true,
+      "original_gold": {
+        "resolved": false,
+        "exit_code": 2,
+        "error": null
+      },
+      "original_empty": {
+        "resolved": false,
+        "exit_code": 2,
+        "error": null
+      },
+      "src_repair_gold": {
+        "resolved": true,
+        "exit_code": 0,
+        "error": null
+      },
+      "src_repair_empty": {
+        "resolved": false,
+        "exit_code": 1,
+        "error": null
+      }
+    },
+    {
+      "task_id": "fastapi_14583",
+      "original_valid": false,
+      "src_repair_valid": null,
+      "original_gold": {
+        "resolved": false,
+        "exit_code": 2,
+        "error": null
+      },
+      "original_empty": {
+        "resolved": false,
+        "exit_code": 2,
+        "error": null
+      }
+    },
+    {
+      "task_id": "fastapi_14986",
+      "original_valid": true,
+      "src_repair_valid": null,
+      "original_gold": {
+        "resolved": true,
+        "exit_code": 0,
+        "error": null
+      },
+      "original_empty": {
+        "resolved": false,
+        "exit_code": 1,
+        "error": null
+      }
+    },
+    {
+      "task_id": "fastapi_11194",
+      "original_valid": true,
+      "src_repair_valid": null,
+      "original_gold": {
+        "resolved": true,
+        "exit_code": 0,
+        "error": null
+      },
+      "original_empty": {
+        "resolved": false,
+        "exit_code": 1,
+        "error": null
+      }
+    },
+    {
+      "task_id": "requests_7315",
+      "original_valid": false,
+      "src_repair_valid": true,
+      "original_gold": {
+        "resolved": false,
+        "exit_code": 1,
+        "error": null
+      },
+      "original_empty": {
+        "resolved": false,
+        "exit_code": 1,
+        "error": null
+      },
+      "src_repair_gold": {
+        "resolved": true,
+        "exit_code": 0,
+        "error": null
+      },
+      "src_repair_empty": {
+        "resolved": false,
+        "exit_code": 1,
+        "error": null
+      }
+    },
+    {
+      "task_id": "requests_6644",
+      "original_valid": false,
+      "src_repair_valid": true,
+      "original_gold": {
+        "resolved": true,
+        "exit_code": 0,
+        "error": null
+      },
+      "original_empty": {
+        "resolved": true,
+        "exit_code": 0,
+        "error": null
+      },
+      "src_repair_gold": {
+        "resolved": true,
+        "exit_code": 0,
+        "error": null
+      },
+      "src_repair_empty": {
+        "resolved": false,
+        "exit_code": 1,
+        "error": null
+      }
+    },
+    {
+      "task_id": "requests_7427",
+      "original_valid": false,
+      "src_repair_valid": true,
+      "original_gold": {
+        "resolved": false,
+        "exit_code": 1,
+        "error": null
+      },
+      "original_empty": {
+        "resolved": false,
+        "exit_code": 1,
+        "error": null
+      },
+      "src_repair_gold": {
+        "resolved": true,
+        "exit_code": 0,
+        "error": null
+      },
+      "src_repair_empty": {
+        "resolved": false,
+        "exit_code": 1,
+        "error": null
+      }
+    }
+  ],
+  "environment_repair": "Prefix workspace/src then workspace on sandbox PYTHONPATH; unchanged source/test patches and verifier assertions",
+  "scope": "Current Kaggle notebook subprocess environment; not a claim about hidden grader defects."
+}

@@ -1,0 +1,46 @@
+{
+  "topic": {
+    "id": 745904,
+    "title": "LoRA Adapters",
+    "url": "/competitions/gemma-4-developer-agent/discussion/745904",
+    "postDate": "2026-10-05T07:06:08.508730400Z",
+    "authorName": "THEODOROS ISLAMIDIS",
+    "authorUrl": "https://www.kaggle.com/tislamidis",
+    "votes": -1,
+    "commentCount": 4,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Hi everyone, is it allowed to finetune LoRA adapters or i should leave as they are?</p>"
+  },
+  "comments": [
+    {
+      "id": 3533064,
+      "authorName": "Ayush Thakur",
+      "postDate": "2026-10-05T11:10:53.070Z",
+      "content": "<p>a sub part of this competition is to post train the base gemma model using PEFT (lora) -- so yes it is allowed. </p>",
+      "replies": [
+        {
+          "id": 3533207,
+          "authorName": "THEODOROS ISLAMIDIS",
+          "postDate": "2026-10-05T18:07:34.623Z",
+          "content": "<p>for data can i use the golden patches that everyone is talking about?</p>",
+          "replies": [
+            {
+              "id": 3533245,
+              "authorName": "Ayush Thakur",
+              "postDate": "2026-10-05T19:08:53.960Z",
+              "content": "<p>can you please point me to a link or something to take a look so I can comment on it?</p>"
+            },
+            {
+              "id": 3533460,
+              "authorName": "THEODOROS ISLAMIDIS",
+              "postDate": "2026-10-06T05:41:25.777Z",
+              "content": "<p>i cannot find it, do they provide the dataset for finetuning or that is something we have to find?</p>"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "next_page_token": ""
+}

@@ -1,0 +1,46 @@
+{
+  "topic": {
+    "id": 744678,
+    "title": "\"'>' not supported between instances of 'int' and 'str'\". Is this same for everyone?",
+    "url": "/competitions/gemma-4-developer-agent/discussion/744678",
+    "postDate": "2026-09-30T18:50:40.605490100Z",
+    "authorName": "RISHAV KUMAR",
+    "authorUrl": "https://www.kaggle.com/atomstack001",
+    "votes": 2,
+    "commentCount": 4,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p><code>read_file</code> tool call with line ranges always fail.</p>\n<p>Is anyone else is facing this ?</p>"
+  },
+  "comments": [
+    {
+      "id": 3530769,
+      "authorName": "Ryan Holbrook",
+      "postDate": "2026-09-30T20:33:55.190Z",
+      "content": "<p>Fix incoming.</p>",
+      "replies": [
+        {
+          "id": 3531265,
+          "authorName": "RISHAV KUMAR",
+          "postDate": "2026-10-01T15:18:32.503Z",
+          "content": "<p><a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a> is this because of adk or vllm?</p>"
+        },
+        {
+          "id": 3531266,
+          "authorName": "RISHAV KUMAR",
+          "postDate": "2026-10-01T15:22:02.333Z",
+          "content": "<p><a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a> I have setup this whole repo locally, sicen the repo deps are changing can u recommend how to patch these issues in my local after the fix is done?</p>",
+          "replies": [
+            {
+              "id": 3531314,
+              "authorName": "Ryan Holbrook",
+              "postDate": "2026-10-01T17:02:45.830Z",
+              "content": "<p>The fix should be in the current wheelhouse. I recommend just updating the packages.</p>"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "next_page_token": ""
+}

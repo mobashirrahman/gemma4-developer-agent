@@ -1,0 +1,15 @@
+{
+  "topic": {
+    "id": 749505,
+    "title": "Getting Started notebook fails: wheelhouse is cp312 but environment is Python 3.13 / torch 2.11",
+    "url": "/competitions/gemma-4-developer-agent/discussion/749505",
+    "postDate": "2026-10-15T06:43:00.228806700Z",
+    "authorName": "Iswar Patra",
+    "authorUrl": "https://www.kaggle.com/iswarpatra",
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Hi organizers and everyone,</p>\n<p>I can't run the official Getting Started notebook in a fresh notebook. Section 1 (wheelhouse install) fails before anything else runs.</p>\n<p>What I see:</p>\n<ul>\n<li>Environment setting: \"Pin to original environment (2026-10-03)\"</li>\n<li>Python: 3.13.15</li>\n<li>torch: 2.11.0+cu128 (preinstalled)</li>\n<li>Competition data, the gemma-4-developer-agent-wheelhouse dataset and the Gemma 4 models are all attached.</li>\n</ul>\n<p>Error from the install cell:\nERROR: apache_tvm_ffi-0.1.13.post3-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl is not a supported wheel on this platform.</p>\n<p>I checked every wheel in the wheelhouse against this Python. 32 are usable and 9 are cp312-only: apache_tvm_ffi, cbor2, ijson, msgspec, nvidia_cudnn_frontend, outlines_core, pybase64, setproctitle, xgrammar.</p>\n<p>Second problem: the vllm wheel in the wheelhouse requires torch==2.10.0 (plus torchvision 0.25.0 and torchaudio 2.10.0), but the image has torch 2.11.0. vllm and swegemma are not installed in the image.</p>\n<p>The saved outputs of the official notebook show Python 3.12 paths (/usr/local/lib/python3.12/dist-packages), so it looks like the notebook environment now differs from the one the wheelhouse was built for. The system also has /usr/bin/python3.12 (3.12.3), but it has no pip or torch, so I can't use it.</p>\n<p>Questions:</p>\n<ol>\n<li>Is there an environment setting or notebook version that gives Python 3.12 and torch 2.10 for this competition?</li>\n<li>Will the wheelhouse be rebuilt for Python 3.13 / torch 2.11, or will the environment be fixed?</li>\n<li>Is there a recommended way to test submissions locally in the meantime?</li>\n</ol>\n<p>Note: I checked this on a session with Accelerator set to None; I haven't confirmed whether the L4 x4 image differs.</p>\n<p>Thanks!</p>"
+  },
+  "comments": [],
+  "next_page_token": ""
+}

@@ -1,0 +1,8 @@
+2026-10-15T07:34:00.388574+00:00 limits={"numToday": 1, "numTotal": 2, "numAllowedNow": 0, "limitedByTotal": false}
+2026-10-15T07:34:28.437019+00:00 allowed_now=0 limits={'numToday': 1, 'numTotal': 2}
+2026-10-15T07:44:28.667274+00:00 allowed_now=0 limits={'numToday': 1, 'numTotal': 2}
+2026-10-15T07:54:28.921214+00:00 allowed_now=0 limits={'numToday': 1, 'numTotal': 2}
+2026-10-15T08:04:29.213133+00:00 allowed_now=0 limits={'numToday': 1, 'numTotal': 2}
+2026-10-15T08:14:29.446265+00:00 allowed_now=0 limits={'numToday': 1, 'numTotal': 2}
+2026-10-15T08:24:29.679124+00:00 allowed_now=0 limits={'numToday': 1, 'numTotal': 2}
+2026-10-15T08:28:51.382215+00:00 allowed_now=0 limits={'numToday': 1, 'numTotal': 2} recent=[{'ref': 57220391, 'status': 'SubmissionStatus.PENDING', 'public': ''}, {'ref': 57085975, 'status': 'SubmissionStatus.COMPLETE', 'public': '0.18'}]

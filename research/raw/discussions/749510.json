@@ -1,0 +1,23 @@
+{
+  "topic": {
+    "id": 749510,
+    "title": "It's been 3 days since i started i am still doing the pre prep.",
+    "url": "/competitions/gemma-4-developer-agent/discussion/749510",
+    "postDate": "2026-10-15T07:08:10.776393500Z",
+    "authorName": "Vaibhav Nakrani",
+    "authorUrl": "https://www.kaggle.com/vaibhavnakrani",
+    "commentCount": 1,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>wish i started earlier. so measuring what local timings look like on kaggle sub is v imp in this comp. then the data had to be ran through ( many caveats and weird edge cases here ), baseline on my 5090 local ( i can do 3 agents in parallel before it starts diminishing the gains ) and scoping what external gpu's that is the best bang for buck and also available to rent. </p>\n<p>every measure needs 2 runs because run noise is on the higher side so 2 seed. setting up tracing infra so its easier to analyze stuff. \ud83e\udd21 </p>"
+  },
+  "comments": [
+    {
+      "id": 3539025,
+      "authorName": "Vaibhav Nakrani",
+      "postDate": "2026-10-15T07:09:00.243Z",
+      "content": "<p>did 3 trace analysis and prompt engineering runs. minimal gains so far.</p>"
+    }
+  ],
+  "next_page_token": ""
+}

@@ -1,0 +1,11 @@
+{
+  "threads": 181,
+  "comments_including_replies": 592,
+  "category_counts_nonexclusive": {
+    "harness_and_tools": 94,
+    "evaluation_integrity": 40,
+    "infrastructure_and_queues": 28,
+    "training_and_adapters": 44,
+    "budgets_and_sampling": 43
+  }
+}

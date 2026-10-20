@@ -1,0 +1,86 @@
+{
+  "task_id": "fastapi_14306",
+  "repo": "fastapi/fastapi",
+  "source_files": 763,
+  "gold_existing_source_files": [
+    "fastapi/exceptions.py",
+    "fastapi/routing.py"
+  ],
+  "eligible": true,
+  "identifier_count": 10,
+  "identifiers": [
+    "ResponseValidationError",
+    "capture_real_examples",
+    "create_item",
+    "RequestValidationError",
+    "int_parsing",
+    "user_id",
+    "get_user",
+    "WebSocketRequestValidationError",
+    "item_id",
+    "websocket_endpoint"
+  ],
+  "seconds": 1.4245578369591385,
+  "rankings": {
+    "first_identifier": {
+      "top10": [
+        "fastapi/exceptions.py",
+        "fastapi/routing.py"
+      ],
+      "hit@1": true,
+      "hit@5": true,
+      "hit@10": true
+    },
+    "identifier_counts": {
+      "top10": [
+        "fastapi/routing.py",
+        "fastapi/applications.py",
+        "fastapi/exceptions.py",
+        "docs_src/query_params/tutorial004.py",
+        "docs_src/query_params/tutorial004_py310.py",
+        "docs_src/handling_errors/tutorial004.py",
+        "docs_src/handling_errors/tutorial006.py",
+        "docs_src/app_testing/app_b/main.py",
+        "docs_src/app_testing/app_b_an/main.py",
+        "docs_src/app_testing/app_b_an_py310/main.py"
+      ],
+      "hit@1": true,
+      "hit@5": true,
+      "hit@10": true
+    },
+    "bm25": {
+      "top10": [
+        "fastapi/exceptions.py",
+        "fastapi/routing.py",
+        "fastapi/__init__.py",
+        "fastapi/applications.py",
+        "fastapi/openapi/utils.py",
+        "fastapi/param_functions.py",
+        "docs_src/websockets/tutorial002_py310.py",
+        "docs_src/websockets/tutorial002_an_py310.py",
+        "fastapi/exception_handlers.py",
+        "docs_src/websockets/tutorial002.py"
+      ],
+      "hit@1": true,
+      "hit@5": true,
+      "hit@10": true
+    },
+    "fusion": {
+      "top10": [
+        "fastapi/routing.py",
+        "fastapi/exceptions.py",
+        "fastapi/applications.py",
+        "docs_src/websockets/tutorial002_an_py310.py",
+        "docs_src/handling_errors/tutorial006.py",
+        "docs_src/websockets/tutorial002_py310.py",
+        "docs_src/handling_errors/tutorial004.py",
+        "docs_src/websockets/tutorial002.py",
+        "fastapi/exception_handlers.py",
+        "docs_src/websockets/tutorial002_an.py"
+      ],
+      "hit@1": true,
+      "hit@5": true,
+      "hit@10": true
+    }
+  }
+}

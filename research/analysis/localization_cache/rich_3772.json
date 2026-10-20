@@ -1,0 +1,60 @@
+{
+  "task_id": "rich_3772",
+  "repo": "Textualize/rich",
+  "source_files": 124,
+  "gold_existing_source_files": [
+    "rich/traceback.py"
+  ],
+  "eligible": true,
+  "identifier_count": 0,
+  "identifiers": [],
+  "seconds": 0.5545407210011035,
+  "rankings": {
+    "first_identifier": {
+      "top10": [],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    },
+    "identifier_counts": {
+      "top10": [],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    },
+    "bm25": {
+      "top10": [
+        "examples/recursive_error.py",
+        "rich/traceback.py",
+        "rich/logging.py",
+        "rich/_null_file.py",
+        "rich/default_styles.py",
+        "rich/_extension.py",
+        "examples/suppress.py",
+        "examples/exception.py",
+        "rich/status.py",
+        "rich/console.py"
+      ],
+      "hit@1": false,
+      "hit@5": true,
+      "hit@10": true
+    },
+    "fusion": {
+      "top10": [
+        "examples/recursive_error.py",
+        "rich/traceback.py",
+        "rich/logging.py",
+        "rich/_null_file.py",
+        "rich/default_styles.py",
+        "rich/_extension.py",
+        "examples/suppress.py",
+        "examples/exception.py",
+        "rich/status.py",
+        "rich/console.py"
+      ],
+      "hit@1": false,
+      "hit@5": true,
+      "hit@10": true
+    }
+  }
+}

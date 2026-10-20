@@ -1,0 +1,24 @@
+{
+  "topic": {
+    "id": 745975,
+    "title": " Is anything kept between tasks in the scorer's sandbox, and may a submission rely on it?",
+    "url": "/competitions/gemma-4-developer-agent/discussion/745975",
+    "postDate": "2026-10-05T15:41:41.512823200Z",
+    "authorName": "mugurb",
+    "authorUrl": "https://www.kaggle.com/mugurb",
+    "votes": -1,
+    "commentCount": 1,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Hi <a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a>  -  could you clarify how container reuse works in the actual scorer?</p>\n<p>The Overview describes a “persistent Docker container”, while HARNESS_README describes warm pooling with reuse_containers=True: after a task, /workspace, /tmp and /var/tmp are wiped before the container is returned to the pool. In swegemma 0.2.7, ContainerManager.stop also wipes /root, and reuse_containers defaults to False.</p>\n<p>A few things that are not clear to us:</p>\n<ol>\n<li>Does the scorer actually run with reuse_containers=True, so the same container may be used for multiple tasks?</li>\n<li>If it does, should we nevertheless assume that every task starts from a completely clean environment? In particular, could anything written outside the directories being wiped survive into the next task?</li>\n<li>Most importantly, are submissions allowed to make use of any state that happens to survive between tasks, or should submissions be designed not to rely on this at all?</li>\n</ol>\n<p>We don’t want to build around behavior that is merely an implementation detail — or that would be considered outside the intended rules.\nThanks!\nMugur B.</p>"
+  },
+  "comments": [
+    {
+      "id": 3535929,
+      "authorName": "Jake Leahy",
+      "postDate": "2026-10-09T12:59:10.653Z",
+      "content": "<p>Have the same question</p>"
+    }
+  ],
+  "next_page_token": ""
+}

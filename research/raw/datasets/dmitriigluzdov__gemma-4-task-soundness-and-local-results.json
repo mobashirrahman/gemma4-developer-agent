@@ -1,0 +1,134 @@
+{
+  "datasetFiles": [
+    {
+      "name": "LICENSE.txt",
+      "creationDate": "2026-10-11T02:03:02.725Z",
+      "totalBytes": 263
+    },
+    {
+      "name": "README.md",
+      "creationDate": "2026-10-11T02:03:02.625Z",
+      "totalBytes": 13991
+    },
+    {
+      "name": "all_config_eval.csv",
+      "creationDate": "2026-10-11T02:03:02.823Z",
+      "totalBytes": 71670
+    },
+    {
+      "name": "candidate_compilation_20261011.json",
+      "creationDate": "2026-10-11T02:03:02.712Z",
+      "totalBytes": 1172
+    },
+    {
+      "name": "config_ablation_summary.csv",
+      "creationDate": "2026-10-11T02:03:02.802Z",
+      "totalBytes": 1330
+    },
+    {
+      "name": "cover.png",
+      "creationDate": "2026-10-11T02:03:02.915Z",
+      "totalBytes": 49065
+    },
+    {
+      "name": "data_dictionary.json",
+      "creationDate": "2026-10-11T02:03:02.708Z",
+      "totalBytes": 13691
+    },
+    {
+      "name": "dependency_repairs.csv",
+      "creationDate": "2026-10-11T02:03:02.761Z",
+      "totalBytes": 837
+    },
+    {
+      "name": "evaluation_coverage.json",
+      "creationDate": "2026-10-11T02:03:02.654Z",
+      "totalBytes": 4242
+    },
+    {
+      "name": "extraction_timing_note.json",
+      "creationDate": "2026-10-11T02:03:02.649Z",
+      "totalBytes": 1078
+    },
+    {
+      "name": "lb_submission_history.csv",
+      "creationDate": "2026-10-11T02:03:02.809Z",
+      "totalBytes": 2721
+    },
+    {
+      "name": "local_agent_results.csv",
+      "creationDate": "2026-10-11T02:03:02.846Z",
+      "totalBytes": 20899
+    },
+    {
+      "name": "local_paired_eval.csv",
+      "creationDate": "2026-10-11T02:03:02.897Z",
+      "totalBytes": 11248
+    },
+    {
+      "name": "lora_debug_nll.csv",
+      "creationDate": "2026-10-11T02:03:02.836Z",
+      "totalBytes": 305
+    },
+    {
+      "name": "lora_debug_verdict.json",
+      "creationDate": "2026-10-11T02:03:02.482Z",
+      "totalBytes": 3170
+    },
+    {
+      "name": "manifest.json",
+      "creationDate": "2026-10-11T02:03:02.805Z",
+      "totalBytes": 4046
+    },
+    {
+      "name": "paired_comparisons.csv",
+      "creationDate": "2026-10-11T02:03:03.115Z",
+      "totalBytes": 1816
+    },
+    {
+      "name": "paired_eval_protocol.json",
+      "creationDate": "2026-10-11T02:03:02.748Z",
+      "totalBytes": 3713
+    },
+    {
+      "name": "protocol.json",
+      "creationDate": "2026-10-11T02:03:02.883Z",
+      "totalBytes": 5783
+    },
+    {
+      "name": "rollout_error_taxonomy.csv",
+      "creationDate": "2026-10-11T02:03:02.877Z",
+      "totalBytes": 145
+    },
+    {
+      "name": "runtime_scenarios.csv",
+      "creationDate": "2026-10-11T02:03:02.885Z",
+      "totalBytes": 945
+    },
+    {
+      "name": "series_summary.csv",
+      "creationDate": "2026-10-11T02:03:02.918Z",
+      "totalBytes": 909
+    },
+    {
+      "name": "source_lineage.json",
+      "creationDate": "2026-10-11T02:03:02.755Z",
+      "totalBytes": 12099
+    },
+    {
+      "name": "task_difficulty.csv",
+      "creationDate": "2026-10-11T02:03:02.923Z",
+      "totalBytes": 8916
+    },
+    {
+      "name": "task_soundness.csv",
+      "creationDate": "2026-10-11T02:03:02.939Z",
+      "totalBytes": 13252
+    },
+    {
+      "name": "time_budget_calculator.csv",
+      "creationDate": "2026-10-11T02:03:02.943Z",
+      "totalBytes": 3608
+    }
+  ]
+}

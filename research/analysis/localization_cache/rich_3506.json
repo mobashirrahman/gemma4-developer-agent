@@ -1,0 +1,85 @@
+{
+  "task_id": "rich_3506",
+  "repo": "Textualize/rich",
+  "source_files": 124,
+  "gold_existing_source_files": [
+    "rich/segment.py"
+  ],
+  "eligible": true,
+  "identifier_count": 2,
+  "identifiers": [
+    "Segment",
+    "_split_cells"
+  ],
+  "seconds": 0.5392556511797011,
+  "rankings": {
+    "first_identifier": {
+      "top10": [
+        "benchmarks/benchmarks.py",
+        "rich/__main__.py",
+        "rich/_windows_renderer.py",
+        "rich/align.py",
+        "rich/bar.py",
+        "rich/console.py",
+        "rich/control.py",
+        "rich/emoji.py",
+        "rich/jupyter.py",
+        "rich/layout.py"
+      ],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    },
+    "identifier_counts": {
+      "top10": [
+        "rich/segment.py",
+        "benchmarks/benchmarks.py",
+        "rich/__main__.py",
+        "rich/_windows_renderer.py",
+        "rich/align.py",
+        "rich/bar.py",
+        "rich/console.py",
+        "rich/jupyter.py",
+        "rich/layout.py",
+        "rich/live_render.py"
+      ],
+      "hit@1": true,
+      "hit@5": true,
+      "hit@10": true
+    },
+    "bm25": {
+      "top10": [
+        "rich/segment.py",
+        "rich/layout.py",
+        "rich/table.py",
+        "rich/text.py",
+        "rich/cells.py",
+        "benchmarks/benchmarks.py",
+        "rich/_wrap.py",
+        "rich/containers.py",
+        "rich/syntax.py",
+        "rich/measure.py"
+      ],
+      "hit@1": true,
+      "hit@5": true,
+      "hit@10": true
+    },
+    "fusion": {
+      "top10": [
+        "rich/segment.py",
+        "benchmarks/benchmarks.py",
+        "rich/layout.py",
+        "rich/table.py",
+        "rich/align.py",
+        "rich/text.py",
+        "rich/console.py",
+        "rich/markdown.py",
+        "rich/syntax.py",
+        "rich/panel.py"
+      ],
+      "hit@1": true,
+      "hit@5": true,
+      "hit@10": true
+    }
+  }
+}

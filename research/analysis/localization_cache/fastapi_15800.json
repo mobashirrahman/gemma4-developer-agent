@@ -1,0 +1,90 @@
+{
+  "task_id": "fastapi_15800",
+  "repo": "fastapi/fastapi",
+  "source_files": 521,
+  "gold_existing_source_files": [
+    "fastapi/applications.py",
+    "fastapi/routing.py"
+  ],
+  "eligible": true,
+  "identifier_count": 6,
+  "identifiers": [
+    "app",
+    "frontend",
+    "directory",
+    "dist",
+    "router",
+    "GitHub"
+  ],
+  "seconds": 1.7964940019883215,
+  "rankings": {
+    "first_identifier": {
+      "top10": [
+        "docs_src/additional_responses/tutorial001_py310.py",
+        "docs_src/additional_responses/tutorial002_py310.py",
+        "docs_src/additional_responses/tutorial003_py310.py",
+        "docs_src/additional_responses/tutorial004_py310.py",
+        "docs_src/additional_status_codes/tutorial001_an_py310.py",
+        "docs_src/additional_status_codes/tutorial001_py310.py",
+        "docs_src/advanced_middleware/tutorial001_py310.py",
+        "docs_src/advanced_middleware/tutorial002_py310.py",
+        "docs_src/advanced_middleware/tutorial003_py310.py",
+        "docs_src/app_testing/app_a_py310/main.py"
+      ],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    },
+    "identifier_counts": {
+      "top10": [
+        "docs_src/bigger_applications/app_an_py310/main.py",
+        "docs_src/custom_request_and_route/tutorial003_py310.py",
+        "fastapi/applications.py",
+        "fastapi/routing.py",
+        "scripts/docs.py",
+        "docs_src/custom_docs_ui/tutorial001_py310.py",
+        "docs_src/templates/tutorial001_py310.py",
+        "docs_src/custom_docs_ui/tutorial002_py310.py",
+        "docs_src/custom_request_and_route/tutorial001_an_py310.py",
+        "docs_src/custom_request_and_route/tutorial001_py310.py"
+      ],
+      "hit@1": false,
+      "hit@5": true,
+      "hit@10": true
+    },
+    "bm25": {
+      "top10": [
+        "scripts/notify_translations.py",
+        "scripts/contributors.py",
+        "fastapi/applications.py",
+        "fastapi/routing.py",
+        "scripts/playwright/cookie_param_models/image01.py",
+        "scripts/playwright/separate_openapi_schemas/image01.py",
+        "docs_src/path_operation_configuration/tutorial004_py310.py",
+        "docs_src/path_operation_configuration/tutorial005_py310.py",
+        "fastapi/security/oauth2.py",
+        "docs_src/path_operation_advanced_configuration/tutorial004_py310.py"
+      ],
+      "hit@1": false,
+      "hit@5": true,
+      "hit@10": true
+    },
+    "fusion": {
+      "top10": [
+        "fastapi/applications.py",
+        "fastapi/routing.py",
+        "scripts/translate.py",
+        "scripts/docs.py",
+        "docs_src/custom_request_and_route/tutorial003_py310.py",
+        "docs_src/custom_docs_ui/tutorial001_py310.py",
+        "docs_src/bigger_applications/app_an_py310/main.py",
+        "docs_src/templates/tutorial001_py310.py",
+        "docs_src/custom_docs_ui/tutorial002_py310.py",
+        "docs_src/custom_request_and_route/tutorial001_an_py310.py"
+      ],
+      "hit@1": true,
+      "hit@5": true,
+      "hit@10": true
+    }
+  }
+}

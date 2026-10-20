@@ -1,0 +1,28 @@
+{
+  "artifact": "configs/optimized_prompt.md",
+  "created_at": "2026-10-15T07:10:00Z",
+  "generated_by": {
+    "method": "subagent prompt-optimization session",
+    "model": "opencode-go/gpt-6-luna",
+    "session": "ses_ec1a359e9ffeqMjHUq1cGg50wk",
+    "inputs": [
+      "agents/budget_fit/prompts/system.md (baseline prompt)",
+      "matterhorn3838/gemma-4-superagent prompt (public SuperAgent protocol)",
+      "measured failure-mode digest from ~700 published outcomes and internal traces"
+    ]
+  },
+  "rationale_summary": [
+    "Explicit issue-specification extraction (names, messages, exception types, boundary cases) to counter behavioral-precision failures.",
+    "Bounded call plan with a hard edit-by-12 deadline that does not justify speculative edits.",
+    "Anchor-rejection recovery with a concrete heredoc fallback after two rejected edit_file calls.",
+    "Verification capped at two calls; src/ layout PYTHONPATH handling; ignore pre-existing failures.",
+    "Preserves the hard bans on test edits, full suites, environment repair, and out-of-workspace searches."
+  ],
+  "edits_after_generation": [
+    "The inline heredoc example using literal \\n escapes was reformatted into a real multi-line block; no wording changes."
+  ],
+  "notes": [
+    "Prompt-only candidate; identical archive to the baseline except prompts/system.md.",
+    "Not yet measured with the model; paired-screen notebook and submission archive prepared separately."
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "topic": {
+    "id": 747928,
+    "title": "When the wheel will be stable and the reference patches of  the train data will be corrected ?",
+    "url": "/competitions/gemma-4-developer-agent/discussion/747928",
+    "postDate": "2026-10-10T00:46:41.538Z",
+    "authorName": "RISHAV KUMAR",
+    "authorUrl": "https://www.kaggle.com/atomstack001",
+    "votes": 1,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Currently what's happening here is that wheel house is changing and also the reference patches for the task actaully is not solving the issue in significant number of cases. </p>\n<p>When these things will be fixed so that we can start working seriously without going unessesary back and forth actions.</p>"
+  },
+  "comments": [],
+  "next_page_token": ""
+}

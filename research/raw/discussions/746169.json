@@ -1,0 +1,63 @@
+{
+  "topic": {
+    "id": 746169,
+    "title": "Waiting 12 hours just for notebook timeout -> maybe they should show a bit more logs? Also 60 or 120 Tasks?",
+    "url": "/competitions/gemma-4-developer-agent/discussion/746169",
+    "postDate": "2026-10-06T09:21:06.324321600Z",
+    "authorName": "Sukhendu Sain",
+    "authorUrl": "https://www.kaggle.com/ssain18",
+    "votes": 2,
+    "commentCount": 6,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p><img src=\"https://www.googleapis.com/download/storage/v1/b/kaggle-forum-message-attachments/o/inbox%2F2384691%2F6b8115aa0876b3128cd1c8d2cf3719c8%2FScreenshot%202026-10-06%20144847.png?generation=1791278357606799&amp;alt=media\" alt=\"\"></p>\n<p>As the title says…. by the way, how many tasks are ran at 1 submission during the 12 hours? 60 or 120?</p>"
+  },
+  "comments": [
+    {
+      "id": 3533579,
+      "authorName": "RISHAV KUMAR",
+      "postDate": "2026-10-06T12:07:26.543Z",
+      "content": "<p>same issue is this an issue from the oraganizers ?</p>",
+      "votes": 1,
+      "replies": [
+        {
+          "id": 3533582,
+          "authorName": "Sukhendu Sain",
+          "postDate": "2026-10-06T12:10:30.150Z",
+          "content": "<p>no, this is our own agent taking more than the set limit of 120 hours for the 120 tasks</p>"
+        }
+      ]
+    },
+    {
+      "id": 3533525,
+      "authorName": "ayoub diri",
+      "postDate": "2026-10-06T10:00:29.883Z",
+      "content": "<p>120 tasks </p>",
+      "votes": 1,
+      "replies": [
+        {
+          "id": 3533584,
+          "authorName": "Sukhendu Sain",
+          "postDate": "2026-10-06T12:11:22.830Z",
+          "content": "<p>that's weird…. i all this time thought, it ran on only 50% (60 of them)…. that's why I was giving 12mins/task to my agent…</p>"
+        }
+      ]
+    },
+    {
+      "id": 3533514,
+      "authorName": "kingofeverything",
+      "postDate": "2026-10-06T09:29:01.130Z",
+      "content": "<p>i think maybe around 120 tasks</p>",
+      "votes": 1,
+      "replies": [
+        {
+          "id": 3533585,
+          "authorName": "Sukhendu Sain",
+          "postDate": "2026-10-06T12:12:19.613Z",
+          "content": "<p>yes, i think its 120 tasks, which seems weird… i thought it did on only 60 tasks (50%)</p>"
+        }
+      ]
+    }
+  ],
+  "next_page_token": ""
+}

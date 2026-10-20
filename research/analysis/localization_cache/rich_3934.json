@@ -1,0 +1,61 @@
+{
+  "task_id": "rich_3934",
+  "repo": "Textualize/rich",
+  "source_files": 146,
+  "gold_existing_source_files": [
+    "rich/live.py",
+    "rich/live_render.py"
+  ],
+  "eligible": true,
+  "identifier_count": 0,
+  "identifiers": [],
+  "seconds": 0.489142675884068,
+  "rankings": {
+    "first_identifier": {
+      "top10": [],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    },
+    "identifier_counts": {
+      "top10": [],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    },
+    "bm25": {
+      "top10": [
+        "rich/live.py",
+        "examples/spinners.py",
+        "rich/status.py",
+        "examples/layout.py",
+        "examples/top_lite_simulator.py",
+        "examples/live_progress.py",
+        "rich/errors.py",
+        "examples/table_movie.py",
+        "rich/spinner.py",
+        "examples/dynamic_progress.py"
+      ],
+      "hit@1": true,
+      "hit@5": true,
+      "hit@10": true
+    },
+    "fusion": {
+      "top10": [
+        "rich/live.py",
+        "examples/spinners.py",
+        "rich/status.py",
+        "examples/layout.py",
+        "examples/top_lite_simulator.py",
+        "examples/live_progress.py",
+        "rich/errors.py",
+        "examples/table_movie.py",
+        "rich/spinner.py",
+        "examples/dynamic_progress.py"
+      ],
+      "hit@1": true,
+      "hit@5": true,
+      "hit@10": true
+    }
+  }
+}

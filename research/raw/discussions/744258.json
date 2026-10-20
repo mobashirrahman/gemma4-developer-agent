@@ -1,0 +1,24 @@
+{
+  "topic": {
+    "id": 744258,
+    "title": "Does one scoring run cover both hidden partitions (~240 tasks) in the 12-hour window?",
+    "url": "/competitions/gemma-4-developer-agent/discussion/744258",
+    "postDate": "2026-09-29T05:46:51.416259900Z",
+    "authorName": "Hitesh Kumar",
+    "authorUrl": "https://www.kaggle.com/erhiteshkumar",
+    "commentCount": 1,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Hi <a href=\"/elanlearns\" target=\"_blank\">@elanlearns</a>,\nI have following query related to scoring. \nDoes one scoring run cover both hidden partitions (~240 tasks) within the 12-hour window, or is each partition a separate run? It decides the safe per-task time limit: about 4.5 minutes for 120 tasks, 2 minutes for 240. </p>"
+  },
+  "comments": [
+    {
+      "id": 3530082,
+      "authorName": "Ryan Holbrook",
+      "postDate": "2026-09-29T14:04:39.260Z",
+      "content": "<p>There are ~120 tasks in the test set, or about 60 in each of the public and private splits. They are scored during the same 12-hour run.</p>",
+      "votes": 2
+    }
+  ],
+  "next_page_token": ""
+}

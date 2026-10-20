@@ -1,0 +1,25 @@
+{
+  "topic": {
+    "id": 744825,
+    "title": "Test-file reset before test_patch is a no-op (git checkout aborts on missing pathspecs)",
+    "url": "/competitions/gemma-4-developer-agent/discussion/744825",
+    "postDate": "2026-10-01T04:44:53.597923600Z",
+    "authorName": "ISAKA Tsuyoshi",
+    "authorUrl": "https://www.kaggle.com/isakatsuyoshi",
+    "votes": 2,
+    "commentCount": 1,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Hello <a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a> </p>\n<p><strong>Summary</strong>\n<code>verify_task</code> should reset agent-modified test/config files before applying <code>test_patch</code> (HARNESS_README, \"Anti-Tampering Test &amp; Config Reset\"). In practice nothing gets reset.</p>\n<p><strong>Cause</strong>\nswegemma 0.2.7 (wheelhouse v28), <code>harness/verification.py</code> ~L389-412:</p>\n<pre><code>git checkout HEAD -- &lt;files_to_reset&gt; 2&gt;/dev/null || true\n</code></pre>\n<ul>\n<li><code>files_to_reset</code> always includes <code>sitecustomize.py</code>, <code>usercustomize.py</code> and <code>_swegemma_stubs.py</code>. These live in site-packages, not in <code>/workspace</code> HEAD.</li>\n<li><code>git checkout</code> aborts the whole command if any pathspec doesn't match, and the error is swallowed.</li>\n<li><code>git clean -f</code> still runs, so only added files are removed. Edits to existing test files survive.</li>\n</ul>\n<p><strong>Effect</strong>\nIf the agent edits an existing test file, <code>test_patch</code> fails to apply. The task is then scored as failed even when the source fix is correct:</p>\n<pre><code>Failed to apply test_patch: ... Reversed (or previously applied) patch detected\n</code></pre>\n<p>Seen locally on public tasks, e.g. fastapi_14077 and fastapi_14492. Re-verifying the same patches with the test-file hunks stripped makes them resolve. The Docker path runs the same code.</p>\n<p><strong>Repro</strong></p>\n<pre><code>git init -q r &amp;&amp; cd r &amp;&amp; echo a &gt; t.py &amp;&amp; git add t.py &amp;&amp; git commit -qm init\necho b &gt; t.py\ngit checkout HEAD -- t.py sitecustomize.py; echo $?   # error: pathspec 'sitecustomize.py' did not match ...; 1\ncat t.py                                              # b (not restored)\n</code></pre>\n<p><strong>Suggested fix</strong>\nCheck out only the paths that exist in HEAD:</p>\n<pre><code>cd /workspace &amp;&amp; git ls-tree -r -z --name-only HEAD -- &lt;files_to_reset&gt; | xargs -0 -r git checkout HEAD --\n</code></pre>\n<p>Thanks!</p>"
+  },
+  "comments": [
+    {
+      "id": 3531354,
+      "authorName": "Ryan Holbrook",
+      "postDate": "2026-10-01T18:06:11.787Z",
+      "content": "<p>Addressing now.</p>",
+      "votes": 2
+    }
+  ],
+  "next_page_token": ""
+}

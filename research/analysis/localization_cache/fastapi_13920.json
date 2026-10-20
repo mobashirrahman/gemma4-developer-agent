@@ -1,0 +1,76 @@
+{
+  "task_id": "fastapi_13920",
+  "repo": "fastapi/fastapi",
+  "source_files": 685,
+  "gold_existing_source_files": [
+    "fastapi/dependencies/utils.py"
+  ],
+  "eligible": true,
+  "identifier_count": 4,
+  "identifiers": [
+    "TypeAliasType",
+    "is_typealiastype",
+    "typing",
+    "inspection"
+  ],
+  "seconds": 1.4928633400704712,
+  "rankings": {
+    "first_identifier": {
+      "top10": [],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    },
+    "identifier_counts": {
+      "top10": [
+        "fastapi/_compat/shared.py",
+        "fastapi/param_functions.py",
+        "fastapi/security/http.py",
+        "fastapi/security/oauth2.py",
+        "fastapi/applications.py",
+        "fastapi/datastructures.py",
+        "fastapi/dependencies/utils.py",
+        "fastapi/exceptions.py",
+        "fastapi/openapi/utils.py",
+        "fastapi/routing.py"
+      ],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": true
+    },
+    "bm25": {
+      "top10": [
+        "scripts/notify_translations.py",
+        "docs_src/dependencies/tutorial011_an_py39.py",
+        "docs_src/dependencies/tutorial011_py39.py",
+        "fastapi/_compat/shared.py",
+        "scripts/people.py",
+        "fastapi/dependencies/utils.py",
+        "scripts/playwright/separate_openapi_schemas/image05.py",
+        "scripts/doc_parsing_utils.py",
+        "scripts/playwright/separate_openapi_schemas/image01.py",
+        "scripts/playwright/separate_openapi_schemas/image04.py"
+      ],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": true
+    },
+    "fusion": {
+      "top10": [
+        "fastapi/_compat/shared.py",
+        "fastapi/dependencies/utils.py",
+        "fastapi/param_functions.py",
+        "fastapi/security/oauth2.py",
+        "fastapi/applications.py",
+        "fastapi/openapi/utils.py",
+        "fastapi/routing.py",
+        "fastapi/exceptions.py",
+        "docs_src/dependencies/tutorial011_an_py39.py",
+        "scripts/notify_translations.py"
+      ],
+      "hit@1": false,
+      "hit@5": true,
+      "hit@10": true
+    }
+  }
+}

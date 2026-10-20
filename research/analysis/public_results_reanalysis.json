@@ -1,0 +1,402 @@
+{
+  "created_at": "2026-10-11T21:56:17.866992+00:00",
+  "source": "https://www.kaggle.com/datasets/dmitriigluzdov/gemma-4-task-soundness-and-local-results",
+  "source_sha256": "3720c149e6b8f130645b5a36792e2820bdd903b8472457a11e70bd204d408a59",
+  "measurements": 692,
+  "sound_tasks": 114,
+  "excluded_controls": [
+    {
+      "task_id": "fastapi_14077",
+      "exclusion_reason": "Empty patch already passes all required checks."
+    },
+    {
+      "task_id": "fastapi_14186",
+      "exclusion_reason": "Required node is decorated needs_pydanticv1; the official-derived environment uses Pydantic2."
+    },
+    {
+      "task_id": "fastapi_14356",
+      "exclusion_reason": "Optional brotlicffi changes HTTPX Accept-Encoding to include br; snapshot expects gzip, deflate. Excluded conservatively without modifying shared dependencies or tests."
+    },
+    {
+      "task_id": "fastapi_14851",
+      "exclusion_reason": "Empty patch already passes all required checks."
+    },
+    {
+      "task_id": "fastapi_15745",
+      "exclusion_reason": "Required nodes use pytest.mark.anyio; official verification.py disables AnyIO with -p no:anyio. Preserve scoring behavior."
+    },
+    {
+      "task_id": "requests_6589",
+      "exclusion_reason": "Werkzeug/httpbin malformed redirect normalization differs from repository expectation; no verified compatible whole dependency stack."
+    },
+    {
+      "task_id": "requests_6592",
+      "exclusion_reason": "Werkzeug/httpbin malformed redirect normalization differs from repository expectation; no verified compatible whole dependency stack."
+    },
+    {
+      "task_id": "requests_6629",
+      "exclusion_reason": "Network timeout assumption plus Werkzeug/httpbin malformed redirect normalization mismatch."
+    },
+    {
+      "task_id": "requests_6757",
+      "exclusion_reason": "Repository mTLS certificate fixture is expired; no test fixture or system clock changes permitted."
+    },
+    {
+      "task_id": "requests_7433",
+      "exclusion_reason": "Network route raises EHOSTUNREACH instead of the timeout assumed by the test; no system/network changes authorized."
+    },
+    {
+      "task_id": "requests_7502",
+      "exclusion_reason": "Network route raises EHOSTUNREACH instead of the timeout assumed by the test; no system/network changes authorized."
+    },
+    {
+      "task_id": "rich_3480",
+      "exclusion_reason": "Empty control exits124 at the fixed300-second test timeout; frozen protocol excludes timeout controls even though gold passes."
+    },
+    {
+      "task_id": "rich_3486",
+      "exclusion_reason": "Required node explicitly skips Python>=3.11; current official-derived interpreter is Python3.12."
+    },
+    {
+      "task_id": "rich_3772",
+      "exclusion_reason": "Empty control exits124 at the fixed300-second test timeout; frozen protocol excludes timeout controls even though gold passes."
+    },
+    {
+      "task_id": "rich_4006",
+      "exclusion_reason": "Empty control exits124 at the fixed300-second test timeout; frozen protocol excludes timeout controls even though gold passes."
+    }
+  ],
+  "summaries": [
+    {
+      "config": "c1b6",
+      "split": "development",
+      "n": 70,
+      "resolved": 13,
+      "mean_seconds": 259.2079495410036,
+      "median_seconds": 308.44652437698096,
+      "p90_seconds": 363.9338556134142,
+      "empty_patch_fraction": 0.21428571428571427,
+      "reported_error_fraction": 0.45714285714285713
+    },
+    {
+      "config": "r_budget6",
+      "split": "development",
+      "n": 70,
+      "resolved": 18,
+      "mean_seconds": 229.5214870771526,
+      "median_seconds": 226.33315486414358,
+      "p90_seconds": 364.0054820843972,
+      "empty_patch_fraction": 0.32857142857142857,
+      "reported_error_fraction": 0.4714285714285714
+    },
+    {
+      "config": "r_budget6",
+      "split": "held_out",
+      "n": 44,
+      "resolved": 7,
+      "mean_seconds": 235.19575158030386,
+      "median_seconds": 243.64180398313326,
+      "p90_seconds": 362.886828502547,
+      "empty_patch_fraction": 0.3181818181818182,
+      "reported_error_fraction": 0.4318181818181818
+    },
+    {
+      "config": "r_localize6",
+      "split": "development",
+      "n": 70,
+      "resolved": 15,
+      "mean_seconds": 255.9606899675248,
+      "median_seconds": 271.1471235146746,
+      "p90_seconds": 364.03064297754315,
+      "empty_patch_fraction": 0.3142857142857143,
+      "reported_error_fraction": 0.5285714285714286
+    },
+    {
+      "config": "r_no_analyzer6",
+      "split": "development",
+      "n": 70,
+      "resolved": 18,
+      "mean_seconds": 275.20290527220016,
+      "median_seconds": 363.81252808030695,
+      "p90_seconds": 364.24450056841596,
+      "empty_patch_fraction": 0.17142857142857143,
+      "reported_error_fraction": 0.5714285714285714
+    },
+    {
+      "config": "r_time6",
+      "split": "development",
+      "n": 70,
+      "resolved": 15,
+      "mean_seconds": 240.40438498905195,
+      "median_seconds": 248.87303298292682,
+      "p90_seconds": 364.12303744396195,
+      "empty_patch_fraction": 0.32857142857142857,
+      "reported_error_fraction": 0.4714285714285714
+    },
+    {
+      "config": "r_time6_turn150",
+      "split": "development",
+      "n": 70,
+      "resolved": 16,
+      "mean_seconds": 248.43002977856835,
+      "median_seconds": 259.6950638475828,
+      "p90_seconds": 364.0855703677982,
+      "empty_patch_fraction": 0.22857142857142856,
+      "reported_error_fraction": 0.5
+    },
+    {
+      "config": "rozen",
+      "split": "development",
+      "n": 70,
+      "resolved": 16,
+      "mean_seconds": 341.2824828893878,
+      "median_seconds": 252.22813279228285,
+      "p90_seconds": 640.9202177649364,
+      "empty_patch_fraction": 0.35714285714285715,
+      "reported_error_fraction": 0.3
+    },
+    {
+      "config": "rozen",
+      "split": "held_out",
+      "n": 44,
+      "resolved": 12,
+      "mean_seconds": 381.2173327583481,
+      "median_seconds": 303.7142317262478,
+      "p90_seconds": 738.5641400078312,
+      "empty_patch_fraction": 0.22727272727272727,
+      "reported_error_fraction": 0.20454545454545456
+    },
+    {
+      "config": "v4",
+      "split": "development",
+      "n": 70,
+      "resolved": 27,
+      "mean_seconds": 218.88911568868375,
+      "median_seconds": 239.97576836217195,
+      "p90_seconds": 304.29722400084137,
+      "empty_patch_fraction": 0.2857142857142857,
+      "reported_error_fraction": 0.32857142857142857
+    },
+    {
+      "config": "v4",
+      "split": "held_out",
+      "n": 44,
+      "resolved": 12,
+      "mean_seconds": 215.65136408479884,
+      "median_seconds": 245.071389765013,
+      "p90_seconds": 302.9445808734745,
+      "empty_patch_fraction": 0.3181818181818182,
+      "reported_error_fraction": 0.3409090909090909
+    }
+  ],
+  "pairwise_vs_rozen": [
+    {
+      "a": "c1b6",
+      "b": "rozen",
+      "split": "development",
+      "n": 70,
+      "a_only": 3,
+      "b_only": 6,
+      "both": 10,
+      "delta_a_minus_b": -3,
+      "exact_sign_p": 0.5078125
+    },
+    {
+      "a": "r_budget6",
+      "b": "rozen",
+      "split": "development",
+      "n": 70,
+      "a_only": 4,
+      "b_only": 2,
+      "both": 14,
+      "delta_a_minus_b": 2,
+      "exact_sign_p": 0.6875
+    },
+    {
+      "a": "r_budget6",
+      "b": "rozen",
+      "split": "held_out",
+      "n": 44,
+      "a_only": 1,
+      "b_only": 6,
+      "both": 6,
+      "delta_a_minus_b": -5,
+      "exact_sign_p": 0.125
+    },
+    {
+      "a": "r_localize6",
+      "b": "rozen",
+      "split": "development",
+      "n": 70,
+      "a_only": 7,
+      "b_only": 8,
+      "both": 8,
+      "delta_a_minus_b": -1,
+      "exact_sign_p": 1.0
+    },
+    {
+      "a": "r_no_analyzer6",
+      "b": "rozen",
+      "split": "development",
+      "n": 70,
+      "a_only": 7,
+      "b_only": 5,
+      "both": 11,
+      "delta_a_minus_b": 2,
+      "exact_sign_p": 0.7744140625
+    },
+    {
+      "a": "r_time6",
+      "b": "rozen",
+      "split": "development",
+      "n": 70,
+      "a_only": 3,
+      "b_only": 4,
+      "both": 12,
+      "delta_a_minus_b": -1,
+      "exact_sign_p": 1.0
+    },
+    {
+      "a": "r_time6_turn150",
+      "b": "rozen",
+      "split": "development",
+      "n": 70,
+      "a_only": 4,
+      "b_only": 4,
+      "both": 12,
+      "delta_a_minus_b": 0,
+      "exact_sign_p": 1.0
+    },
+    {
+      "a": "v4",
+      "b": "rozen",
+      "split": "development",
+      "n": 70,
+      "a_only": 14,
+      "b_only": 3,
+      "both": 13,
+      "delta_a_minus_b": 11,
+      "exact_sign_p": 0.012725830078125
+    },
+    {
+      "a": "v4",
+      "b": "rozen",
+      "split": "held_out",
+      "n": 44,
+      "a_only": 5,
+      "b_only": 5,
+      "both": 7,
+      "delta_a_minus_b": 0,
+      "exact_sign_p": 1.0
+    }
+  ],
+  "outcome_classes": {
+    "c1b6/development": {
+      "session_timeout": 22,
+      "unresolved_nonempty_patch": 17,
+      "resolved": 13,
+      "empty_patch_without_error": 8,
+      "turn_budget": 5,
+      "test_patch_apply_error": 3,
+      "missing_submit_patch": 1,
+      "other_reported_error": 1
+    },
+    "r_budget6/development": {
+      "resolved": 18,
+      "context_overflow": 15,
+      "unresolved_nonempty_patch": 15,
+      "session_timeout": 15,
+      "empty_patch_without_error": 4,
+      "test_patch_apply_error": 2,
+      "tool_budget": 1
+    },
+    "r_budget6/held_out": {
+      "unresolved_nonempty_patch": 14,
+      "session_timeout": 11,
+      "resolved": 7,
+      "context_overflow": 7,
+      "empty_patch_without_error": 4,
+      "tool_budget": 1
+    },
+    "r_localize6/development": {
+      "session_timeout": 23,
+      "resolved": 15,
+      "context_overflow": 9,
+      "empty_patch_without_error": 9,
+      "unresolved_nonempty_patch": 9,
+      "test_patch_apply_error": 3,
+      "tool_budget": 1,
+      "missing_submit_patch": 1
+    },
+    "r_no_analyzer6/development": {
+      "session_timeout": 39,
+      "resolved": 18,
+      "unresolved_nonempty_patch": 8,
+      "empty_patch_without_error": 4,
+      "test_patch_apply_error": 1
+    },
+    "r_time6/development": {
+      "unresolved_nonempty_patch": 18,
+      "session_timeout": 18,
+      "resolved": 15,
+      "context_overflow": 12,
+      "empty_patch_without_error": 4,
+      "test_patch_apply_error": 2,
+      "tool_budget": 1
+    },
+    "r_time6_turn150/development": {
+      "session_timeout": 18,
+      "resolved": 16,
+      "unresolved_nonempty_patch": 16,
+      "context_overflow": 9,
+      "empty_patch_without_error": 3,
+      "test_patch_apply_error": 3,
+      "turn_budget": 3,
+      "tool_budget": 1,
+      "other_reported_error": 1
+    },
+    "rozen/development": {
+      "unresolved_nonempty_patch": 25,
+      "context_overflow": 17,
+      "resolved": 16,
+      "empty_patch_without_error": 8,
+      "test_patch_apply_error": 3,
+      "tool_budget": 1
+    },
+    "rozen/held_out": {
+      "unresolved_nonempty_patch": 20,
+      "resolved": 12,
+      "context_overflow": 6,
+      "empty_patch_without_error": 3,
+      "tool_budget": 3
+    },
+    "v4/development": {
+      "resolved": 27,
+      "session_timeout": 22,
+      "unresolved_nonempty_patch": 17,
+      "empty_patch_without_error": 3,
+      "turn_budget": 1
+    },
+    "v4/held_out": {
+      "session_timeout": 15,
+      "unresolved_nonempty_patch": 14,
+      "resolved": 12,
+      "empty_patch_without_error": 3
+    }
+  },
+  "scope": "Reanalysis of another participant's measurements; not our own inference, current-wheel validation, or leaderboard forecasts.",
+  "complementarity": {
+    "development": {
+      "tasks": 70,
+      "solved_by_any": 33,
+      "solved_by_all": 5,
+      "note": "An oracle union is not an implementable agent; runtime and selection costs are unmeasured."
+    },
+    "held_out": {
+      "tasks": 44,
+      "solved_by_any": 17,
+      "solved_by_all": 5,
+      "note": "An oracle union is not an implementable agent; runtime and selection costs are unmeasured."
+    }
+  }
+}

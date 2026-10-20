@@ -1,0 +1,107 @@
+{
+  "summary": {
+    "completed_at": "2026-10-11T22:29:41.284645+00:00",
+    "session_seconds": 2070.662024526,
+    "control_tasks": 6,
+    "valid_control_tasks": 2,
+    "inference_runs": 4,
+    "note": "Diagnostic screen, not an unbiased score or proof of improvement."
+  },
+  "controls": [
+    {
+      "task_id": "requests_6592",
+      "valid": false,
+      "reason": "gold failed, empty passed, or empty had a nonbehavioral failure"
+    },
+    {
+      "task_id": "rich_2725",
+      "valid": true,
+      "reason": "valid"
+    },
+    {
+      "task_id": "fastapi_14361",
+      "valid": false,
+      "reason": "gold failed, empty passed, or empty had a nonbehavioral failure"
+    },
+    {
+      "task_id": "requests_6757",
+      "valid": false,
+      "reason": "gold failed, empty passed, or empty had a nonbehavioral failure"
+    },
+    {
+      "task_id": "rich_3278",
+      "valid": true,
+      "reason": "valid"
+    },
+    {
+      "task_id": "fastapi_14266",
+      "valid": false,
+      "reason": "gold failed, empty passed, or empty had a nonbehavioral failure"
+    }
+  ],
+  "paired": {
+    "arms": {
+      "budget_fit": {
+        "n": 2,
+        "resolved": 2,
+        "errors": 0,
+        "mean_seconds": 338.6,
+        "mean_tool_calls": 18.5
+      },
+      "edit_recovery": {
+        "n": 2,
+        "resolved": 2,
+        "errors": 0,
+        "mean_seconds": 286.5,
+        "mean_tool_calls": 18.0
+      }
+    },
+    "paired": {
+      "a": "budget_fit",
+      "b": "edit_recovery",
+      "a_only": 0,
+      "b_only": 0,
+      "exact_sign_p": 1.0,
+      "pairs": [
+        {
+          "task_id": "rich_2725",
+          "budget_fit": true,
+          "edit_recovery": true,
+          "budget_fit_seconds": 193.87730293799996,
+          "edit_recovery_seconds": 136.08884853999984
+        },
+        {
+          "task_id": "rich_3278",
+          "budget_fit": true,
+          "edit_recovery": true,
+          "budget_fit_seconds": 483.22782937400007,
+          "edit_recovery_seconds": 436.90746839100007
+        }
+      ]
+    }
+  },
+  "trace_metrics": {
+    "budget_fit": {
+      "n": 2,
+      "tool_calls": 47,
+      "missing_argument": 7,
+      "no_change": 1,
+      "command_error": 0,
+      "longest_streak": 8,
+      "first_edit_sum": 18,
+      "first_edit_n": 2,
+      "tokens": 497377
+    },
+    "edit_recovery": {
+      "n": 2,
+      "tool_calls": 48,
+      "missing_argument": 8,
+      "no_change": 0,
+      "command_error": 1,
+      "longest_streak": 5,
+      "first_edit_sum": 9,
+      "first_edit_n": 2,
+      "tokens": 482201
+    }
+  }
+}

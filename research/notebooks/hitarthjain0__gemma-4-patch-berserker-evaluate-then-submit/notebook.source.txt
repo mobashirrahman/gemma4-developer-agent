@@ -1,0 +1,627 @@
+# Gemma 4 Patch Berserker: Evaluate, Then Submit
+
+This notebook does three jobs in one run:
+
+1. **Writes a ready-to-submit `submission.zip`** (first cell after this, CPU-only, a few seconds). The bundle is the contract-first single agent from Hanh Tran's [Gemma 4 Baseline | LB 0.24](https://www.kaggle.com/code/honghanhhh/gemma-4-baseline-lb-0-24), itself built on Wilmer E. Henao's [Budget-Fit Single Agent](https://www.kaggle.com/code/verracodeguacas/gemma-4-agent-budget-fit-single-agent). Credit to both; the prompt and budgets are theirs, unchanged.
+2. **Runs the real offline evaluator on that same bundle** (`swegemma.Evaluator`, `subprocess` sandbox, the official compaction and cache settings, local vLLM) and records loop telemetry per task, so you can measure an edit to the bundle before you spend a submission on it.
+3. **Checks the 12-hour budget** (section 8): projects the full hidden-set runtime from the measured per-task times, so a bigger budget doesn't quietly push the run past the limit.
+
+When Kaggle re-runs this notebook to score it, the evaluation part is skipped and only `submission.zip` is produced.
+
+**What changed vs the old analyzer+coder setup:** single agent, graph tools removed, thinking on with `include_thoughts: true`, and an 8 min / 28 call / 240 s budget with a hard "edit by call 12" rule. Community ablations (thinking on vs off, include_thoughts true vs false, fewer calls per task) point the same way.
+
+
+## 0. Build `submission.zip` (the bundle under test)
+Edit `FILES` to try your own variant. The checks below are the original author's guards against budget/prompt drift; relax them if you change those on purpose.
+
+import hashlib
+import zipfile
+from pathlib import Path
+
+FILES = {
+    "agent.yaml": """name: swe_agent
+model: gemma-4-31b-it-qat-w4a16-ct
+instruction: !include prompts/system.md
+tools:
+  - run_command
+  - read_file
+  - edit_file
+  - write_file
+  - get_status
+  - submit_patch
+generate_content_config: !include configs/sampling.yaml
+""",
+    "configs/sampling.yaml": """temperature: 0.2
+top_p: 0.95
+max_output_tokens: 8192
+thinking_config:
+  thinking_budget: 4096
+  include_thoughts: true
+""",
+    "eval_config.yaml": """evaluation:
+  timeout_seconds: 240
+  max_tool_calls: 28
+  max_time_minutes: 8
+  max_turns: 80
+""",
+    "prompts/system.md": """You are an expert autonomous software engineer. Resolve the user issue with the smallest source change that satisfies the stated behavior.
+
+The hidden grader applies your git diff to a fresh repository and runs its own tests. It never sees your reasoning. An empty diff scores zero. A correct source diff scores the task even if your local test was red or you never ran a test.
+
+## Budget
+You have 28 tool calls and 8 minutes. When either limit hits, the working tree is graded as it is. An edit made in time counts even if you do not reach submit_patch. Finish as soon as the edit is in so later tasks still have time.
+
+## 1. Contract, before any tool call
+Read the issue and keep a short list of the exact symbols, signatures, error strings, HTTP status codes, and return values it requires. Copy them character for character. The grader checks those strings exactly.
+
+## 2. Locate in a few reads
+- Search once with `git grep -n "SPECIFIC_TOKEN" -- '*.py' | head -20`. Use the most specific identifier or error string from the issue.
+- Open only the matching region with `read_file`, at most 120 lines (`start_line` and `end_line`).
+- You may do one follow-up grep or read if the first hit only re-exports the symbol.
+- Do not page through unrelated files. Do not read a whole file when a range will do.
+
+## 3. Edit by tool call 12
+- By your 12th tool call a source file must already be edited. If it is not, edit the most likely function immediately. Runs that are still only reading after 12 calls almost never succeed.
+- Prefer `edit_file`. `old_string` must match the file exactly, including indentation. Change the smallest span that implements the contract.
+- FastAPI documentation tasks: edit the executable example under `docs_src/`.
+- Do not reformat or refactor unrelated code.
+- Create a new file only when the issue explicitly requires a new module. Never create or edit `test_*.py`, `*_test.py`, anything under `tests/`, `pytest.ini`, or `conftest.py`.
+- Any scratch script goes in `/tmp` through `run_command`. Never write scratch files into `/workspace`. Files left in the repository become part of the diff and fail grading.
+
+## 4. One check, one repair, then submit
+- After the edit, run at most one focused check: `pytest tests/test_file.py -k test_name -q` or `python -c "..."`.
+- Never run bare `pytest`, `pytest .`, or `python -m unittest discover`.
+- If that check fails with an assertion about the behavior you changed, apply one `edit_file` using the assertion text, then stop testing.
+- If it fails because of missing fixtures, import errors, or pre-existing breakage, ignore it. Do not repair tests and do not install packages.
+- Call `submit_patch` after that, even when the local check is red or you skipped it. A local green test is not the grader.
+- If the diff contains a test path, run `git checkout --` on that path and call `submit_patch` again.
+- If `get_status` shows less than 90 seconds remaining, call `submit_patch` immediately.
+
+## Never
+- Conclude that the code is already correct. Every task needs a source modification and a non-empty patch.
+- Search outside `/workspace` (`/usr`, `/wheels`, `/opt`). Dependencies are already installed.
+- Spend calls on broad exploration after the first edit.
+""",
+}
+
+EXPECTED = {
+    "agent.yaml",
+    "configs/sampling.yaml",
+    "eval_config.yaml",
+    "prompts/system.md",
+}
+ALLOWED_EXT = {".yaml", ".yml", ".md", ".json", ".safetensors", ".txt", ".py"}
+REQUIRED_TOOLS = [
+    "run_command",
+    "read_file",
+    "edit_file",
+    "write_file",
+    "get_status",
+    "submit_patch",
+]
+FORBIDDEN_TOOLS = ["get_code_neighbors", "search_similar_code", "get_code_subgraph"]
+
+
+def check_archive(files: dict) -> None:
+    if set(files) != EXPECTED:
+        raise SystemExit(f"Unexpected archive contents: {sorted(files)}")
+    agent = files["agent.yaml"]
+    if "model: gemma-4-31b-it-qat-w4a16-ct" not in agent:
+        raise SystemExit("The only permitted base model is missing.")
+    if "instruction: !include prompts/system.md" not in agent:
+        raise SystemExit("agent.yaml must include prompts/system.md.")
+    if "generate_content_config: !include configs/sampling.yaml" not in agent:
+        raise SystemExit("agent.yaml must include configs/sampling.yaml.")
+    for tool in REQUIRED_TOOLS:
+        if f"- {tool}\n" not in agent:
+            raise SystemExit(f"Missing tool: {tool}")
+    for tool in FORBIDDEN_TOOLS:
+        if tool in agent:
+            raise SystemExit(f"Graph tool still registered: {tool}")
+    sampling = files["configs/sampling.yaml"]
+    for needle in ("temperature: 0.2\n", "top_p: 0.95\n", "max_output_tokens: 8192\n", "include_thoughts: true\n"):
+        if needle not in sampling:
+            raise SystemExit(f"Sampling drift: {needle!r}")
+    evaluation = files["eval_config.yaml"]
+    for needle in (
+        "timeout_seconds: 240\n",
+        "max_tool_calls: 28\n",
+        "max_time_minutes: 8\n",
+        "max_turns: 80\n",
+    ):
+        if needle not in evaluation:
+            raise SystemExit(f"Budget drift: {needle!r}")
+    prompt = files["prompts/system.md"]
+    for needle in (
+        "character for character",
+        "12th tool call",
+        "submit_patch",
+        "/tmp",
+        "docs_src/",
+        "local green test is not the grader",
+        "less than 90 seconds",
+    ):
+        if needle not in prompt:
+            raise SystemExit(f"Prompt is missing the rule: {needle}")
+    if "search_similar_code" in prompt or "get_code_neighbors" in prompt:
+        raise SystemExit("Prompt still mentions a graph tool by name.")
+    unpacked = sum(len(text.encode()) for text in files.values())
+    if unpacked >= 3 * 1024**3:
+        raise SystemExit("Unpacked submission must stay under 3 GiB.")
+
+
+check_archive(FILES)
+
+out = Path("/kaggle/working") if Path("/kaggle/working").is_dir() else Path.cwd()
+archive = out / "submission.zip"
+with zipfile.ZipFile(archive, "w", compression=zipfile.ZIP_DEFLATED) as zf:
+    for name in sorted(FILES):
+        ext = Path(name).suffix.lower()
+        if ext not in ALLOWED_EXT:
+            raise SystemExit(f"Disallowed extension: {name}")
+        zf.writestr(name, FILES[name])
+
+with zipfile.ZipFile(archive) as zf:
+    names = set(zf.namelist())
+    if zf.testzip() is not None or names != EXPECTED or "agent.yaml" not in names:
+        raise SystemExit("Archive verification failed.")
+    bad_root = [n for n in names if n.startswith("/") or n.startswith("..") or n.split("/")[0] == "agent"]
+    if bad_root:
+        raise SystemExit(f"agent.yaml must sit at the archive root, found {bad_root}")
+
+digest = hashlib.sha256(archive.read_bytes()).hexdigest()
+print(f"Wrote {archive} ({archive.stat().st_size} bytes)")
+print(f"SHA256 {digest}")
+print("Files:")
+for name in sorted(FILES):
+    print(f"  {name:28} {len(FILES[name].encode()):5} bytes")
+print("Budget: 8 min, 28 tool calls, 240 s command/pytest timeout, 80 turns")
+print("Model:  gemma-4-31b-it-qat-w4a16-ct")
+print("Submit this notebook output. Kaggle scores submission.zip, not this cell's printout.")
+
+
+import os
+# Kaggle sets this while re-running a notebook for scoring. Skip the GPU evaluation then.
+SCORING_RERUN = bool(os.environ.get('KAGGLE_IS_COMPETITION_RERUN'))
+RUN_LOCAL_EVAL = not SCORING_RERUN      # set False to only build the zip
+print('scoring rerun' if SCORING_RERUN else 'interactive run', '| local eval:', RUN_LOCAL_EVAL)
+
+
+## 1. Environment (from the official starter)
+
+if RUN_LOCAL_EVAL:
+    try:
+        import glob
+        import importlib
+        import os
+        import shutil
+        import subprocess
+        import sys
+        from pathlib import Path
+
+        # Configure environment variables for offline vLLM serving and LiteLLM routing
+        os.environ['LITELLM_LOCAL_MODEL_COST_MAP'] = 'True'
+        os.environ['TRANSFORMERS_NO_TF'] = '1'
+        os.environ['VLLM_WORKER_MULTIPROC_METHOD'] = 'spawn'
+        os.environ['VLLM_MEMORY_PROFILER_ESTIMATE_CUDAGRAPHS'] = '1'
+        os.environ['VLLM_ENGINE_READY_TIMEOUT_S'] = '1200'
+        os.environ['VLLM_NO_USAGE_STATS'] = '1'
+        os.environ['OTEL_SDK_DISABLED'] = 'true'
+        os.environ['PYTORCH_CUDA_ALLOC_CONF'] = 'expandable_segments:True'
+
+        WHEELHOUSE_DIR = Path('/kaggle/input/datasets/metric/gemma-4-developer-agent-wheelhouse')
+
+        # Remove broken cutlass .pth hooks if present
+        for pth_pattern in (
+            '/usr/local/lib/python*/dist-packages/*cutlass*.pth',
+            '/usr/local/lib/python*/site-packages/*cutlass*.pth',
+        ):
+            for pth in glob.glob(pth_pattern):
+                try:
+                    os.unlink(pth)
+                except OSError:
+                    pass
+
+        # Restore PEP 440 '+cu128' wheel filenames stripped by Kaggle dataset uploads
+        tmp_whl = Path('/tmp/wheelhouse')
+        tmp_whl.mkdir(parents=True, exist_ok=True)
+        for w in WHEELHOUSE_DIR.glob('*.whl'):
+            if 'cutlass' in w.name.lower():
+                continue
+            target_name = (
+                w.name.replace('cu128', '+cu128')
+                if ('cu128' in w.name and '+' not in w.name)
+                else w.name
+            )
+            target = tmp_whl / target_name
+            if not target.exists():
+                os.symlink(w, target)
+
+        wheels = sorted(str(w) for w in tmp_whl.glob('*.whl'))
+        print(f'Installing {len(wheels)} wheels from {WHEELHOUSE_DIR}...')
+        subprocess.run(
+            [sys.executable, '-m', 'pip', 'install', '-q', '--no-deps', '--force-reinstall', *wheels],
+            check=True,
+        )
+        importlib.invalidate_caches()
+        print('Wheelhouse installation complete.')
+    except BaseException as _e:  # keep the version COMPLETE so submission.zip stays submittable
+        if isinstance(_e, KeyboardInterrupt): raise
+        import traceback; traceback.print_exc()
+        RUN_LOCAL_EVAL = False
+        print('local eval stopped; submission.zip is unaffected')
+else:
+    print('local eval skipped')
+
+
+## 2. Config
+`STRIDE` picks every k-th task so the sample spans repositories (the first tasks are all `fastapi`). Note the official sample's `eval_config.yaml` is a 1-minute / 10-call demo; this bundle ships realistic budgets.
+
+N_TASKS = 10            # how many tasks to run
+STRIDE = 13             # take every STRIDE-th task: tasks[::STRIDE][:N_TASKS]
+# Budgets and sampling come from the bundle's own eval_config.yaml / configs/sampling.yaml (FILES above),
+# so the local run uses exactly what the scorer will use.
+USE_OFFICIAL_SAMPLE_BUNDLE = False   # True = evaluate the official sample submission instead
+
+
+## 4. Tasks
+
+if RUN_LOCAL_EVAL:
+    try:
+        from swegemma.models import load_tasks
+
+        DATA_DIR = Path('/kaggle/input/competitions/gemma-4-developer-agent')
+        WORKING_DIR = Path('/kaggle/working')
+        WORKING_DIR.mkdir(parents=True, exist_ok=True)
+
+        SAMPLE_SUBMISSION_SRC = DATA_DIR / 'sample_submission'
+        AGENT_DIR = WORKING_DIR / 'agent_under_test'
+        if AGENT_DIR.exists():
+            shutil.rmtree(AGENT_DIR)
+        if USE_OFFICIAL_SAMPLE_BUNDLE:
+            shutil.copytree(SAMPLE_SUBMISSION_SRC, AGENT_DIR)
+        else:
+            for rel, txt in FILES.items():
+                p = AGENT_DIR / rel
+                p.parent.mkdir(parents=True, exist_ok=True)
+                p.write_text(txt, encoding='utf-8')
+        print('Bundle files:', sorted(str(p.relative_to(AGENT_DIR)) for p in AGENT_DIR.rglob('*') if p.is_file()))
+
+        # Load tasks from the published dataset
+        TASKS_PATH = DATA_DIR / 'tasks.jsonl'
+        tasks = load_tasks(TASKS_PATH)
+
+        print(f'Data directory: {DATA_DIR}')
+        print(f'Agent directory: {AGENT_DIR}')
+        print(f'Loaded {len(tasks)} tasks from {TASKS_PATH.name}')
+        for t in tasks[:5]:
+            print(f'  - {t.instance_id} ({t.repo} @ {t.base_commit[:8]})')
+
+        # code-graph and embedding locations the evaluator needs (defined in the official starter's graph section)
+        GRAPH_DIR = str(DATA_DIR / 'graphs')
+        EMBEDDINGS_DIR = str(DATA_DIR / 'embeddings')
+    except BaseException as _e:  # keep the version COMPLETE so submission.zip stays submittable
+        if isinstance(_e, KeyboardInterrupt): raise
+        import traceback; traceback.print_exc()
+        RUN_LOCAL_EVAL = False
+        print('local eval stopped; submission.zip is unaffected')
+else:
+    print('local eval skipped')
+
+
+## 5. Start the vLLM server (from the official starter)
+
+if RUN_LOCAL_EVAL:
+    try:
+        import os, litellm, torch
+        from adk_submission import VllmConfig, VllmServer, discover_adapters
+        from swegemma.config import ALLOWED_ADAPTER_EXTENSIONS
+        try:  # wheelhouse <= 0.2.7
+            from swegemma.models.discovery import validate_single_declared_model
+        except ImportError:  # wheelhouse 10-09+: helper moved into adk_submission
+            from adk_submission import discover_declared_models
+            def validate_single_declared_model(submission_dir):
+                found = sorted(discover_declared_models(submission_dir))
+                if len(found) != 1:
+                    raise SystemExit(f'expected exactly one base model, found {found}')
+                return found[0]
+
+        litellm.drop_params = True
+
+        TARGET_MODEL_NAME = 'gemma-4-31b-it-qat-w4a16-ct'
+        MODEL_PATH = Path('/kaggle/input/models/google/gemma-4/other/gemma-4-31b-it-qat-w4a16-ct/2')
+        INFERENCE_API_KEY = 'EMPTY'
+
+        # Hardware Pre-flight Check
+        gpu_count = torch.cuda.device_count() if torch.cuda.is_available() else 1
+        tp_size = 4 if gpu_count >= 4 else (2 if gpu_count >= 2 else 1)
+
+        if torch.cuda.is_available():
+            vram_gb = torch.cuda.get_device_properties(0).total_memory / (1024**3)
+            print(f"Detected {gpu_count} GPU(s). Primary GPU VRAM: {vram_gb:.1f} GB (Tensor Parallel: {tp_size})")
+            if vram_gb < 14.0 and tp_size == 1:
+                print("⚠️ NOTE: Gemma 4 31B W4A16 benefits from dual GPU (e.g. 2x T4 or GPU P100) to avoid memory bottlenecks.")
+        else:
+            print("Running in CPU mode. vLLM requires GPU accelerator.")
+
+        # Validate single base model and discover any PEFT LoRA adapters in the submission directory
+        declared_model = validate_single_declared_model(AGENT_DIR)
+        adapters = discover_adapters(str(AGENT_DIR), adapter_extensions=ALLOWED_ADAPTER_EXTENSIONS)
+
+        vllm_cfg = VllmConfig(
+            model=str(MODEL_PATH),
+            port=8000,
+            host='127.0.0.1',
+            tool_call_parser='gemma4',
+            reasoning_parser='gemma4',
+            max_model_len=32768,
+            dtype='bfloat16' if (torch.cuda.is_available() and torch.cuda.is_bf16_supported()) else 'auto',
+            gpu_memory_utilization=0.90,
+            enable_auto_tool_choice=True,
+            enable_lora=True,
+            max_loras=8,
+            max_lora_rank=128,
+            tensor_parallel_size=tp_size,
+            startup_timeout=60 * 20,
+        )
+        server_instance = VllmServer(vllm_cfg, adapter_manifest=adapters)
+        server_instance.start()
+        print(f'vLLM server started on {server_instance.base_url} (tp={tp_size})')
+
+        models = server_instance.create_model_registry(
+            aliases=[declared_model, TARGET_MODEL_NAME],
+            model_prefix='openai/',
+            api_key=INFERENCE_API_KEY,
+        )
+    except BaseException as _e:  # keep the version COMPLETE so submission.zip stays submittable
+        if isinstance(_e, KeyboardInterrupt): raise
+        import traceback; traceback.print_exc()
+        RUN_LOCAL_EVAL = False
+        print('local eval stopped; submission.zip is unaffected')
+else:
+    print('local eval skipped')
+
+
+## 6. Evaluate N tasks with per-task diagnostics
+Besides `resolved`, each row records tool calls, duration, the end status and **trace statistics**: the highest repeat count of a single command (`max_repeat`), the number of `run_command` / edit calls and pytest runs. A trace with `max_repeat` of 5 or more is a loop.
+
+if RUN_LOCAL_EVAL:
+    try:
+        import asyncio
+        import concurrent.futures
+        import pandas as pd
+        import yaml
+        from google.adk.agents.context_cache_config import ContextCacheConfig
+        from google.adk.apps._configs import EventsCompactionConfig
+        from swegemma.config import EvalConfig, build_submission_limits
+        from swegemma.evaluate import Evaluator
+
+
+        def run_sync(coro_or_fn, *args, **kwargs):
+            """Run an async coroutine synchronously inside a notebook event loop."""
+            fn = (lambda: coro_or_fn(*args, **kwargs)) if callable(coro_or_fn) else (lambda: coro_or_fn)
+            try:
+                loop = asyncio.get_running_loop()
+            except RuntimeError:
+                loop = None
+            if loop is not None and loop.is_running():
+                with concurrent.futures.ThreadPoolExecutor(max_workers=1) as pool:
+                    return pool.submit(lambda: asyncio.run(fn())).result()
+            return asyncio.run(fn())
+
+
+
+        import json as _j, re as _re, collections as _c
+        def trace_stats(iid):
+            p = WORKING_DIR / 'results' / 'traces' / f'trace_{iid}.json'
+            out = dict(max_repeat=0, n_cmd=0, n_edit=0, n_pytest=0)
+            try:
+                t = _j.loads(p.read_text()); cmds = []
+                for s in t['steps']:
+                    for c in (s.get('tool_calls') or []):
+                        n = c.get('function_name') or c.get('name'); a = c.get('arguments') or {}
+                        if n == 'run_command' and isinstance(a, dict): cmds.append(_re.sub(r'\s+', ' ', a.get('command', ''))[:200])
+                        if n in ('edit_file', 'write_file'): out['n_edit'] += 1
+                out['n_cmd'] = len(cmds); out['n_pytest'] = sum('pytest' in c for c in cmds)
+                out['max_repeat'] = max(_c.Counter(cmds).values()) if cmds else 0
+            except Exception as e:
+                out['err_trace'] = str(e)[:60]
+            return out
+
+        # Read evaluation settings from the submission's eval_config.yaml
+        eval_config_file = AGENT_DIR / 'eval_config.yaml'
+        raw_eval_cfg = yaml.safe_load(eval_config_file.read_text(encoding='utf-8'))
+        eval_section = raw_eval_cfg.get('evaluation', raw_eval_cfg)
+
+        timeout_seconds = int(eval_section.get('timeout_seconds', 300))
+        max_tool_calls = int(eval_section.get('max_tool_calls', 100))
+        max_time_minutes = float(eval_section.get('max_time_minutes', 60.0))
+        turns_raw = eval_section.get('max_turns', eval_section.get('max_llm_calls'))
+        max_turns = int(turns_raw) if turns_raw is not None else None
+
+        # Select a small subset of tasks from the published dataset
+        SAMPLE_TASKS = tasks[::STRIDE][:N_TASKS]
+        limits, gen_constraints = build_submission_limits()
+
+        # Configure Evaluator to run Phase 1 (agent patch generation) and Phase 2 (verification)
+        # using the subprocess sandbox backend and the submission's eval_config parameters
+        eval_config = EvalConfig(
+            tasks_path=TASKS_PATH,
+            snapshots_dir=DATA_DIR / 'snapshots',
+            results_dir=WORKING_DIR / 'results',
+            submission_dir=AGENT_DIR,
+            models=models,
+            sandbox='subprocess',
+            timeout_seconds=timeout_seconds,
+            max_time_minutes=max_time_minutes,
+            max_tool_calls=max_tool_calls,
+            max_turns=max_turns,
+            limits=limits,
+            generation_constraints=gen_constraints,
+            adapter_manifest=adapters,
+            context_cache_config=ContextCacheConfig(min_tokens=2048, ttl_seconds=1800, cache_intervals=10),
+            events_compaction_config=EventsCompactionConfig(
+                compaction_interval=15,
+                overlap_size=2,
+                token_threshold=14336,
+                event_retention_size=5,
+            ),
+            graph_dir=GRAPH_DIR,
+            embeddings_dir=EMBEDDINGS_DIR,
+            wheels_dir=DATA_DIR / 'wheels',
+            verbose=False,
+        )
+
+        evaluator = Evaluator(eval_config)
+        predictions = []
+        rows = []
+
+        for idx, task in enumerate(SAMPLE_TASKS, start=1):
+            print(f'[{idx}/{len(SAMPLE_TASKS)}] Evaluating {task.instance_id} ({task.repo})...')
+            result = run_sync(
+                evaluator.evaluate_task,
+                task=task,
+                task_index=idx,
+                total_tasks=len(SAMPLE_TASKS),
+            )
+            predictions.append({'id': task.instance_id, 'prediction': result.agent_patch or ''})
+            _g = lambda k, d=None: getattr(result, k, d)
+            rows.append(dict(id=task.instance_id, repo=task.repo, resolved=bool(_g('resolved', False)),
+                             patch_chars=len(_g('agent_patch') or ''), tool_calls=_g('tool_calls', 0),
+                             dur=round(float(_g('duration_seconds', 0) or 0), 1), end=str(_g('end_status')),
+                             err=str(_g('error_message', _g('error')))[:80], exit=_g('test_exit_code'),
+                             **trace_stats(task.instance_id)))
+            print(
+                f'  -> resolved={_g("resolved")}, '
+                f'exit_code={result.test_exit_code}, '
+                f'patch_chars={len(result.agent_patch or "")}, '
+                f'tool_calls={result.tool_calls}, '
+                f'duration={float(_g("duration_seconds", 0) or 0):.1f}s'
+            )
+    except BaseException as _e:  # keep the version COMPLETE so submission.zip stays submittable
+        if isinstance(_e, KeyboardInterrupt): raise
+        import traceback; traceback.print_exc()
+        RUN_LOCAL_EVAL = False
+        print('local eval stopped; submission.zip is unaffected')
+else:
+    print('local eval skipped')
+
+
+## 7. Summary
+
+if RUN_LOCAL_EVAL:
+    try:
+        summary = pd.DataFrame(rows)
+        print(summary.drop(columns=["repo"]).to_string())
+        print()
+        print(f"resolved {int(summary.resolved.sum())}/{len(summary)} | had a patch {int((summary.patch_chars>0).sum())}/{len(summary)} "
+              f"| tasks with a loop (same cmd >=5x): {int((summary.max_repeat>=5).sum())} | mean tool calls {summary.tool_calls.mean():.1f}")
+        summary.to_csv("eval_summary.csv", index=False)
+    except BaseException as _e:  # keep the version COMPLETE so submission.zip stays submittable
+        if isinstance(_e, KeyboardInterrupt): raise
+        import traceback; traceback.print_exc()
+        RUN_LOCAL_EVAL = False
+        print('local eval stopped; submission.zip is unaffected')
+else:
+    print('local eval skipped')
+
+
+if RUN_LOCAL_EVAL:
+    try:
+        import matplotlib.pyplot as plt
+        import seaborn as sns
+
+        plt.rcParams['font.sans-serif'] = 'DejaVu Sans'
+        plt.rcParams['font.family'] = 'sans-serif'
+        plt.rcParams['figure.dpi'] = 120
+        sns.set_theme(style="whitegrid", palette="muted")
+
+        if len(summary) > 0:
+            fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(13, 4.5), gridspec_kw={'width_ratios': [1.2, 1]})
+
+            # Left: Tool call distribution breakdown
+            cols_tool = [c for c in ['n_cmd', 'n_edit', 'n_pytest'] if c in summary.columns]
+            if cols_tool:
+                summary.plot(x='id', y=cols_tool, kind='bar', stacked=True, ax=ax1,
+                             color=['#4A5568', '#2B6CB0', '#38A169'], edgecolor='black', alpha=0.85)
+                ax1.set_title("Tool Call Composition per Task", fontsize=11, fontweight='bold')
+                ax1.set_ylabel("Tool Calls", fontsize=10)
+                ax1.set_xlabel("Task ID", fontsize=10)
+                ax1.tick_params(axis='x', rotation=45)
+                ax1.legend(["Bash Commands", "Edits/Writes", "Pytest Runs"], loc='upper right')
+
+            # Right: Loop Detector (Max Command Repeats)
+            loop_colors = ['#E53E3E' if r >= 5 else '#3182CE' for r in summary['max_repeat']]
+            bars = ax2.bar(summary['id'], summary['max_repeat'], color=loop_colors, width=0.55, edgecolor='black', alpha=0.85)
+            ax2.axhline(5, color='#E53E3E', linestyle='--', linewidth=2, label='Loop Threshold (>= 5x repeat)')
+            for bar in bars:
+                h = bar.get_height()
+                if h > 0:
+                    ax2.text(bar.get_x() + bar.get_width()/2, h + 0.2, f"{int(h)}", ha='center', va='bottom', fontsize=9, fontweight='bold')
+            ax2.set_title("Loop Detector: Max Repeated Commands", fontsize=11, fontweight='bold')
+            ax2.set_ylabel("Repeat Count", fontsize=10)
+            ax2.set_xlabel("Task ID", fontsize=10)
+            ax2.set_ylim(0, max(summary['max_repeat'].max() + 2, 8))
+            ax2.tick_params(axis='x', rotation=45)
+            ax2.legend(loc='upper right')
+
+            plt.suptitle("Offline Evaluation Telemetry & Failure Diagnostics", fontsize=13, fontweight='bold', y=1.02)
+            plt.tight_layout()
+            plt.show()
+    except BaseException as _e:  # keep the version COMPLETE so submission.zip stays submittable
+        if isinstance(_e, KeyboardInterrupt): raise
+        import traceback; traceback.print_exc()
+        RUN_LOCAL_EVAL = False
+        print('local eval stopped; submission.zip is unaffected')
+else:
+    print('local eval skipped')
+
+
+## 8. Will it fit the 12-hour budget?
+
+Resolving tasks is half the job; the run also has to finish. Per the [evaluation page](https://www.kaggle.com/competitions/gemma-4-developer-agent/overview/evaluation), the whole hidden set (about 120 tasks, public and private together) runs one task after another within **12 hours**. Sandbox setup counts; grading and queue time don't.
+
+A per-task cap doesn't protect the total by itself: 120 tasks × the full 8 minutes is **16 hours**. The bundle only fits because most tasks stop early. The cell below projects the total from the per-task times measured above. If local eval was skipped, it uses the times recorded in Version 5.
+
+
+import numpy as np
+V5_DUR = [424.2, 480.1, 210.8, 261.0, 188.3, 96.4, 117.4, 316.2, 123.9, 427.0]  # seconds, Version 5 run
+try:
+    durs = summary.dur.astype(float).tolist() if RUN_LOCAL_EVAL and len(summary) else V5_DUR
+    src_note = 'this run' if durs is not V5_DUR else 'Version 5 (local eval skipped)'
+except NameError:
+    durs, src_note = V5_DUR, 'Version 5 (local eval skipped)'
+
+N_HIDDEN, STARTUP_S, LIMIT_H = 120, 15 * 60, 12   # STARTUP_S is an assumed model-load allowance
+d = np.array(durs)
+rng = np.random.default_rng(0)
+boot = rng.choice(d, (10000, N_HIDDEN)).sum(1)       # resample 120 task times from what we measured
+proj_h = (STARTUP_S + boot) / 3600
+print(f"per-task seconds ({src_note}): mean {d.mean():.0f}, max {d.max():.0f}, at cap {int((d >= 0.98 * 480).sum())}/{len(d)}")
+print(f"projected total for {N_HIDDEN} tasks: median {np.median(proj_h):.1f} h, 95th pct {np.percentile(proj_h, 95):.1f} h, "
+      f"worst case (every task at the 8-min cap) {(STARTUP_S + N_HIDDEN * 480) / 3600:.1f} h")
+print(f"time slack to spend on a bigger budget: {(LIMIT_H - np.percentile(proj_h, 95)) * 3600 / N_HIDDEN:.0f} s/task at the 95th pct")
+
+
+## Measurements (10 tasks per run)
+
+| Run | Budget | Resolved | Produced a patch | Tasks stuck in a loop* | Avg tool calls |
+|---|---|---|---|---|---|
+| **this bundle (contract-first single agent), Version 5** | 8 min / 28 calls | 1/10 | **8/10** | **1** | **18.1** |
+| old analyzer+coder, temp 0.2 (run 1) | 10 min / 100 calls | 3/10 | n/a | 4 | 47.6 |
+| same old bundle, rerun | 10 min / 100 calls | 1/10 | n/a | 2 | 36 |
+| old bundle, temp 0.7 | 10 min / 100 calls | 1/10 | n/a | 5 | 66 |
+| old bundle, temp 0.7 + thinking budget 4096 | 10 min / 100 calls | 3/10 | n/a | 3 | 54 |
+
+\* a loop = the exact same `run_command` text 5+ times. The 100-call budget let loops burn 40-79 calls on one command. The 28-call budget in the new bundle caps that damage by construction, which is a big part of why the budget-fit bundles score higher on the leaderboard. Identical bundles moved 3/10 → 1/10 between reruns, so read one- or two-task differences as noise.
+
+**Reading the Version 5 row:** it resolved 1/10 (`fastapi_14077`), the same as one old-bundle rerun, so on 10 tasks it is not distinguishable from the old setup on resolve rate. What did change: 8/10 tasks ended with a patch, one task looped (vs 2-5), and it used about half the tool calls. The two tasks without a patch (`fastapi_14873`, `fastapi_14616`) both hit the 28-call cap before editing. Public LB for this bundle family is about 0.24 on the full hidden set, which this 10-task sample can't confirm or rule out.
+
+
+## 9. Notes and caveats
+- **Noise:** with N = 10, one task is 10 percentage points. Identical bundles gave 3/10 and 1/10 in my reruns. Use the loop/behaviour metrics to compare configs, and only trust resolved-rate differences over many tasks.
+- **Not a leaderboard estimate:** the local `tasks.jsonl` is not the hidden test set. This bundle family scores about 0.24 on the public leaderboard while resolving 1/10 here; the two numbers aren't comparable.
+- **Time projection:** it assumes hidden tasks take as long as these 10 and that the scoring hardware runs at this notebook's speed. Neither is measured, so treat the slack as a rough guide, not a guarantee.
+- **`submit_patch` is not required:** if the agent runs out of calls or time without submitting, the harness (`swegemma/harness/agent_runner.py`) captures the working-tree `git diff` as a fallback patch. An edit made before the cap still counts.
+- **Closed registries:** the validator uses closed registries for tools, models, skills and callbacks, so a bundle can't ship custom Python callbacks to break loops.
+- **Cost:** the official sandbox is `subprocess` mode here. Expect roughly 10 minutes of model load plus 1-8 minutes per task.

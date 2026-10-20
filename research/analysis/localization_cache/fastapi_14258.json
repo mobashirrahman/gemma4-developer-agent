@@ -1,0 +1,60 @@
+{
+  "task_id": "fastapi_14258",
+  "repo": "fastapi/fastapi",
+  "source_files": 685,
+  "gold_existing_source_files": [
+    "fastapi/routing.py"
+  ],
+  "eligible": true,
+  "identifier_count": 0,
+  "identifiers": [],
+  "seconds": 1.334173615090549,
+  "rankings": {
+    "first_identifier": {
+      "top10": [],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    },
+    "identifier_counts": {
+      "top10": [],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    },
+    "bm25": {
+      "top10": [
+        "scripts/topic_repos.py",
+        "scripts/translate.py",
+        "fastapi/concurrency.py",
+        "fastapi/routing.py",
+        "fastapi/applications.py",
+        "scripts/sponsors.py",
+        "scripts/notify_translations.py",
+        "fastapi/encoders.py",
+        "docs_src/events/tutorial003_py39.py",
+        "scripts/contributors.py"
+      ],
+      "hit@1": false,
+      "hit@5": true,
+      "hit@10": true
+    },
+    "fusion": {
+      "top10": [
+        "scripts/topic_repos.py",
+        "scripts/translate.py",
+        "fastapi/concurrency.py",
+        "fastapi/routing.py",
+        "fastapi/applications.py",
+        "scripts/sponsors.py",
+        "scripts/notify_translations.py",
+        "fastapi/encoders.py",
+        "docs_src/events/tutorial003_py39.py",
+        "scripts/contributors.py"
+      ],
+      "hit@1": false,
+      "hit@5": true,
+      "hit@10": true
+    }
+  }
+}

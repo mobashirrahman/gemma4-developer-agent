@@ -1,0 +1,180 @@
+{
+  "topics": [
+    {
+      "id": 748287,
+      "title": "New Gemma 4 Models Available: 12B, E4B, and E2B",
+      "topicUrl": "/competitions/gemma-4-developer-agent/discussion/748287",
+      "commentCount": 12,
+      "votes": 15,
+      "postDate": "2026-10-11T11:48:20.757Z",
+      "lastCommentPostDate": "2026-10-11T19:03:25.466Z",
+      "isSticky": true
+    },
+    {
+      "id": 747519,
+      "title": "Update on \"Kaggle Error\" Submissions & Queue Delays",
+      "topicUrl": "/competitions/gemma-4-developer-agent/discussion/747519",
+      "commentCount": 53,
+      "votes": 27,
+      "postDate": "2026-10-08T22:09:44.425Z",
+      "lastCommentPostDate": "2026-10-11T15:52:06.773Z",
+      "isSticky": true
+    },
+    {
+      "id": 745998,
+      "title": "Note on Code Graphs for Async Functions",
+      "topicUrl": "/competitions/gemma-4-developer-agent/discussion/745998",
+      "votes": 7,
+      "postDate": "2026-10-05T17:37:49.016Z",
+      "lastCommentPostDate": "2026-10-05T17:37:49.016Z",
+      "isSticky": true
+    },
+    {
+      "id": 743007,
+      "title": "Welcome to the Gemma 4 Developer Agent Competition",
+      "topicUrl": "/competitions/gemma-4-developer-agent/discussion/743007",
+      "commentCount": 9,
+      "votes": 11,
+      "postDate": "2026-09-24T15:59:36.202Z",
+      "lastCommentPostDate": "2026-10-06T14:58:18.043Z",
+      "isSticky": true
+    },
+    {
+      "id": 742815,
+      "title": "How to get started + Competition's Official Discord",
+      "topicUrl": "/competitions/gemma-4-developer-agent/discussion/742815",
+      "commentCount": 2,
+      "votes": 6,
+      "postDate": "2026-09-23T16:34:50.717Z",
+      "lastCommentPostDate": "2026-10-04T12:01:26.573Z",
+      "isSticky": true
+    },
+    {
+      "id": 748400,
+      "title": "Local Environment Evaluation Issue",
+      "topicUrl": "/competitions/gemma-4-developer-agent/discussion/748400",
+      "postDate": "2026-10-11T20:00:52.241Z",
+      "lastCommentPostDate": "2026-10-11T20:00:52.240Z"
+    },
+    {
+      "id": 748323,
+      "title": "Same 314 code-graph queries, four wheelhouse builds: results 82 → 11 → 270 → 270 (a CPU replay)",
+      "topicUrl": "/competitions/gemma-4-developer-agent/discussion/748323",
+      "commentCount": 1,
+      "votes": 1,
+      "postDate": "2026-10-11T14:49:45.894Z",
+      "lastCommentPostDate": "2026-10-11T18:11:34.346Z"
+    },
+    {
+      "id": 748266,
+      "title": "Submission \"Scoring\" for 2 days, haven't been able to submit anything else due to \"pending submission\"",
+      "topicUrl": "/competitions/gemma-4-developer-agent/discussion/748266",
+      "commentCount": 3,
+      "votes": -2,
+      "postDate": "2026-10-11T10:10:12.467Z",
+      "lastCommentPostDate": "2026-10-11T13:13:53.080Z"
+    },
+    {
+      "id": 748227,
+      "title": "[10.0 Gold Resource] Gemma 4 TFD-Agentic Trajectories & SWE-bench Evaluation Suite",
+      "topicUrl": "/competitions/gemma-4-developer-agent/discussion/748227",
+      "votes": 1,
+      "postDate": "2026-10-11T06:51:31.115Z",
+      "lastCommentPostDate": "2026-10-11T06:51:31.116Z"
+    },
+    {
+      "id": 748168,
+      "title": "Some settings and Scores",
+      "topicUrl": "/competitions/gemma-4-developer-agent/discussion/748168",
+      "votes": 2,
+      "postDate": "2026-10-10T23:43:47.584Z",
+      "lastCommentPostDate": "2026-10-10T23:43:47.583Z"
+    },
+    {
+      "id": 748165,
+      "title": "Title: Submission pending for 37+ hours, is scoring backlogged?",
+      "topicUrl": "/competitions/gemma-4-developer-agent/discussion/748165",
+      "commentCount": 1,
+      "votes": -1,
+      "postDate": "2026-10-10T22:55:59.405Z",
+      "lastCommentPostDate": "2026-10-11T00:48:56.893Z"
+    },
+    {
+      "id": 748051,
+      "title": "The top of the leaderboard is dominated by those who trained LoRA's.",
+      "topicUrl": "/competitions/gemma-4-developer-agent/discussion/748051",
+      "commentCount": 1,
+      "votes": 3,
+      "postDate": "2026-10-10T11:43:33.268Z",
+      "lastCommentPostDate": "2026-10-11T18:03:44.383Z"
+    },
+    {
+      "id": 748044,
+      "title": "Submission stuck in Pending for 35+ hours, which blocks the next submission",
+      "topicUrl": "/competitions/gemma-4-developer-agent/discussion/748044",
+      "commentCount": 4,
+      "votes": -1,
+      "postDate": "2026-10-10T10:55:11.373Z",
+      "lastCommentPostDate": "2026-10-10T14:54:26.136Z"
+    },
+    {
+      "id": 747980,
+      "title": "How often does the first grep hit find the file the fix touches? (all 129 public tasks)",
+      "topicUrl": "/competitions/gemma-4-developer-agent/discussion/747980",
+      "votes": 1,
+      "postDate": "2026-10-10T05:01:42.266Z",
+      "lastCommentPostDate": "2026-10-10T05:01:42.266Z"
+    },
+    {
+      "id": 747961,
+      "title": "Submission running for 2 days",
+      "topicUrl": "/competitions/gemma-4-developer-agent/discussion/747961",
+      "commentCount": 7,
+      "votes": 3,
+      "postDate": "2026-10-10T03:30:56.160Z",
+      "lastCommentPostDate": "2026-10-10T14:56:22.236Z"
+    },
+    {
+      "id": 747928,
+      "title": "When the wheel will be stable and the reference patches of  the train data will be corrected ?",
+      "topicUrl": "/competitions/gemma-4-developer-agent/discussion/747928",
+      "votes": 1,
+      "postDate": "2026-10-10T00:46:41.538Z",
+      "lastCommentPostDate": "2026-10-10T00:46:41.540Z"
+    },
+    {
+      "id": 747923,
+      "title": "robust-edit: a drop-in skill that makes file edits reliable on Gemma 4 31B (and keeps edited tests out of your patch)",
+      "topicUrl": "/competitions/gemma-4-developer-agent/discussion/747923",
+      "postDate": "2026-10-10T00:15:16.705Z",
+      "lastCommentPostDate": "2026-10-10T00:15:16.706Z"
+    },
+    {
+      "id": 747915,
+      "title": "Suggestion: Temporarily Pause Gemma 4 for 24 Days to Address the L4x4 Shortage",
+      "topicUrl": "/competitions/gemma-4-developer-agent/discussion/747915",
+      "commentCount": 3,
+      "votes": 24,
+      "postDate": "2026-10-09T23:05:33.583Z",
+      "lastCommentPostDate": "2026-10-10T22:41:39.430Z"
+    },
+    {
+      "id": 747914,
+      "title": "Wheelhouse v29/v30: include_thoughts: false no longer disables thinking (thinking_budget: 0 does)",
+      "topicUrl": "/competitions/gemma-4-developer-agent/discussion/747914",
+      "commentCount": 4,
+      "votes": 1,
+      "postDate": "2026-10-09T22:56:58.348Z",
+      "lastCommentPostDate": "2026-10-11T11:40:23.770Z"
+    },
+    {
+      "id": 747906,
+      "title": "Do we have to lose a day because of Kaggle problems?",
+      "topicUrl": "/competitions/gemma-4-developer-agent/discussion/747906",
+      "votes": 1,
+      "postDate": "2026-10-09T22:28:04.179Z",
+      "lastCommentPostDate": "2026-10-09T22:28:04.180Z"
+    }
+  ],
+  "totalCount": 181
+}

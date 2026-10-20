@@ -1,0 +1,89 @@
+[
+  {
+    "task_id": "rich_2725",
+    "candidate_parity": true,
+    "source_files": 124,
+    "candidates": [
+      "rich/box.py",
+      "rich/table.py",
+      "rich/panel.py",
+      "rich/__main__.py",
+      "rich/tree.py",
+      "benchmarks/benchmarks.py",
+      "rich/console.py",
+      "rich/markdown.py",
+      "rich/progress.py",
+      "rich/segment.py"
+    ],
+    "ablation_top10": [
+      "rich/box.py",
+      "rich/table.py",
+      "rich/panel.py",
+      "rich/__main__.py",
+      "rich/tree.py",
+      "benchmarks/benchmarks.py",
+      "rich/console.py",
+      "rich/markdown.py",
+      "rich/progress.py",
+      "rich/segment.py"
+    ]
+  },
+  {
+    "task_id": "fastapi_14361",
+    "candidate_parity": true,
+    "source_files": 761,
+    "candidates": [
+      "fastapi/utils.py",
+      "fastapi/_compat/main.py",
+      "fastapi/_compat/v2.py",
+      "fastapi/concurrency.py",
+      "fastapi/datastructures.py",
+      "fastapi/_compat/model_field.py",
+      "fastapi/openapi/models.py",
+      "fastapi/_compat/shared.py",
+      "fastapi/encoders.py",
+      "fastapi/security/api_key.py"
+    ],
+    "ablation_top10": [
+      "fastapi/utils.py",
+      "fastapi/_compat/main.py",
+      "fastapi/_compat/v2.py",
+      "fastapi/concurrency.py",
+      "fastapi/datastructures.py",
+      "fastapi/_compat/model_field.py",
+      "fastapi/openapi/models.py",
+      "fastapi/_compat/shared.py",
+      "fastapi/encoders.py",
+      "fastapi/security/api_key.py"
+    ]
+  },
+  {
+    "task_id": "requests_6592",
+    "candidate_parity": true,
+    "source_files": 21,
+    "candidates": [
+      "src/requests/certs.py",
+      "src/requests/models.py",
+      "src/requests/structures.py",
+      "src/requests/cookies.py",
+      "src/requests/utils.py",
+      "src/requests/status_codes.py",
+      "setup.py",
+      "src/requests/sessions.py",
+      "docs/conf.py",
+      "src/requests/auth.py"
+    ],
+    "ablation_top10": [
+      "src/requests/certs.py",
+      "src/requests/models.py",
+      "src/requests/structures.py",
+      "src/requests/cookies.py",
+      "src/requests/utils.py",
+      "src/requests/status_codes.py",
+      "setup.py",
+      "src/requests/sessions.py",
+      "docs/conf.py",
+      "src/requests/auth.py"
+    ]
+  }
+]

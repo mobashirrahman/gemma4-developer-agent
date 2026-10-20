@@ -1,0 +1,87 @@
+{
+  "task_id": "fastapi_9753",
+  "repo": "fastapi/fastapi",
+  "source_files": 763,
+  "gold_existing_source_files": [
+    "fastapi/dependencies/models.py"
+  ],
+  "eligible": true,
+  "identifier_count": 4,
+  "identifiers": [
+    "functools",
+    "partial",
+    "test_dependency_class",
+    "test_dependency_types"
+  ],
+  "seconds": 1.816564715001732,
+  "rankings": {
+    "first_identifier": {
+      "top10": [
+        "docs_src/settings/app02/main.py",
+        "docs_src/settings/app02_an/main.py",
+        "docs_src/settings/app02_an_py39/main.py",
+        "docs_src/settings/app03/main.py",
+        "docs_src/settings/app03_an/main.py",
+        "docs_src/settings/app03_an_py39/main.py",
+        "fastapi/_compat/main.py",
+        "fastapi/dependencies/models.py",
+        "fastapi/routing.py",
+        "scripts/mkdocs_hooks.py"
+      ],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": true
+    },
+    "identifier_counts": {
+      "top10": [
+        "fastapi/routing.py",
+        "scripts/translate.py",
+        "docs_src/settings/app02/main.py",
+        "docs_src/settings/app02_an/main.py",
+        "docs_src/settings/app02_an_py39/main.py",
+        "docs_src/settings/app03/main.py",
+        "docs_src/settings/app03_an/main.py",
+        "docs_src/settings/app03_an_py39/main.py",
+        "fastapi/_compat/main.py",
+        "fastapi/dependencies/models.py"
+      ],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": true
+    },
+    "bm25": {
+      "top10": [
+        "scripts/notify_translations.py",
+        "fastapi/security/oauth2.py",
+        "scripts/translate.py",
+        "fastapi/dependencies/models.py",
+        "fastapi/routing.py",
+        "docs_src/handling_errors/tutorial004.py",
+        "fastapi/applications.py",
+        "docs_src/security/tutorial005_py310.py",
+        "docs_src/security/tutorial005_an_py310.py",
+        "docs_src/security/tutorial005_py39.py"
+      ],
+      "hit@1": false,
+      "hit@5": true,
+      "hit@10": true
+    },
+    "fusion": {
+      "top10": [
+        "scripts/translate.py",
+        "fastapi/routing.py",
+        "fastapi/dependencies/models.py",
+        "docs_src/settings/app02/main.py",
+        "docs_src/settings/app02_an/main.py",
+        "docs_src/settings/app02_an_py39/main.py",
+        "docs_src/settings/app03/main.py",
+        "docs_src/settings/app03_an/main.py",
+        "docs_src/settings/app03_an_py39/main.py",
+        "scripts/mkdocs_hooks.py"
+      ],
+      "hit@1": false,
+      "hit@5": true,
+      "hit@10": true
+    }
+  }
+}

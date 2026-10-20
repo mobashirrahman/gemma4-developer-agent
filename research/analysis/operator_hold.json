@@ -1,0 +1,22 @@
+{
+  "requested_at": "2026-10-11T22:26:06.464033+00:00",
+  "released_at": "2026-10-15T06:09:10+00:00",
+  "gemma_gpu_work_on_hold": false,
+  "reason": "User needed GPU resources for another NVIDIA project.",
+  "release_scope": "One approved job only: the prepared 12B paired screen, pushed at or after the 2026-10-17T02:00:00+02:00 quota reset, after a fresh scripts/check_status.py run. No other GPU jobs without a new instruction.",
+  "remote_stop_confirmed": true,
+  "remote_stop_evidence": "Kernel mdmobashirrahman/gemma-4-paired-edit-recovery status COMPLETE when checked 2026-10-15T06:02Z; summary.json records completed_at 2026-10-11T22:29:41Z.",
+  "remote_kernel": "mdmobashirrahman/gemma-4-paired-edit-recovery",
+  "remote_version": 2,
+  "source_saved_at": "notebooks/paired_edit_recovery/experiment.ipynb",
+  "progress_artifact": "research/analysis/live_experiment_progress.json",
+  "results_artifact": "outputs/experiments/gemma-4-paired-edit-recovery/analysis.json",
+  "next_approved_gpu_job": {
+    "notebook": "notebooks/paired_edit_recovery_12b/experiment.ipynb",
+    "kaggle_id": "mdmobashirrahman/gemma-4-paired-edit-recovery-12b",
+    "accelerator": "NvidiaL4",
+    "timeout_seconds": 7200,
+    "gate": "Quota reset 2026-10-17T02:00:00+02:00 plus a fresh quota and wheel status check",
+    "risk_note": "Hosted 12B submissions currently fail for multiple teams (discussion 749259); the notebook is a private experiment, not a submission candidate."
+  }
+}

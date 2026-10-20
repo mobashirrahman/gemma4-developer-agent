@@ -1,0 +1,14 @@
+{
+  "compiled_agent": "swe_agent",
+  "models": [
+    "gemma-4-31b-it-qat-w4a16-ct"
+  ],
+  "compiler": "adk-submission 0.2.13",
+  "google_adk": "1.36.1",
+  "scope": "Official schema/compiler with placeholder host tools; no model inference or score measured",
+  "sha256": "8dfd2bf8ddfbcc84182c024358a55fd3556fbc89345b4688f383d93f5b9c10b1",
+  "bytes": 3170,
+  "source": "matterhorn3838/gemma-4-superagent (original); jvnhonglei/gemma-4-superagent-reproduction (identical repackaging)",
+  "variant": "superagent_repro",
+  "public_score_evidence": "Public claim of 0.22 attached to this protocol is unverified; the original was community-reported near 0.17. All four files are byte-identical between original and reproduction. Prompt-only change versus baseline 57085975 (0.18)."
+}

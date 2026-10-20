@@ -1,0 +1,104 @@
+{
+  "task_id": "fastapi_5077",
+  "repo": "fastapi/fastapi",
+  "source_files": 763,
+  "gold_existing_source_files": [
+    "fastapi/dependencies/utils.py"
+  ],
+  "eligible": true,
+  "identifier_count": 21,
+  "identifiers": [
+    "functools",
+    "wraps",
+    "globalns",
+    "get_typed_signature",
+    "typing",
+    "get_type_hints",
+    "__annotations__",
+    "__wrapped__",
+    "__globals__",
+    "NameError",
+    "test_wrapped_method_forward_reference",
+    "add_api_route",
+    "route_class",
+    "get_dependant",
+    "path_format",
+    "endpoint_signature",
+    "typed_params",
+    "get_typed_annotation",
+    "evaluate_forwardref",
+    "ForwardRef",
+    "test_wrapped_method_type_inference"
+  ],
+  "seconds": 1.682964958017692,
+  "rankings": {
+    "first_identifier": {
+      "top10": [
+        "docs_src/settings/app02/main.py",
+        "docs_src/settings/app02_an/main.py",
+        "docs_src/settings/app02_an_py39/main.py",
+        "docs_src/settings/app03/main.py",
+        "docs_src/settings/app03_an/main.py",
+        "docs_src/settings/app03_an_py39/main.py",
+        "fastapi/_compat/main.py",
+        "fastapi/dependencies/models.py",
+        "fastapi/routing.py",
+        "scripts/mkdocs_hooks.py"
+      ],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    },
+    "identifier_counts": {
+      "top10": [
+        "fastapi/dependencies/utils.py",
+        "fastapi/routing.py",
+        "fastapi/_compat/v1.py",
+        "fastapi/_compat/main.py",
+        "fastapi/applications.py",
+        "fastapi/openapi/utils.py",
+        "fastapi/_compat/shared.py",
+        "fastapi/param_functions.py",
+        "fastapi/security/http.py",
+        "fastapi/security/oauth2.py"
+      ],
+      "hit@1": true,
+      "hit@5": true,
+      "hit@10": true
+    },
+    "bm25": {
+      "top10": [
+        "fastapi/dependencies/utils.py",
+        "fastapi/openapi/utils.py",
+        "fastapi/routing.py",
+        "fastapi/applications.py",
+        "fastapi/utils.py",
+        "fastapi/_compat/v2.py",
+        "docs_src/path_operation_advanced_configuration/tutorial002.py",
+        "fastapi/background.py",
+        "scripts/sponsors.py",
+        "fastapi/dependencies/models.py"
+      ],
+      "hit@1": true,
+      "hit@5": true,
+      "hit@10": true
+    },
+    "fusion": {
+      "top10": [
+        "fastapi/dependencies/utils.py",
+        "fastapi/routing.py",
+        "fastapi/openapi/utils.py",
+        "fastapi/applications.py",
+        "fastapi/_compat/v1.py",
+        "fastapi/_compat/main.py",
+        "fastapi/_compat/v2.py",
+        "fastapi/utils.py",
+        "fastapi/security/oauth2.py",
+        "docs_src/custom_request_and_route/tutorial003.py"
+      ],
+      "hit@1": true,
+      "hit@5": true,
+      "hit@10": true
+    }
+  }
+}

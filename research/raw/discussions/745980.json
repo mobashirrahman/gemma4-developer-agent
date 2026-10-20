@@ -1,0 +1,16 @@
+{
+  "topic": {
+    "id": 745980,
+    "title": "    Can the agent sandbox run the repository's own tests?",
+    "url": "/competitions/gemma-4-developer-agent/discussion/745980",
+    "postDate": "2026-10-05T15:56:50.322590500Z",
+    "authorName": "mugurb",
+    "authorUrl": "https://www.kaggle.com/mugurb",
+    "votes": -3,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Hi <a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a>,<br>\nwe’d like to clarify whether the environment where the agent works is expected to be able to run the repository’s own tests.</p>\n<p>You mentioned in #742882 that the private grading sandbox uses a different dependency set from the public one, and that the hidden tasks validate 100% with gold patches. So we understand that the final validation environment can run a correct solution.</p>\n<p><em>What we’re less clear about is the environment where the agent actually investigates and develops that solution.</em></p>\n<p>In the public data, all FastAPI tasks currently get Starlette 1.6.0. But the FastAPI snapshots themselves require Starlette below 1.0; 38 of the 67 tasks specify &lt;0.51.0.</p>\n<p>With Starlette 1.6.0, even creating FastAPI() fails with:</p>\n<p>Router.<strong>init</strong>() got an unexpected keyword argument 'on_startup'</p>\n<p>That means the agent can’t run the project’s tests to evaluate its own changes, regardless of whether its patch is correct. When we keep Starlette below 1.0, the reference fixes work again; we’ve checked this on eight FastAPI tasks in Docker.</p>\n<p>Pls, could you clarify two things?</p>\n<ol>\n<li>In the actual scorer, does the agent’s working sandbox use dependencies compatible with the task repository, like the final validation environment does?</li>\n<li>Could the public wheels/ selection be adjusted to respect the dependency constraints of each repository snapshot, so results on the public FastAPI tasks are representative?</li>\n</ol>\n<p>Thanks!\nMugur B.</p>"
+  },
+  "comments": [],
+  "next_page_token": ""
+}

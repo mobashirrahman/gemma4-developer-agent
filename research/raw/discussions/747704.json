@@ -1,0 +1,16 @@
+{
+  "topic": {
+    "id": 747704,
+    "title": "Questions on sandbox/competition setup",
+    "url": "/competitions/gemma-4-developer-agent/discussion/747704",
+    "postDate": "2026-10-09T11:33:53.153806100Z",
+    "authorName": "Jake Leahy",
+    "authorUrl": "https://www.kaggle.com/jakeleahy",
+    "votes": 1,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Hi all, few questions about scoring and the competition harness:</p>\n<ol>\n<li>Sandbox backend: does inference run task sandboxes with the subprocess backend or with Docker?</li>\n<li>Filesystem: may an agent write files outside its task workspace (e.g. /tmp), and do such files persist across tasks?</li>\n</ol>\n<p>Thanks!</p>"
+  },
+  "comments": [],
+  "next_page_token": ""
+}

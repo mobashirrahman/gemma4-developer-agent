@@ -1,0 +1,85 @@
+{
+  "task_id": "fastapi_15589",
+  "repo": "fastapi/fastapi",
+  "source_files": 520,
+  "gold_existing_source_files": [
+    "fastapi/dependencies/utils.py"
+  ],
+  "eligible": true,
+  "identifier_count": 4,
+  "identifiers": [
+    "convert_underscores",
+    "True",
+    "False",
+    "GitHub"
+  ],
+  "seconds": 1.9062937868293375,
+  "rankings": {
+    "first_identifier": {
+      "top10": [
+        "docs_src/header_param_models/tutorial003_an_py310.py",
+        "docs_src/header_param_models/tutorial003_py310.py",
+        "docs_src/header_params/tutorial002_an_py310.py",
+        "docs_src/header_params/tutorial002_py310.py",
+        "fastapi/dependencies/utils.py",
+        "fastapi/openapi/utils.py",
+        "fastapi/param_functions.py",
+        "fastapi/params.py"
+      ],
+      "hit@1": false,
+      "hit@5": true,
+      "hit@10": true
+    },
+    "identifier_counts": {
+      "top10": [
+        "fastapi/dependencies/utils.py",
+        "fastapi/param_functions.py",
+        "scripts/contributors.py",
+        "scripts/people.py",
+        "fastapi/_compat/shared.py",
+        "fastapi/_compat/v2.py",
+        "fastapi/applications.py",
+        "fastapi/dependencies/models.py",
+        "fastapi/encoders.py",
+        "fastapi/openapi/utils.py"
+      ],
+      "hit@1": true,
+      "hit@5": true,
+      "hit@10": true
+    },
+    "bm25": {
+      "top10": [
+        "fastapi/security/open_id_connect_url.py",
+        "fastapi/security/api_key.py",
+        "fastapi/security/http.py",
+        "fastapi/applications.py",
+        "scripts/contributors.py",
+        "fastapi/routing.py",
+        "fastapi/param_functions.py",
+        "scripts/notify_translations.py",
+        "fastapi/security/oauth2.py",
+        "fastapi/openapi/models.py"
+      ],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    },
+    "fusion": {
+      "top10": [
+        "scripts/contributors.py",
+        "fastapi/param_functions.py",
+        "fastapi/applications.py",
+        "fastapi/dependencies/utils.py",
+        "fastapi/security/api_key.py",
+        "fastapi/security/http.py",
+        "fastapi/routing.py",
+        "scripts/people.py",
+        "fastapi/security/oauth2.py",
+        "fastapi/openapi/utils.py"
+      ],
+      "hit@1": false,
+      "hit@5": true,
+      "hit@10": true
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "task_id": "rich_3480",
+  "repo": "Textualize/rich",
+  "source_files": 124,
+  "gold_existing_source_files": [
+    "rich/text.py"
+  ],
+  "eligible": true,
+  "identifier_count": 0,
+  "identifiers": [],
+  "seconds": 0.5234363989438862,
+  "rankings": {
+    "first_identifier": {
+      "top10": [],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    },
+    "identifier_counts": {
+      "top10": [],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    },
+    "bm25": {
+      "top10": [
+        "rich/protocol.py",
+        "rich/_wrap.py",
+        "rich/box.py",
+        "rich/prompt.py",
+        "rich/live_render.py",
+        "rich/tree.py",
+        "rich/_loop.py",
+        "rich/pretty.py",
+        "rich/screen.py",
+        "rich/text.py"
+      ],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": true
+    },
+    "fusion": {
+      "top10": [
+        "rich/protocol.py",
+        "rich/_wrap.py",
+        "rich/box.py",
+        "rich/prompt.py",
+        "rich/live_render.py",
+        "rich/tree.py",
+        "rich/_loop.py",
+        "rich/pretty.py",
+        "rich/screen.py",
+        "rich/text.py"
+      ],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": true
+    }
+  }
+}

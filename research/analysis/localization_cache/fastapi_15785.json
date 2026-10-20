@@ -1,0 +1,77 @@
+{
+  "task_id": "fastapi_15785",
+  "repo": "fastapi/fastapi",
+  "source_files": 521,
+  "gold_existing_source_files": [
+    "fastapi/openapi/utils.py",
+    "fastapi/routing.py"
+  ],
+  "eligible": true,
+  "identifier_count": 4,
+  "identifiers": [
+    "iter_route_contexts",
+    "router",
+    "routes",
+    "GitHub"
+  ],
+  "seconds": 1.6663941720034927,
+  "rankings": {
+    "first_identifier": {
+      "top10": [],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    },
+    "identifier_counts": {
+      "top10": [
+        "fastapi/applications.py",
+        "fastapi/routing.py",
+        "docs_src/bigger_applications/app_an_py310/main.py",
+        "docs_src/bigger_applications/app_an_py310/routers/items.py",
+        "docs_src/bigger_applications/app_an_py310/routers/users.py",
+        "docs_src/custom_request_and_route/tutorial003_py310.py",
+        "fastapi/openapi/utils.py",
+        "docs_src/bigger_applications/app_an_py310/internal/admin.py",
+        "docs_src/extending_openapi/tutorial001_py310.py",
+        "scripts/people.py"
+      ],
+      "hit@1": false,
+      "hit@5": true,
+      "hit@10": true
+    },
+    "bm25": {
+      "top10": [
+        "scripts/notify_translations.py",
+        "scripts/contributors.py",
+        "fastapi/routing.py",
+        "fastapi/applications.py",
+        "scripts/label_approved.py",
+        "docs_src/extending_openapi/tutorial001_py310.py",
+        "scripts/translate.py",
+        "docs_src/path_operation_configuration/tutorial003_py310.py",
+        "fastapi/security/oauth2.py",
+        "docs_src/path_operation_configuration/tutorial004_py310.py"
+      ],
+      "hit@1": false,
+      "hit@5": true,
+      "hit@10": true
+    },
+    "fusion": {
+      "top10": [
+        "fastapi/applications.py",
+        "fastapi/routing.py",
+        "docs_src/extending_openapi/tutorial001_py310.py",
+        "scripts/notify_translations.py",
+        "scripts/contributors.py",
+        "scripts/people.py",
+        "scripts/translate.py",
+        "scripts/topic_repos.py",
+        "fastapi/openapi/utils.py",
+        "docs_src/openapi_callbacks/tutorial001_py310.py"
+      ],
+      "hit@1": false,
+      "hit@5": true,
+      "hit@10": true
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "created_at": "2026-10-15T06:44:28.967352+00:00",
+  "experiment": "paired-shortlist-v1",
+  "model": "gemma-4-31b-it-qat-w4a16-ct",
+  "candidate_task_ids": [
+    "rich_3471",
+    "rich_3938",
+    "rich_4075",
+    "fastapi_14873",
+    "requests_7205",
+    "requests_7309",
+    "rich_2725",
+    "rich_3278"
+  ],
+  "arms": {
+    "budget_fit": {
+      "agent.yaml": "680799291cc7d156d06fb7bfb5577f683ccc0d555b00e8ddb662d577f9bfa5e4",
+      "configs/sampling.yaml": "571a934e89911734927533f1d36cbcc7b8d493592febe63b217e911cf7ed4926",
+      "eval_config.yaml": "916cf6cb34a6cc3de39837fa72cac681599b9ac2a3ee0b893adadfd36474c531",
+      "prompts/system.md": "475cc9b7fcc0dc295532f5cb5e1928f26a491f501837ad08b1c79bdbe1a3eaa4"
+    },
+    "shortlist": {
+      "agent.yaml": "b89dd6b1d49e1d08b5e16b4f457808be66a41cd6b260548ec8fd0f5659378078",
+      "eval_config.yaml": "916cf6cb34a6cc3de39837fa72cac681599b9ac2a3ee0b893adadfd36474c531",
+      "ATTRIBUTION.md": "776c9006d7bf98ef15fd2b1904a41b37b54189c97d3398983fb850d2b925562b",
+      "prompts/system.md": "23274419746b4bb735ba551bf66bdae6611da33574e00a5d74a37af71e4cc987",
+      "prompts/setup.md": "a507bfc27be94d1df021c3d27a531e0a7058ecaafc38314c5c246b60f61fedaf",
+      "configs/sampling.yaml": "571a934e89911734927533f1d36cbcc7b8d493592febe63b217e911cf7ed4926",
+      "configs/setup_sampling.yaml": "a2ab18f55df4414e517b6dc064ab3bd7987a059418dcdccca058d7bac8ab9443",
+      "sub_agents/solver.yaml": "d6886c390d2dd903e88ebbb1b5758e3c8da4f33bd04654baae8e01e22575dd93",
+      "sub_agents/setup.yaml": "03c420dd75a639e7b12a5baa4c05be5909a3f85219968475bfb74f6351a6b212",
+      "skills/shortlist/SKILL.md": "67af0ae2466b3a76fd8035ead3201cfa222e416ddaa5b58194c9e31df7c0132f",
+      "skills/shortlist/scripts/localize.py": "122aba6e42735bd939d481783910b55ecc3132673debe3d1137b24e89eb29712",
+      "skills/shortlist/scripts/setup.py": "d07e1b9867002663b1f078c8ec5e5d3302260697045a5d60084d09faaea42f3b"
+    }
+  },
+  "constant_settings": {
+    "temperature": 0.2,
+    "top_p": 0.95,
+    "thinking_budget": 4096,
+    "include_thoughts": true,
+    "max_output_tokens": 8192,
+    "max_tool_calls": 28,
+    "max_time_minutes": 8,
+    "max_turns": 80,
+    "timeout_seconds": 240
+  },
+  "changed_factor": "Shortlist bundle: development prompt + skill setup agent + read-only localize.py helper; baseline sampling and evaluation limits",
+  "screen": "Gold patch must pass; empty patch must fail with failing tests, not collection/setup errors",
+  "sampling_note": "Diagnostic tasks selected before outcomes. Not an unbiased accuracy estimate.",
+  "session_hard_limit_seconds": 7200,
+  "session_soft_limit_seconds": 5400,
+  "maximum_gpu_quota_hours": 4.0,
+  "environment": "Repository src/ before root on sandbox PYTHONPATH; CPU-control-verified local environment repair",
+  "docker_image": "gcr.io/kaggle-private-byod/python@sha256:37c64f7dd9c54116ecd1bcc88817c5469b88387388fade02bfa8bf3fc647d461"
+}

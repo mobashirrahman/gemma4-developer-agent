@@ -1,0 +1,91 @@
+{
+  "task_id": "fastapi_14794",
+  "repo": "fastapi/fastapi",
+  "source_files": 685,
+  "gold_existing_source_files": [
+    "fastapi/dependencies/utils.py"
+  ],
+  "eligible": true,
+  "identifier_count": 8,
+  "identifiers": [
+    "Response",
+    "Depends",
+    "analyze_param",
+    "response",
+    "Annotated",
+    "modify_response",
+    "test_response_dependency",
+    "AssertionError"
+  ],
+  "seconds": 1.421151044080034,
+  "rankings": {
+    "first_identifier": {
+      "top10": [
+        "docs_src/custom_request_and_route/tutorial001_an_py310.py",
+        "docs_src/custom_request_and_route/tutorial001_an_py39.py",
+        "docs_src/custom_request_and_route/tutorial001_py310.py",
+        "docs_src/custom_request_and_route/tutorial001_py39.py",
+        "docs_src/custom_request_and_route/tutorial002_an_py310.py",
+        "docs_src/custom_request_and_route/tutorial002_an_py39.py",
+        "docs_src/custom_request_and_route/tutorial002_py310.py",
+        "docs_src/custom_request_and_route/tutorial002_py39.py",
+        "docs_src/custom_request_and_route/tutorial003_py310.py",
+        "docs_src/custom_request_and_route/tutorial003_py39.py"
+      ],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    },
+    "identifier_counts": {
+      "top10": [
+        "fastapi/dependencies/utils.py",
+        "fastapi/applications.py",
+        "fastapi/routing.py",
+        "docs_src/dependency_testing/tutorial001_an_py310.py",
+        "docs_src/dependency_testing/tutorial001_an_py39.py",
+        "fastapi/param_functions.py",
+        "docs_src/dependencies/tutorial002_an_py310.py",
+        "docs_src/dependencies/tutorial002_an_py39.py",
+        "docs_src/dependencies/tutorial003_an_py310.py",
+        "docs_src/dependencies/tutorial003_an_py39.py"
+      ],
+      "hit@1": true,
+      "hit@5": true,
+      "hit@10": true
+    },
+    "bm25": {
+      "top10": [
+        "fastapi/dependencies/utils.py",
+        "fastapi/exceptions.py",
+        "fastapi/applications.py",
+        "fastapi/routing.py",
+        "docs_src/app_testing/tutorial004_py39.py",
+        "fastapi/param_functions.py",
+        "fastapi/background.py",
+        "fastapi/params.py",
+        "fastapi/security/api_key.py",
+        "docs_src/dependencies/tutorial008e_an_py39.py"
+      ],
+      "hit@1": true,
+      "hit@5": true,
+      "hit@10": true
+    },
+    "fusion": {
+      "top10": [
+        "fastapi/dependencies/utils.py",
+        "fastapi/applications.py",
+        "fastapi/routing.py",
+        "fastapi/param_functions.py",
+        "docs_src/dependency_testing/tutorial001_an_py310.py",
+        "docs_src/dependency_testing/tutorial001_an_py39.py",
+        "docs_src/custom_request_and_route/tutorial003_py310.py",
+        "docs_src/custom_request_and_route/tutorial003_py39.py",
+        "docs_src/dependencies/tutorial002_an_py310.py",
+        "docs_src/dependencies/tutorial003_an_py310.py"
+      ],
+      "hit@1": true,
+      "hit@5": true,
+      "hit@10": true
+    }
+  }
+}

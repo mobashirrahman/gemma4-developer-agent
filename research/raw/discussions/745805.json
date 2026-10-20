@@ -1,0 +1,31 @@
+{
+  "topic": {
+    "id": 745805,
+    "title": "Aggregated questions from what has generally been asked on the forum : HOSTS ANSWER PLEASE",
+    "url": "/competitions/gemma-4-developer-agent/discussion/745805",
+    "postDate": "2026-10-04T14:19:41.162232900Z",
+    "authorName": "htn",
+    "authorUrl": "https://www.kaggle.com/iztanmaymohan",
+    "votes": 1,
+    "commentCount": 2,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Answers to the following questions will clear up most uncertainties me and a lot of other participants have been facing. <a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a> Is it possible to get accurate answers to these questions soon? I'll really appreciate it.</p>\n<p>1) Is the fix that scores unfinished tasks as 0 at the 12-hour limit live now? If a submission exceeds 12 hours today, does the whole submission still error?</p>\n<p>2) Which EventsCompactionConfig does the scorer use today (token_threshold, compaction_interval, overlap, retention)? Do you plan to change it before the final deadline, for example to keep tool results in the summary?</p>\n<p>3) In swegemma/harness/verification.py the verification pytest call uses timeout=config.harness.command_timeout_seconds, which is the submission's eval_config.yaml timeout_seconds. Does the scorer apply our timeout_seconds to the hidden verification run? If so, a correct patch on a task whose test files are slow could be scored as failing. Is that intended?</p>\n<p>4)Does the scorer's Docker sandbox run under gVisor (runsc) or runc? Is there a rough figure for command overhead compared with a plain container?</p>\n<p>5)Is the private leaderboard score taken from the same scoring run as the public score, or are the two selected final submissions re-run (the code mentions a rerun/ layout)?</p>\n<p>6) Does the 12-hour limit include vLLM server start-up?</p>\n<p>7)Would you consider publishing per-submission aggregate counts (tasks that hit the time limit, context-overflow errors, sandbox errors), with no task identities, so that participants can budget time without guessing?</p>\n<p>8)You mentioned possibly supporting other Gemma 4 variants. Will any of them be allowed as sub-agent models before the deadline, or is the 31B QAT model final?</p>"
+  },
+  "comments": [
+    {
+      "id": 3534268,
+      "authorName": "Ryan Holbrook",
+      "postDate": "2026-10-07T15:57:04.960Z",
+      "content": "<ol>\n<li>I'm reconsidering this request. The trouble is that we run both the public and the private tasks in the same 12 hour evaluation, and it's not clear to me yet how to assign 0 to unanswered tasks in a way that's fair and consistent.</li>\n<li>I will likely make this configurable in a future update.</li>\n<li>I will double check this and fix if necessary. Patch verification generally shouldn't timeout.</li>\n<li>I didn't observe any significant command overhead compared to a plain container.</li>\n<li>Both public and private tasks are evaluated during the same 12 hour run.</li>\n<li>Yes.</li>\n<li>Probably not. Information like this makes it too easy to extract information about the test set through probing.</li>\n<li>I'm working on support for other models. We will retain the restriction to one model type per submission however (no main 31b agent and 12b subagent, for instance). Memory management on the L4x4s is too complex trying to support multiple models per run.</li>\n<li>The test-file reset fix will be live soon.</li>\n<li>A fix for bad tool calls will also be live soon.</li>\n</ol>",
+      "votes": 3
+    },
+    {
+      "id": 3533157,
+      "authorName": "mugurb",
+      "postDate": "2026-10-05T16:02:03.723Z",
+      "content": "<p>//-- answers to 1 (is the 12-hour overrun now scored as 0 for unfinished tasks?), 2 (which compaction settings does the scorer use?) and 3 (does our <code>timeout_seconds</code> apply to the hidden verification run?) decide how every team sets its limits. --//</p>\n<p>Two more status questions, if you can confirm them in the same reply:</p>\n<ul>\n<li>Is the fix for the test-file reset (#744825, edits to existing test files making <code>test_patch</code> fail to apply) live on the scorer?</li>\n<li>Is the fix for an undeclared or misnamed tool call ending the task (#745028) live on the scorer?</li>\n</ul>\n<p>Thanks for the work on this,\nMugur B.</p>"
+    }
+  ],
+  "next_page_token": ""
+}

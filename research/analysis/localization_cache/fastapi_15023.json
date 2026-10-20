@@ -1,0 +1,84 @@
+{
+  "task_id": "fastapi_15023",
+  "repo": "fastapi/fastapi",
+  "source_files": 513,
+  "gold_existing_source_files": [
+    "docs_src/stream_data/tutorial002_py310.py"
+  ],
+  "eligible": true,
+  "identifier_count": 1,
+  "identifiers": [
+    "yield"
+  ],
+  "seconds": 1.6657362999394536,
+  "rankings": {
+    "first_identifier": {
+      "top10": [
+        "docs_src/app_testing/tutorial004_py310.py",
+        "docs_src/custom_response/tutorial007_py310.py",
+        "docs_src/custom_response/tutorial008_py310.py",
+        "docs_src/dependencies/tutorial007_py310.py",
+        "docs_src/dependencies/tutorial008_an_py310.py",
+        "docs_src/dependencies/tutorial008_py310.py",
+        "docs_src/dependencies/tutorial008b_an_py310.py",
+        "docs_src/dependencies/tutorial008b_py310.py",
+        "docs_src/dependencies/tutorial008c_an_py310.py",
+        "docs_src/dependencies/tutorial008c_py310.py"
+      ],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    },
+    "identifier_counts": {
+      "top10": [
+        "docs_src/dependencies/tutorial008_an_py310.py",
+        "docs_src/dependencies/tutorial008_py310.py",
+        "docs_src/stream_data/tutorial001_py310.py",
+        "docs_src/stream_data/tutorial002_py310.py",
+        "docs_src/stream_json_lines/tutorial001_py310.py",
+        "fastapi/applications.py",
+        "fastapi/param_functions.py",
+        "fastapi/routing.py",
+        "scripts/translate.py",
+        "scripts/translation_fixer.py"
+      ],
+      "hit@1": false,
+      "hit@5": true,
+      "hit@10": true
+    },
+    "bm25": {
+      "top10": [
+        "docs_src/stream_data/tutorial001_py310.py",
+        "docs_src/stream_json_lines/tutorial001_py310.py",
+        "fastapi/routing.py",
+        "fastapi/applications.py",
+        "scripts/translation_fixer.py",
+        "scripts/translate.py",
+        "fastapi/responses.py",
+        "docs_src/custom_response/tutorial007_py310.py",
+        "docs_src/custom_response/tutorial008_py310.py",
+        "docs_src/custom_response/tutorial006c_py310.py"
+      ],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    },
+    "fusion": {
+      "top10": [
+        "docs_src/stream_data/tutorial001_py310.py",
+        "docs_src/stream_json_lines/tutorial001_py310.py",
+        "fastapi/applications.py",
+        "fastapi/routing.py",
+        "scripts/translation_fixer.py",
+        "scripts/translate.py",
+        "docs_src/custom_response/tutorial007_py310.py",
+        "docs_src/dependencies/tutorial013_an_py310.py",
+        "docs_src/custom_response/tutorial008_py310.py",
+        "docs_src/dependencies/tutorial014_an_py310.py"
+      ],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    }
+  }
+}

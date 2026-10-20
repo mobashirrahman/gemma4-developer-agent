@@ -1,0 +1,15 @@
+{
+  "topic": {
+    "id": 749205,
+    "title": "Hugginface LoRA Adapters or Datasets",
+    "url": "/competitions/gemma-4-developer-agent/discussion/749205",
+    "postDate": "2026-10-14T09:43:38.771291300Z",
+    "authorName": "THEODOROS ISLAMIDIS",
+    "authorUrl": "https://www.kaggle.com/tislamidis",
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Can we use LoRA adapters or Datasets from hf for this competition? Are there any restrictions?</p>"
+  },
+  "comments": [],
+  "next_page_token": ""
+}

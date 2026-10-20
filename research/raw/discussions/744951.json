@@ -1,0 +1,33 @@
+{
+  "topic": {
+    "id": 744951,
+    "title": "Hidden test set",
+    "url": "/competitions/gemma-4-developer-agent/discussion/744951",
+    "postDate": "2026-10-01T15:00:33.356360Z",
+    "authorName": "Wilmer E. Henao",
+    "authorUrl": "https://www.kaggle.com/verracodeguacas",
+    "votes": 1,
+    "commentCount": 2,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>same repositories as the training tasks?</p>\n<p>The training set covers fastapi, rich, requests and httpx. Does the hidden test set draw from the same four repositories (roughly similar proportions?), or does it include additional repositories?</p>"
+  },
+  "comments": [
+    {
+      "id": 3531258,
+      "authorName": "Ryan Holbrook",
+      "postDate": "2026-10-01T15:04:55.670Z",
+      "content": "<p>No, the test set draws from private repositories not available publicly.</p>",
+      "votes": 2,
+      "replies": [
+        {
+          "id": 3532630,
+          "authorName": "Varun Ambadi",
+          "postDate": "2026-10-04T08:22:28.760Z",
+          "content": "<p>Does this mean that the test set will contain completely different topics from the training tasks, or will it be fastapi, rich, requests and httpx, but in a different proportion? </p>"
+        }
+      ]
+    }
+  ],
+  "next_page_token": ""
+}

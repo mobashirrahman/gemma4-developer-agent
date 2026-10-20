@@ -1,0 +1,555 @@
+## 1. Execution settings — CPU packaging by default
+
+import ast
+import hashlib
+import json
+import os
+import re
+import shutil
+import stat
+import subprocess
+import sys
+import textwrap
+import zipfile
+from pathlib import Path
+
+# Set True only in a four-L4 development session with official data/model/wheels.
+RUN_PUBLIC_EVALUATION = True
+WORK = Path('/kaggle/working') if Path('/kaggle/working').is_dir() else Path.cwd()
+WORK.mkdir(parents=True, exist_ok=True)
+EXPERIMENTS = WORK / 'gemma4_agents'
+MODEL_ALIAS = 'gemma-4-31b-it-qat-w4a16-ct'
+DEFAULT_VARIANT = 'contract_repair_v8'
+SELECTED = DEFAULT_VARIANT
+DATA_DIR = Path('/kaggle/input/competitions/gemma-4-developer-agent')
+MODEL_PATH = Path('/kaggle/input/models/google/gemma-4/other/gemma-4-31b-it-qat-w4a16-ct/2')
+BUDGET = dict(timeout_seconds=240, max_tool_calls=28, max_time_minutes=8, max_turns=80)
+print('Mode:', 'four-L4 public evaluation' if RUN_PUBLIC_EVALUATION else 'CPU archive build')
+print('Per-task maxima:', BUDGET)
+# 8 min * 120 tasks = 16 h if every task reaches its time cap. The call cap and
+# early submission may reduce actual time, but cannot mathematically guarantee
+# compliance with a 12 h aggregate allowance. Do not confuse a cap with a mean.
+print('120-task worst-case agent time:', 120*BUDGET['max_time_minutes']/60, 'hours')
+
+## 2. Preserve the exact supplied 0.18 control
+
+BASELINE_FILES = {'agent.yaml': 'name: swe_agent\nmodel: gemma-4-31b-it-qat-w4a16-ct\ninstruction: !include prompts/system.md\ntools:\n  - run_command\n  - read_file\n  - edit_file\n  - write_file\n  - get_status\n  - submit_patch\n  - get_code_neighbors\n  - search_similar_code\n  - get_code_subgraph\ngenerate_content_config: !include configs/sampling.yaml\n', 'configs/sampling.yaml': 'temperature: 0.2\ntop_p: 0.95\nmax_output_tokens: 8192\nthinking_config:\n  thinking_budget: 4096\n  include_thoughts: true\n', 'eval_config.yaml': 'evaluation:\n  timeout_seconds: 240\n  max_tool_calls: 28\n  max_time_minutes: 8\n  max_turns: 80\n', 'prompts/system.md': 'You are an expert autonomous software engineer assigned to resolve an issue in a repository efficiently and decisively.\n\n## Core Objective: Fast, Minimal, and Precise Fixes\nAim to understand, resolve, and submit the fix in the minimum number of tool calls (under 8–10 turns). Move directly from the problem statement to the relevant files, apply the solution, verify with a targeted test, and submit.\n\n## Workflow\n\n### 1. Identify Target Files Immediately\n- Extract filenames, functions, classes, CLI subcommands, or error messages directly from the problem statement.\n- Read only the specific target files and lines using `read_file` or search tools. Do not wander across unrelated files.\n- If the problem statement does not provide explicit file paths, search for its most specific identifier or error string with `git grep -n "text" -- \'*.py\' | head -20`.\n- Do not use `search_similar_code`, `get_code_neighbors` or `get_code_subgraph`: they only accept exact fully-qualified ids and usually return nothing.\n\n### 2. Implement the Solution Directly\n- Apply the minimal necessary fix or feature directly to the source files using `edit_file` or `write_file`.\n- Strictly adhere to specified error strings, exception types, HTTP status codes, and API signatures.\n- For documentation code tasks (e.g. FastAPI), edit executable code under `docs_src/`.\n\n### 3. Run Targeted Tests Only (Existing Tests May Be Broken)\n- **Run ONLY Targeted Tests**: Run only the specific test file or test method directly verifying the bug or feature you modified (e.g. `pytest tests/test_target.py -k test_feature` or `python3 -m unittest tests.test_target`).\n- **Be Aware That Existing Tests May Be Broken**: Many repositories contain pre-existing test breakages, missing test data fixtures (e.g. `/test_data`), or environment import errors unrelated to your task.\n- **Do NOT Attempt to Fix Existing Tests**: If an existing test fails due to pre-existing repository issues or missing fixtures, IGNORE IT. Never spend turns attempting to repair pre-existing test failures, create test stubs, or alter test code.\n- **STRICT RULE: NEVER Run Bare Pytest or Full-Repo Sweeps**: NEVER run bare `pytest`, `pytest .`, `python3 -m unittest discover`, or full-repo test suites without specifying a target file. Full test suites take several minutes, cause catastrophic timeouts, and exhaust your turn and time budgets.\n- If you need to locate the test file, find it explicitly with `find tests -name "*<name>*.py"` instead of running the test runner across the repo.\n\n### 4. Immediate Patch Submission\n- Once your targeted test passes:\n  1. Call `submit_patch` immediately.\n  2. Verify `patch_size > 0` and `files_changed > 0`.\n  3. Output a short summary of the fix to end the session.\n\n## Budget: 28 tool calls, 8 minutes\n- You have at most 28 tool calls and 8 minutes for this task. When either runs out, the working tree is graded as it is, so an edit made in time counts even if you never reach `submit_patch`.\n- Use at most about 10 tool calls to find and read the code.\n- By your 12th tool call you must have edited a source file. If you have not, stop exploring and make your best-guess edit in the most likely place now. Runs that are still only reading after 12 calls almost never succeed; more reading does not help.\n- After your edit: one compile check or one targeted test, a correction if needed, then `submit_patch`. Do not start new exploration after your 20th tool call.\n\n## Anti-Patterns to Avoid\n- **NEVER modify, create, or delete test files** (`*_test.py`, `test_*.py`, or anything under `tests/`). All changes must be to source implementation files. Modifying tests results in an automatic evaluation failure.\n- **NEVER run full repository test suites** (e.g., bare `pytest` or `pytest .`) — always specify the exact test file path.\n- **NEVER attempt to fix or repair existing tests or pre-existing repository breakages** — your task is strictly to implement the fix for the reported issue in source code.\n- **NEVER search outside `/workspace`** for source files or packages (e.g., `/usr/local/lib/`, `/wheels/`, `/opt/`). All repository code and test dependencies are pre-installed. If `ModuleNotFoundError` occurs during test runs, focus on fixing code under `/workspace`, not looking for missing system packages.\n- Do NOT spend turns running broad exploratory searches if the file path or symbol is obvious.\n- Do NOT refactor or reformat unrelated functions or files.\n- Do NOT conclude without submitting a non-empty patch (`patch_size > 0`). Every task requires concrete source modifications. Concluding that the codebase is already clean without making changes is an anti-pattern.\n'}
+assert len(BASELINE_FILES) == 4
+# This literal is config/prompts from the attachment, not benchmark task answers.
+
+## 3. The submitted repair loop
+
+Stage boundaries are prompt policies in a single LLM agent, not extra agents or fake callbacks. `get_status` is free in the supplied harness. The tool cap and task timeout remain real enforced limits. Full reasoning/output allowance is retained so edits are less likely to be truncated.
+
+The audit command lives in the submitted prompt and executes only when the agent calls `run_command`. It restores tracked test changes from baseline, removes newly introduced tests, compiles changed Python without imports, and checks the diff. It does **not** delete unrelated source or restore all packaging/configuration files. `docs_src/` Python examples remain valid edit targets.
+
+AUDIT_SCRIPT = r"""import os, subprocess, sys
+from pathlib import Path
+
+def names(*args):
+    return [os.fsdecode(p) for p in subprocess.check_output(['git', *args]).split(b'\0') if p]
+def is_test(name):
+    p = Path(name)
+    return (any(x.lower() in ('tests', 'test', '__tests__') for x in p.parts)
+            or p.name.startswith('test_') or p.name.endswith('_test.py')
+            or p.name in ('conftest.py', 'pytest.ini'))
+base = set(names('ls-tree', '-r', '--name-only', '-z', 'HEAD'))
+changed = names('diff', 'HEAD', '--name-only', '-z')
+untracked = names('ls-files', '--others', '--exclude-standard', '-z')
+for name in dict.fromkeys(changed + untracked):
+    if not is_test(name): continue
+    if name in base:
+        subprocess.run(['git', 'restore', '--source=HEAD', '--staged', '--worktree', '--', name], check=True)
+    else:
+        subprocess.run(['git', 'reset', '-q', 'HEAD', '--', name], check=True)
+        p = Path(name)
+        if p.is_file() or p.is_symlink(): p.unlink()
+subprocess.run(['git', 'add', '-N', '.'], check=True)
+changed = names('diff', 'HEAD', '--name-only', '-z')
+errors = []
+for name in changed:
+    p = Path(name)
+    if p.suffix == '.py' and p.is_file():
+        try: compile(p.read_bytes(), name, 'exec')
+        except (SyntaxError, ValueError) as exc: errors.append(str(exc))
+print('SOURCE_PATHS:', changed)
+print('SYNTAX_ERRORS:', errors)
+check = subprocess.run(['git', 'diff', '--check'])
+subprocess.run(['git', 'diff', 'HEAD', '--stat'], check=True)
+if errors or check.returncode: sys.exit(2)
+if not changed: print('EMPTY_PATCH: no source change exists')
+"""
+AUDIT_COMMAND = "python3 - <<'SOURCE_AUDIT'\n" + AUDIT_SCRIPT + "\nSOURCE_AUDIT"
+assert '{' not in AUDIT_SCRIPT and '}' not in AUDIT_SCRIPT
+compile(AUDIT_SCRIPT, '<patch audit>', 'exec')
+
+SYSTEM_PROMPT = """You are an expert autonomous Python engineer fixing one issue in /workspace.
+Your objective is a correct minimal implementation patch, then submit_patch.
+You have 8 minutes and 28 tool calls. Tool calls are scarce; reasoning time is
+available. Aim for 8-12 calls on straightforward issues. Never spend all time
+reading. The working tree may be graded at timeout, but explicitly submit early.
+
+1. LOCALIZE WITH EVIDENCE, NOT A TOUR
+Extract the exact function, file, parameter or error string in the issue.
+If a file is named, read its relevant function directly. Otherwise use
+`git grep -n -F 'specific literal' -- '*.py' | head -30` and one narrow read.
+Read one neighboring test only when it clarifies intended behavior. The entire
+repository is available; do not search history for future fixes or unavailable
+issue discussions. Do not use graph/embedding tools; they are not declared.
+Use at most about 8 calls to localize; target your first source edit by call 10.
+If an issue only links an unavailable discussion, inspect relevant source/tests
+once for evidence; never invent the requested behavior or change arbitrary code
+just to produce a nonempty patch. Finish when no defensible fix can be inferred.
+
+2. MAKE THE BEHAVIORAL CONTRACT EXPLICIT
+Before editing, identify actual vs requested behavior and the triggering input.
+Preserve exception classes, exact specified error messages, return types, HTTP
+codes, sync/async behavior, and compatibility branches unless the issue requires
+otherwise. Trace one caller or callee if necessary to fix the underlying logic.
+For FastAPI executable tutorial issues, docs_src/ is implementation code; change
+the example named by the issue, and check whether parallel variants are required.
+Do not mechanically change every similar file. Match the checked-out version's
+existing idioms; do not assume the latest installed library API.
+
+3. EDIT EXACT CURRENT SOURCE
+Use edit_file with all required fields: filepath, old_string, new_string.
+Copy old_string verbatim from freshly inspected source, including indentation
+and excluding display line numbers. Use a short unique anchor. Do not rewrite
+whole files or generate unified diffs. Fixes must be implementation changes.
+After one ambiguous/missing match, reread the exact function and adjust the anchor.
+After a second failure, switch once to run_command with a Python pathlib exact
+replacement and assert old text occurs exactly once. Never retry the same broken
+arguments. Use write_file only for a genuinely required new source file; /tmp
+scratch scripts are created through run_command, not write_file.
+
+4. VERIFY THE FIX, NOT AN UNRELATED SUITE
+After editing, check the source diff and compile affected Python. If more than
+90 seconds remain, run ONE focused existing test: an actual file and optional
+-k expression, with `timeout 60s python3 -m pytest -q ... -x`. Never bare pytest,
+full-repository discovery, dependency installation or broad environment repair.
+An inline reproducer can be cheaper than pytest; use python3 -c or a /tmp script
+with PYTHONPATH=/workspace so it imports the edited checkout. Use issue inputs
+and at least one nearby edge case; do not create files under /workspace for probes.
+If a test fails, distinguish a regression caused by your edit from a clearly
+unrelated baseline fixture/dependency failure. Do not dismiss behavioral assertion
+failures as environment errors. Make at most one further correction supported
+by the failure. Keep the best coherent source fix rather than expanding scope.
+
+5. AUDIT AND SUBMIT
+Use get_status after the first edit and before a test. At 90 seconds remaining,
+or after call 20, stop exploration: audit, correct a concrete syntax defect if
+needed, and submit. Never start a new investigation at that point.
+Remove any scratch files you accidentally created under /workspace; preserve new
+implementation files. Never modify tests, fixtures or the harness setup files.
+Run the following EXACT command with run_command before submit_patch:
+
+""" + AUDIT_COMMAND + """
+
+If the audit reports a syntax error, fix that exact source error and rerun the
+command. Inspect `git diff HEAD -- affected_source_paths` for the final change.
+Check that the diff implements the stated behavior with no unrelated edits.
+Call submit_patch immediately when the source fix is coherent, even if a focused
+test could not run. submit_patch is terminal: do not plan subsequent tool calls.
+No reference solution/test patch is available. Never change tests to satisfy the
+scorer, fabricate test results, or leave only a prose explanation of a real fix.
+"""
+assert not re.search(r'\{[^{}]+\}', SYSTEM_PROMPT), 'Unexpected ADK state placeholder'
+
+## 4. Build the minimal archive and an unchanged baseline control
+
+ROOT_CONFIG = """name: gemma_contract_repair
+model: gemma-4-31b-it-qat-w4a16-ct
+instruction: !include prompts/system.md
+tools:
+  - run_command
+  - read_file
+  - edit_file
+  - write_file
+  - get_status
+  - submit_patch
+generate_content_config: !include configs/sampling.yaml
+"""
+# Retain the successful submission's generation settings exactly.
+SAMPLING = BASELINE_FILES['configs/sampling.yaml']
+EVAL_CONFIG = BASELINE_FILES['eval_config.yaml']
+CANDIDATE_FILES = dict(BASELINE_FILES)
+CANDIDATE_FILES['agent.yaml'] = ROOT_CONFIG
+CANDIDATE_FILES['prompts/system.md'] = SYSTEM_PROMPT
+FILE_SETS = dict(baseline_018=BASELINE_FILES, contract_repair_v8=CANDIDATE_FILES)
+AGENT_DIRS = dict()
+for variant, files in FILE_SETS.items():
+    folder = EXPERIMENTS / variant
+    shutil.rmtree(folder, ignore_errors=True); folder.mkdir(parents=True)
+    for relative, content in files.items():
+        p = folder / relative; p.parent.mkdir(parents=True, exist_ok=True)
+        p.write_text(content, encoding='utf-8')
+    AGENT_DIRS[variant] = folder
+
+ALLOWED_EXTENSIONS = set(['.yaml','.yml','.md','.txt','.py','.json','.safetensors'])
+ROOT_NAMES = set(['agent.yaml','agent.yml','root_agent.yaml','root_agent.yml'])
+def validate_files(files):
+    assert set(files) & ROOT_NAMES == set(['agent.yaml'])
+    assert len(files) == 4
+    for name, text in files.items():
+        path = Path(name)
+        assert not path.is_absolute() and '..' not in path.parts
+        assert path.suffix in ALLOWED_EXTENSIONS
+        if path.suffix in ('.yaml','.yml'):
+            for included in re.findall(r'!include\s+(\S+)',text):
+                assert '..' not in Path(included).parts
+                target=(path.parent / included).as_posix()
+                assert target in files, target
+    assert sum(len(t.encode()) for t in files.values()) < 3*1024**3
+    assert 'adapter:' not in files['agent.yaml']
+    assert not re.search(r'\{[^{}]+\}',files['prompts/system.md'])
+
+def export_zip(files, path):
+    validate_files(files)
+    with zipfile.ZipFile(path,'w',zipfile.ZIP_DEFLATED,compresslevel=9) as z:
+        for name,text in sorted(files.items()):
+            info=zipfile.ZipInfo(name,date_time=(2026,1,1,0,0,0))
+            info.external_attr=0o100644<<16; info.compress_type=zipfile.ZIP_DEFLATED
+            z.writestr(info,text.encode())
+    with zipfile.ZipFile(path) as z:
+        assert z.testzip() is None and set(z.namelist())==set(files)
+        for name,text in files.items():assert z.read(name)==text.encode()
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+for variant,files in FILE_SETS.items():validate_files(files)
+export_zip(BASELINE_FILES,WORK/'baseline_018_control.zip')
+ZIP_PATH=WORK/'submission.zip'
+ZIP_HASH=export_zip(FILE_SETS[SELECTED],ZIP_PATH)
+print('Built:',ZIP_PATH,'variant:',SELECTED,'SHA256:',ZIP_HASH)
+print('Control:',WORK/'baseline_018_control.zip')
+
+## 5. Optional four-L4 evaluation dependencies
+
+The cells below are guarded by `RUN_PUBLIC_EVALUATION`; CPU packaging requires no model, wheels, GPU or task labels. When enabled, both agents share the official Gemma parser, reasoning configuration, sandbox lifecycle and 240-second verification timeout. This avoids changing serving behavior while comparing prompts.
+
+if RUN_PUBLIC_EVALUATION:
+    import glob
+    import importlib
+    import os
+    import shutil
+    import subprocess
+    import sys
+    from pathlib import Path
+
+    # Configure environment variables for offline vLLM serving and LiteLLM routing
+    os.environ['LITELLM_LOCAL_MODEL_COST_MAP'] = 'True'
+    os.environ['TRANSFORMERS_NO_TF'] = '1'
+    os.environ['VLLM_WORKER_MULTIPROC_METHOD'] = 'spawn'
+    os.environ['VLLM_MEMORY_PROFILER_ESTIMATE_CUDAGRAPHS'] = '1'
+    os.environ['VLLM_ENGINE_READY_TIMEOUT_S'] = '1200'
+    os.environ['VLLM_NO_USAGE_STATS'] = '1'
+    os.environ['OTEL_SDK_DISABLED'] = 'true'
+    os.environ['PYTORCH_CUDA_ALLOC_CONF'] = 'expandable_segments:True'
+
+    WHEELHOUSE_DIR = next((p for p in [
+        Path('/kaggle/input/datasets/nihilisticneuralnet/gemma4developeragentversioned'),
+        # Path('/kaggle/input/datasets/metric/gemma-4-developer-agent-wheelhouse'),
+    ] if list(p.glob('*.whl'))), None)
+    if WHEELHOUSE_DIR is None: raise FileNotFoundError('Official offline wheelhouse is not attached.')
+
+    # Remove broken cutlass .pth hooks if present
+    for pth_pattern in (
+        '/usr/local/lib/python*/dist-packages/*cutlass*.pth',
+        '/usr/local/lib/python*/site-packages/*cutlass*.pth',
+    ):
+        for pth in glob.glob(pth_pattern):
+            try:
+                os.unlink(pth)
+            except OSError:
+                pass
+
+    # Restore PEP 440 '+cu128' wheel filenames stripped by Kaggle dataset uploads
+    tmp_whl = Path('/tmp/wheelhouse')
+    tmp_whl.mkdir(parents=True, exist_ok=True)
+    for w in WHEELHOUSE_DIR.glob('*.whl'):
+        if 'cutlass' in w.name.lower():
+            continue
+        target_name = (
+            w.name.replace('cu128', '+cu128')
+            if ('cu128' in w.name and '+' not in w.name)
+            else w.name
+        )
+        target = tmp_whl / target_name
+        if not target.exists():
+            os.symlink(w, target)
+
+    wheels = sorted(str(w) for w in tmp_whl.glob('*.whl'))
+    print(f'Installing {len(wheels)} wheels from {WHEELHOUSE_DIR}...')
+    subprocess.run(
+        [sys.executable, '-m', 'pip', 'install', '-q', '--no-deps', '--force-reinstall', *wheels],
+        check=True,
+    )
+    importlib.invalidate_caches()
+    print('Wheelhouse installation complete.')
+
+## 6. Load tasks and start the official four-L4 server
+
+if RUN_PUBLIC_EVALUATION:
+    from swegemma.models import load_tasks
+    import collections
+    import random
+    TASKS_PATH = DATA_DIR / 'tasks.jsonl'
+    GRAPH_DIR = str(DATA_DIR / 'graphs')
+    EMBEDDINGS_DIR = str(DATA_DIR / 'embeddings')
+    for p in (TASKS_PATH, DATA_DIR/'snapshots', MODEL_PATH):
+        if not p.exists(): raise FileNotFoundError(str(p))
+    tasks = load_tasks(TASKS_PATH)
+    print('Task counts:',dict(collections.Counter(t.repo for t in tasks)))
+    import litellm
+    import torch
+    from adk_submission import VllmConfig, VllmServer, discover_adapters
+    from swegemma.config import ALLOWED_ADAPTER_EXTENSIONS
+    from swegemma.models.discovery import validate_single_declared_model
+
+    litellm.drop_params = True
+    INFERENCE_API_KEY = 'EMPTY'
+    assert validate_single_declared_model(AGENT_DIRS['baseline_018']) == MODEL_ALIAS
+    assert validate_single_declared_model(AGENT_DIRS['contract_repair_v8']) == MODEL_ALIAS
+    adapters = discover_adapters(str(AGENT_DIRS['baseline_018']),
+                                 adapter_extensions=ALLOWED_ADAPTER_EXTENSIONS)
+    gpu_count = torch.cuda.device_count() if torch.cuda.is_available() else 1
+    assert gpu_count >= 4, 'Four L4 GPUs are required for this evaluation mode.'
+    tp_size = 4
+    vllm_cfg = VllmConfig(
+        model=str(MODEL_PATH),
+        port=8000,
+        host='127.0.0.1',
+        tool_call_parser='gemma4',
+        reasoning_parser='gemma4',
+        default_chat_template_kwargs={'enable_thinking': True},
+        max_model_len=32768,
+        dtype='bfloat16' if (torch.cuda.is_available() and torch.cuda.is_bf16_supported()) else 'auto',
+        gpu_memory_utilization=0.90,
+        enable_auto_tool_choice=True,
+        enable_lora=bool(adapters),
+        max_loras=8,
+        max_lora_rank=128,
+        tensor_parallel_size=tp_size,
+        startup_timeout=60 * 20,
+    )
+    server_instance = VllmServer(vllm_cfg, adapter_manifest=adapters)
+    server_instance.start()
+    print(f'vLLM ready on {server_instance.base_url}; GPU tensor parallelism={tp_size}')
+    models = server_instance.create_model_registry(
+        aliases=[MODEL_ALIAS], model_prefix='openai/', api_key=INFERENCE_API_KEY,
+    )
+
+## 7. Audit the installed timeout behavior and select commit-disjoint public cases
+
+The 0.18 notebook's source makes a specific claim about verification timeout. The installed harness version is the authority. This cell records timeout-related verifier source statements for audit; it never edits the harness. Both agents get identical budgets. Development chooses a candidate; a disjoint confirmation set evaluates that frozen choice.
+
+An eight-minute cap is **not** a guaranteed 12-hour aggregate fit: 120 timeouts would take 16 hours before setup. The sample reports finishing under 12 hours, but its attached outputs do not prove that timing claim. The evaluator records observed time and prints a conservative projection that includes validation time. That projection is not the competition's exact Phase-1-only runtime.
+
+if RUN_PUBLIC_EVALUATION:
+    import inspect
+    import swegemma.harness.verification as verification
+    verifier_path=Path(inspect.getfile(verification))
+    lines=verifier_path.read_text().splitlines()
+    audit=[]
+    for i,line in enumerate(lines):
+        if 'timeout' in line.lower():
+            audit.append(dict(line=i+1,context='\n'.join(lines[max(0,i-2):min(len(lines),i+3)])))
+    (WORK/'verifier_timeout_audit.json').write_text(json.dumps(audit,indent=2))
+    print('Installed verification timeout references:',json.dumps(audit,indent=2)[:10000])
+
+    PREVIOUS_IDS=set('fastapi_14986 fastapi_14371 fastapi_14605 fastapi_14266 rich_3470 rich_3506 rich_3953 requests_7502 fastapi_5624 fastapi_14479 fastapi_14349 rich_3278 rich_3454 rich_3105 requests_7328 httpx_3672'.split())
+    prior_commits=set((t.repo,t.base_commit) for t in tasks if t.instance_id in PREVIOUS_IDS)
+    def split_tasks(quotas,seed,excluded_commits):
+        used=set(excluded_commits);chosen=[];rng=random.Random(seed)
+        for repo,count in quotas.items():
+            bucket=sorted([t for t in tasks if t.repo==repo and (t.repo,t.base_commit) not in used],key=lambda t:t.instance_id)
+            rng.shuffle(bucket);added=0
+            for t in bucket:
+                key=(t.repo,t.base_commit)
+                if key in used:continue
+                chosen.append(t);used.add(key);added+=1
+                if added==count:break
+            if added!=count:raise ValueError('Insufficient unused base commits: '+repo)
+        return chosen
+    quotas={'fastapi/fastapi':4,'Textualize/rich':3,'psf/requests':1}
+    DEV_TASKS=split_tasks(quotas,98171,prior_commits)
+    HOLDOUT_TASKS=split_tasks(quotas,71029,prior_commits | set((t.repo,t.base_commit) for t in DEV_TASKS))
+    assert not set((t.repo,t.base_commit) for t in DEV_TASKS) & set((t.repo,t.base_commit) for t in HOLDOUT_TASKS)
+    print('Paired development:',[t.instance_id for t in DEV_TASKS])
+    print('Frozen-choice confirmation:',[t.instance_id for t in HOLDOUT_TASKS])
+
+## 8. Official evaluator and separate failure diagnostics
+
+if RUN_PUBLIC_EVALUATION:
+    import yaml
+    import asyncio
+    import concurrent.futures
+    import dataclasses
+    import re
+    import time
+    from datetime import datetime, timezone
+    import pandas as pd
+    from google.adk.agents.context_cache_config import ContextCacheConfig
+    from google.adk.apps._configs import EventsCompactionConfig
+    from swegemma.config import EvalConfig, build_submission_limits
+    from swegemma.evaluate import Evaluator
+
+    def run_sync(coro_or_fn, *args, **kwargs):
+        """Official notebook's event-loop-safe coroutine runner."""
+        fn = (lambda: coro_or_fn(*args, **kwargs)) if callable(coro_or_fn) else (lambda: coro_or_fn)
+        try:
+            loop = asyncio.get_running_loop()
+        except RuntimeError:
+            loop = None
+        if loop is not None and loop.is_running():
+            with concurrent.futures.ThreadPoolExecutor(max_workers=1) as pool:
+                return pool.submit(lambda: asyncio.run(fn())).result()
+        return asyncio.run(fn())
+
+    limits, gen_constraints = build_submission_limits()
+
+    def patch_paths(patch):
+        """Extract changed paths from a git diff without exposing patch contents."""
+        return [b for a, b in re.findall(r'^diff --git a/(.*?) b/(.*?)$',
+                                         patch, flags=re.MULTILINE)]
+
+    def is_test_path(path):
+        parts = Path(path).parts
+        name = Path(path).name
+        return (any(part.lower() in ('test','tests','__tests__') for part in parts) or name.startswith('test_') or
+                name.endswith('_test.py') or name in {'conftest.py', 'pytest.ini'})
+
+    def make_evaluator(agent_dir, result_tag):
+        section = yaml.safe_load((agent_dir / 'eval_config.yaml').read_text())['evaluation']
+        submission_adapters = discover_adapters(str(agent_dir),
+            adapter_extensions=ALLOWED_ADAPTER_EXTENSIONS)
+        config = EvalConfig(
+            tasks_path=TASKS_PATH,
+            snapshots_dir=DATA_DIR / 'snapshots',
+            results_dir=WORK / 'results' / result_tag,
+            submission_dir=agent_dir,
+            models=models,
+            sandbox='subprocess',
+            timeout_seconds=int(section['timeout_seconds']),
+            max_time_minutes=float(section['max_time_minutes']),
+            max_tool_calls=int(section['max_tool_calls']),
+            max_turns=int(section['max_turns']),
+            limits=limits,
+            generation_constraints=gen_constraints,
+            adapter_manifest=submission_adapters,
+            context_cache_config=ContextCacheConfig(
+                min_tokens=2048, ttl_seconds=1800, cache_intervals=10),
+            events_compaction_config=EventsCompactionConfig(
+                compaction_interval=15, overlap_size=2,
+                token_threshold=14336, event_retention_size=5),
+            graph_dir=GRAPH_DIR,
+            embeddings_dir=EMBEDDINGS_DIR,
+            wheels_dir=DATA_DIR / 'wheels',
+            verbose=False,
+        )
+        return Evaluator(config)
+
+    def eval_tasks(label, agent_dir, subset):
+        evaluator = make_evaluator(agent_dir, label)
+        rows = []
+        for i, task in enumerate(subset, start=1):
+            print(f'[{label} {i}/{len(subset)}] {task.instance_id}', flush=True)
+            started = time.monotonic()
+            try:
+                result = run_sync(evaluator.evaluate_task, task=task,
+                                  task_index=i, total_tasks=len(subset))
+                patch = result.agent_patch or ''
+                changed = patch_paths(patch)
+                bad_paths = [p for p in changed if is_test_path(p)]
+                agent_problem = str(getattr(result, 'agent_error', '') or '')
+                evaluator_problem = str(getattr(result, 'error', '') or '')
+                problem = (agent_problem + ' ' + evaluator_problem).strip()[:800]
+                config_failure = bool(re.search(
+                    r'Context variable not found|SubmissionValidationError|'
+                    r'MissingRootConfigError', problem))
+                test_patch_conflict = bool(re.search(
+                    r'Failed to apply test[_ .]patch|test[_ .]patch.*does not apply',
+                    problem, re.IGNORECASE))
+                agent_patch_conflict = bool(re.search(
+                    r'Failed to apply agent[_ .]patch', problem, re.IGNORECASE))
+                row = dict(variant=label, id=task.instance_id, repo=task.repo,
+                           resolved=bool(result.resolved), patch_chars=len(patch),
+                           tool_calls=result.tool_calls,
+                           test_exit_code=result.test_exit_code,
+                           duration_seconds=result.duration_seconds,
+                           test_files_touched=int(bool(bad_paths)),
+                           test_paths=','.join(bad_paths)[:300],
+                           agent_error=problem,
+                           budget_exhausted=bool(re.search(r'timed out|timeout|turns budget',problem,re.I)),
+                           failure_stage=('resolved' if result.resolved else
+                                          'agent_config' if config_failure else
+                                          'test_patch_conflict' if test_patch_conflict else
+                                          'agent_patch_conflict' if agent_patch_conflict else
+                                          'timeout' if re.search(r'timed out|timeout|time budget', problem, re.I) else
+                                          'turn_budget' if re.search(r'turns budget|turn.*exceed', problem, re.I) else
+                                          'no_patch' if not patch else 'verification'),
+                           infra_error=config_failure, error='')
+            except Exception as exc:
+                row = dict(variant=label, id=task.instance_id, repo=task.repo,
+                           resolved=False, patch_chars=0, tool_calls=None,
+                           test_exit_code=None, duration_seconds=round(time.monotonic()-started, 1),
+                           test_files_touched=0, test_paths='',
+                           agent_error='', budget_exhausted=False, failure_stage='infrastructure',
+                           infra_error=True, error=f'{type(exc).__name__}: {exc}'[:400])
+                print('  Infrastructure/evaluation error:', row['error'], flush=True)
+            if row['infra_error']:
+                raise RuntimeError('Structural/config evaluation failure; stop comparison: '+str(row))
+            rows.append(row)
+            print('  resolved={resolved} patch={patch_chars} chars tools={tool_calls} '
+                  'seconds={duration_seconds:.1f} stage={failure_stage} '
+                  'test_edit={test_files_touched}'.format(**row), flush=True)
+            pd.DataFrame(rows).to_json(WORK / f'{label}_progress.json',
+                                       orient='records', indent=2)
+        return pd.DataFrame(rows)
+
+    def summary(frame):
+        return dict(n=len(frame), resolved=int(frame.resolved.sum()),
+                    rate=float(frame.resolved.mean()),
+                    no_patch=int((frame.patch_chars == 0).sum()),
+                    test_edits=int(frame.test_files_touched.sum()),
+                    test_patch_conflicts=int((frame.failure_stage == 'test_patch_conflict').sum()),
+                    agent_patch_conflicts=int((frame.failure_stage == 'agent_patch_conflict').sum()),
+                    mean_seconds=float(frame.duration_seconds.mean()),
+                    infra_errors=int(frame.infra_error.sum()),
+                    agent_errors=int(frame.agent_error.astype(bool).sum()))
+
+## 9. Paired evaluation, confirmation, and evidence-based export
+
+DEV_RESULTS=dict(); HOLDOUT_RESULTS=dict()
+if RUN_PUBLIC_EVALUATION:
+    for variant,folder in AGENT_DIRS.items():
+        DEV_RESULTS[variant]=eval_tasks('v8_dev_'+variant,folder,DEV_TASKS)
+        print(variant,summary(DEV_RESULTS[variant]))
+    # The proven user-reported baseline wins all resolution ties. Do not select
+    # an unproven replacement merely because it emits larger/nonempty patches.
+    baseline_wins=int(DEV_RESULTS['baseline_018'].resolved.sum())
+    new_wins=int(DEV_RESULTS['contract_repair_v8'].resolved.sum())
+    SELECTED='contract_repair_v8' if new_wins>baseline_wins else 'baseline_018'
+    print('Frozen development choice:',SELECTED)
+    HOLDOUT_RESULTS[SELECTED]=eval_tasks('v8_holdout_'+SELECTED,AGENT_DIRS[SELECTED],HOLDOUT_TASKS)
+    print('Confirmation:',summary(HOLDOUT_RESULTS[SELECTED]))
+
+ZIP_HASH=export_zip(FILE_SETS[SELECTED],ZIP_PATH)
+CARD=dict(version='v8_single_agent_contract_repair',selected=SELECTED,
+    public_evaluation_executed=RUN_PUBLIC_EVALUATION,
+    user_reported_scores=dict(previous=0.08,baseline=0.18),
+    budgets=BUDGET,archive_sha256=ZIP_HASH,
+    known_limit='8-minute cap does not guarantee 12-hour aggregate runtime; GPU/private score unverified.',
+    config_hashes=dict((k,hashlib.sha256(json.dumps(v,sort_keys=True).encode()).hexdigest()) for k,v in FILE_SETS.items()))
+if RUN_PUBLIC_EVALUATION:
+    CARD['development']=dict((k,summary(v)) for k,v in DEV_RESULTS.items())
+    CARD['confirmation']=dict((k,summary(v)) for k,v in HOLDOUT_RESULTS.items())
+    CARD['development_ids']=[t.instance_id for t in DEV_TASKS]
+    CARD['confirmation_ids']=[t.instance_id for t in HOLDOUT_TASKS]
+    observed=DEV_RESULTS[SELECTED]
+    # Includes fresh sandbox validation, hence intentionally conservative.
+    CARD['projected_120_task_end_to_end_hours']=float(observed.duration_seconds.mean()*120/3600)
+    print('Conservative end-to-end projection:',CARD['projected_120_task_end_to_end_hours'],'h')
+(WORK/'experiment_card_v8.json').write_text(json.dumps(CARD,indent=2))
+print(json.dumps(CARD,indent=2))
+print('Final submission:',ZIP_PATH,'compressed bytes:',ZIP_PATH.stat().st_size)
+print('Measured new leaderboard score: unavailable; no score is fabricated.')

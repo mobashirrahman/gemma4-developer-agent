@@ -1,0 +1,93 @@
+{
+  "task_id": "fastapi_14463",
+  "repo": "fastapi/fastapi",
+  "source_files": 683,
+  "gold_existing_source_files": [
+    "fastapi/openapi/utils.py"
+  ],
+  "eligible": true,
+  "identifier_count": 18,
+  "identifiers": [
+    "anyOf",
+    "content",
+    "model",
+    "Union",
+    "responses",
+    "examples",
+    "ref",
+    "additional_response",
+    "route",
+    "copy",
+    "process_response",
+    "FastAPI",
+    "deep_dict_update",
+    "OpenAPI",
+    "BaseModel",
+    "ModelA",
+    "ModelB",
+    "model_json_schema"
+  ],
+  "seconds": 1.418885393999517,
+  "rankings": {
+    "first_identifier": {
+      "top10": [
+        "fastapi/openapi/models.py",
+        "fastapi/openapi/utils.py"
+      ],
+      "hit@1": false,
+      "hit@5": true,
+      "hit@10": true
+    },
+    "identifier_counts": {
+      "top10": [
+        "fastapi/openapi/utils.py",
+        "fastapi/routing.py",
+        "fastapi/openapi/models.py",
+        "fastapi/applications.py",
+        "fastapi/_compat/v2.py",
+        "fastapi/dependencies/utils.py",
+        "fastapi/utils.py",
+        "fastapi/param_functions.py",
+        "fastapi/params.py",
+        "fastapi/security/api_key.py"
+      ],
+      "hit@1": true,
+      "hit@5": true,
+      "hit@10": true
+    },
+    "bm25": {
+      "top10": [
+        "fastapi/openapi/utils.py",
+        "fastapi/applications.py",
+        "fastapi/openapi/models.py",
+        "fastapi/routing.py",
+        "fastapi/param_functions.py",
+        "fastapi/security/oauth2.py",
+        "fastapi/utils.py",
+        "fastapi/params.py",
+        "fastapi/security/open_id_connect_url.py",
+        "docs_src/extending_openapi/tutorial001_py39.py"
+      ],
+      "hit@1": true,
+      "hit@5": true,
+      "hit@10": true
+    },
+    "fusion": {
+      "top10": [
+        "fastapi/openapi/utils.py",
+        "fastapi/applications.py",
+        "fastapi/routing.py",
+        "fastapi/openapi/models.py",
+        "fastapi/param_functions.py",
+        "fastapi/utils.py",
+        "fastapi/_compat/v2.py",
+        "fastapi/params.py",
+        "fastapi/security/oauth2.py",
+        "fastapi/security/api_key.py"
+      ],
+      "hit@1": true,
+      "hit@5": true,
+      "hit@10": true
+    }
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "task_id": "fastapi_9555",
+  "repo": "fastapi/fastapi",
+  "source_files": 763,
+  "gold_existing_source_files": [
+    "fastapi/dependencies/models.py"
+  ],
+  "eligible": true,
+  "identifier_count": 23,
+  "identifiers": [
+    "solve_dependencies",
+    "functools",
+    "cache",
+    "RuntimeError",
+    "cannot",
+    "reuse",
+    "already",
+    "awaited",
+    "coroutine",
+    "reawaitable",
+    "__wrapped__",
+    "lru_cache_wrapper",
+    "AttributeError",
+    "object",
+    "attribute",
+    "foo",
+    "inspect",
+    "unwrap",
+    "FastAPI",
+    "ParamSpec",
+    "TypeVar",
+    "BaseSettings",
+    "get_settings"
+  ],
+  "seconds": 1.5795431369915605,
+  "rankings": {
+    "first_identifier": {
+      "top10": [
+        "fastapi/dependencies/utils.py",
+        "fastapi/routing.py"
+      ],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    },
+    "identifier_counts": {
+      "top10": [
+        "fastapi/routing.py",
+        "fastapi/dependencies/utils.py",
+        "fastapi/applications.py",
+        "fastapi/datastructures.py",
+        "scripts/notify_translations.py",
+        "scripts/docs.py",
+        "docs_src/app_testing/tutorial004.py",
+        "fastapi/security/api_key.py",
+        "fastapi/security/http.py",
+        "docs_src/app_testing/app_b/main.py"
+      ],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    },
+    "bm25": {
+      "top10": [
+        "fastapi/datastructures.py",
+        "fastapi/concurrency.py",
+        "fastapi/background.py",
+        "fastapi/dependencies/utils.py",
+        "fastapi/dependencies/models.py",
+        "fastapi/security/http.py",
+        "fastapi/routing.py",
+        "fastapi/exceptions.py",
+        "fastapi/security/api_key.py",
+        "fastapi/applications.py"
+      ],
+      "hit@1": false,
+      "hit@5": true,
+      "hit@10": true
+    },
+    "fusion": {
+      "top10": [
+        "fastapi/datastructures.py",
+        "fastapi/dependencies/utils.py",
+        "fastapi/routing.py",
+        "fastapi/applications.py",
+        "fastapi/security/http.py",
+        "fastapi/security/api_key.py",
+        "scripts/docs.py",
+        "fastapi/background.py",
+        "scripts/notify_translations.py",
+        "fastapi/exceptions.py"
+      ],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    }
+  }
+}

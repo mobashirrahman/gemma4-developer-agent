@@ -1,0 +1,63 @@
+{
+  "notebook": "mdmobashirrahman/gemma-4-paired-edit-recovery",
+  "launched_version": 2,
+  "source_sha256": "ce7e15afa577188e444af5ab7a98ed3a7ed290ed1c1725231d174dd7406d2e55",
+  "manifest": {
+    "created_at": "2026-10-11T21:52:29.738162+00:00",
+    "experiment": "paired-edit-recovery-v1",
+    "model": "gemma-4-31b-it-qat-w4a16-ct",
+    "candidate_task_ids": [
+      "requests_6592",
+      "rich_2725",
+      "fastapi_14361",
+      "requests_6757",
+      "rich_3278",
+      "fastapi_14266"
+    ],
+    "arms": {
+      "budget_fit": {
+        "agent.yaml": "680799291cc7d156d06fb7bfb5577f683ccc0d555b00e8ddb662d577f9bfa5e4",
+        "configs/sampling.yaml": "571a934e89911734927533f1d36cbcc7b8d493592febe63b217e911cf7ed4926",
+        "eval_config.yaml": "916cf6cb34a6cc3de39837fa72cac681599b9ac2a3ee0b893adadfd36474c531",
+        "prompts/system.md": "475cc9b7fcc0dc295532f5cb5e1928f26a491f501837ad08b1c79bdbe1a3eaa4"
+      },
+      "edit_recovery": {
+        "agent.yaml": "680799291cc7d156d06fb7bfb5577f683ccc0d555b00e8ddb662d577f9bfa5e4",
+        "configs/sampling.yaml": "571a934e89911734927533f1d36cbcc7b8d493592febe63b217e911cf7ed4926",
+        "eval_config.yaml": "916cf6cb34a6cc3de39837fa72cac681599b9ac2a3ee0b893adadfd36474c531",
+        "prompts/system.md": "079b044e4d9c5e21b27f15d9b898cb36babf9100ae5743d7eb12cfff2e6ce9f1"
+      }
+    },
+    "constant_settings": {
+      "temperature": 0.2,
+      "top_p": 0.95,
+      "thinking_budget": 4096,
+      "include_thoughts": true,
+      "max_output_tokens": 8192,
+      "max_tool_calls": 28,
+      "max_time_minutes": 8,
+      "max_turns": 80,
+      "timeout_seconds": 240
+    },
+    "changed_factor": "System prompt edit protocol; all other files identical",
+    "screen": "Gold patch must pass; empty patch must fail with failing tests, not collection/setup errors",
+    "sampling_note": "Six diagnostic tasks from three repositories; selected before outcomes. Not an unbiased accuracy estimate.",
+    "session_hard_limit_seconds": 10800,
+    "session_soft_limit_seconds": 9000,
+    "maximum_gpu_quota_hours": 6,
+    "docker_image": "gcr.io/kaggle-private-byod/python@sha256:37c64f7dd9c54116ecd1bcc88817c5469b88387388fade02bfa8bf3fc647d461"
+  },
+  "launches": [
+    {
+      "version": 1,
+      "outcome": "ERROR before model loading",
+      "cause": "Default Docker image Python 3.13; official binary wheels cp312",
+      "notebook_execution_seconds_to_error": 11.45
+    },
+    {
+      "version": 2,
+      "outcome": "RUNNING at last check",
+      "fix": "Pinned official starter Docker image"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "task_id": "fastapi_14246",
+  "repo": "fastapi/fastapi",
+  "source_files": 758,
+  "gold_existing_source_files": [
+    "fastapi/_compat/v2.py"
+  ],
+  "eligible": true,
+  "identifier_count": 0,
+  "identifiers": [],
+  "seconds": 1.7366607880685478,
+  "rankings": {
+    "first_identifier": {
+      "top10": [],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    },
+    "identifier_counts": {
+      "top10": [],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    },
+    "bm25": {
+      "top10": [
+        "fastapi/openapi/constants.py",
+        "fastapi/security/base.py",
+        "scripts/playwright/separate_openapi_schemas/image05.py",
+        "scripts/playwright/separate_openapi_schemas/image01.py",
+        "scripts/playwright/separate_openapi_schemas/image04.py",
+        "scripts/playwright/separate_openapi_schemas/image02.py",
+        "docs_src/events/tutorial003.py",
+        "scripts/playwright/separate_openapi_schemas/image03.py",
+        "docs_src/path_params/tutorial005.py",
+        "fastapi/encoders.py"
+      ],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    },
+    "fusion": {
+      "top10": [
+        "fastapi/openapi/constants.py",
+        "fastapi/security/base.py",
+        "scripts/playwright/separate_openapi_schemas/image05.py",
+        "scripts/playwright/separate_openapi_schemas/image01.py",
+        "scripts/playwright/separate_openapi_schemas/image04.py",
+        "scripts/playwright/separate_openapi_schemas/image02.py",
+        "docs_src/events/tutorial003.py",
+        "scripts/playwright/separate_openapi_schemas/image03.py",
+        "docs_src/path_params/tutorial005.py",
+        "fastapi/encoders.py"
+      ],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    }
+  }
+}

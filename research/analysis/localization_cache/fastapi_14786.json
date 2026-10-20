@@ -1,0 +1,94 @@
+{
+  "task_id": "fastapi_14786",
+  "repo": "fastapi/fastapi",
+  "source_files": 685,
+  "gold_existing_source_files": [
+    "fastapi/security/utils.py"
+  ],
+  "eligible": true,
+  "identifier_count": 13,
+  "identifiers": [
+    "Authorization",
+    "b64token",
+    "strip",
+    "scheme",
+    "Bearer",
+    "credentials",
+    "xxx",
+    "get_authorization_scheme_param",
+    "fastapi",
+    "security",
+    "utils",
+    "FastAPI",
+    "read_current_user"
+  ],
+  "seconds": 1.4311185230035335,
+  "rankings": {
+    "first_identifier": {
+      "top10": [
+        "fastapi/openapi/docs.py",
+        "fastapi/security/http.py",
+        "fastapi/security/oauth2.py",
+        "fastapi/security/open_id_connect_url.py",
+        "scripts/contributors.py",
+        "scripts/notify_translations.py",
+        "scripts/people.py",
+        "scripts/sponsors.py"
+      ],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    },
+    "identifier_counts": {
+      "top10": [
+        "fastapi/security/http.py",
+        "fastapi/security/oauth2.py",
+        "fastapi/security/api_key.py",
+        "docs_src/security/tutorial006_an_py39.py",
+        "docs_src/security/tutorial006_py39.py",
+        "docs_src/security/tutorial007_an_py39.py",
+        "docs_src/security/tutorial007_py39.py",
+        "fastapi/openapi/utils.py",
+        "fastapi/security/open_id_connect_url.py",
+        "fastapi/param_functions.py"
+      ],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    },
+    "bm25": {
+      "top10": [
+        "fastapi/security/http.py",
+        "fastapi/security/oauth2.py",
+        "fastapi/security/api_key.py",
+        "fastapi/security/open_id_connect_url.py",
+        "docs_src/authentication_error_status_code/tutorial001_an_py39.py",
+        "fastapi/param_functions.py",
+        "fastapi/security/__init__.py",
+        "docs_src/security/tutorial006_an_py39.py",
+        "fastapi/security/utils.py",
+        "docs_src/security/tutorial006_py39.py"
+      ],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": true
+    },
+    "fusion": {
+      "top10": [
+        "fastapi/security/http.py",
+        "fastapi/security/oauth2.py",
+        "fastapi/security/api_key.py",
+        "docs_src/security/tutorial006_an_py39.py",
+        "fastapi/security/open_id_connect_url.py",
+        "docs_src/security/tutorial006_py39.py",
+        "fastapi/param_functions.py",
+        "docs_src/authentication_error_status_code/tutorial001_an_py39.py",
+        "docs_src/security/tutorial007_an_py39.py",
+        "docs_src/security/tutorial007_py39.py"
+      ],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    }
+  }
+}

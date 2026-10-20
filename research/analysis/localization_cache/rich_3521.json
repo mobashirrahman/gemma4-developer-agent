@@ -1,0 +1,66 @@
+{
+  "task_id": "rich_3521",
+  "repo": "Textualize/rich",
+  "source_files": 124,
+  "gold_existing_source_files": [
+    "rich/segment.py"
+  ],
+  "eligible": true,
+  "identifier_count": 1,
+  "identifiers": [
+    "split_cells"
+  ],
+  "seconds": 0.541157313156873,
+  "rankings": {
+    "first_identifier": {
+      "top10": [
+        "rich/segment.py"
+      ],
+      "hit@1": true,
+      "hit@5": true,
+      "hit@10": true
+    },
+    "identifier_counts": {
+      "top10": [
+        "rich/segment.py"
+      ],
+      "hit@1": true,
+      "hit@5": true,
+      "hit@10": true
+    },
+    "bm25": {
+      "top10": [
+        "rich/segment.py",
+        "rich/progress_bar.py",
+        "rich/align.py",
+        "rich/padding.py",
+        "rich/screen.py",
+        "tools/profile_divide.py",
+        "rich/live_render.py",
+        "rich/control.py",
+        "rich/bar.py",
+        "benchmarks/benchmarks.py"
+      ],
+      "hit@1": true,
+      "hit@5": true,
+      "hit@10": true
+    },
+    "fusion": {
+      "top10": [
+        "rich/segment.py",
+        "rich/progress_bar.py",
+        "rich/align.py",
+        "rich/padding.py",
+        "rich/screen.py",
+        "tools/profile_divide.py",
+        "rich/live_render.py",
+        "rich/control.py",
+        "rich/bar.py",
+        "benchmarks/benchmarks.py"
+      ],
+      "hit@1": true,
+      "hit@5": true,
+      "hit@10": true
+    }
+  }
+}

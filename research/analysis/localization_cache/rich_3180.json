@@ -1,0 +1,61 @@
+{
+  "task_id": "rich_3180",
+  "repo": "Textualize/rich",
+  "source_files": 124,
+  "gold_existing_source_files": [
+    "rich/_wrap.py",
+    "rich/cells.py"
+  ],
+  "eligible": true,
+  "identifier_count": 0,
+  "identifiers": [],
+  "seconds": 0.5355811510235071,
+  "rankings": {
+    "first_identifier": {
+      "top10": [],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    },
+    "identifier_counts": {
+      "top10": [],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    },
+    "bm25": {
+      "top10": [
+        "rich/traceback.py",
+        "rich/box.py",
+        "rich/panel.py",
+        "rich/rule.py",
+        "rich/__init__.py",
+        "rich/text.py",
+        "rich/table.py",
+        "rich/constrain.py",
+        "rich/bar.py",
+        "rich/console.py"
+      ],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    },
+    "fusion": {
+      "top10": [
+        "rich/traceback.py",
+        "rich/box.py",
+        "rich/panel.py",
+        "rich/rule.py",
+        "rich/__init__.py",
+        "rich/text.py",
+        "rich/table.py",
+        "rich/constrain.py",
+        "rich/bar.py",
+        "rich/console.py"
+      ],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    }
+  }
+}

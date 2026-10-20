@@ -1,0 +1,19 @@
+name: shortlist_setup
+model: gemma-4-31b-it-qat-w4a16-ct
+instruction: !include ../prompts/setup.md
+tools:
+  - run_command
+  - read_file
+  - edit_file
+  - write_file
+  - get_status
+  - submit_patch
+  - get_code_neighbors
+  - search_similar_code
+  - get_code_subgraph
+skills:
+  - skills/shortlist
+output_key: shortlist_setup_reply
+disallow_transfer_to_parent: true
+disallow_transfer_to_peers: true
+generate_content_config: !include ../configs/setup_sampling.yaml

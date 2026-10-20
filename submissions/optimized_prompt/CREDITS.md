@@ -1,0 +1,1 @@
+Archive shell from verracodeguacas/gemma-4-agent-budget-fit-single-agent (Apache-2.0). System prompt optimized by a GPT-6 Luna subagent session on 15 October 2026 from the baseline prompt, the public SuperAgent protocol (matterhorn3838), and measured failure-mode evidence; provenance in research/raw/optimized_prompt_provenance.json. Unscored candidate.

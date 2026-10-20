@@ -1,0 +1,6 @@
+{
+  "adk_materialization_cwd_fixture": "PASS",
+  "installed_helper_sha256": "3a0153355a1bb7996792aaba88677291c469b5b596eef92f78af3e56878a3cad",
+  "live_candidate": "sample.py",
+  "no_added_tracked_changes": true
+}

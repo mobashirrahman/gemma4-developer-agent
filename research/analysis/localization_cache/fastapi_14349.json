@@ -1,0 +1,60 @@
+{
+  "task_id": "fastapi_14349",
+  "repo": "fastapi/fastapi",
+  "source_files": 761,
+  "gold_existing_source_files": [
+    "fastapi/_compat/v2.py"
+  ],
+  "eligible": true,
+  "identifier_count": 0,
+  "identifiers": [],
+  "seconds": 1.3099869040306658,
+  "rankings": {
+    "first_identifier": {
+      "top10": [],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    },
+    "identifier_counts": {
+      "top10": [],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    },
+    "bm25": {
+      "top10": [
+        "fastapi/openapi/models.py",
+        "fastapi/_compat/v2.py",
+        "fastapi/_compat/__init__.py",
+        "fastapi/_compat/may_v1.py",
+        "fastapi/_compat/v1.py",
+        "fastapi/datastructures.py",
+        "docs_src/path_operation_advanced_configuration/tutorial006.py",
+        "fastapi/openapi/utils.py",
+        "fastapi/param_functions.py",
+        "fastapi/encoders.py"
+      ],
+      "hit@1": false,
+      "hit@5": true,
+      "hit@10": true
+    },
+    "fusion": {
+      "top10": [
+        "fastapi/openapi/models.py",
+        "fastapi/_compat/v2.py",
+        "fastapi/_compat/__init__.py",
+        "fastapi/_compat/may_v1.py",
+        "fastapi/_compat/v1.py",
+        "fastapi/datastructures.py",
+        "docs_src/path_operation_advanced_configuration/tutorial006.py",
+        "fastapi/openapi/utils.py",
+        "fastapi/param_functions.py",
+        "fastapi/encoders.py"
+      ],
+      "hit@1": false,
+      "hit@5": true,
+      "hit@10": true
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "compiled_agent": "swe_agent",
+  "models": [
+    "gemma-4-31b-it-qat-w4a16-ct"
+  ],
+  "compiler": "adk-submission 0.2.13",
+  "google_adk": "1.36.1",
+  "scope": "Official schema/compiler with placeholder host tools; no model inference or score measured",
+  "sha256": "633ab3a25a6707288ec77b801500956c5fc47d57896fdf416c4ac64139281285",
+  "bytes": 3612,
+  "source": "verracodeguacas/gemma-4-agent-budget-fit-single-agent",
+  "variant": "verification_protocol",
+  "public_score_evidence": "Own submission 57085975 scored 0.18 public on Kaggle; matches the independently reported 0.18 for this exact archive"
+}

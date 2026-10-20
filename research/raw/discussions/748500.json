@@ -1,0 +1,61 @@
+{
+  "topic": {
+    "id": 748500,
+    "title": "Contest standstill",
+    "url": "/competitions/gemma-4-developer-agent/discussion/748500",
+    "postDate": "2026-10-12T10:21:55.539888900Z",
+    "authorName": "Nir Aberman",
+    "authorUrl": "https://www.kaggle.com/niraberman",
+    "votes": 1,
+    "commentCount": 6,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Dear Competition Managers,</p>\n<p>\u200bI greatly appreciate your hard work and dedication in addressing the recent technical challenges facing the competition. That being said, I would be most grateful for your perspective on a few ongoing issues.</p>\n<p>\u200bCurrently, submissions take up to two days to be scored, during which time further submissions are blocked. Furthermore, GPU usage hours are being recorded at double the actual rate, causing participants to hit their limits and wait a full week for the counter to reset. Consequently, our ability to actively participate has slowed to a virtual standstill.</p>\n<p>\u200bGiven that we are currently unable to make progress without your guidance, I would truly appreciate any update or clarification you could provide on these matters.</p>\n<p>\u200bWith highest regards</p>"
+  },
+  "comments": [
+    {
+      "id": 3537417,
+      "authorName": "Johnny Foulds",
+      "postDate": "2026-10-12T14:26:40.627Z",
+      "content": "<p>In my opinion, the contest is not at a standstill. \nI think the following might be true:</p>\n<ol>\n<li>The competition is really hard, and I don't think anyone is going to win by just tweaking a few prompts.</li>\n<li>Everybody faces these same issues, including a limit to how many submissions they can get through and how many Kaggle resources they can use. I also don't think further appeals or piling on will change this or be productive.</li>\n<li>I think many may have realised by now that this is a \"pay-to-win\" competition. If you don't own or hire GPUs for your own offline experimentation, you can't hope to get very far.</li>\n<li>And even if we can do daily submissions again, they still take 12 hours to run and score and, honestly, give very little usable feedback, plus the statistical noise makes it even less useful (too few tasks), so you can't actually use it as a training signal unless you manage to make big leaps.</li>\n</ol>\n<p>PS. I don't claim to be some kind of self-proclaimed expert, and my LB score sucks. So this is purely my opinion based on what I have seen since the competition started; take it with a grain of salt.</p>",
+      "votes": 4,
+      "replies": [
+        {
+          "id": 3537420,
+          "authorName": "Nir Aberman",
+          "postDate": "2026-10-12T14:37:03.763Z",
+          "content": "<p>\u200bI appreciate your candor and agree with parts of your response, though I also place a high value on transparency. Had the competition been intended specifically for those with resources beyond the average participant\u2014rather than an accessible competition for everyone\u2014it would have been helpful to know this in advance.</p>\n<p>\u200bNevertheless, like most participants, I will make the effort for the sheer enjoyment and the challenge itself.</p>\n<p>\u200bThank you for taking the time to reply.</p>\n<p>\u200bBest regards</p>"
+        },
+        {
+          "id": 3537428,
+          "authorName": "Yurnero",
+          "postDate": "2026-10-12T14:51:11.137Z",
+          "content": "<p>very good points. </p>\n<p>Regarding your 3rd point. I think it's unlikely to end up in the top-5 or maybe even in the top-10 without some nice amount of compute. I guess ~$1000 or access to a permanent cluster is a prerequisite. </p>\n<p>But who knows\u2026 We are allowed to tune smaller models now. Maybe some good techniques can help small models compete successfully with big ones</p>",
+          "votes": 1,
+          "replies": [
+            {
+              "id": 3537448,
+              "authorName": "Nir Aberman",
+              "postDate": "2026-10-12T15:37:20.467Z",
+              "content": "<p>I would not presume to match the Masters or participants with far greater resources and capabilities than my own, but I will certainly try! :-]</p>",
+              "votes": 1
+            },
+            {
+              "id": 3537455,
+              "authorName": "Avery Wright",
+              "postDate": "2026-10-12T15:54:13.173Z",
+              "content": "<p>Does your submission currently use LoRa? If so, do you own hardware sufficient for the 31b training runs? Or are you renting?</p>"
+            },
+            {
+              "id": 3537457,
+              "authorName": "Avery Wright",
+              "postDate": "2026-10-12T15:58:37.803Z",
+              "content": "<p>And if you own, do you want a teammate \ud83e\udd23</p>"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "next_page_token": ""
+}

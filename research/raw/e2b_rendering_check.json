@@ -1,0 +1,9 @@
+{
+  "snapshot": "/scratch/mdra00001/cache/huggingface/hub/models--unsloth--gemma-4-E2B-it/snapshots/d36bdd3855c82a6a1a23f7c459b749f5724ae75d",
+  "tokenizer_class": "GemmaTokenizer",
+  "text_render": "ok",
+  "text_sample": "<bos><|turn>user\nFix the failing test in rich/table.py.<turn|>\n<|turn>model\nI will inspect the file first.<turn|>\n",
+  "tools_render": "ok",
+  "tools_sample": "<bos><|turn>system\n<|tool>declaration:run_command{description:<|\"|>Run a shell command in the workspace.<|\"|>,parameters:{properties:{command:{type:<|\"|>STRING<|\"|>}},required:[<|\"|>command<|\"|>],type:<|\"|>OBJECT<|\"|>}}<tool|><turn|>\n<|turn>user\nFix it.<turn|>\n<|turn>model\n<|tool_call>call:run_command{\"command\": \"ls\"}<tool_call|><|tool_response>response:run_command{value:<|\"|>{\"status\": \"ok\", \"stdout\": \"file.py\"}<|\"|>}<tool_response|>",
+  "dataset_tokens_all_messages": 77655
+}

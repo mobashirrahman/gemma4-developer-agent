@@ -1,0 +1,15 @@
+{
+  "topic": {
+    "id": 748400,
+    "title": "Local Environment Evaluation Issue",
+    "url": "/competitions/gemma-4-developer-agent/discussion/748400",
+    "postDate": "2026-10-11T20:00:52.241Z",
+    "authorName": "Varun Gandhi",
+    "authorUrl": "https://www.kaggle.com/vgandhi13",
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Hello, I am trying to set up the environment locally (not on Kaggle infra). I am not using docker and instead running using subprocess sandbox. Firstly, unlike the docker sandbox the harness is using the same parent environment for all tasks in the subprocess setting. Secondly, after adding a fix for that, I tried running all 129 tasks and a lot of them were having dependency issues with the wheels provided and the way the tasks are set up. They pytests weren't passing even after applying the gold patch.</p>\n<p>One thing I am trying to do is to fix the harness and the dependency issues myself. Am I doing something wrong? For people who have faced similar issues, what did you end up doing?</p>\n<p>To the moderators, could these issues please be fixed or have they already been addressed some where else?</p>\n<p>Any insights would be really helpful so that I can start putting my efforts in agent development instead. Thank you!</p>"
+  },
+  "comments": [],
+  "next_page_token": ""
+}

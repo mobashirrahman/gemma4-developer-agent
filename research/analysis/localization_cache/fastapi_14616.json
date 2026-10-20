@@ -1,0 +1,82 @@
+{
+  "task_id": "fastapi_14616",
+  "repo": "fastapi/fastapi",
+  "source_files": 685,
+  "gold_existing_source_files": [
+    "fastapi/dependencies/utils.py"
+  ],
+  "eligible": true,
+  "identifier_count": 10,
+  "identifiers": [
+    "Json",
+    "list",
+    "str",
+    "Form",
+    "getlist",
+    "metadata",
+    "FieldInfo",
+    "FastAPI",
+    "TypeError",
+    "UploadFile"
+  ],
+  "seconds": 1.7855891471263021,
+  "rankings": {
+    "first_identifier": {
+      "top10": [],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    },
+    "identifier_counts": {
+      "top10": [
+        "fastapi/dependencies/utils.py",
+        "fastapi/param_functions.py",
+        "fastapi/params.py",
+        "fastapi/routing.py",
+        "fastapi/_compat/v2.py",
+        "fastapi/applications.py",
+        "fastapi/security/oauth2.py",
+        "fastapi/utils.py",
+        "fastapi/_compat/shared.py",
+        "fastapi/datastructures.py"
+      ],
+      "hit@1": true,
+      "hit@5": true,
+      "hit@10": true
+    },
+    "bm25": {
+      "top10": [
+        "docs_src/request_files/tutorial003_an_py39.py",
+        "fastapi/_compat/v2.py",
+        "docs_src/request_files/tutorial002_an_py39.py",
+        "docs_src/request_files/tutorial003_py39.py",
+        "docs_src/request_files/tutorial002_py39.py",
+        "fastapi/_compat/shared.py",
+        "fastapi/encoders.py",
+        "fastapi/dependencies/utils.py",
+        "fastapi/datastructures.py",
+        "fastapi/applications.py"
+      ],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": true
+    },
+    "fusion": {
+      "top10": [
+        "fastapi/_compat/v2.py",
+        "fastapi/dependencies/utils.py",
+        "fastapi/_compat/shared.py",
+        "fastapi/param_functions.py",
+        "fastapi/routing.py",
+        "fastapi/applications.py",
+        "docs_src/request_files/tutorial003_an_py39.py",
+        "fastapi/encoders.py",
+        "fastapi/datastructures.py",
+        "fastapi/security/oauth2.py"
+      ],
+      "hit@1": false,
+      "hit@5": true,
+      "hit@10": true
+    }
+  }
+}

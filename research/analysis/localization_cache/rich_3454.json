@@ -1,0 +1,60 @@
+{
+  "task_id": "rich_3454",
+  "repo": "Textualize/rich",
+  "source_files": 124,
+  "gold_existing_source_files": [
+    "rich/highlighter.py"
+  ],
+  "eligible": true,
+  "identifier_count": 0,
+  "identifiers": [],
+  "seconds": 0.532085089944303,
+  "rankings": {
+    "first_identifier": {
+      "top10": [],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    },
+    "identifier_counts": {
+      "top10": [],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    },
+    "bm25": {
+      "top10": [
+        "rich/containers.py",
+        "rich/_wrap.py",
+        "rich/highlighter.py",
+        "rich/json.py",
+        "rich/markdown.py",
+        "rich/console.py",
+        "rich/__init__.py",
+        "rich/panel.py",
+        "rich/logging.py",
+        "rich/traceback.py"
+      ],
+      "hit@1": false,
+      "hit@5": true,
+      "hit@10": true
+    },
+    "fusion": {
+      "top10": [
+        "rich/containers.py",
+        "rich/_wrap.py",
+        "rich/highlighter.py",
+        "rich/json.py",
+        "rich/markdown.py",
+        "rich/console.py",
+        "rich/__init__.py",
+        "rich/panel.py",
+        "rich/logging.py",
+        "rich/traceback.py"
+      ],
+      "hit@1": false,
+      "hit@5": true,
+      "hit@10": true
+    }
+  }
+}

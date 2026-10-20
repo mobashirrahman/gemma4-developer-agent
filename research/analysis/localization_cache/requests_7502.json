@@ -1,0 +1,64 @@
+{
+  "task_id": "requests_7502",
+  "repo": "psf/requests",
+  "source_files": 22,
+  "gold_existing_source_files": [
+    "src/requests/models.py"
+  ],
+  "eligible": true,
+  "identifier_count": 2,
+  "identifiers": [
+    "_encode_files",
+    "__getattr__"
+  ],
+  "seconds": 0.11944623687304556,
+  "rankings": {
+    "first_identifier": {
+      "top10": [
+        "src/requests/models.py"
+      ],
+      "hit@1": true,
+      "hit@5": true,
+      "hit@10": true
+    },
+    "identifier_counts": {
+      "top10": [
+        "src/requests/models.py",
+        "src/requests/structures.py"
+      ],
+      "hit@1": true,
+      "hit@5": true,
+      "hit@10": true
+    },
+    "bm25": {
+      "top10": [
+        "src/requests/models.py",
+        "src/requests/structures.py",
+        "src/requests/compat.py",
+        "src/requests/__init__.py",
+        "docs/_themes/flask_theme_support.py",
+        "src/requests/utils.py",
+        "src/requests/sessions.py",
+        "src/requests/adapters.py"
+      ],
+      "hit@1": true,
+      "hit@5": true,
+      "hit@10": true
+    },
+    "fusion": {
+      "top10": [
+        "src/requests/models.py",
+        "src/requests/structures.py",
+        "src/requests/compat.py",
+        "src/requests/__init__.py",
+        "docs/_themes/flask_theme_support.py",
+        "src/requests/utils.py",
+        "src/requests/sessions.py",
+        "src/requests/adapters.py"
+      ],
+      "hit@1": true,
+      "hit@5": true,
+      "hit@10": true
+    }
+  }
+}

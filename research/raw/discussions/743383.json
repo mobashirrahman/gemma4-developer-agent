@@ -1,0 +1,55 @@
+{
+  "topic": {
+    "id": 743383,
+    "title": "Rules: Only LORA allowed?",
+    "url": "/competitions/gemma-4-developer-agent/discussion/743383",
+    "postDate": "2026-09-25T20:22:57.264191900Z",
+    "authorName": "Vladrad_",
+    "authorUrl": "https://www.kaggle.com/vladradd",
+    "votes": 1,
+    "commentCount": 5,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Hello! I was curious whether the rules allow only LoRA adapters, or whether we can use other methods as long as the base model is the correct one?</p>\n<p>thanks</p>"
+  },
+  "comments": [
+    {
+      "id": 3528316,
+      "authorName": "Ryan Holbrook",
+      "postDate": "2026-09-25T20:33:42.767Z",
+      "content": "<p>Our evaluation system in this competition is only able to accept LoRA adapters.</p>",
+      "votes": 2,
+      "replies": [
+        {
+          "id": 3528317,
+          "authorName": "Vladrad_",
+          "postDate": "2026-09-25T20:38:06.733Z",
+          "content": "<p>So If I pre-train and post-train a 120B coder variant of gemma 4 you would not allow it into the competition? </p>",
+          "replies": [
+            {
+              "id": 3528363,
+              "authorName": "Justin Scott",
+              "postDate": "2026-09-26T00:16:50.423Z",
+              "content": "<p>I'm a competitor but here are the <a href=\"https://ai.google.dev/gemma/docs/tune\" target=\"_blank\">Gemma Docs</a> on tuning. Using Lora with swappable heads is likely the best path. </p>",
+              "votes": 1
+            },
+            {
+              "id": 3528430,
+              "authorName": "Vladrad_",
+              "postDate": "2026-09-26T04:22:24.427Z",
+              "content": "<p>I have my own methods ive been working on for about a year now. I can provide weights.</p>"
+            },
+            {
+              "id": 3528749,
+              "authorName": "Ryan Holbrook",
+              "postDate": "2026-09-26T11:46:00.320Z",
+              "content": "<p>It's not against the rules per se, it's just that our system isn't configured to run it. For one, we don't have the GPUs. The system is configured to accept LoRA adapters, so if you tried to submit it, the script would just throw an error. We chose to accept LoRA adapters to allow some amount of finetuning while also keeping submission file sizes moderate and for being more accessible under the hardware people are likely to have access to.</p>",
+              "votes": 1
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "next_page_token": ""
+}

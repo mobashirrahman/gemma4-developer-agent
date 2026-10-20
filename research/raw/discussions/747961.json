@@ -1,0 +1,63 @@
+{
+  "topic": {
+    "id": 747961,
+    "title": "Submission running for 2 days",
+    "url": "/competitions/gemma-4-developer-agent/discussion/747961",
+    "postDate": "2026-10-10T03:30:56.160Z",
+    "authorName": "SeaGoat",
+    "authorUrl": "https://www.kaggle.com/vbandaru",
+    "votes": 3,
+    "commentCount": 7,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>One of my submission is running for 2 days.i thought there was a time limit of 12 hours.</p>"
+  },
+  "comments": [
+    {
+      "id": 3536323,
+      "authorName": "karims",
+      "postDate": "2026-10-10T05:45:56.587Z",
+      "content": "<p>For me its running for a day now and no clue what is happening.</p>",
+      "votes": 1
+    },
+    {
+      "id": 3536506,
+      "authorName": "Ayush Thakur",
+      "postDate": "2026-10-10T14:56:22.237Z",
+      "content": "<p>they eventually pass and you get a score. happened twice so far with me.</p>"
+    },
+    {
+      "id": 3536413,
+      "authorName": "Charles Norton",
+      "postDate": "2026-10-10T10:35:16.807Z",
+      "content": "<p>same here!</p>"
+    },
+    {
+      "id": 3536354,
+      "authorName": "Raizel Kaewhawong",
+      "postDate": "2026-10-10T06:53:01.223Z",
+      "content": "<p><img src=\"https://www.googleapis.com/download/storage/v1/b/kaggle-forum-message-attachments/o/inbox%2F37170011%2F17858502a9447bd9cb902270263f9ad1%2F2026-10-10-135228_hyprshot.png?generation=1791615168068421&amp;alt=media\" alt=\"\"></p>\n<p>LOL same I'm gonna die from old age</p>"
+    },
+    {
+      "id": 3536344,
+      "authorName": "vovshvl",
+      "postDate": "2026-10-10T06:33:50.240Z",
+      "content": "<p>The limit was extended due to the high demand and it should be done in 2 days (that isn't a promise just an estimation) </p>",
+      "replies": [
+        {
+          "id": 3536351,
+          "postDate": "2026-10-10T06:49:36.770Z",
+          "replies": [
+            {
+              "id": 3536358,
+              "authorName": "vovshvl",
+              "postDate": "2026-10-10T07:21:05.857Z",
+              "content": "<p>That isnt an assumption, u can check the discussion, the time for grading is still 12 hours but now we get a lot of time to be queued thats why our submissions are taking longer without crashing </p>"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "next_page_token": ""
+}

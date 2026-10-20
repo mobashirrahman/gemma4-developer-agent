@@ -1,0 +1,2931 @@
+{
+  "created_at": "2026-10-15T08:49:18.680711+00:00",
+  "records": [
+    {
+      "instance_id": "astropy__astropy-12907",
+      "repo": "astropy/astropy",
+      "checkout": "/scratch/mdra00001/tmp/opencode/swebench_probe/astropy__astropy-12907",
+      "gold_files": [
+        "astropy/modeling/separable.py"
+      ],
+      "variants": {
+        "full": {
+          "top10": [
+            "astropy/modeling/separable.py",
+            "astropy/modeling/utils.py",
+            "astropy/modeling/core.py",
+            "astropy/convolution/convolve.py",
+            "astropy/modeling/fitting.py",
+            "astropy/modeling/mappings.py",
+            "astropy/modeling/functional_models.py",
+            "astropy/modeling/polynomial.py",
+            "astropy/modeling/tabular.py",
+            "astropy/modeling/rotations.py"
+          ],
+          "hit@1": true,
+          "hit@5": true,
+          "hit@10": true,
+          "coverage@10": 1.0,
+          "all_gold@10": true
+        },
+        "title_only": {
+          "top10": [
+            "astropy/modeling/separable.py",
+            "astropy/modeling/utils.py",
+            "astropy/modeling/core.py",
+            "astropy/io/misc/asdf/tags/transform/basic.py",
+            "astropy/modeling/mappings.py",
+            "astropy/io/misc/asdf/tags/transform/compound.py",
+            "astropy/stats/info_theory.py",
+            "astropy/modeling/fitting.py",
+            "astropy/modeling/bounding_box.py",
+            "astropy/convolution/utils.py"
+          ],
+          "hit@1": true,
+          "hit@5": true,
+          "hit@10": true,
+          "coverage@10": 1.0,
+          "all_gold@10": true
+        }
+      },
+      "seconds": 5.9
+    },
+    {
+      "instance_id": "astropy__astropy-14182",
+      "repo": "astropy/astropy",
+      "checkout": "/scratch/mdra00001/tmp/opencode/swebench_probe/astropy__astropy-14182",
+      "gold_files": [
+        "astropy/io/ascii/rst.py"
+      ],
+      "variants": {
+        "full": {
+          "top10": [
+            "astropy/io/ascii/core.py",
+            "astropy/io/ascii/ui.py",
+            "astropy/io/ascii/fixedwidth.py",
+            "astropy/io/fits/convenience.py",
+            "astropy/io/fits/scripts/fitsheader.py",
+            "astropy/io/ascii/html.py",
+            "astropy/config/configuration.py",
+            "astropy/io/fits/util.py",
+            "astropy/io/ascii/docs.py",
+            "astropy/extern/configobj/validate.py"
+          ],
+          "hit@1": false,
+          "hit@5": false,
+          "hit@10": false,
+          "coverage@10": 0.0,
+          "all_gold@10": false
+        },
+        "title_only": {
+          "top10": [
+            "astropy/io/fits/diff.py",
+            "astropy/io/ascii/html.py",
+            "astropy/table/pprint.py",
+            "astropy/io/fits/hdu/table.py",
+            "astropy/io/ascii/cds.py",
+            "astropy/table/meta.py",
+            "astropy/io/ascii/basic.py",
+            "astropy/table/scripts/showtable.py",
+            "astropy/io/ascii/core.py",
+            "astropy/io/votable/table.py"
+          ],
+          "hit@1": false,
+          "hit@5": false,
+          "hit@10": false,
+          "coverage@10": 0.0,
+          "all_gold@10": false
+        }
+      },
+      "seconds": 5.3
+    },
+    {
+      "instance_id": "astropy__astropy-14365",
+      "repo": "astropy/astropy",
+      "checkout": "/scratch/mdra00001/tmp/opencode/swebench_probe/astropy__astropy-14365",
+      "gold_files": [
+        "astropy/io/ascii/qdp.py"
+      ],
+      "variants": {
+        "full": {
+          "top10": [
+            "astropy/io/ascii/qdp.py",
+            "astropy/io/ascii/ui.py",
+            "astropy/io/fits/convenience.py",
+            "astropy/io/ascii/ipac.py",
+            "astropy/coordinates/sky_coordinate.py",
+            "astropy/io/votable/table.py",
+            "astropy/io/ascii/ecsv.py",
+            "astropy/io/ascii/cds.py",
+            "astropy/utils/iers/iers.py",
+            "astropy/io/ascii/core.py"
+          ],
+          "hit@1": true,
+          "hit@5": true,
+          "hit@10": true,
+          "coverage@10": 1.0,
+          "all_gold@10": true
+        },
+        "title_only": {
+          "top10": [
+            "astropy/io/ascii/qdp.py",
+            "astropy/io/ascii/__init__.py",
+            "astropy/io/ascii/latex.py",
+            "astropy/io/fits/column.py",
+            "astropy/io/fits/convenience.py",
+            "astropy/io/fits/diff.py",
+            "astropy/io/ascii/daophot.py",
+            "astropy/io/ascii/sextractor.py",
+            "astropy/time/formats.py",
+            "astropy/cosmology/io/html.py"
+          ],
+          "hit@1": true,
+          "hit@5": true,
+          "hit@10": true,
+          "coverage@10": 1.0,
+          "all_gold@10": true
+        }
+      },
+      "seconds": 5.6
+    },
+    {
+      "instance_id": "astropy__astropy-14995",
+      "repo": "astropy/astropy",
+      "checkout": "/scratch/mdra00001/tmp/opencode/swebench_probe/astropy__astropy-14995",
+      "gold_files": [
+        "astropy/nddata/mixins/ndarithmetic.py"
+      ],
+      "variants": {
+        "full": {
+          "top10": [
+            "astropy/nddata/mixins/ndarithmetic.py",
+            "astropy/config/configuration.py",
+            "astropy/convolution/convolve.py",
+            "astropy/io/fits/util.py",
+            "astropy/coordinates/sky_coordinate.py",
+            "astropy/coordinates/earth.py",
+            "astropy/nddata/nduncertainty.py",
+            "astropy/nddata/ccddata.py",
+            "astropy/modeling/fitting.py",
+            "astropy/table/column.py"
+          ],
+          "hit@1": true,
+          "hit@5": true,
+          "hit@10": true,
+          "coverage@10": 1.0,
+          "all_gold@10": true
+        },
+        "title_only": {
+          "top10": [
+            "astropy/nddata/mixins/ndarithmetic.py",
+            "astropy/nddata/nduncertainty.py",
+            "astropy/nddata/compat.py",
+            "astropy/nddata/ccddata.py",
+            "astropy/nddata/decorators.py",
+            "astropy/nddata/nddata.py",
+            "astropy/nddata/mixins/ndslicing.py",
+            "astropy/nddata/__init__.py",
+            "astropy/nddata/nddata_withmixins.py",
+            "astropy/nddata/bitmask.py"
+          ],
+          "hit@1": true,
+          "hit@5": true,
+          "hit@10": true,
+          "coverage@10": 1.0,
+          "all_gold@10": true
+        }
+      },
+      "seconds": 5.4
+    },
+    {
+      "instance_id": "astropy__astropy-6938",
+      "repo": "astropy/astropy",
+      "checkout": "/scratch/mdra00001/tmp/opencode/swebench_probe/astropy__astropy-6938",
+      "gold_files": [
+        "astropy/io/fits/fitsrec.py"
+      ],
+      "variants": {
+        "full": {
+          "top10": [
+            "astropy/io/fits/fitsrec.py",
+            "astropy/io/fits/column.py",
+            "astropy/io/fits/util.py",
+            "astropy/io/fits/hdu/table.py",
+            "astropy/io/fits/header.py",
+            "astropy/io/fits/hdu/compressed.py",
+            "astropy/coordinates/baseframe.py",
+            "astropy/units/quantity.py",
+            "astropy/utils/decorators.py",
+            "astropy/io/fits/hdu/hdulist.py"
+          ],
+          "hit@1": true,
+          "hit@5": true,
+          "hit@10": true,
+          "coverage@10": 1.0,
+          "all_gold@10": true
+        },
+        "title_only": {
+          "top10": [
+            "astropy/io/fits/util.py",
+            "astropy/visualization/scripts/fits2bitmap.py",
+            "astropy/modeling/blackbody.py",
+            "astropy/io/fits/card.py",
+            "astropy/io/fits/hdu/table.py",
+            "astropy/io/fits/convenience.py",
+            "astropy/table/row.py",
+            "astropy/io/fits/scripts/fitscheck.py",
+            "astropy/units/format/cds.py",
+            "astropy/io/fits/__init__.py"
+          ],
+          "hit@1": false,
+          "hit@5": false,
+          "hit@10": false,
+          "coverage@10": 0.0,
+          "all_gold@10": false
+        }
+      },
+      "seconds": 4.7
+    },
+    {
+      "instance_id": "django__django-10914",
+      "repo": "django/django",
+      "checkout": "/scratch/mdra00001/tmp/opencode/swebench_probe/django__django-10914",
+      "gold_files": [
+        "django/conf/global_settings.py"
+      ],
+      "variants": {
+        "full": {
+          "top10": [
+            "django/conf/global_settings.py",
+            "django/core/files/uploadedfile.py",
+            "django/core/files/storage.py",
+            "django/core/files/uploadhandler.py",
+            "django/core/files/temp.py",
+            "django/contrib/staticfiles/finders.py",
+            "django/contrib/staticfiles/storage.py",
+            "django/contrib/staticfiles/management/commands/collectstatic.py",
+            "django/core/management/commands/makemessages.py",
+            "django/http/request.py"
+          ],
+          "hit@1": true,
+          "hit@5": true,
+          "hit@10": true,
+          "coverage@10": 1.0,
+          "all_gold@10": true
+        },
+        "title_only": {
+          "top10": [
+            "django/core/cache/backends/base.py",
+            "django/contrib/gis/gdal/raster/base.py",
+            "django/db/migrations/questioner.py",
+            "django/middleware/clickjacking.py",
+            "django/contrib/sites/management.py",
+            "django/conf/global_settings.py",
+            "django/core/cache/__init__.py",
+            "django/contrib/gis/management/commands/ogrinspect.py",
+            "django/contrib/gis/utils/ogrinspect.py",
+            "docs/conf.py"
+          ],
+          "hit@1": false,
+          "hit@5": false,
+          "hit@10": true,
+          "coverage@10": 1.0,
+          "all_gold@10": true
+        }
+      },
+      "seconds": 5.4
+    },
+    {
+      "instance_id": "django__django-10924",
+      "repo": "django/django",
+      "checkout": "/scratch/mdra00001/tmp/opencode/swebench_probe/django__django-10924",
+      "gold_files": [
+        "django/db/models/fields/__init__.py"
+      ],
+      "variants": {
+        "full": {
+          "top10": [
+            "django/db/models/fields/__init__.py",
+            "django/contrib/auth/models.py",
+            "django/contrib/auth/migrations/0001_initial.py",
+            "django/core/files/storage.py",
+            "django/db/models/fields/files.py",
+            "django/contrib/auth/forms.py",
+            "django/db/migrations/recorder.py",
+            "django/contrib/contenttypes/migrations/0001_initial.py",
+            "django/db/backends/base/schema.py",
+            "django/contrib/flatpages/migrations/0001_initial.py"
+          ],
+          "hit@1": true,
+          "hit@5": true,
+          "hit@10": true,
+          "coverage@10": 1.0,
+          "all_gold@10": true
+        },
+        "title_only": {
+          "top10": [
+            "django/forms/fields.py",
+            "django/db/models/fields/__init__.py",
+            "django/db/backends/mysql/base.py",
+            "django/db/backends/sqlite3/base.py",
+            "django/db/backends/postgresql/base.py",
+            "django/db/backends/oracle/base.py",
+            "django/contrib/postgres/fields/jsonb.py",
+            "django/contrib/admin/utils.py",
+            "django/urls/utils.py",
+            "django/core/handlers/exception.py"
+          ],
+          "hit@1": false,
+          "hit@5": true,
+          "hit@10": true,
+          "coverage@10": 1.0,
+          "all_gold@10": true
+        }
+      },
+      "seconds": 6.4
+    },
+    {
+      "instance_id": "django__django-11001",
+      "repo": "django/django",
+      "checkout": "/scratch/mdra00001/tmp/opencode/swebench_probe/django__django-11001",
+      "gold_files": [
+        "django/db/models/sql/compiler.py"
+      ],
+      "variants": {
+        "full": {
+          "top10": [
+            "django/db/models/sql/compiler.py",
+            "django/db/models/expressions.py",
+            "django/db/models/sql/query.py",
+            "django/db/models/query.py",
+            "django/contrib/admin/views/main.py",
+            "django/db/models/base.py",
+            "django/db/models/fields/files.py",
+            "django/contrib/admin/options.py",
+            "django/core/management/commands/dumpdata.py",
+            "django/db/models/fields/__init__.py"
+          ],
+          "hit@1": true,
+          "hit@5": true,
+          "hit@10": true,
+          "coverage@10": 1.0,
+          "all_gold@10": true
+        },
+        "title_only": {
+          "top10": [
+            "django/db/models/sql/compiler.py",
+            "django/db/models/expressions.py",
+            "django/db/models/sql/query.py",
+            "django/db/models/query.py",
+            "django/contrib/admin/views/main.py",
+            "django/contrib/auth/backends.py",
+            "django/db/models/base.py",
+            "django/db/backends/base/creation.py",
+            "django/contrib/admin/options.py",
+            "django/contrib/admin/filters.py"
+          ],
+          "hit@1": true,
+          "hit@5": true,
+          "hit@10": true,
+          "coverage@10": 1.0,
+          "all_gold@10": true
+        }
+      },
+      "seconds": 5.1
+    },
+    {
+      "instance_id": "django__django-11019",
+      "repo": "django/django",
+      "checkout": "/scratch/mdra00001/tmp/opencode/swebench_probe/django__django-11019",
+      "gold_files": [
+        "django/forms/widgets.py"
+      ],
+      "variants": {
+        "full": {
+          "top10": [
+            "django/contrib/auth/forms.py",
+            "django/db/backends/mysql/introspection.py",
+            "django/forms/widgets.py",
+            "django/db/backends/base/features.py",
+            "django/contrib/admin/options.py",
+            "django/db/models/fields/__init__.py",
+            "django/db/backends/oracle/introspection.py",
+            "django/db/backends/sqlite3/introspection.py",
+            "django/forms/fields.py",
+            "django/contrib/auth/models.py"
+          ],
+          "hit@1": false,
+          "hit@5": true,
+          "hit@10": true,
+          "coverage@10": 1.0,
+          "all_gold@10": true
+        },
+        "title_only": {
+          "top10": [
+            "django/forms/widgets.py",
+            "django/conf/global_settings.py",
+            "django/forms/forms.py",
+            "django/core/management/commands/makemigrations.py",
+            "django/contrib/admin/actions.py",
+            "django/template/context_processors.py",
+            "django/forms/formsets.py",
+            "django/contrib/admin/options.py",
+            "django/contrib/contenttypes/management/__init__.py",
+            "django/contrib/admin/helpers.py"
+          ],
+          "hit@1": true,
+          "hit@5": true,
+          "hit@10": true,
+          "coverage@10": 1.0,
+          "all_gold@10": true
+        }
+      },
+      "seconds": 4.8
+    },
+    {
+      "instance_id": "django__django-11039",
+      "repo": "django/django",
+      "checkout": "/scratch/mdra00001/tmp/opencode/swebench_probe/django__django-11039",
+      "gold_files": [
+        "django/core/management/commands/sqlmigrate.py"
+      ],
+      "variants": {
+        "full": {
+          "top10": [
+            "django/core/management/commands/sqlmigrate.py",
+            "django/core/management/base.py",
+            "django/db/backends/base/schema.py",
+            "django/db/migrations/loader.py",
+            "django/db/backends/base/features.py",
+            "django/db/backends/base/operations.py",
+            "django/db/migrations/writer.py",
+            "django/db/backends/postgresql/features.py",
+            "django/core/management/commands/createcachetable.py",
+            "django/db/backends/sqlite3/features.py"
+          ],
+          "hit@1": true,
+          "hit@5": true,
+          "hit@10": true,
+          "coverage@10": 1.0,
+          "all_gold@10": true
+        },
+        "title_only": {
+          "top10": [
+            "django/core/management/commands/sqlmigrate.py",
+            "django/db/migrations/migration.py",
+            "django/db/transaction.py",
+            "django/db/backends/base/base.py",
+            "django/db/backends/oracle/features.py",
+            "django/db/migrations/operations/base.py",
+            "django/db/backends/mysql/features.py",
+            "django/views/decorators/clickjacking.py",
+            "django/db/backends/postgresql/features.py",
+            "django/db/backends/oracle/base.py"
+          ],
+          "hit@1": true,
+          "hit@5": true,
+          "hit@10": true,
+          "coverage@10": 1.0,
+          "all_gold@10": true
+        }
+      },
+      "seconds": 4.7
+    },
+    {
+      "instance_id": "pallets__flask-4045",
+      "repo": "pallets/flask",
+      "checkout": "/scratch/mdra00001/tmp/opencode/swebench_probe/pallets__flask-4045",
+      "gold_files": [
+        "src/flask/blueprints.py"
+      ],
+      "variants": {
+        "full": {
+          "top10": [
+            "src/flask/scaffold.py",
+            "src/flask/blueprints.py",
+            "src/flask/app.py",
+            "src/flask/helpers.py",
+            "src/flask/debughelpers.py",
+            "src/flask/ctx.py",
+            "src/flask/sessions.py",
+            "src/flask/cli.py",
+            "src/flask/wrappers.py",
+            "src/flask/json/tag.py"
+          ],
+          "hit@1": false,
+          "hit@5": true,
+          "hit@10": true,
+          "coverage@10": 1.0,
+          "all_gold@10": true
+        },
+        "title_only": {
+          "top10": [
+            "src/flask/helpers.py",
+            "src/flask/scaffold.py",
+            "src/flask/app.py",
+            "src/flask/templating.py",
+            "src/flask/debughelpers.py",
+            "src/flask/ctx.py",
+            "src/flask/sessions.py",
+            "src/flask/blueprints.py",
+            "src/flask/wrappers.py",
+            "src/flask/cli.py"
+          ],
+          "hit@1": false,
+          "hit@5": false,
+          "hit@10": true,
+          "coverage@10": 1.0,
+          "all_gold@10": true
+        }
+      },
+      "seconds": 0.3
+    },
+    {
+      "instance_id": "pallets__flask-4992",
+      "repo": "pallets/flask",
+      "checkout": "/scratch/mdra00001/tmp/opencode/swebench_probe/pallets__flask-4992",
+      "gold_files": [
+        "src/flask/config.py"
+      ],
+      "variants": {
+        "full": {
+          "top10": [
+            "src/flask/config.py",
+            "src/flask/app.py",
+            "src/flask/scaffold.py",
+            "src/flask/cli.py",
+            "src/flask/helpers.py",
+            "src/flask/json/provider.py",
+            "src/flask/json/__init__.py",
+            "src/flask/testing.py",
+            "src/flask/blueprints.py",
+            "src/flask/sessions.py"
+          ],
+          "hit@1": true,
+          "hit@5": true,
+          "hit@10": true,
+          "coverage@10": 1.0,
+          "all_gold@10": true
+        },
+        "title_only": {
+          "top10": [
+            "src/flask/config.py",
+            "src/flask/app.py",
+            "src/flask/helpers.py",
+            "src/flask/json/__init__.py",
+            "src/flask/scaffold.py",
+            "src/flask/cli.py",
+            "src/flask/json/provider.py",
+            "src/flask/sessions.py",
+            "src/flask/wrappers.py",
+            "src/flask/debughelpers.py"
+          ],
+          "hit@1": true,
+          "hit@5": true,
+          "hit@10": true,
+          "coverage@10": 1.0,
+          "all_gold@10": true
+        }
+      },
+      "seconds": 0.3
+    },
+    {
+      "instance_id": "pallets__flask-5063",
+      "repo": "pallets/flask",
+      "checkout": "/scratch/mdra00001/tmp/opencode/swebench_probe/pallets__flask-5063",
+      "gold_files": [
+        "src/flask/cli.py"
+      ],
+      "variants": {
+        "full": {
+          "top10": [
+            "src/flask/app.py",
+            "src/flask/blueprints.py",
+            "src/flask/sessions.py",
+            "src/flask/testing.py",
+            "src/flask/cli.py",
+            "src/flask/helpers.py",
+            "src/flask/scaffold.py",
+            "examples/tutorial/flaskr/__init__.py",
+            "src/flask/config.py",
+            "src/flask/wrappers.py"
+          ],
+          "hit@1": false,
+          "hit@5": true,
+          "hit@10": true,
+          "coverage@10": 1.0,
+          "all_gold@10": true
+        },
+        "title_only": {
+          "top10": [
+            "src/flask/app.py",
+            "src/flask/sessions.py",
+            "src/flask/blueprints.py",
+            "src/flask/helpers.py",
+            "src/flask/cli.py",
+            "src/flask/globals.py",
+            "src/flask/ctx.py",
+            "src/flask/testing.py",
+            "src/flask/logging.py",
+            "docs/conf.py"
+          ],
+          "hit@1": false,
+          "hit@5": true,
+          "hit@10": true,
+          "coverage@10": 1.0,
+          "all_gold@10": true
+        }
+      },
+      "seconds": 1.3
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-18869",
+      "repo": "matplotlib/matplotlib",
+      "checkout": "/scratch/mdra00001/tmp/opencode/swebench_probe/matplotlib__matplotlib-18869",
+      "gold_files": [
+        "lib/matplotlib/__init__.py"
+      ],
+      "variants": {
+        "full": {
+          "top10": [
+            "lib/matplotlib/__init__.py",
+            "doc/conf.py",
+            "lib/matplotlib/font_manager.py",
+            "lib/matplotlib/figure.py",
+            "lib/matplotlib/backends/backend_pdf.py",
+            "lib/matplotlib/sankey.py",
+            "setup.py",
+            "lib/matplotlib/sphinxext/plot_directive.py",
+            "lib/matplotlib/image.py",
+            "lib/matplotlib/backends/backend_cairo.py"
+          ],
+          "hit@1": true,
+          "hit@5": true,
+          "hit@10": true,
+          "coverage@10": 1.0,
+          "all_gold@10": true
+        },
+        "title_only": {
+          "top10": [
+            "setupext.py",
+            "lib/matplotlib/__init__.py",
+            "lib/matplotlib/texmanager.py",
+            "lib/matplotlib/figure.py",
+            "lib/mpl_toolkits/mplot3d/axis3d.py",
+            "tutorials/introductory/usage.py",
+            "lib/matplotlib/font_manager.py",
+            "lib/matplotlib/backends/backend_gtk3.py",
+            "lib/matplotlib/backends/backend_pdf.py",
+            "doc/conf.py"
+          ],
+          "hit@1": false,
+          "hit@5": true,
+          "hit@10": true,
+          "coverage@10": 1.0,
+          "all_gold@10": true
+        }
+      },
+      "seconds": 1.9
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-22711",
+      "repo": "matplotlib/matplotlib",
+      "checkout": "/scratch/mdra00001/tmp/opencode/swebench_probe/matplotlib__matplotlib-22711",
+      "gold_files": [
+        "lib/matplotlib/widgets.py"
+      ],
+      "variants": {
+        "full": {
+          "top10": [
+            "lib/matplotlib/widgets.py",
+            "lib/matplotlib/axes/_axes.py",
+            "lib/matplotlib/pyplot.py",
+            "lib/matplotlib/figure.py",
+            "lib/mpl_toolkits/mplot3d/axes3d.py",
+            "lib/matplotlib/backend_bases.py",
+            "lib/matplotlib/axes/_base.py",
+            "lib/matplotlib/colorbar.py",
+            "lib/matplotlib/colors.py",
+            "lib/matplotlib/axis.py"
+          ],
+          "hit@1": true,
+          "hit@5": true,
+          "hit@10": true,
+          "coverage@10": 1.0,
+          "all_gold@10": true
+        },
+        "title_only": {
+          "top10": [
+            "lib/matplotlib/widgets.py",
+            "examples/widgets/range_slider.py",
+            "examples/widgets/slider_demo.py",
+            "examples/widgets/slider_snap_demo.py",
+            "lib/matplotlib/backends/backend_qtagg.py",
+            "lib/matplotlib/_animation_data.py",
+            "lib/matplotlib/colors.py",
+            "tools/triage_tests.py",
+            "lib/matplotlib/backends/_backend_tk.py",
+            "lib/matplotlib/backends/qt_editor/_formlayout.py"
+          ],
+          "hit@1": true,
+          "hit@5": true,
+          "hit@10": true,
+          "coverage@10": 1.0,
+          "all_gold@10": true
+        }
+      },
+      "seconds": 2.2
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-22835",
+      "repo": "matplotlib/matplotlib",
+      "checkout": "/scratch/mdra00001/tmp/opencode/swebench_probe/matplotlib__matplotlib-22835",
+      "gold_files": [
+        "lib/matplotlib/artist.py"
+      ],
+      "variants": {
+        "full": {
+          "top10": [
+            "tutorials/colors/colormapnorms.py",
+            "lib/matplotlib/artist.py",
+            "lib/matplotlib/colorbar.py",
+            "lib/matplotlib/colors.py",
+            "lib/matplotlib/cm.py",
+            "lib/matplotlib/__init__.py",
+            "lib/matplotlib/backend_bases.py",
+            "lib/matplotlib/image.py",
+            "lib/matplotlib/axes/_axes.py",
+            "lib/matplotlib/contour.py"
+          ],
+          "hit@1": false,
+          "hit@5": true,
+          "hit@10": true,
+          "coverage@10": 1.0,
+          "all_gold@10": true
+        },
+        "title_only": {
+          "top10": [
+            "lib/matplotlib/artist.py",
+            "lib/matplotlib/backend_bases.py",
+            "tutorials/colors/colorbar_only.py",
+            "lib/matplotlib/cm.py",
+            "lib/matplotlib/colorbar.py",
+            "lib/matplotlib/image.py",
+            "lib/matplotlib/collections.py",
+            "lib/matplotlib/backends/qt_editor/figureoptions.py",
+            "lib/matplotlib/contour.py",
+            "tutorials/introductory/quick_start.py"
+          ],
+          "hit@1": true,
+          "hit@5": true,
+          "hit@10": true,
+          "coverage@10": 1.0,
+          "all_gold@10": true
+        }
+      },
+      "seconds": 6.7
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-23299",
+      "repo": "matplotlib/matplotlib",
+      "checkout": "/scratch/mdra00001/tmp/opencode/swebench_probe/matplotlib__matplotlib-23299",
+      "gold_files": [
+        "lib/matplotlib/__init__.py"
+      ],
+      "variants": {
+        "full": {
+          "top10": [
+            "lib/matplotlib/pyplot.py",
+            "lib/matplotlib/__init__.py",
+            "lib/matplotlib/backend_bases.py",
+            "lib/matplotlib/backends/backend_nbagg.py",
+            "lib/matplotlib/_pylab_helpers.py",
+            "lib/matplotlib/sphinxext/plot_directive.py",
+            "lib/matplotlib/backends/backend_qt.py",
+            "lib/matplotlib/backends/backend_pdf.py",
+            "lib/matplotlib/backends/backend_pgf.py",
+            "tutorials/text/pgf.py"
+          ],
+          "hit@1": false,
+          "hit@5": true,
+          "hit@10": true,
+          "coverage@10": 1.0,
+          "all_gold@10": true
+        },
+        "title_only": {
+          "top10": [
+            "lib/matplotlib/pyplot.py",
+            "lib/matplotlib/__init__.py",
+            "lib/matplotlib/animation.py",
+            "lib/matplotlib/backends/backend_agg.py",
+            "lib/matplotlib/backends/backend_pgf.py",
+            "lib/matplotlib/backend_tools.py",
+            "lib/matplotlib/style/core.py",
+            "tutorials/introductory/customizing.py",
+            "lib/matplotlib/backend_bases.py",
+            "lib/matplotlib/sphinxext/mathmpl.py"
+          ],
+          "hit@1": false,
+          "hit@5": true,
+          "hit@10": true,
+          "coverage@10": 1.0,
+          "all_gold@10": true
+        }
+      },
+      "seconds": 5.9
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-23314",
+      "repo": "matplotlib/matplotlib",
+      "checkout": "/scratch/mdra00001/tmp/opencode/swebench_probe/matplotlib__matplotlib-23314",
+      "gold_files": [
+        "lib/mpl_toolkits/mplot3d/axes3d.py"
+      ],
+      "variants": {
+        "full": {
+          "top10": [
+            "lib/matplotlib/pyplot.py",
+            "lib/matplotlib/figure.py",
+            "tutorials/intermediate/arranging_axes.py",
+            "lib/matplotlib/gridspec.py",
+            "tutorials/intermediate/tight_layout_guide.py",
+            "lib/matplotlib/axes/_subplots.py",
+            "tutorials/intermediate/constrainedlayout_guide.py",
+            "tutorials/toolkits/axisartist.py",
+            "lib/matplotlib/_constrained_layout.py",
+            "tutorials/provisional/mosaic.py"
+          ],
+          "hit@1": false,
+          "hit@5": false,
+          "hit@10": false,
+          "coverage@10": 0.0,
+          "all_gold@10": false
+        },
+        "title_only": {
+          "top10": [
+            "lib/matplotlib/projections/polar.py",
+            "lib/matplotlib/figure.py",
+            "tutorials/intermediate/arranging_axes.py",
+            "lib/mpl_toolkits/axes_grid1/mpl_axes.py",
+            "lib/mpl_toolkits/axes_grid1/parasite_axes.py",
+            "lib/matplotlib/axes/_subplots.py",
+            "tutorials/intermediate/tight_layout_guide.py",
+            "lib/mpl_toolkits/axisartist/axislines.py",
+            "lib/matplotlib/axes/_base.py",
+            "lib/matplotlib/axes/_secondary_axes.py"
+          ],
+          "hit@1": false,
+          "hit@5": false,
+          "hit@10": false,
+          "coverage@10": 0.0,
+          "all_gold@10": false
+        }
+      },
+      "seconds": 6.8
+    },
+    {
+      "instance_id": "pylint-dev__pylint-5859",
+      "repo": "pylint-dev/pylint",
+      "checkout": "/scratch/mdra00001/tmp/opencode/swebench_probe/pylint-dev__pylint-5859",
+      "gold_files": [
+        "pylint/checkers/misc.py"
+      ],
+      "variants": {
+        "full": {
+          "top10": [
+            "pylint/checkers/misc.py",
+            "doc/conf.py",
+            "pylint/__init__.py",
+            "script/bump_changelog.py",
+            "pylint/checkers/imports.py",
+            "pylint/checkers/classes/class_checker.py",
+            "pylint/checkers/exceptions.py",
+            "pylint/checkers/format.py",
+            "doc/exts/pylint_messages.py",
+            "doc/exts/pylint_extensions.py"
+          ],
+          "hit@1": true,
+          "hit@5": true,
+          "hit@10": true,
+          "coverage@10": 1.0,
+          "all_gold@10": true
+        },
+        "title_only": {
+          "top10": [
+            "pylint/checkers/misc.py",
+            "doc/conf.py",
+            "script/bump_changelog.py",
+            "pylint/lint/pylinter.py",
+            "pylint/checkers/non_ascii_names.py",
+            "pylint/config/option.py",
+            "pylint/config/option_manager_mixin.py",
+            "pylint/config/option_parser.py",
+            "pylint/utils/utils.py",
+            "pylint/lint/utils.py"
+          ],
+          "hit@1": true,
+          "hit@5": true,
+          "hit@10": true,
+          "coverage@10": 1.0,
+          "all_gold@10": true
+        }
+      },
+      "seconds": 0.7
+    },
+    {
+      "instance_id": "pylint-dev__pylint-6506",
+      "repo": "pylint-dev/pylint",
+      "checkout": "/scratch/mdra00001/tmp/opencode/swebench_probe/pylint-dev__pylint-6506",
+      "gold_files": [
+        "pylint/config/config_initialization.py"
+      ],
+      "variants": {
+        "full": {
+          "top10": [
+            "pylint/config/config_initialization.py",
+            "pylint/lint/pylinter.py",
+            "pylint/config/arguments_manager.py",
+            "pylint/__init__.py",
+            "pylint/config/option_manager_mixin.py",
+            "pylint/utils/utils.py",
+            "pylint/checkers/imports.py",
+            "pylint/lint/base_options.py",
+            "pylint/epylint.py",
+            "pylint/checkers/format.py"
+          ],
+          "hit@1": true,
+          "hit@5": true,
+          "hit@10": true,
+          "coverage@10": 1.0,
+          "all_gold@10": true
+        },
+        "title_only": {
+          "top10": [
+            "pylint/config/config_initialization.py",
+            "pylint/config/exceptions.py",
+            "pylint/config/arguments_manager.py",
+            "pylint/config/option_manager_mixin.py",
+            "pylint/lint/utils.py",
+            "pylint/utils/pragma_parser.py",
+            "pylint/lint/pylinter.py",
+            "pylint/utils/ast_walker.py",
+            "pylint/config/option_parser.py",
+            "pylint/config/option.py"
+          ],
+          "hit@1": true,
+          "hit@5": true,
+          "hit@10": true,
+          "coverage@10": 1.0,
+          "all_gold@10": true
+        }
+      },
+      "seconds": 0.8
+    },
+    {
+      "instance_id": "pylint-dev__pylint-7080",
+      "repo": "pylint-dev/pylint",
+      "checkout": "/scratch/mdra00001/tmp/opencode/swebench_probe/pylint-dev__pylint-7080",
+      "gold_files": [
+        "pylint/lint/expand_modules.py"
+      ],
+      "variants": {
+        "full": {
+          "top10": [
+            "pylint/lint/base_options.py",
+            "pylint/checkers/design_analysis.py",
+            "pylint/checkers/classes/class_checker.py",
+            "pylint/checkers/base/name_checker/naming_style.py",
+            "pylint/lint/pylinter.py",
+            "doc/conf.py",
+            "pylint/checkers/base/name_checker/checker.py",
+            "pylint/checkers/typecheck.py",
+            "pylint/config/arguments_manager.py",
+            "pylint/utils/utils.py"
+          ],
+          "hit@1": false,
+          "hit@5": false,
+          "hit@10": false,
+          "coverage@10": 0.0,
+          "all_gold@10": false
+        },
+        "title_only": {
+          "top10": [
+            "pylint/lint/base_options.py",
+            "doc/conf.py",
+            "pylint/testutils/utils.py",
+            "pylint/config/arguments_provider.py",
+            "pylint/pyreverse/main.py",
+            "pylint/checkers/spelling.py",
+            "pylint/config/arguments_manager.py",
+            "pylint/checkers/similar.py",
+            "pylint/lint/pylinter.py",
+            "pylint/typing.py"
+          ],
+          "hit@1": false,
+          "hit@5": false,
+          "hit@10": false,
+          "coverage@10": 0.0,
+          "all_gold@10": false
+        }
+      },
+      "seconds": 2.3
+    },
+    {
+      "instance_id": "pylint-dev__pylint-7114",
+      "repo": "pylint-dev/pylint",
+      "checkout": "/scratch/mdra00001/tmp/opencode/swebench_probe/pylint-dev__pylint-7114",
+      "gold_files": [
+        "pylint/lint/expand_modules.py"
+      ],
+      "variants": {
+        "full": {
+          "top10": [
+            "pylint/lint/pylinter.py",
+            "pylint/checkers/utils.py",
+            "doc/conf.py",
+            "pylint/utils/utils.py",
+            "pylint/checkers/format.py",
+            "pylint/lint/base_options.py",
+            "pylint/checkers/base/basic_checker.py",
+            "pylint/lint/run.py",
+            "pylint/checkers/typecheck.py",
+            "pylint/checkers/imports.py"
+          ],
+          "hit@1": false,
+          "hit@5": false,
+          "hit@10": false,
+          "coverage@10": 0.0,
+          "all_gold@10": false
+        },
+        "title_only": {
+          "top10": [
+            "pylint/checkers/non_ascii_names.py",
+            "pylint/extensions/code_style.py",
+            "pylint/checkers/variables.py",
+            "pylint/checkers/base/basic_checker.py",
+            "pylint/pyreverse/inspector.py",
+            "pylint/constants.py",
+            "pylint/checkers/imports.py",
+            "pylint/checkers/base_checker.py",
+            "doc/data/messages/n/no-name-in-module/bad.py",
+            "pylint/lint/pylinter.py"
+          ],
+          "hit@1": false,
+          "hit@5": false,
+          "hit@10": false,
+          "coverage@10": 0.0,
+          "all_gold@10": false
+        }
+      },
+      "seconds": 2.5
+    },
+    {
+      "instance_id": "pylint-dev__pylint-7228",
+      "repo": "pylint-dev/pylint",
+      "checkout": "/scratch/mdra00001/tmp/opencode/swebench_probe/pylint-dev__pylint-7228",
+      "gold_files": [
+        "pylint/config/argument.py"
+      ],
+      "variants": {
+        "full": {
+          "top10": [
+            "pylint/config/arguments_manager.py",
+            "pylint/__init__.py",
+            "pylint/config/callback_actions.py",
+            "pylint/config/config_initialization.py",
+            "pylint/lint/run.py",
+            "pylint/pyreverse/main.py",
+            "pylint/lint/pylinter.py",
+            "pylint/config/_pylint_config/setup.py",
+            "pylint/config/arguments_provider.py",
+            "pylint/checkers/imports.py"
+          ],
+          "hit@1": false,
+          "hit@5": false,
+          "hit@10": false,
+          "coverage@10": 0.0,
+          "all_gold@10": false
+        },
+        "title_only": {
+          "top10": [
+            "pylint/testutils/output_line.py",
+            "pylint/pyreverse/main.py",
+            "pylint/checkers/refactoring/implicit_booleaness_checker.py",
+            "pylint/config/utils.py",
+            "pylint/checkers/base/name_checker/checker.py",
+            "pylint/checkers/base/basic_checker.py",
+            "pylint/checkers/strings.py",
+            "pylint/checkers/classes/class_checker.py",
+            "pylint/checkers/typecheck.py",
+            "pylint/checkers/variables.py"
+          ],
+          "hit@1": false,
+          "hit@5": false,
+          "hit@10": false,
+          "coverage@10": 0.0,
+          "all_gold@10": false
+        }
+      },
+      "seconds": 2.7
+    },
+    {
+      "instance_id": "pytest-dev__pytest-11143",
+      "repo": "pytest-dev/pytest",
+      "checkout": "/scratch/mdra00001/tmp/opencode/swebench_probe/pytest-dev__pytest-11143",
+      "gold_files": [
+        "src/_pytest/assertion/rewrite.py"
+      ],
+      "variants": {
+        "full": {
+          "top10": [
+            "src/_pytest/assertion/rewrite.py",
+            "src/_pytest/python.py",
+            "src/_pytest/config/__init__.py",
+            "src/_pytest/pathlib.py",
+            "src/_pytest/hookspec.py",
+            "src/_pytest/fixtures.py",
+            "src/_pytest/main.py",
+            "src/_pytest/doctest.py",
+            "src/_pytest/_code/code.py",
+            "src/_pytest/nodes.py"
+          ],
+          "hit@1": true,
+          "hit@5": true,
+          "hit@10": true,
+          "coverage@10": 1.0,
+          "all_gold@10": true
+        },
+        "title_only": {
+          "top10": [
+            "src/_pytest/assertion/rewrite.py",
+            "src/_pytest/assertion/__init__.py",
+            "src/_pytest/doctest.py",
+            "src/_pytest/mark/expression.py",
+            "src/_pytest/mark/__init__.py",
+            "src/_pytest/python.py",
+            "src/_pytest/assertion/truncate.py",
+            "src/_pytest/config/__init__.py",
+            "src/_pytest/warning_types.py",
+            "doc/en/example/multipython.py"
+          ],
+          "hit@1": true,
+          "hit@5": true,
+          "hit@10": true,
+          "coverage@10": 1.0,
+          "all_gold@10": true
+        }
+      },
+      "seconds": 0.7
+    },
+    {
+      "instance_id": "pytest-dev__pytest-11148",
+      "repo": "pytest-dev/pytest",
+      "checkout": "/scratch/mdra00001/tmp/opencode/swebench_probe/pytest-dev__pytest-11148",
+      "gold_files": [
+        "src/_pytest/pathlib.py"
+      ],
+      "variants": {
+        "full": {
+          "top10": [
+            "src/_pytest/config/__init__.py",
+            "src/_pytest/_py/path.py",
+            "src/_pytest/main.py",
+            "src/_pytest/pytester.py",
+            "src/_pytest/terminal.py",
+            "src/_pytest/debugging.py",
+            "src/_pytest/monkeypatch.py",
+            "src/_pytest/python.py",
+            "src/_pytest/pathlib.py",
+            "doc/en/conf.py"
+          ],
+          "hit@1": false,
+          "hit@5": false,
+          "hit@10": true,
+          "coverage@10": 1.0,
+          "all_gold@10": true
+        },
+        "title_only": {
+          "top10": [
+            "src/_pytest/pathlib.py",
+            "src/_pytest/config/__init__.py",
+            "src/_pytest/outcomes.py",
+            "src/_pytest/_py/path.py",
+            "src/_pytest/assertion/__init__.py",
+            "src/_pytest/assertion/rewrite.py",
+            "src/_pytest/helpconfig.py",
+            "src/_pytest/main.py",
+            "doc/en/example/assertion/failure_demo.py",
+            "src/_pytest/tmpdir.py"
+          ],
+          "hit@1": true,
+          "hit@5": true,
+          "hit@10": true,
+          "coverage@10": 1.0,
+          "all_gold@10": true
+        }
+      },
+      "seconds": 0.6
+    },
+    {
+      "instance_id": "pytest-dev__pytest-5103",
+      "repo": "pytest-dev/pytest",
+      "checkout": "/scratch/mdra00001/tmp/opencode/swebench_probe/pytest-dev__pytest-5103",
+      "gold_files": [
+        "src/_pytest/assertion/rewrite.py"
+      ],
+      "variants": {
+        "full": {
+          "top10": [
+            "src/_pytest/assertion/rewrite.py",
+            "src/_pytest/pytester.py",
+            "src/_pytest/config/__init__.py",
+            "src/_pytest/fixtures.py",
+            "src/_pytest/main.py",
+            "src/_pytest/_code/code.py",
+            "src/_pytest/python_api.py",
+            "src/_pytest/terminal.py",
+            "src/_pytest/compat.py",
+            "src/_pytest/python.py"
+          ],
+          "hit@1": true,
+          "hit@5": true,
+          "hit@10": true,
+          "coverage@10": 1.0,
+          "all_gold@10": true
+        },
+        "title_only": {
+          "top10": [
+            "src/_pytest/python_api.py",
+            "src/_pytest/pytester.py",
+            "src/_pytest/terminal.py",
+            "src/_pytest/compat.py",
+            "src/_pytest/runner.py",
+            "src/_pytest/reports.py",
+            "src/_pytest/pathlib.py",
+            "src/_pytest/python.py",
+            "src/_pytest/capture.py",
+            "src/_pytest/tmpdir.py"
+          ],
+          "hit@1": false,
+          "hit@5": false,
+          "hit@10": false,
+          "coverage@10": 0.0,
+          "all_gold@10": false
+        }
+      },
+      "seconds": 1.5
+    },
+    {
+      "instance_id": "pytest-dev__pytest-5221",
+      "repo": "pytest-dev/pytest",
+      "checkout": "/scratch/mdra00001/tmp/opencode/swebench_probe/pytest-dev__pytest-5221",
+      "gold_files": [
+        "src/_pytest/python.py"
+      ],
+      "variants": {
+        "full": {
+          "top10": [
+            "src/_pytest/fixtures.py",
+            "src/_pytest/deprecated.py",
+            "src/_pytest/python.py",
+            "src/_pytest/setuponly.py",
+            "src/_pytest/compat.py",
+            "src/_pytest/helpconfig.py",
+            "src/_pytest/capture.py",
+            "src/_pytest/doctest.py",
+            "doc/en/conf.py",
+            "src/_pytest/monkeypatch.py"
+          ],
+          "hit@1": false,
+          "hit@5": true,
+          "hit@10": true,
+          "coverage@10": 1.0,
+          "all_gold@10": true
+        },
+        "title_only": {
+          "top10": [
+            "src/_pytest/fixtures.py",
+            "src/_pytest/setuponly.py",
+            "src/_pytest/capture.py",
+            "src/_pytest/python.py",
+            "src/_pytest/deprecated.py",
+            "src/_pytest/helpconfig.py",
+            "src/pytest.py",
+            "src/_pytest/compat.py",
+            "src/_pytest/monkeypatch.py",
+            "src/_pytest/doctest.py"
+          ],
+          "hit@1": false,
+          "hit@5": true,
+          "hit@10": true,
+          "coverage@10": 1.0,
+          "all_gold@10": true
+        }
+      },
+      "seconds": 1.6
+    },
+    {
+      "instance_id": "pytest-dev__pytest-5227",
+      "repo": "pytest-dev/pytest",
+      "checkout": "/scratch/mdra00001/tmp/opencode/swebench_probe/pytest-dev__pytest-5227",
+      "gold_files": [
+        "src/_pytest/logging.py"
+      ],
+      "variants": {
+        "full": {
+          "top10": [
+            "src/_pytest/logging.py",
+            "src/_pytest/fixtures.py",
+            "src/_pytest/_code/code.py",
+            "src/_pytest/junitxml.py",
+            "src/_pytest/assertion/rewrite.py",
+            "src/_pytest/python.py",
+            "src/_pytest/doctest.py",
+            "src/_pytest/reports.py",
+            "src/_pytest/hookspec.py",
+            "src/_pytest/nodes.py"
+          ],
+          "hit@1": true,
+          "hit@5": true,
+          "hit@10": true,
+          "coverage@10": 1.0,
+          "all_gold@10": true
+        },
+        "title_only": {
+          "top10": [
+            "src/_pytest/logging.py",
+            "src/_pytest/junitxml.py",
+            "src/_pytest/compat.py",
+            "src/_pytest/config/__init__.py",
+            "doc/en/conf.py",
+            "src/_pytest/pathlib.py",
+            "src/_pytest/cacheprovider.py",
+            "src/_pytest/python_api.py",
+            "src/_pytest/terminal.py",
+            "src/_pytest/skipping.py"
+          ],
+          "hit@1": true,
+          "hit@5": true,
+          "hit@10": true,
+          "coverage@10": 1.0,
+          "all_gold@10": true
+        }
+      },
+      "seconds": 1.6
+    },
+    {
+      "instance_id": "psf__requests-1963",
+      "repo": "psf/requests",
+      "checkout": "/scratch/mdra00001/tmp/opencode/swebench_probe/psf__requests-1963",
+      "gold_files": [
+        "requests/sessions.py"
+      ],
+      "variants": {
+        "full": {
+          "top10": [
+            "requests/sessions.py",
+            "requests/models.py",
+            "requests/api.py",
+            "requests/adapters.py",
+            "requests/__init__.py",
+            "requests/packages/urllib3/util.py",
+            "requests/packages/urllib3/exceptions.py",
+            "requests/packages/urllib3/connectionpool.py",
+            "requests/packages/urllib3/poolmanager.py",
+            "requests/packages/urllib3/request.py"
+          ],
+          "hit@1": true,
+          "hit@5": true,
+          "hit@10": true,
+          "coverage@10": 1.0,
+          "all_gold@10": true
+        },
+        "title_only": {
+          "top10": [
+            "requests/sessions.py",
+            "requests/adapters.py",
+            "requests/api.py",
+            "requests/__init__.py",
+            "requests/models.py",
+            "requests/cookies.py",
+            "requests/packages/urllib3/_collections.py",
+            "requests/auth.py",
+            "requests/packages/urllib3/request.py",
+            "requests/packages/urllib3/connectionpool.py"
+          ],
+          "hit@1": true,
+          "hit@5": true,
+          "hit@10": true,
+          "coverage@10": 1.0,
+          "all_gold@10": true
+        }
+      },
+      "seconds": 0.4
+    },
+    {
+      "instance_id": "psf__requests-2148",
+      "repo": "psf/requests",
+      "checkout": "/scratch/mdra00001/tmp/opencode/swebench_probe/psf__requests-2148",
+      "gold_files": [
+        "requests/models.py"
+      ],
+      "variants": {
+        "full": {
+          "top10": [
+            "requests/models.py",
+            "requests/packages/urllib3/response.py",
+            "requests/adapters.py",
+            "requests/packages/urllib3/exceptions.py",
+            "requests/sessions.py",
+            "requests/exceptions.py",
+            "requests/__init__.py",
+            "requests/packages/urllib3/connectionpool.py",
+            "requests/utils.py",
+            "requests/packages/urllib3/util/timeout.py"
+          ],
+          "hit@1": true,
+          "hit@5": true,
+          "hit@10": true,
+          "coverage@10": 1.0,
+          "all_gold@10": true
+        },
+        "title_only": {
+          "top10": [
+            "requests/packages/urllib3/exceptions.py",
+            "requests/exceptions.py",
+            "requests/adapters.py",
+            "requests/__init__.py",
+            "requests/packages/urllib3/contrib/pyopenssl.py",
+            "requests/packages/urllib3/contrib/ntlmpool.py",
+            "requests/packages/urllib3/connectionpool.py",
+            "requests/packages/urllib3/connection.py",
+            "requests/packages/urllib3/util/connection.py",
+            "requests/packages/urllib3/response.py"
+          ],
+          "hit@1": false,
+          "hit@5": false,
+          "hit@10": false,
+          "coverage@10": 0.0,
+          "all_gold@10": false
+        }
+      },
+      "seconds": 0.4
+    },
+    {
+      "instance_id": "psf__requests-2317",
+      "repo": "psf/requests",
+      "checkout": "/scratch/mdra00001/tmp/opencode/swebench_probe/psf__requests-2317",
+      "gold_files": [
+        "requests/sessions.py"
+      ],
+      "variants": {
+        "full": {
+          "top10": [
+            "requests/utils.py",
+            "requests/models.py",
+            "requests/sessions.py",
+            "requests/compat.py",
+            "requests/packages/chardet/hebrewprober.py",
+            "requests/packages/urllib3/packages/ordered_dict.py",
+            "requests/cookies.py",
+            "requests/packages/urllib3/connectionpool.py",
+            "requests/adapters.py",
+            "requests/packages/urllib3/contrib/pyopenssl.py"
+          ],
+          "hit@1": false,
+          "hit@5": true,
+          "hit@10": true,
+          "coverage@10": 1.0,
+          "all_gold@10": true
+        },
+        "title_only": {
+          "top10": [
+            "requests/compat.py",
+            "requests/models.py",
+            "requests/utils.py",
+            "requests/sessions.py",
+            "requests/packages/chardet/hebrewprober.py"
+          ],
+          "hit@1": false,
+          "hit@5": true,
+          "hit@10": true,
+          "coverage@10": 1.0,
+          "all_gold@10": true
+        }
+      },
+      "seconds": 1.4
+    },
+    {
+      "instance_id": "psf__requests-2674",
+      "repo": "psf/requests",
+      "checkout": "/scratch/mdra00001/tmp/opencode/swebench_probe/psf__requests-2674",
+      "gold_files": [
+        "requests/adapters.py"
+      ],
+      "variants": {
+        "full": {
+          "top10": [
+            "requests/packages/urllib3/connectionpool.py",
+            "requests/packages/urllib3/exceptions.py",
+            "requests/models.py",
+            "requests/packages/urllib3/response.py",
+            "requests/adapters.py",
+            "requests/packages/urllib3/util/timeout.py",
+            "requests/packages/urllib3/connection.py",
+            "requests/utils.py",
+            "requests/packages/urllib3/poolmanager.py",
+            "requests/exceptions.py"
+          ],
+          "hit@1": false,
+          "hit@5": true,
+          "hit@10": true,
+          "coverage@10": 1.0,
+          "all_gold@10": true
+        },
+        "title_only": {
+          "top10": [
+            "requests/__init__.py",
+            "requests/packages/urllib3/exceptions.py",
+            "requests/adapters.py",
+            "requests/packages/urllib3/contrib/pyopenssl.py",
+            "requests/packages/urllib3/util/retry.py",
+            "requests/packages/urllib3/poolmanager.py",
+            "requests/packages/urllib3/__init__.py",
+            "requests/packages/urllib3/util/connection.py",
+            "requests/packages/urllib3/connection.py",
+            "requests/api.py"
+          ],
+          "hit@1": false,
+          "hit@5": true,
+          "hit@10": true,
+          "coverage@10": 1.0,
+          "all_gold@10": true
+        }
+      },
+      "seconds": 1.7
+    },
+    {
+      "instance_id": "psf__requests-3362",
+      "repo": "psf/requests",
+      "checkout": "/scratch/mdra00001/tmp/opencode/swebench_probe/psf__requests-3362",
+      "gold_files": [
+        "requests/utils.py"
+      ],
+      "variants": {
+        "full": {
+          "top10": [
+            "requests/models.py",
+            "requests/utils.py",
+            "requests/packages/urllib3/packages/six.py",
+            "docs/conf.py",
+            "requests/packages/chardet/hebrewprober.py",
+            "requests/packages/urllib3/connectionpool.py",
+            "requests/api.py",
+            "requests/adapters.py",
+            "requests/sessions.py",
+            "requests/packages/chardet/jpcntx.py"
+          ],
+          "hit@1": false,
+          "hit@5": true,
+          "hit@10": true,
+          "coverage@10": 1.0,
+          "all_gold@10": true
+        },
+        "title_only": {
+          "top10": [
+            "requests/models.py",
+            "docs/conf.py",
+            "requests/packages/chardet/hebrewprober.py",
+            "requests/utils.py",
+            "requests/packages/urllib3/response.py",
+            "requests/packages/urllib3/connectionpool.py",
+            "requests/packages/urllib3/contrib/appengine.py",
+            "requests/__init__.py",
+            "requests/api.py",
+            "requests/packages/chardet/euckrfreq.py"
+          ],
+          "hit@1": false,
+          "hit@5": true,
+          "hit@10": true,
+          "coverage@10": 1.0,
+          "all_gold@10": true
+        }
+      },
+      "seconds": 1.3
+    },
+    {
+      "instance_id": "scikit-learn__scikit-learn-10297",
+      "repo": "scikit-learn/scikit-learn",
+      "checkout": "/scratch/mdra00001/tmp/opencode/swebench_probe/scikit-learn__scikit-learn-10297",
+      "gold_files": [
+        "sklearn/linear_model/ridge.py"
+      ],
+      "variants": {
+        "full": {
+          "top10": [
+            "sklearn/linear_model/ridge.py",
+            "sklearn/linear_model/coordinate_descent.py",
+            "sklearn/linear_model/least_angle.py",
+            "sklearn/covariance/graph_lasso_.py",
+            "sklearn/utils/estimator_checks.py",
+            "sklearn/model_selection/_validation.py",
+            "sklearn/preprocessing/data.py",
+            "sklearn/linear_model/stochastic_gradient.py",
+            "sklearn/cross_validation.py",
+            "sklearn/model_selection/_search.py"
+          ],
+          "hit@1": true,
+          "hit@5": true,
+          "hit@10": true,
+          "coverage@10": 1.0,
+          "all_gold@10": true
+        },
+        "title_only": {
+          "top10": [
+            "sklearn/linear_model/ridge.py",
+            "sklearn/linear_model/__init__.py",
+            "benchmarks/bench_glm.py",
+            "sklearn/linear_model/bayes.py",
+            "sklearn/decomposition/sparse_pca.py",
+            "sklearn/model_selection/_validation.py",
+            "sklearn/linear_model/coordinate_descent.py",
+            "sklearn/cross_validation.py",
+            "sklearn/linear_model/least_angle.py",
+            "sklearn/linear_model/sag.py"
+          ],
+          "hit@1": true,
+          "hit@5": true,
+          "hit@10": true,
+          "coverage@10": 1.0,
+          "all_gold@10": true
+        }
+      },
+      "seconds": 3.3
+    },
+    {
+      "instance_id": "scikit-learn__scikit-learn-10508",
+      "repo": "scikit-learn/scikit-learn",
+      "checkout": "/scratch/mdra00001/tmp/opencode/swebench_probe/scikit-learn__scikit-learn-10508",
+      "gold_files": [
+        "sklearn/preprocessing/label.py"
+      ],
+      "variants": {
+        "full": {
+          "top10": [
+            "sklearn/preprocessing/data.py",
+            "doc/tutorial/machine_learning_map/pyparsing.py",
+            "sklearn/utils/estimator_checks.py",
+            "sklearn/linear_model/logistic.py",
+            "sklearn/preprocessing/label.py",
+            "sklearn/externals/joblib/memory.py",
+            "sklearn/svm/base.py",
+            "sklearn/externals/joblib/hashing.py",
+            "sklearn/externals/joblib/parallel.py",
+            "sklearn/utils/validation.py"
+          ],
+          "hit@1": false,
+          "hit@5": true,
+          "hit@10": true,
+          "coverage@10": 1.0,
+          "all_gold@10": true
+        },
+        "title_only": {
+          "top10": [
+            "sklearn/preprocessing/label.py",
+            "sklearn/preprocessing/data.py",
+            "sklearn/linear_model/logistic.py",
+            "sklearn/calibration.py",
+            "sklearn/utils/testing.py",
+            "sklearn/ensemble/voting_classifier.py",
+            "sklearn/preprocessing/__init__.py",
+            "sklearn/metrics/classification.py",
+            "sklearn/metrics/cluster/unsupervised.py",
+            "sklearn/neighbors/nearest_centroid.py"
+          ],
+          "hit@1": true,
+          "hit@5": true,
+          "hit@10": true,
+          "coverage@10": 1.0,
+          "all_gold@10": true
+        }
+      },
+      "seconds": 4.0
+    },
+    {
+      "instance_id": "scikit-learn__scikit-learn-10949",
+      "repo": "scikit-learn/scikit-learn",
+      "checkout": "/scratch/mdra00001/tmp/opencode/swebench_probe/scikit-learn__scikit-learn-10949",
+      "gold_files": [
+        "sklearn/utils/validation.py"
+      ],
+      "variants": {
+        "full": {
+          "top10": [
+            "sklearn/utils/validation.py",
+            "sklearn/utils/__init__.py",
+            "sklearn/utils/estimator_checks.py",
+            "sklearn/preprocessing/_function_transformer.py",
+            "sklearn/compose/_column_transformer.py",
+            "sklearn/preprocessing/data.py",
+            "sklearn/metrics/pairwise.py",
+            "sklearn/model_selection/_search.py",
+            "benchmarks/bench_plot_nmf.py",
+            "sklearn/feature_extraction/text.py"
+          ],
+          "hit@1": true,
+          "hit@5": true,
+          "hit@10": true,
+          "coverage@10": 1.0,
+          "all_gold@10": true
+        },
+        "title_only": {
+          "top10": [
+            "sklearn/utils/validation.py",
+            "sklearn/compose/_column_transformer.py",
+            "sklearn/metrics/pairwise.py",
+            "sklearn/preprocessing/data.py",
+            "benchmarks/bench_text_vectorizers.py",
+            "benchmarks/bench_saga.py",
+            "sklearn/model_selection/_search.py",
+            "benchmarks/bench_plot_nmf.py",
+            "sklearn/utils/__init__.py",
+            "sklearn/utils/estimator_checks.py"
+          ],
+          "hit@1": true,
+          "hit@5": true,
+          "hit@10": true,
+          "coverage@10": 1.0,
+          "all_gold@10": true
+        }
+      },
+      "seconds": 4.2
+    },
+    {
+      "instance_id": "scikit-learn__scikit-learn-11040",
+      "repo": "scikit-learn/scikit-learn",
+      "checkout": "/scratch/mdra00001/tmp/opencode/swebench_probe/scikit-learn__scikit-learn-11040",
+      "gold_files": [
+        "sklearn/neighbors/base.py"
+      ],
+      "variants": {
+        "full": {
+          "top10": [
+            "sklearn/neighbors/base.py",
+            "sklearn/neighbors/unsupervised.py",
+            "sklearn/neighbors/classification.py",
+            "sklearn/neighbors/regression.py",
+            "sklearn/manifold/locally_linear.py",
+            "sklearn/feature_selection/mutual_info_.py",
+            "sklearn/neighbors/lof.py",
+            "sklearn/manifold/isomap.py",
+            "sklearn/manifold/t_sne.py",
+            "sklearn/cluster/mean_shift_.py"
+          ],
+          "hit@1": true,
+          "hit@5": true,
+          "hit@10": true,
+          "coverage@10": 1.0,
+          "all_gold@10": true
+        },
+        "title_only": {
+          "top10": [
+            "sklearn/neighbors/approximate.py",
+            "sklearn/manifold/locally_linear.py",
+            "sklearn/cluster/mean_shift_.py",
+            "sklearn/neighbors/base.py",
+            "sklearn/cluster/dbscan_.py",
+            "sklearn/neighbors/graph.py",
+            "benchmarks/bench_plot_neighbors.py",
+            "sklearn/manifold/isomap.py",
+            "sklearn/manifold/t_sne.py",
+            "sklearn/cluster/spectral.py"
+          ],
+          "hit@1": false,
+          "hit@5": true,
+          "hit@10": true,
+          "coverage@10": 1.0,
+          "all_gold@10": true
+        }
+      },
+      "seconds": 3.4
+    },
+    {
+      "instance_id": "scikit-learn__scikit-learn-11281",
+      "repo": "scikit-learn/scikit-learn",
+      "checkout": "/scratch/mdra00001/tmp/opencode/swebench_probe/scikit-learn__scikit-learn-11281",
+      "gold_files": [
+        "sklearn/mixture/base.py"
+      ],
+      "variants": {
+        "full": {
+          "top10": [
+            "sklearn/utils/estimator_checks.py",
+            "sklearn/cluster/spectral.py",
+            "sklearn/cluster/hierarchical.py",
+            "sklearn/cluster/birch.py",
+            "sklearn/pipeline.py",
+            "sklearn/cluster/bicluster.py",
+            "sklearn/cluster/k_means_.py",
+            "sklearn/mixture/gmm.py",
+            "sklearn/mixture/base.py",
+            "sklearn/cluster/_feature_agglomeration.py"
+          ],
+          "hit@1": false,
+          "hit@5": false,
+          "hit@10": true,
+          "coverage@10": 1.0,
+          "all_gold@10": true
+        },
+        "title_only": {
+          "top10": [
+            "sklearn/mixture/base.py",
+            "sklearn/utils/estimator_checks.py",
+            "sklearn/mixture/gmm.py",
+            "sklearn/__init__.py",
+            "sklearn/mixture/dpgmm.py",
+            "sklearn/cluster/birch.py",
+            "sklearn/mixture/bayesian_mixture.py",
+            "sklearn/externals/joblib/numpy_pickle_utils.py",
+            "sklearn/mixture/__init__.py",
+            "sklearn/mixture/gaussian_mixture.py"
+          ],
+          "hit@1": true,
+          "hit@5": true,
+          "hit@10": true,
+          "coverage@10": 1.0,
+          "all_gold@10": true
+        }
+      },
+      "seconds": 3.8
+    },
+    {
+      "instance_id": "mwaskom__seaborn-2848",
+      "repo": "mwaskom/seaborn",
+      "checkout": "/scratch/mdra00001/tmp/opencode/swebench_probe/mwaskom__seaborn-2848",
+      "gold_files": [
+        "seaborn/_oldcore.py"
+      ],
+      "variants": {
+        "full": {
+          "top10": [
+            "seaborn/categorical.py",
+            "seaborn/regression.py",
+            "seaborn/_oldcore.py",
+            "seaborn/axisgrid.py",
+            "seaborn/matrix.py",
+            "seaborn/_core/plot.py",
+            "seaborn/distributions.py",
+            "seaborn/relational.py",
+            "seaborn/utils.py",
+            "seaborn/_docstrings.py"
+          ],
+          "hit@1": false,
+          "hit@5": true,
+          "hit@10": true,
+          "coverage@10": 1.0,
+          "all_gold@10": true
+        },
+        "title_only": {
+          "top10": [
+            "seaborn/axisgrid.py",
+            "seaborn/_docstrings.py",
+            "seaborn/categorical.py",
+            "seaborn/relational.py",
+            "seaborn/regression.py",
+            "seaborn/distributions.py",
+            "seaborn/_oldcore.py",
+            "seaborn/_core/rules.py",
+            "examples/different_scatter_variables.py",
+            "doc/conf.py"
+          ],
+          "hit@1": false,
+          "hit@5": false,
+          "hit@10": true,
+          "coverage@10": 1.0,
+          "all_gold@10": true
+        }
+      },
+      "seconds": 0.6
+    },
+    {
+      "instance_id": "mwaskom__seaborn-3010",
+      "repo": "mwaskom/seaborn",
+      "checkout": "/scratch/mdra00001/tmp/opencode/swebench_probe/mwaskom__seaborn-3010",
+      "gold_files": [
+        "seaborn/_stats/regression.py"
+      ],
+      "variants": {
+        "full": {
+          "top10": [
+            "seaborn/objects.py",
+            "seaborn/_stats/regression.py",
+            "seaborn/regression.py",
+            "seaborn/matrix.py",
+            "seaborn/distributions.py",
+            "seaborn/relational.py",
+            "seaborn/axisgrid.py",
+            "seaborn/_oldcore.py",
+            "seaborn/_core/properties.py",
+            "seaborn/categorical.py"
+          ],
+          "hit@1": false,
+          "hit@5": true,
+          "hit@10": true,
+          "coverage@10": 1.0,
+          "all_gold@10": true
+        },
+        "title_only": {
+          "top10": [
+            "seaborn/_stats/regression.py",
+            "seaborn/objects.py",
+            "seaborn/regression.py",
+            "seaborn/matrix.py",
+            "seaborn/distributions.py",
+            "seaborn/_statistics.py",
+            "seaborn/_oldcore.py",
+            "seaborn/axisgrid.py",
+            "seaborn/_core/moves.py",
+            "seaborn/_core/properties.py"
+          ],
+          "hit@1": true,
+          "hit@5": true,
+          "hit@10": true,
+          "coverage@10": 1.0,
+          "all_gold@10": true
+        }
+      },
+      "seconds": 0.6
+    },
+    {
+      "instance_id": "mwaskom__seaborn-3190",
+      "repo": "mwaskom/seaborn",
+      "checkout": "/scratch/mdra00001/tmp/opencode/swebench_probe/mwaskom__seaborn-3190",
+      "gold_files": [
+        "seaborn/_core/scales.py"
+      ],
+      "variants": {
+        "full": {
+          "top10": [
+            "seaborn/_core/plot.py",
+            "seaborn/_core/scales.py",
+            "seaborn/_core/properties.py",
+            "seaborn/_oldcore.py",
+            "seaborn/matrix.py",
+            "seaborn/distributions.py",
+            "seaborn/axisgrid.py",
+            "seaborn/utils.py",
+            "seaborn/_core/data.py",
+            "seaborn/_statistics.py"
+          ],
+          "hit@1": false,
+          "hit@5": true,
+          "hit@10": true,
+          "coverage@10": 1.0,
+          "all_gold@10": true
+        },
+        "title_only": {
+          "top10": [
+            "seaborn/_core/properties.py",
+            "seaborn/_core/data.py",
+            "seaborn/relational.py",
+            "seaborn/_oldcore.py",
+            "seaborn/axisgrid.py",
+            "seaborn/_docstrings.py",
+            "seaborn/utils.py",
+            "seaborn/distributions.py",
+            "seaborn/_marks/base.py",
+            "seaborn/regression.py"
+          ],
+          "hit@1": false,
+          "hit@5": false,
+          "hit@10": false,
+          "coverage@10": 0.0,
+          "all_gold@10": false
+        }
+      },
+      "seconds": 1.7
+    },
+    {
+      "instance_id": "mwaskom__seaborn-3407",
+      "repo": "mwaskom/seaborn",
+      "checkout": "/scratch/mdra00001/tmp/opencode/swebench_probe/mwaskom__seaborn-3407",
+      "gold_files": [
+        "seaborn/axisgrid.py"
+      ],
+      "variants": {
+        "full": {
+          "top10": [
+            "seaborn/axisgrid.py",
+            "seaborn/distributions.py",
+            "seaborn/relational.py",
+            "seaborn/categorical.py",
+            "seaborn/_oldcore.py",
+            "seaborn/regression.py",
+            "seaborn/matrix.py",
+            "seaborn/_core/plot.py",
+            "seaborn/_core/groupby.py",
+            "seaborn/_docstrings.py"
+          ],
+          "hit@1": true,
+          "hit@5": true,
+          "hit@10": true,
+          "coverage@10": 1.0,
+          "all_gold@10": true
+        },
+        "title_only": {
+          "top10": [
+            "seaborn/_core/groupby.py",
+            "seaborn/_oldcore.py",
+            "seaborn/_core/data.py",
+            "seaborn/axisgrid.py",
+            "seaborn/matrix.py",
+            "seaborn/distributions.py",
+            "seaborn/_core/plot.py",
+            "seaborn/categorical.py",
+            "seaborn/_core/typing.py",
+            "seaborn/_docstrings.py"
+          ],
+          "hit@1": false,
+          "hit@5": true,
+          "hit@10": true,
+          "coverage@10": 1.0,
+          "all_gold@10": true
+        }
+      },
+      "seconds": 1.6
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-10325",
+      "repo": "sphinx-doc/sphinx",
+      "checkout": "/scratch/mdra00001/tmp/opencode/swebench_probe/sphinx-doc__sphinx-10325",
+      "gold_files": [
+        "sphinx/ext/autodoc/__init__.py"
+      ],
+      "variants": {
+        "full": {
+          "top10": [
+            "sphinx/ext/autodoc/__init__.py",
+            "doc/usage/extensions/example_numpy.py",
+            "doc/usage/extensions/example_google.py",
+            "sphinx/ext/apidoc.py",
+            "sphinx/cmd/quickstart.py",
+            "sphinx/ext/autosummary/__init__.py",
+            "sphinx/addnodes.py",
+            "sphinx/ext/napoleon/__init__.py",
+            "sphinx/ext/inheritance_diagram.py",
+            "sphinx/ext/intersphinx.py"
+          ],
+          "hit@1": true,
+          "hit@5": true,
+          "hit@10": true,
+          "coverage@10": 1.0,
+          "all_gold@10": true
+        },
+        "title_only": {
+          "top10": [
+            "sphinx/ext/autodoc/directive.py",
+            "sphinx/ext/autodoc/__init__.py",
+            "sphinx/ext/apidoc.py",
+            "doc/usage/extensions/example_google.py",
+            "doc/usage/extensions/example_numpy.py",
+            "sphinx/ext/autodoc/importer.py",
+            "sphinx/ext/napoleon/__init__.py",
+            "sphinx/ext/autosummary/generate.py",
+            "sphinx/pycode/parser.py",
+            "sphinx/theming.py"
+          ],
+          "hit@1": false,
+          "hit@5": true,
+          "hit@10": true,
+          "coverage@10": 1.0,
+          "all_gold@10": true
+        }
+      },
+      "seconds": 0.9
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-10451",
+      "repo": "sphinx-doc/sphinx",
+      "checkout": "/scratch/mdra00001/tmp/opencode/swebench_probe/sphinx-doc__sphinx-10451",
+      "gold_files": [
+        "sphinx/ext/autodoc/typehints.py"
+      ],
+      "variants": {
+        "full": {
+          "top10": [
+            "sphinx/ext/autodoc/__init__.py",
+            "doc/usage/extensions/example_numpy.py",
+            "doc/usage/extensions/example_google.py",
+            "sphinx/ext/autodoc/typehints.py",
+            "sphinx/ext/napoleon/docstring.py",
+            "sphinx/cmd/quickstart.py",
+            "sphinx/domains/c.py",
+            "sphinx/application.py",
+            "sphinx/domains/cpp.py",
+            "sphinx/ext/napoleon/__init__.py"
+          ],
+          "hit@1": false,
+          "hit@5": true,
+          "hit@10": true,
+          "coverage@10": 1.0,
+          "all_gold@10": true
+        },
+        "title_only": {
+          "top10": [
+            "sphinx/ext/autodoc/__init__.py",
+            "sphinx/ext/autodoc/typehints.py",
+            "doc/usage/extensions/example_numpy.py",
+            "sphinx/transforms/__init__.py",
+            "sphinx/transforms/i18n.py",
+            "doc/conf.py",
+            "sphinx/io.py",
+            "doc/usage/extensions/example_google.py",
+            "sphinx/ext/autodoc/mock.py",
+            "sphinx/ext/napoleon/iterators.py"
+          ],
+          "hit@1": false,
+          "hit@5": true,
+          "hit@10": true,
+          "coverage@10": 1.0,
+          "all_gold@10": true
+        }
+      },
+      "seconds": 1.0
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-11445",
+      "repo": "sphinx-doc/sphinx",
+      "checkout": "/scratch/mdra00001/tmp/opencode/swebench_probe/sphinx-doc__sphinx-11445",
+      "gold_files": [
+        "sphinx/util/rst.py"
+      ],
+      "variants": {
+        "full": {
+          "top10": [
+            "sphinx/application.py",
+            "sphinx/cmd/quickstart.py",
+            "doc/conf.py",
+            "sphinx/config.py",
+            "sphinx/ext/autosummary/__init__.py",
+            "sphinx/addnodes.py",
+            "sphinx/ext/apidoc.py",
+            "sphinx/directives/other.py",
+            "sphinx/domains/__init__.py",
+            "sphinx/builders/__init__.py"
+          ],
+          "hit@1": false,
+          "hit@5": false,
+          "hit@10": false,
+          "coverage@10": 0.0,
+          "all_gold@10": false
+        },
+        "title_only": {
+          "top10": [
+            "sphinx/util/rst.py",
+            "sphinx/transforms/i18n.py",
+            "sphinx/parsers.py",
+            "sphinx/config.py",
+            "sphinx/writers/texinfo.py",
+            "sphinx/addnodes.py",
+            "sphinx/ext/inheritance_diagram.py",
+            "sphinx/environment/adapters/toctree.py",
+            "sphinx/util/docutils.py",
+            "sphinx/environment/__init__.py"
+          ],
+          "hit@1": true,
+          "hit@5": true,
+          "hit@10": true,
+          "coverage@10": 1.0,
+          "all_gold@10": true
+        }
+      },
+      "seconds": 2.5
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-7686",
+      "repo": "sphinx-doc/sphinx",
+      "checkout": "/scratch/mdra00001/tmp/opencode/swebench_probe/sphinx-doc__sphinx-7686",
+      "gold_files": [
+        "sphinx/ext/autosummary/generate.py"
+      ],
+      "variants": {
+        "full": {
+          "top10": [
+            "sphinx/ext/autosummary/__init__.py",
+            "sphinx/ext/apidoc.py",
+            "sphinx/ext/autosummary/generate.py",
+            "doc/usage/extensions/example_google.py",
+            "doc/usage/extensions/example_numpy.py",
+            "sphinx/ext/autodoc/__init__.py",
+            "sphinx/ext/napoleon/__init__.py",
+            "sphinx/ext/autodoc/directive.py",
+            "sphinx/pycode/parser.py",
+            "sphinx/ext/autodoc/importer.py"
+          ],
+          "hit@1": false,
+          "hit@5": true,
+          "hit@10": true,
+          "coverage@10": 1.0,
+          "all_gold@10": true
+        },
+        "title_only": {
+          "top10": [
+            "sphinx/ext/autosummary/generate.py",
+            "sphinx/ext/autosummary/__init__.py",
+            "doc/usage/extensions/example_google.py",
+            "doc/usage/extensions/example_numpy.py",
+            "sphinx/ext/autodoc/__init__.py",
+            "sphinx/ext/apidoc.py",
+            "sphinx/ext/autodoc/directive.py",
+            "sphinx/pycode/parser.py",
+            "sphinx/util/compat.py",
+            "sphinx/ext/autodoc/importer.py"
+          ],
+          "hit@1": true,
+          "hit@5": true,
+          "hit@10": true,
+          "coverage@10": 1.0,
+          "all_gold@10": true
+        }
+      },
+      "seconds": 2.7
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-7738",
+      "repo": "sphinx-doc/sphinx",
+      "checkout": "/scratch/mdra00001/tmp/opencode/swebench_probe/sphinx-doc__sphinx-7738",
+      "gold_files": [
+        "sphinx/ext/napoleon/docstring.py"
+      ],
+      "variants": {
+        "full": {
+          "top10": [
+            "sphinx/ext/napoleon/__init__.py",
+            "sphinx/cmd/quickstart.py",
+            "sphinx/ext/apidoc.py",
+            "sphinx/application.py",
+            "doc/conf.py",
+            "sphinx/ext/autodoc/__init__.py",
+            "sphinx/ext/autosummary/__init__.py",
+            "sphinx/ext/autosummary/generate.py",
+            "sphinx/ext/napoleon/docstring.py",
+            "sphinx/domains/__init__.py"
+          ],
+          "hit@1": false,
+          "hit@5": false,
+          "hit@10": true,
+          "coverage@10": 1.0,
+          "all_gold@10": true
+        },
+        "title_only": {
+          "top10": [
+            "sphinx/ext/napoleon/__init__.py",
+            "sphinx/ext/napoleon/docstring.py",
+            "doc/usage/extensions/example_google.py",
+            "doc/usage/extensions/example_numpy.py",
+            "sphinx/domains/cpp.py",
+            "sphinx/ext/coverage.py",
+            "sphinx/ext/napoleon/iterators.py",
+            "sphinx/domains/c.py",
+            "sphinx/ext/githubpages.py",
+            "sphinx/ext/autodoc/__init__.py"
+          ],
+          "hit@1": false,
+          "hit@5": true,
+          "hit@10": true,
+          "coverage@10": 1.0,
+          "all_gold@10": true
+        }
+      },
+      "seconds": 2.8
+    },
+    {
+      "instance_id": "sympy__sympy-11400",
+      "repo": "sympy/sympy",
+      "checkout": "/scratch/mdra00001/tmp/opencode/swebench_probe/sympy__sympy-11400",
+      "gold_files": [
+        "sympy/printing/ccode.py"
+      ],
+      "variants": {
+        "full": {
+          "top10": [
+            "sympy/integrals/meijerint.py",
+            "sympy/functions/special/error_functions.py",
+            "sympy/concrete/summations.py",
+            "sympy/integrals/transforms.py",
+            "sympy/functions/elementary/trigonometric.py",
+            "sympy/functions/special/hyper.py",
+            "sympy/functions/special/bessel.py",
+            "sympy/core/numbers.py",
+            "sympy/utilities/codegen.py",
+            "sympy/polys/polyroots.py"
+          ],
+          "hit@1": false,
+          "hit@5": false,
+          "hit@10": false,
+          "coverage@10": 0.0,
+          "all_gold@10": false
+        },
+        "title_only": {
+          "top10": [
+            "sympy/printing/octave.py",
+            "sympy/printing/julia.py",
+            "sympy/printing/ccode.py",
+            "sympy/codegen/ast.py",
+            "sympy/utilities/codegen.py",
+            "sympy/printing/__init__.py",
+            "sympy/functions/special/error_functions.py",
+            "sympy/functions/elementary/trigonometric.py",
+            "sympy/__init__.py",
+            "sympy/functions/__init__.py"
+          ],
+          "hit@1": false,
+          "hit@5": true,
+          "hit@10": true,
+          "coverage@10": 1.0,
+          "all_gold@10": true
+        }
+      },
+      "seconds": 5.0
+    },
+    {
+      "instance_id": "sympy__sympy-11870",
+      "repo": "sympy/sympy",
+      "checkout": "/scratch/mdra00001/tmp/opencode/swebench_probe/sympy__sympy-11870",
+      "gold_files": [
+        "sympy/functions/elementary/trigonometric.py"
+      ],
+      "variants": {
+        "full": {
+          "top10": [
+            "sympy/functions/special/error_functions.py",
+            "sympy/integrals/meijerint.py",
+            "sympy/functions/elementary/trigonometric.py",
+            "sympy/algebras/quaternion.py",
+            "sympy/series/fourier.py",
+            "sympy/printing/octave.py",
+            "sympy/core/expr.py",
+            "sympy/printing/julia.py",
+            "sympy/integrals/manualintegrate.py",
+            "sympy/holonomic/holonomic.py"
+          ],
+          "hit@1": false,
+          "hit@5": true,
+          "hit@10": true,
+          "coverage@10": 1.0,
+          "all_gold@10": true
+        },
+        "title_only": {
+          "top10": [
+            "sympy/simplify/trigsimp.py",
+            "sympy/integrals/rubi/rules/piecewise_linear.py",
+            "sympy/integrals/rubi/parsetools/parse.py",
+            "sympy/integrals/rubi/rules/integrand_simplification.py",
+            "sympy/integrals/rubi/utility_function.py",
+            "sympy/integrals/rubi/rules/miscellaneous_integration.py",
+            "sympy/integrals/rubi/rules/exponential.py",
+            "sympy/polys/polyroots.py",
+            "sympy/physics/quantum/identitysearch.py",
+            "sympy/integrals/rubi/rules/linear_products.py"
+          ],
+          "hit@1": false,
+          "hit@5": false,
+          "hit@10": false,
+          "coverage@10": 0.0,
+          "all_gold@10": false
+        }
+      },
+      "seconds": 7.8
+    },
+    {
+      "instance_id": "sympy__sympy-11897",
+      "repo": "sympy/sympy",
+      "checkout": "/scratch/mdra00001/tmp/opencode/swebench_probe/sympy__sympy-11897",
+      "gold_files": [
+        "sympy/printing/latex.py"
+      ],
+      "variants": {
+        "full": {
+          "top10": [
+            "sympy/interactive/printing.py",
+            "sympy/printing/latex.py",
+            "sympy/physics/vector/printing.py",
+            "sympy/interactive/session.py",
+            "sympy/printing/preview.py",
+            "sympy/printing/precedence.py",
+            "doc/api/conf.py",
+            "doc/src/conf.py",
+            "sympy/physics/vector/frame.py",
+            "sympy/interactive/ipythonprinting.py"
+          ],
+          "hit@1": false,
+          "hit@5": true,
+          "hit@10": true,
+          "coverage@10": 1.0,
+          "all_gold@10": true
+        },
+        "title_only": {
+          "top10": [
+            "sympy/interactive/printing.py",
+            "doc/src/conf.py",
+            "sympy/printing/preview.py",
+            "doc/api/conf.py",
+            "sympy/printing/precedence.py",
+            "sympy/printing/latex.py",
+            "sympy/interactive/ipythonprinting.py",
+            "sympy/physics/vector/printing.py",
+            "sympy/physics/vector/frame.py",
+            "sympy/interactive/session.py"
+          ],
+          "hit@1": false,
+          "hit@5": false,
+          "hit@10": true,
+          "coverage@10": 1.0,
+          "all_gold@10": true
+        }
+      },
+      "seconds": 5.0
+    },
+    {
+      "instance_id": "sympy__sympy-12171",
+      "repo": "sympy/sympy",
+      "checkout": "/scratch/mdra00001/tmp/opencode/swebench_probe/sympy__sympy-12171",
+      "gold_files": [
+        "sympy/printing/mathematica.py"
+      ],
+      "variants": {
+        "full": {
+          "top10": [
+            "sympy/printing/mathematica.py",
+            "sympy/physics/vector/printing.py",
+            "sympy/core/function.py",
+            "sympy/simplify/radsimp.py",
+            "sympy/core/basic.py",
+            "sympy/printing/printer.py",
+            "sympy/functions/special/delta_functions.py",
+            "sympy/printing/str.py",
+            "sympy/printing/fcode.py",
+            "sympy/printing/julia.py"
+          ],
+          "hit@1": true,
+          "hit@5": true,
+          "hit@10": true,
+          "coverage@10": 1.0,
+          "all_gold@10": true
+        },
+        "title_only": {
+          "top10": [
+            "sympy/printing/lambdarepr.py",
+            "sympy/physics/vector/printing.py",
+            "sympy/vector/basisdependent.py",
+            "sympy/core/function.py",
+            "sympy/matrices/matrices.py",
+            "sympy/functions/special/bsplines.py",
+            "sympy/functions/special/delta_functions.py",
+            "sympy/calculus/finite_diff.py",
+            "sympy/physics/quantum/state.py",
+            "sympy/interactive/printing.py"
+          ],
+          "hit@1": false,
+          "hit@5": false,
+          "hit@10": false,
+          "coverage@10": 0.0,
+          "all_gold@10": false
+        }
+      },
+      "seconds": 6.1
+    },
+    {
+      "instance_id": "sympy__sympy-12236",
+      "repo": "sympy/sympy",
+      "checkout": "/scratch/mdra00001/tmp/opencode/swebench_probe/sympy__sympy-12236",
+      "gold_files": [
+        "sympy/polys/domains/polynomialring.py"
+      ],
+      "variants": {
+        "full": {
+          "top10": [
+            "sympy/interactive/session.py",
+            "sympy/interactive/ipythonprinting.py",
+            "sympy/interactive/printing.py",
+            "sympy/integrals/integrals.py",
+            "setup.py",
+            "doc/src/conf.py",
+            "sympy/core/function.py",
+            "sympy/core/expr.py",
+            "sympy/utilities/codegen.py",
+            "sympy/physics/mechanics/lagrange.py"
+          ],
+          "hit@1": false,
+          "hit@5": false,
+          "hit@10": false,
+          "coverage@10": 0.0,
+          "all_gold@10": false
+        },
+        "title_only": {
+          "top10": [
+            "sympy/polys/partfrac.py",
+            "sympy/series/formal.py",
+            "sympy/core/cache.py",
+            "sympy/physics/quantum/qapply.py",
+            "sympy/polys/rationaltools.py",
+            "sympy/concrete/summations.py",
+            "sympy/core/expr.py",
+            "sympy/functions/special/delta_functions.py",
+            "sympy/tensor/array/ndim_array.py",
+            "sympy/series/gruntz.py"
+          ],
+          "hit@1": false,
+          "hit@5": false,
+          "hit@10": false,
+          "coverage@10": 0.0,
+          "all_gold@10": false
+        }
+      },
+      "seconds": 5.4
+    },
+    {
+      "instance_id": "pydata__xarray-3364",
+      "repo": "pydata/xarray",
+      "checkout": "/scratch/mdra00001/tmp/opencode/swebench_probe/pydata__xarray-3364",
+      "gold_files": [
+        "xarray/core/concat.py"
+      ],
+      "variants": {
+        "full": {
+          "top10": [
+            "xarray/core/groupby.py",
+            "xarray/core/combine.py",
+            "xarray/core/dataset.py",
+            "xarray/core/variable.py",
+            "xarray/core/concat.py",
+            "xarray/core/dataarray.py",
+            "xarray/core/alignment.py",
+            "xarray/core/resample.py",
+            "xarray/backends/api.py",
+            "xarray/plot/utils.py"
+          ],
+          "hit@1": false,
+          "hit@5": true,
+          "hit@10": true,
+          "coverage@10": 1.0,
+          "all_gold@10": true
+        },
+        "title_only": {
+          "top10": [
+            "xarray/core/concat.py",
+            "xarray/core/combine.py",
+            "asv_bench/benchmarks/combine.py",
+            "xarray/core/dataset.py",
+            "xarray/core/coordinates.py",
+            "xarray/core/dataarray.py",
+            "xarray/core/variable.py",
+            "xarray/core/alignment.py",
+            "xarray/core/groupby.py",
+            "xarray/core/missing.py"
+          ],
+          "hit@1": true,
+          "hit@5": true,
+          "hit@10": true,
+          "coverage@10": 1.0,
+          "all_gold@10": true
+        }
+      },
+      "seconds": 0.7
+    },
+    {
+      "instance_id": "pydata__xarray-4094",
+      "repo": "pydata/xarray",
+      "checkout": "/scratch/mdra00001/tmp/opencode/swebench_probe/pydata__xarray-4094",
+      "gold_files": [
+        "xarray/core/dataarray.py"
+      ],
+      "variants": {
+        "full": {
+          "top10": [
+            "xarray/core/dataarray.py",
+            "xarray/core/dataset.py",
+            "xarray/core/merge.py",
+            "xarray/backends/api.py",
+            "xarray/core/concat.py",
+            "xarray/core/combine.py",
+            "xarray/core/computation.py",
+            "xarray/core/common.py",
+            "xarray/core/alignment.py",
+            "xarray/core/groupby.py"
+          ],
+          "hit@1": true,
+          "hit@5": true,
+          "hit@10": true,
+          "coverage@10": 1.0,
+          "all_gold@10": true
+        },
+        "title_only": {
+          "top10": [
+            "xarray/core/dataarray.py",
+            "xarray/core/dataset.py",
+            "xarray/core/variable.py",
+            "xarray/core/parallel.py",
+            "xarray/core/combine.py",
+            "xarray/core/common.py",
+            "xarray/core/computation.py",
+            "xarray/backends/zarr.py",
+            "xarray/core/groupby.py",
+            "xarray/core/merge.py"
+          ],
+          "hit@1": true,
+          "hit@5": true,
+          "hit@10": true,
+          "coverage@10": 1.0,
+          "all_gold@10": true
+        }
+      },
+      "seconds": 0.6
+    },
+    {
+      "instance_id": "pydata__xarray-4248",
+      "repo": "pydata/xarray",
+      "checkout": "/scratch/mdra00001/tmp/opencode/swebench_probe/pydata__xarray-4248",
+      "gold_files": [
+        "xarray/core/formatting.py"
+      ],
+      "variants": {
+        "full": {
+          "top10": [
+            "xarray/conventions.py",
+            "xarray/backends/api.py",
+            "xarray/core/dataset.py",
+            "xarray/core/common.py",
+            "xarray/core/dataarray.py",
+            "xarray/core/computation.py",
+            "xarray/core/combine.py",
+            "asv_bench/benchmarks/dataset_io.py",
+            "xarray/core/alignment.py",
+            "xarray/core/merge.py"
+          ],
+          "hit@1": false,
+          "hit@5": false,
+          "hit@10": false,
+          "coverage@10": 0.0,
+          "all_gold@10": false
+        },
+        "title_only": {
+          "top10": [
+            "xarray/tutorial.py",
+            "asv_bench/benchmarks/dataset_io.py",
+            "xarray/conventions.py",
+            "xarray/coding/times.py",
+            "xarray/backends/rasterio_.py",
+            "doc/conf.py",
+            "doc/gallery/plot_control_colorbar.py",
+            "doc/gallery/plot_lines_from_2d.py",
+            "xarray/core/formatting_html.py",
+            "xarray/convert.py"
+          ],
+          "hit@1": false,
+          "hit@5": false,
+          "hit@10": false,
+          "coverage@10": 0.0,
+          "all_gold@10": false
+        }
+      },
+      "seconds": 2.0
+    },
+    {
+      "instance_id": "pydata__xarray-4493",
+      "repo": "pydata/xarray",
+      "checkout": "/scratch/mdra00001/tmp/opencode/swebench_probe/pydata__xarray-4493",
+      "gold_files": [
+        "xarray/core/variable.py"
+      ],
+      "variants": {
+        "full": {
+          "top10": [
+            "xarray/core/dataset.py",
+            "xarray/core/dataarray.py",
+            "xarray/core/common.py",
+            "xarray/core/parallel.py",
+            "xarray/core/combine.py",
+            "xarray/core/variable.py",
+            "xarray/core/computation.py",
+            "xarray/core/concat.py",
+            "xarray/backends/api.py",
+            "xarray/core/merge.py"
+          ],
+          "hit@1": false,
+          "hit@5": false,
+          "hit@10": true,
+          "coverage@10": 1.0,
+          "all_gold@10": true
+        },
+        "title_only": {
+          "top10": [
+            "xarray/core/dataarray.py",
+            "xarray/core/dataset.py",
+            "xarray/convert.py",
+            "xarray/core/parallel.py",
+            "xarray/backends/api.py",
+            "xarray/core/common.py",
+            "xarray/core/concat.py",
+            "xarray/core/computation.py",
+            "xarray/core/variable.py",
+            "xarray/core/alignment.py"
+          ],
+          "hit@1": false,
+          "hit@5": false,
+          "hit@10": true,
+          "coverage@10": 1.0,
+          "all_gold@10": true
+        }
+      },
+      "seconds": 2.0
+    },
+    {
+      "instance_id": "pydata__xarray-5131",
+      "repo": "pydata/xarray",
+      "checkout": "/scratch/mdra00001/tmp/opencode/swebench_probe/pydata__xarray-5131",
+      "gold_files": [
+        "xarray/core/groupby.py"
+      ],
+      "variants": {
+        "full": {
+          "top10": [
+            "xarray/core/dataset.py",
+            "xarray/core/common.py",
+            "xarray/core/groupby.py",
+            "xarray/core/resample.py",
+            "xarray/core/combine.py",
+            "xarray/core/dataarray.py",
+            "xarray/core/computation.py",
+            "xarray/core/utils.py",
+            "xarray/core/accessor_str.py",
+            "xarray/core/parallel.py"
+          ],
+          "hit@1": false,
+          "hit@5": true,
+          "hit@10": true,
+          "coverage@10": 1.0,
+          "all_gold@10": true
+        },
+        "title_only": {
+          "top10": [
+            "xarray/core/common.py",
+            "xarray/core/groupby.py",
+            "xarray/core/resample.py",
+            "xarray/core/dataset.py",
+            "xarray/core/accessor_str.py",
+            "xarray/core/formatting.py",
+            "xarray/core/options.py",
+            "xarray/plot/facetgrid.py",
+            "xarray/core/formatting_html.py",
+            "xarray/backends/netcdf3.py"
+          ],
+          "hit@1": false,
+          "hit@5": true,
+          "hit@10": true,
+          "coverage@10": 1.0,
+          "all_gold@10": true
+        }
+      },
+      "seconds": 2.2
+    }
+  ],
+  "summary": {
+    "instances_attempted": 57,
+    "instances_evaluated": 57,
+    "errors": [],
+    "repos": [
+      "astropy/astropy",
+      "django/django",
+      "matplotlib/matplotlib",
+      "mwaskom/seaborn",
+      "pallets/flask",
+      "psf/requests",
+      "pydata/xarray",
+      "pylint-dev/pylint",
+      "pytest-dev/pytest",
+      "scikit-learn/scikit-learn",
+      "sphinx-doc/sphinx",
+      "sympy/sympy"
+    ],
+    "by_variant": {
+      "full": {
+        "n": 57,
+        "hit@1": 0.439,
+        "hit@5": 0.772,
+        "hit@10": 0.842,
+        "all_gold@10": 0.842,
+        "mean_coverage@10": 0.842,
+        "by_repo": {
+          "astropy/astropy": {
+            "n": 5,
+            "hit@5": 0.8
+          },
+          "django/django": {
+            "n": 5,
+            "hit@5": 1.0
+          },
+          "matplotlib/matplotlib": {
+            "n": 5,
+            "hit@5": 0.8
+          },
+          "mwaskom/seaborn": {
+            "n": 4,
+            "hit@5": 1.0
+          },
+          "pallets/flask": {
+            "n": 3,
+            "hit@5": 1.0
+          },
+          "psf/requests": {
+            "n": 5,
+            "hit@5": 1.0
+          },
+          "pydata/xarray": {
+            "n": 5,
+            "hit@5": 0.6
+          },
+          "pylint-dev/pylint": {
+            "n": 5,
+            "hit@5": 0.4
+          },
+          "pytest-dev/pytest": {
+            "n": 5,
+            "hit@5": 0.8
+          },
+          "scikit-learn/scikit-learn": {
+            "n": 5,
+            "hit@5": 0.8
+          },
+          "sphinx-doc/sphinx": {
+            "n": 5,
+            "hit@5": 0.6
+          },
+          "sympy/sympy": {
+            "n": 5,
+            "hit@5": 0.6
+          }
+        }
+      },
+      "title_only": {
+        "n": 57,
+        "hit@1": 0.421,
+        "hit@5": 0.684,
+        "hit@10": 0.772,
+        "all_gold@10": 0.772,
+        "mean_coverage@10": 0.772,
+        "by_repo": {
+          "astropy/astropy": {
+            "n": 5,
+            "hit@5": 0.6
+          },
+          "django/django": {
+            "n": 5,
+            "hit@5": 0.8
+          },
+          "matplotlib/matplotlib": {
+            "n": 5,
+            "hit@5": 0.8
+          },
+          "mwaskom/seaborn": {
+            "n": 4,
+            "hit@5": 0.5
+          },
+          "pallets/flask": {
+            "n": 3,
+            "hit@5": 0.667
+          },
+          "psf/requests": {
+            "n": 5,
+            "hit@5": 0.8
+          },
+          "pydata/xarray": {
+            "n": 5,
+            "hit@5": 0.6
+          },
+          "pylint-dev/pylint": {
+            "n": 5,
+            "hit@5": 0.4
+          },
+          "pytest-dev/pytest": {
+            "n": 5,
+            "hit@5": 0.8
+          },
+          "scikit-learn/scikit-learn": {
+            "n": 5,
+            "hit@5": 1.0
+          },
+          "sphinx-doc/sphinx": {
+            "n": 5,
+            "hit@5": 1.0
+          },
+          "sympy/sympy": {
+            "n": 5,
+            "hit@5": 0.2
+          }
+        }
+      }
+    },
+    "method": "agent_tools/localize.py (deployed v2) with SWE-bench-Lite issue text; gold from patch paths; labels after ranking. Generalization probe on unseen repositories; not a resolution estimate."
+  }
+}

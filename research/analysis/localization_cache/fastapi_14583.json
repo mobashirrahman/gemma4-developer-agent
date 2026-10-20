@@ -1,0 +1,85 @@
+{
+  "task_id": "fastapi_14583",
+  "repo": "fastapi/fastapi",
+  "source_files": 622,
+  "gold_existing_source_files": [
+    "fastapi/dependencies/utils.py",
+    "fastapi/routing.py"
+  ],
+  "eligible": true,
+  "identifier_count": 1,
+  "identifiers": [
+    "pydantic"
+  ],
+  "seconds": 1.4833636619150639,
+  "rankings": {
+    "first_identifier": {
+      "top10": [
+        "docs_src/additional_responses/tutorial001_py39.py",
+        "docs_src/additional_responses/tutorial002_py310.py",
+        "docs_src/additional_responses/tutorial002_py39.py",
+        "docs_src/additional_responses/tutorial003_py39.py",
+        "docs_src/additional_responses/tutorial004_py310.py",
+        "docs_src/additional_responses/tutorial004_py39.py",
+        "docs_src/app_testing/app_b_an_py310/main.py",
+        "docs_src/app_testing/app_b_an_py39/main.py",
+        "docs_src/app_testing/app_b_py310/main.py",
+        "docs_src/app_testing/app_b_py39/main.py"
+      ],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    },
+    "identifier_counts": {
+      "top10": [
+        "fastapi/_compat/v1.py",
+        "fastapi/_compat/v2.py",
+        "fastapi/applications.py",
+        "fastapi/encoders.py",
+        "fastapi/routing.py",
+        "docs_src/custom_response/tutorial006c_py39.py",
+        "docs_src/pydantic_v1_in_v2/tutorial003_an_py310.py",
+        "docs_src/pydantic_v1_in_v2/tutorial003_an_py39.py",
+        "fastapi/_compat/shared.py",
+        "fastapi/dependencies/utils.py"
+      ],
+      "hit@1": false,
+      "hit@5": true,
+      "hit@10": true
+    },
+    "bm25": {
+      "top10": [
+        "fastapi/utils.py",
+        "fastapi/temp_pydantic_v1_params.py",
+        "fastapi/params.py",
+        "fastapi/_compat/v1.py",
+        "fastapi/_compat/v2.py",
+        "fastapi/_compat/main.py",
+        "docs_src/pydantic_v1_in_v2/tutorial001_an_py310.py",
+        "fastapi/_compat/may_v1.py",
+        "docs_src/pydantic_v1_in_v2/tutorial001_an_py39.py",
+        "docs_src/settings/app03_an_py39/config_pv1.py"
+      ],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    },
+    "fusion": {
+      "top10": [
+        "fastapi/_compat/v1.py",
+        "fastapi/_compat/v2.py",
+        "fastapi/utils.py",
+        "docs_src/pydantic_v1_in_v2/tutorial003_an_py310.py",
+        "docs_src/pydantic_v1_in_v2/tutorial003_an_py39.py",
+        "fastapi/encoders.py",
+        "fastapi/_compat/shared.py",
+        "fastapi/applications.py",
+        "fastapi/routing.py",
+        "docs_src/custom_response/tutorial006c_py39.py"
+      ],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": true
+    }
+  }
+}

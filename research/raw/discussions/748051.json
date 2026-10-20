@@ -1,0 +1,24 @@
+{
+  "topic": {
+    "id": 748051,
+    "title": "The top of the leaderboard is dominated by those who trained LoRA's.",
+    "url": "/competitions/gemma-4-developer-agent/discussion/748051",
+    "postDate": "2026-10-10T11:43:33.268Z",
+    "authorName": "Sahil Das",
+    "authorUrl": "https://www.kaggle.com/normannweuifohpq9",
+    "votes": 3,
+    "commentCount": 1,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Hello all, \nIt seems that the only way to really move past the 0.17-0.18 score range is to train a LoRAs for the quantized version of Gemma 4 we are told to work with. \nI really have experimented with a lot of agent frameworks so far, and at one point, more orchestration, skills, prompts, agents all become redundant. Simpler agents with good constraints work much better. \nBut the only way to break the 0.18 wall seems to be to train LoRAs.</p>"
+  },
+  "comments": [
+    {
+      "id": 3537028,
+      "authorName": "Sukhendu Sain",
+      "postDate": "2026-10-11T18:03:44.383Z",
+      "content": "<p>really want to know… how far just the wrapper modification can take us…</p>"
+    }
+  ],
+  "next_page_token": ""
+}

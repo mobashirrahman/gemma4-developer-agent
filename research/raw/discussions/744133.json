@@ -1,0 +1,39 @@
+{
+  "topic": {
+    "id": 744133,
+    "title": "We can submit skills correct ?",
+    "url": "/competitions/gemma-4-developer-agent/discussion/744133",
+    "postDate": "2026-09-28T18:58:01.396662Z",
+    "authorName": "RISHAV KUMAR",
+    "authorUrl": "https://www.kaggle.com/atomstack001",
+    "commentCount": 3,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>can anyone answer this question?</p>"
+  },
+  "comments": [
+    {
+      "id": 3529698,
+      "authorName": "Connor Tynan",
+      "postDate": "2026-09-28T19:19:31.903Z",
+      "content": "<p>Yes. See <a href=\"http://www.kaggle.com/competitions/gemma-4-developer-agent/overview/evaluation\" target=\"_blank\">www.kaggle.com/competitions/gemma-4-developer-agent/overview/evaluation</a></p>\n<p>Each skill is a folder under skills/ containing a SKILL.md.</p>",
+      "votes": 1
+    },
+    {
+      "id": 3530344,
+      "authorName": "Shivam_2212",
+      "postDate": "2026-09-30T01:58:53.737Z",
+      "content": "<p>whats stopping someone from putting up a whole submission bloated with skills</p>",
+      "replies": [
+        {
+          "id": 3530451,
+          "authorName": "Connor Tynan",
+          "postDate": "2026-09-30T07:53:16.997Z",
+          "content": "<p>Nothing stops it: the harness allows up to 1,000 skills, 50 MiB each, within the 3 GiB limit. That said, the ADK puts every skill's name and description into each model call, so a large library will eat through the 32k context window fast and trigger compaction sooner.</p>",
+          "votes": 1
+        }
+      ]
+    }
+  ],
+  "next_page_token": ""
+}

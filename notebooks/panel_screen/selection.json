@@ -1,0 +1,22 @@
+{
+  "panel": [
+    "rich_3471",
+    "rich_3938",
+    "rich_4075",
+    "rich_3296",
+    "fastapi_14873",
+    "fastapi_14349",
+    "fastapi_14430",
+    "fastapi_14297",
+    "requests_7205",
+    "requests_7309",
+    "requests_7328",
+    "requests_7505"
+  ],
+  "excluded_count": 19,
+  "seed": 20261015,
+  "per_repo": 4,
+  "repair": true,
+  "source": "notebooks/paired_edit_recovery_12b/experiment.ipynb",
+  "selected_at": "2026-10-15T06:22:44.250347+00:00"
+}

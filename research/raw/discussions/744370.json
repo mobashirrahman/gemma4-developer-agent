@@ -1,0 +1,49 @@
+{
+  "topic": {
+    "id": 744370,
+    "title": "FastApi tasks fail even with the gold patch, typing_inspection seems to be missing",
+    "url": "/competitions/gemma-4-developer-agent/discussion/744370",
+    "postDate": "2026-09-29T15:39:00.921590800Z",
+    "authorName": "Vivek K N",
+    "authorUrl": "https://www.kaggle.com/vivekkn12221",
+    "votes": 3,
+    "commentCount": 4,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Hi all,</p>\n<p>I was going through the tasks to see which ones can actually pass in the local harness. For each task I skipped the agent and used the local harness to apply the reference patch that's included in tasks.jsonl in the competition data, then ran the tests.</p>\n<p>All <strong>19 fastapi</strong> tasks I have locally failed this way. The tests don't even start. They crash while loading, because <strong>pydantic 2.13.4</strong> is installed but <em>typing_inspection</em> (which pydantic 2 needs) isn't in the wheels folder. So <strong>importing pydantic fails, fastapi fails with it, and pytest stops at collection</strong>. As far as I can tell my wheels match the competition data, so I think it's the same on the Kaggle side.</p>\n<p>If that's right, nobody can solve the fastapi tasks at the moment, even with a perfect fix. That's around half of the 129 tasks.</p>\n<p>I also saw a few other tasks fail with the gold patch. Some of the requests tasks complain about a recursive httpbin fixture. Some rich tasks produce output that doesn't match the expected text in the tests, which looks like a pygments version difference.</p>\n<p>A couple of questions for the team:</p>\n<ol>\n<li>Could you confirm whether the scoring environment has the same problem?  </li>\n<li>If it does, is there a plan to fix it, or should we treat these tasks as unsolvable?\nAlso, if an agent notices the missing package and works around it by adding it into its own patch, would that be allowed, or would it count as breaking the rules? I'd rather ask now than find out at the end.</li>\n</ol>\n<p>Thanks!</p>"
+  },
+  "comments": [
+    {
+      "id": 3530179,
+      "authorName": "Oleksii Zhukov",
+      "postDate": "2026-09-29T17:57:31.170Z",
+      "content": "<p>I see the same, and it matches what I found when I ran every gold patch through the official harness (<code>Evaluator.evaluate_task</code> with the agent replaced by the patch) on 2026-09-25. Might have been updated.</p>\n<ul>\n<li><p>In <strong>Docker</strong>: fastapi: 63 tasks fail at import, exactly as you describe: pydantic 2.13.4 arrives without <code>typing_inspection</code>. As far as I can tell, the harness unpacks the newest version of each small wheel straight into site-packages without resolving dependencies, which is how pydantic loses one. <code>dirty_equals</code> and <code>inline_snapshot</code>, which many fastapi tests import, are missing too.</p></li>\n<li><p>In <strong>Kaggle's notebook image</strong> with the subprocess sandbox behaves differently. It ships pydantic 2.12.3 with typing-inspection 0.4.2, so fastapi imports work there, and 71 tasks pass with their gold patch (42 rich, 29 fastapi). The remaining fastapi failures there are the missing <code>inline_snapshot</code> and <code>dirty_equals</code> helpers. requests and httpx can't be tested there because of their src layout.</p></li>\n</ul>\n<p>The leaderboard tasks come from private repositories, so this mainly distorts local CV. But if the scorer stages dependencies the same way, some hidden tasks could fail for the same reason whatever the agent does. It would be great if the hosts could confirm how dependencies are installed for the hidden tasks.</p>",
+      "votes": 1,
+      "replies": [
+        {
+          "id": 3530187,
+          "authorName": "Ryan Holbrook",
+          "postDate": "2026-09-29T18:25:19.877Z",
+          "content": "<p>I can confirm that the hidden tasks validate at 100% with a \"gold patch\" submission.</p>",
+          "votes": 2,
+          "replies": [
+            {
+              "id": 3530263,
+              "authorName": "Ritwika Kancharla",
+              "postDate": "2026-09-29T20:56:51.750Z",
+              "content": "<p>Could you please fix the training data, inline snapshots are missing in a lot of the fastapi tasks. </p>",
+              "votes": 2
+            },
+            {
+              "id": 3533848,
+              "authorName": "Yuankun Zou",
+              "postDate": "2026-10-06T22:17:37.503Z",
+              "content": "<p>Could you please also verify that the \"gold patch\" are deducible locally? </p>\n<p>It seems like in the training data, some tests anticipate the model to write function/module under name that is never mentioned, or other edits that are completely not even hinted in the repo or the problem statement.</p>\n<p>Also there are cases where the model is given an issue link, but the sandbox is offline.</p>"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "next_page_token": ""
+}

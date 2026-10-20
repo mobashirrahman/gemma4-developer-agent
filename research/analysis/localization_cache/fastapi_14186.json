@@ -1,0 +1,68 @@
+{
+  "task_id": "fastapi_14186",
+  "repo": "fastapi/fastapi",
+  "source_files": 757,
+  "gold_existing_source_files": [
+    "fastapi/_compat/__init__.py",
+    "fastapi/_compat/main.py",
+    "fastapi/_compat/shared.py",
+    "fastapi/_compat/v1.py",
+    "fastapi/_compat/v2.py",
+    "fastapi/dependencies/utils.py",
+    "fastapi/encoders.py",
+    "fastapi/temp_pydantic_v1_params.py",
+    "fastapi/utils.py"
+  ],
+  "eligible": true,
+  "identifier_count": 0,
+  "identifiers": [],
+  "seconds": 1.2961627240292728,
+  "rankings": {
+    "first_identifier": {
+      "top10": [],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    },
+    "identifier_counts": {
+      "top10": [],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    },
+    "bm25": {
+      "top10": [
+        "fastapi/encoders.py",
+        "fastapi/utils.py",
+        "fastapi/temp_pydantic_v1_params.py",
+        "fastapi/_compat/shared.py",
+        "fastapi/params.py",
+        "fastapi/param_functions.py",
+        "fastapi/_compat/main.py",
+        "fastapi/_compat/v2.py",
+        "fastapi/datastructures.py",
+        "scripts/translate.py"
+      ],
+      "hit@1": true,
+      "hit@5": true,
+      "hit@10": true
+    },
+    "fusion": {
+      "top10": [
+        "fastapi/encoders.py",
+        "fastapi/utils.py",
+        "fastapi/temp_pydantic_v1_params.py",
+        "fastapi/_compat/shared.py",
+        "fastapi/params.py",
+        "fastapi/param_functions.py",
+        "fastapi/_compat/main.py",
+        "fastapi/_compat/v2.py",
+        "fastapi/datastructures.py",
+        "scripts/translate.py"
+      ],
+      "hit@1": true,
+      "hit@5": true,
+      "hit@10": true
+    }
+  }
+}

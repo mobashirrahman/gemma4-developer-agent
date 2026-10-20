@@ -1,0 +1,32 @@
+🦥 Unsloth: Will patch your computer to enable 2x faster free finetuning.
+🦥 Unsloth Zoo will now patch everything to make training faster!
+{
+  "checked_at": "2026-10-11T21:40:06.883684+00:00",
+  "packages": {
+    "torch": "2.6.0+cu124",
+    "torchvision": "0.21.0+cu124",
+    "xformers": "0.0.29.post3",
+    "unsloth": "2026.10.3",
+    "unsloth_zoo": "2026.10.3",
+    "transformers": "5.17.0",
+    "trl": "1.13.0",
+    "peft": "0.21.2",
+    "bitsandbytes": "0.50.2",
+    "torchao": "0.13.0"
+  },
+  "unsloth_import": "passed",
+  "gemma4_architecture_import": "passed",
+  "cuda_available": true,
+  "cuda_runtime": "12.4",
+  "device": "NVIDIA GeForce RTX 2060 SUPER",
+  "capability": [
+    7,
+    5
+  ],
+  "bf16_supported": false,
+  "model_loaded": false,
+  "training_step_tested": false,
+  "fp16_cuda_matmul": "passed",
+  "gpu_free_bytes": 7536902144,
+  "gpu_total_bytes": 8352038912
+}

@@ -1,0 +1,79 @@
+{
+  "task_id": "requests_7433",
+  "repo": "psf/requests",
+  "source_files": 22,
+  "gold_existing_source_files": [
+    "src/requests/models.py"
+  ],
+  "eligible": true,
+  "identifier_count": 5,
+  "identifiers": [
+    "prepare_body",
+    "__getattr__",
+    "hasattr",
+    "data",
+    "__iter__"
+  ],
+  "seconds": 0.12845234503038228,
+  "rankings": {
+    "first_identifier": {
+      "top10": [
+        "src/requests/models.py"
+      ],
+      "hit@1": true,
+      "hit@5": true,
+      "hit@10": true
+    },
+    "identifier_counts": {
+      "top10": [
+        "src/requests/models.py",
+        "src/requests/structures.py",
+        "src/requests/utils.py",
+        "src/requests/cookies.py",
+        "src/requests/adapters.py",
+        "src/requests/api.py",
+        "src/requests/sessions.py",
+        "src/requests/_types.py",
+        "src/requests/auth.py",
+        "src/requests/exceptions.py"
+      ],
+      "hit@1": true,
+      "hit@5": true,
+      "hit@10": true
+    },
+    "bm25": {
+      "top10": [
+        "src/requests/models.py",
+        "src/requests/utils.py",
+        "src/requests/structures.py",
+        "src/requests/sessions.py",
+        "src/requests/adapters.py",
+        "src/requests/api.py",
+        "src/requests/cookies.py",
+        "src/requests/_types.py",
+        "src/requests/exceptions.py",
+        "src/requests/__init__.py"
+      ],
+      "hit@1": true,
+      "hit@5": true,
+      "hit@10": true
+    },
+    "fusion": {
+      "top10": [
+        "src/requests/models.py",
+        "src/requests/structures.py",
+        "src/requests/utils.py",
+        "src/requests/adapters.py",
+        "src/requests/cookies.py",
+        "src/requests/sessions.py",
+        "src/requests/api.py",
+        "src/requests/_types.py",
+        "src/requests/exceptions.py",
+        "src/requests/auth.py"
+      ],
+      "hit@1": true,
+      "hit@5": true,
+      "hit@10": true
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "topic": {
+    "id": 748482,
+    "title": "Some training tasks can't be solved from the task text alone",
+    "url": "/competitions/gemma-4-developer-agent/discussion/748482",
+    "postDate": "2026-10-12T08:49:19.171071600Z",
+    "authorName": "Vaibhav Nakrani",
+    "authorUrl": "https://www.kaggle.com/vaibhavnakrani",
+    "votes": 1,
+    "commentCount": 2,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Was going through my agent's failures on the public tasks and noticed something.</p>\n<p>Out of 43 failed tasks, 12 failed because the hidden tests check for something the task description never mentions. The agent's fix was reasonable, it just couldn't have known the exact name or wording.</p>\n<p>Two flavours:</p>\n<ol>\n<li>Tests need a specific name (8 tasks)</li>\n</ol>\n<ul>\n<li>fastapi_15661: task says \"Automate release preparation\". Test does <code>from scripts.prepare_release import ...</code>. My agent made scripts/release.py. Import fails, done.</li>\n<li>fastapi_15280: the whole task text is \"Add support for <a href=\"/app.vibe\" target=\"_blank\">@app.vibe</a>()\". Test calls it with a <code>prompt=</code> argument that is never mentioned.</li>\n<li>fastapi_15785: test checks for a class called <code>RouteContext</code>. That name isn't in the task.</li>\n</ul>\n<ol>\n<li>Tests need exact wording (4 tasks)</li>\n</ol>\n<ul>\n<li>fastapi_14479: task says \"improve the error message\". Test wants exactly \"Query parameter 'q' must be one of the supported types\". My agent wrote \"Query param 'q' must be of one of the supported types\". Same behaviour, fails anyway.</li>\n</ul>\n<p>Makes sense why it happens: the real fix and the tests were written together, so they match. The agent only gets the description.</p>\n<p>This is from one run on the public training tasks, so I can't say how much of this is in the hidden test set. Curious if others see the same, and whether the test set was filtered for this.</p>"
+  },
+  "comments": [
+    {
+      "id": 3537301,
+      "authorName": "Yurnero",
+      "postDate": "2026-10-12T10:39:42.987Z",
+      "content": "<p><a href=\"https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/747248#3535945\" target=\"_blank\">https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/747248#3535945</a></p>",
+      "votes": 1,
+      "replies": [
+        {
+          "id": 3538578,
+          "authorName": "Vaibhav Nakrani",
+          "postDate": "2026-10-14T14:23:47.450Z",
+          "content": "<p>so this means we can have any arbitrary names for functions/classes/scripts and the tests will test the \"functionality\" of the solution ??</p>"
+        }
+      ]
+    }
+  ],
+  "next_page_token": ""
+}

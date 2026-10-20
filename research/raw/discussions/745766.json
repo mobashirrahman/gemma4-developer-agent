@@ -1,0 +1,38 @@
+{
+  "topic": {
+    "id": 745766,
+    "title": "Six immediate \"Kaggle Error\" submissions in Gemma 4 Developer Agent",
+    "url": "/competitions/gemma-4-developer-agent/discussion/745766",
+    "postDate": "2026-10-04T08:58:32.506677900Z",
+    "authorName": "Vishnu N S",
+    "authorUrl": "https://www.kaggle.com/eswincha",
+    "votes": 1,
+    "commentCount": 3,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>My Kaggle username is eswincha. On October 4, 2026, six submissions to gemma-4-developer-agent failed immediately with \"Kaggle Error\". Each shows:\n\"A system error. Please try resubmitting to resolve the error and contact Kaggle Support if it persists.\"</p>\n<p>These were notebook Versions 3-8: five submissions of my V4 agent archive and one of V7. The latest attempt was Version 8 at 14:14 IST. No score was produced. The submission dialog still shows 1 submission remaining today.</p>\n<p>I rebuilt the V4 submission.zip from scratch. ZIP integrity, root-level agent.yaml, include paths, YAML configuration and compilation with the installed competition tool registry passed. V7 also passed a structural compilation check. These checks do not establish that hidden evaluation succeeds, and I have not identified the cause.</p>\n<p>Latest failed version:\n<a href=\"https://www.kaggle.com/code/eswincha/eswincha-gemma-agent-development-validation?scriptVersionId=355115263\" target=\"_blank\">https://www.kaggle.com/code/eswincha/eswincha-gemma-agent-development-validation?scriptVersionId=355115263</a></p>\n<p>The notebook is private. Can you check whether these failures indicate a submission-processing issue, or point me to the next diagnostic step? I can provide the archive and audit if needed.</p>"
+  },
+  "comments": [
+    {
+      "id": 3534956,
+      "authorName": "parseltung",
+      "postDate": "2026-10-08T05:58:50.920Z",
+      "content": "<p>I have same issue, were you able to resolve this. Thanks.</p>",
+      "replies": [
+        {
+          "id": 3534970,
+          "authorName": "Vishnu N S",
+          "postDate": "2026-10-08T06:28:17.827Z",
+          "content": "<p>Not fully. Two later submissions succeeded, but another has since ended with the same \"Kaggle Error\", so I don't have a confirmed fix or cause. The archive and CPU compilation checks passed, but those don't establish that hidden evaluation succeeds. I'll update this thread if I get a reliable diagnosis.</p>"
+        },
+        {
+          "id": 3535012,
+          "authorName": "Nonjabulo Ntombelo",
+          "postDate": "2026-10-08T07:48:24.950Z",
+          "content": "<p>I also have that issue, if you find a solution please share it here. Thanks in advance.</p>"
+        }
+      ]
+    }
+  ],
+  "next_page_token": ""
+}

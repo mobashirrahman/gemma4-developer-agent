@@ -1,0 +1,60 @@
+{
+  "topic": {
+    "id": 743508,
+    "title": "LoRA adapters are silently wiped in the patched vLLM 0.19.1 (Gemma4 decoder layers registered twice)",
+    "url": "/competitions/gemma-4-developer-agent/discussion/743508",
+    "postDate": "2026-09-26T06:03:03.949495700Z",
+    "authorName": "Whisper Last",
+    "authorUrl": "https://www.kaggle.com/whisperlast",
+    "votes": 4,
+    "commentCount": 6,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Tested with the patched vllm 0.19.1 from <code>metric/gemma-4-developer-agent-wheelhouse</code> (uploaded 2026-09-25). This is the build whose <code>gemma4.py</code> / <code>gemma4_mm.py</code> add <code>SupportsLoRA</code> to <code>Gemma4ForConditionalGeneration</code>. With it, <code>--enable-lora --lora-modules name=path</code> starts fine and the adapter is reported as loaded. <strong>But the adapter has no effect on the outputs.</strong></p>\n<p><strong>Cause</strong></p>\n<p>Gemma4Model registers every decoder layer twice:</p>\n<ul>\n<li>once as <code>language_model.model.layers.N</code>;</li>\n<li>once through the YOCO alias <code>language_model.model.self_decoder.decoder_layers.N</code>. <code>Gemma4SelfDecoderLayers</code> keeps a slice of the same <code>ModuleList</code> as a submodule, and it is built even when <code>kv_sharing_fast_prefill</code> is off.</li>\n</ul>\n<p><code>LoRAModelManager.activate_adapter</code> iterates over both names:</p>\n<ol>\n<li>Under <code>layers.N</code> it finds the adapter weights and calls <code>set_lora</code>.</li>\n<li>Under the alias name the adapter has no weights, so it calls <code>module.reset_lora(index)</code> on the same layer object. This wipes the weights it has just set.</li>\n</ol>\n<p><strong>Repro</strong></p>\n<ol>\n<li>Take any adapter for <code>gemma-4-31b-it-qat-w4a16-ct</code> and set every <code>lora_B</code> to large random values (std 1.0).</li>\n<li>Serve it with the patched vLLM and <code>--enable-lora</code>.</li>\n<li>Compare the top logprobs for the base model name and the adapter name on the same prompt at temperature 0. They are identical.</li>\n<li>With <code>VLLM_LOGGING_LEVEL=DEBUG</code>, the log shows 240 lines of <code>Successfully loaded LoRA weights for module language_model.model.layers.N...</code>, followed by 240 lines of <code>No LoRA weights found for module language_model.model.self_decoder.decoder_layers.N..., skipping.</code></li>\n<li>Inspecting the LoRA layers afterwards shows that every <code>lora_b_stacked</code> slot is zero.</li>\n</ol>\n<p><strong>Possible fixes</strong></p>\n<ul>\n<li>Store <code>decoder_layers</code> in <code>Gemma4SelfDecoderLayers</code> / <code>Gemma4CrossDecoderLayers</code> without registering them as submodules. The patch already does this for <code>embed_tokens</code> and the other shared modules via <code>self.__dict__[...]</code>.</li>\n<li>Or skip <code>reset_lora</code> for a module object that already received weights under another name.</li>\n</ul>\n<p>This affects any submission that ships an adapter, because it would score exactly like the base model. It is separate from the earlier \"does not support LoRA yet\" startup error discussed in <a href=\"https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/743213\" target=\"_blank\">https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/743213</a>.</p>"
+  },
+  "comments": [
+    {
+      "id": 3535442,
+      "authorName": "Fawad07",
+      "postDate": "2026-10-08T18:10:35.080Z",
+      "content": "<p>Thanks for the fixes. I re-tested on the current wheelhouse (<code>adk_submission</code> 0.2.12 and the patched vLLM 0.19.1 wheel from 2026-09-30). The memory problem is solved, but the adapter weights still don't change the model's output. The cause now looks different from the double registration.</p>\n<p><strong>Setup.</strong> Kaggle 4× L4, the Getting Started image, <code>VllmServer</code> + <code>discover_adapters(&lt;submission root&gt;)</code> with the scorer values (<code>gpu_memory_utilization=0.80</code>, <code>max_model_len=32768</code>). The submission has two adapters, both built from the sample <code>main_lora</code> (rank 4, <code>q_proj</code>/<code>o_proj</code>, layer 0) with <code>lora_B</code> replaced by noise: <code>test_lora</code> N(0, 1e-3) and <code>loud_lora</code> N(0, 1).</p>\n<p><strong>What now works:</strong></p>\n<ul>\n<li>LoRA is sized from the submission (<code>max_loras=2</code>, <code>max_lora_rank=8</code>). Model loading takes 6.06 GiB/GPU, the KV cache is 27,696 tokens, and the server starts.</li>\n<li><code>/v1/models</code> lists both adapters, and harness requests are routed to the adapter.</li>\n<li>With <code>VLLM_LOGGING_LEVEL=DEBUG</code>, activating <code>loud_lora</code> logs <code>Successfully loaded LoRA weights for module language_model.model.layers.0.self_attn.qkv_proj</code> and <code>...o_proj</code>, and <code>No LoRA weights found ..., skipping</code> for every other module. There are no <code>self_decoder</code> lines any more, so the reset-after-set described in this thread is gone.</li>\n</ul>\n<p><strong>What's still broken:</strong> at temperature 0 with thinking off, the base model, <code>test_lora</code> and <code>loud_lora</code> all answer \"List the first ten prime numbers\" with the identical <code>2, 3, 5, 7, 11, 13, 17, 19, 23, 29</code>, and their per-token logprobs agree within 1e-6. It's the same with <code>--enforce-eager</code> (no CUDA graphs): within 7e-7. With <code>lora_B ~ N(0, 1)</code> on layer 0, a working LoRA path should change the output completely, so the weights seem to be set but not used in the forward pass.</p>\n<p>Can you reproduce this on your side, and does the scorer run the same build? Happy to share the notebook.</p>"
+    },
+    {
+      "id": 3530007,
+      "authorName": "Abdul Muiz",
+      "postDate": "2026-09-29T10:55:16.617Z",
+      "content": "<p>Following up with a reproduction on the current Wheelhouse, in case it helps.</p>\n<p><strong>Setup:</strong> Kaggle notebook, GPU L4 x4, Internet off · Wheelhouse dataset version [N] (vLLM 0.19.1) · gemma-4-31b-it-qat-w4a16-ct v2 · adapter = the <code>sample_submission/adapters/[main_lora]</code> adapter with its <code>lora_B</code> weights replaced by N(0, 1) noise, so any working LoRA path should visibly change the output.</p>\n<p><strong>1. Through <code>adk_submission.VllmServer</code></strong> (<code>enable_lora=True, max_loras=8, max_lora_rank=128</code>, adapter passed via <code>discover_adapters</code> → <code>adapter_manifest</code>): <code>/v1/models</code> lists only the base model, no LoRA entry. With <code>VLLM_ALLOW_RUNTIME_LORA_UPDATING=True</code> set before startup, <code>POST /v1/load_lora_adapter</code> returns 404.</p>\n<p><strong>2. Directly in vLLM, bypassing the server:</strong></p>\n<pre><code>llm = LLM(model=MODEL_PATH, tensor_parallel_size=4, max_model_len=4096,\n          enable_lora=True, max_loras=1, max_lora_rank=128)\nsp = SamplingParams(temperature=0, max_tokens=40, logprobs=3)\nbase = llm.chat(PROMPT, sp)\nlora = llm.chat(PROMPT, sp, lora_request=LoRARequest(\"loud_lora\", 1, ADAPTER_PATH))\n</code></pre>\n<p>Base and LoRA outputs are identical: same text (\"2, 3, 5, 7, 11, 13, 17, 19, 23, 29\") and same logprobs. vLLM does handle the request (it logs its LoRA-tokenizer warning), so the adapter seems to load but have no effect.</p>\n<p>Caveat: I only randomised <code>lora_B</code>. If the sample adapter's <code>lora_A</code> is all zeros, that alone would explain it. I'll re-run with both A and B randomised and post the result.</p>\n<p>Two questions:</p>\n<ol>\n<li>Is the zeroing fix meant to be in the current Wheelhouse, or only on the scorer?</li>\n<li>Should the harness server list the adapter in <code>/v1/models</code> when it's in <code>adapter_manifest</code>?</li>\n</ol>\n<p>Thanks!</p>",
+      "replies": [
+        {
+          "id": 3530598,
+          "authorName": "Ryan Holbrook",
+          "postDate": "2026-09-30T14:34:38.550Z",
+          "content": "<ol>\n<li>The zeroing fix landed in v23 of the wheelhouse dataset (now on v25). You might check that your notebook has the most recent version.</li>\n<li>Yes, it should. <code>discover_adapters</code> expects the submission root, so make sure you're passing that and not the adapter directory.</li>\n</ol>"
+        }
+      ]
+    },
+    {
+      "id": 3528725,
+      "authorName": "Ryan Holbrook",
+      "postDate": "2026-09-26T11:19:21.103Z",
+      "content": "<p>Thanks for the report. I will address.</p>",
+      "replies": [
+        {
+          "id": 3530558,
+          "authorName": "Ayush Thakur",
+          "postDate": "2026-09-30T12:53:50.507Z",
+          "content": "<p>Is there an update on this <a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a>? Appreciate all the help but I think this is a serious bug for anyone attempting to use adapters.</p>",
+          "replies": [
+            {
+              "id": 3530599,
+              "authorName": "Ryan Holbrook",
+              "postDate": "2026-09-30T14:34:58.417Z",
+              "content": "<p>It should be fixed in the most recent wheelhouse version, but please let me know if it seems otherwise.</p>"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "next_page_token": ""
+}

@@ -1,0 +1,16 @@
+{
+  "topic": {
+    "id": 747186,
+    "title": "Request: let submissions set the compaction summary prompt (ADK already supports it)",
+    "url": "/competitions/gemma-4-developer-agent/discussion/747186",
+    "postDate": "2026-10-08T09:14:12.135798800Z",
+    "authorName": "Whisper Last",
+    "authorUrl": "https://www.kaggle.com/whisperlast",
+    "votes": 2,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Hi <a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a>, a request about context compaction.</p>\n<p>The scorer compacts the context at 14,336 tokens (interval 5, overlap 2, retention 5) with ADK's default <code>LlmEventSummarizer</code>. Two things make the summary weak for a coding agent:</p>\n<ol>\n<li><code>_format_events_for_prompt</code> keeps only <code>part.text</code>. Function calls and function responses are dropped, so the summarizer never sees which files were read or edited, or what the tests printed. Gemma-4 rarely writes text next to its tool calls, so a long run is often summarized as if nothing had been done, and the agent starts over or repeats its last call.</li>\n<li>The default prompt is a generic chat summary (\"focusing on key information and decisions made…\"). It has no slot for what a coding agent needs to continue: the goal, the files changed so far, the last test result, the next step.</li>\n</ol>\n<p>ADK already has the hook: <code>LlmEventSummarizer(llm, prompt_template=...)</code>, where the template contains <code>{conversation_history}</code>, set through <code>EventsCompactionConfig.summarizer</code>. Could you:</p>\n<ul>\n<li>let a submission pass its own summary prompt template (for example <code>compaction: {summary_prompt: ...}</code> in the root <code>agent.yaml</code>)? The scorer would still control the thresholds and the model; only the instruction text changes.</li>\n<li>and/or include function calls and (truncated) function responses in the history given to the summarizer?</li>\n</ul>\n<p>If neither is possible, publishing the exact summarizer settings used by the scorer would let us design around them. This follows up on #744794 (\"I'll look into the compaction issue\"). Thanks!</p>"
+  },
+  "comments": [],
+  "next_page_token": ""
+}

@@ -1,0 +1,74 @@
+{
+  "task_id": "fastapi_14482",
+  "repo": "fastapi/fastapi",
+  "source_files": 789,
+  "gold_existing_source_files": [
+    "fastapi/_compat/v2.py"
+  ],
+  "eligible": true,
+  "identifier_count": 2,
+  "identifiers": [
+    "arbitrary_types_allowed",
+    "True"
+  ],
+  "seconds": 1.4775510889012367,
+  "rankings": {
+    "first_identifier": {
+      "top10": [],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    },
+    "identifier_counts": {
+      "top10": [
+        "docs_src/sql_databases/tutorial001.py",
+        "docs_src/sql_databases/tutorial001_an.py",
+        "docs_src/sql_databases/tutorial001_an_py310.py",
+        "docs_src/sql_databases/tutorial001_an_py39.py",
+        "docs_src/sql_databases/tutorial001_py310.py",
+        "docs_src/sql_databases/tutorial001_py39.py",
+        "docs_src/sql_databases/tutorial002.py",
+        "docs_src/sql_databases/tutorial002_an.py",
+        "docs_src/sql_databases/tutorial002_an_py310.py",
+        "docs_src/sql_databases/tutorial002_an_py39.py"
+      ],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    },
+    "bm25": {
+      "top10": [
+        "fastapi/_compat/shared.py",
+        "fastapi/types.py",
+        "fastapi/_compat/model_field.py",
+        "fastapi/openapi/utils.py",
+        "fastapi/_compat/v1.py",
+        "fastapi/params.py",
+        "fastapi/temp_pydantic_v1_params.py",
+        "fastapi/concurrency.py",
+        "fastapi/dependencies/models.py",
+        "fastapi/exceptions.py"
+      ],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    },
+    "fusion": {
+      "top10": [
+        "fastapi/_compat/shared.py",
+        "docs_src/sql_databases/tutorial001.py",
+        "docs_src/sql_databases/tutorial001_an_py310.py",
+        "docs_src/sql_databases/tutorial001_py310.py",
+        "fastapi/_compat/v1.py",
+        "docs_src/sql_databases/tutorial001_an.py",
+        "docs_src/sql_databases/tutorial001_an_py39.py",
+        "docs_src/sql_databases/tutorial001_py39.py",
+        "fastapi/openapi/utils.py",
+        "fastapi/dependencies/models.py"
+      ],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    }
+  }
+}

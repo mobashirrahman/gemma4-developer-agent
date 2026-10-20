@@ -1,0 +1,23 @@
+{
+  "topic": {
+    "id": 746235,
+    "title": "Can I Omit Unused Tools from `agent.yaml`?",
+    "url": "/competitions/gemma-4-developer-agent/discussion/746235",
+    "postDate": "2026-10-06T14:46:20.923931100Z",
+    "authorName": "RISHAV KUMAR",
+    "authorUrl": "https://www.kaggle.com/atomstack001",
+    "commentCount": 1,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>I’m simplifying my agent config and don’t plan to use:</p>\n<p><code>search_similar_code</code>, \n<code>get_code_neighbors</code>, \n`get_code_subgraph. </p>\n<p>Is it okay to omit these three tools from <code>agent.yaml</code>, or must every organizer-provided tool be listed?</p>\n<p>because my submission completed faster under 30 minutes maybe but the time limit per task was 3 minutes. </p>"
+  },
+  "comments": [
+    {
+      "id": 3533665,
+      "authorName": "Ayush Thakur",
+      "postDate": "2026-10-06T15:38:11.543Z",
+      "content": "<p>yes you can omit those.</p>"
+    }
+  ],
+  "next_page_token": ""
+}

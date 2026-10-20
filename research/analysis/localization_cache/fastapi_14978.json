@@ -1,0 +1,63 @@
+{
+  "task_id": "fastapi_14978",
+  "repo": "fastapi/fastapi",
+  "source_files": 506,
+  "gold_existing_source_files": [
+    "fastapi/applications.py",
+    "fastapi/routing.py"
+  ],
+  "eligible": true,
+  "identifier_count": 1,
+  "identifiers": [
+    "strict_content_type"
+  ],
+  "seconds": 1.5028618478681892,
+  "rankings": {
+    "first_identifier": {
+      "top10": [],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    },
+    "identifier_counts": {
+      "top10": [],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    },
+    "bm25": {
+      "top10": [
+        "fastapi/requests.py",
+        "docs_src/app_testing/tutorial004_py310.py",
+        "scripts/contributors.py",
+        "scripts/notify_translations.py",
+        "scripts/playwright/json_base64_bytes/image01.py",
+        "fastapi/_compat/v2.py",
+        "docs_src/generate_clients/tutorial004_py310.py",
+        "fastapi/responses.py",
+        "scripts/translate.py",
+        "docs_src/dependency_testing/tutorial001_py310.py"
+      ],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    },
+    "fusion": {
+      "top10": [
+        "fastapi/requests.py",
+        "docs_src/app_testing/tutorial004_py310.py",
+        "scripts/contributors.py",
+        "scripts/notify_translations.py",
+        "scripts/playwright/json_base64_bytes/image01.py",
+        "fastapi/_compat/v2.py",
+        "docs_src/generate_clients/tutorial004_py310.py",
+        "fastapi/responses.py",
+        "scripts/translate.py",
+        "docs_src/dependency_testing/tutorial001_py310.py"
+      ],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    }
+  }
+}

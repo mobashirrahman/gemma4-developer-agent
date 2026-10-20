@@ -1,0 +1,14 @@
+{
+  "tasks": 129,
+  "repositories": {
+    "fastapi/fastapi": 67,
+    "psf/requests": 13,
+    "Textualize/rich": 48,
+    "encode/httpx": 1
+  },
+  "unique_repo_commits": 127,
+  "short_problem_count_under_160_chars": 35,
+  "problem_contains_url": 82,
+  "hints_present": 0,
+  "multiple_patch_files": 38
+}

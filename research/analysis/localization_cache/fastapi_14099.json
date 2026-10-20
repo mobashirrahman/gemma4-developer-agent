@@ -1,0 +1,82 @@
+{
+  "task_id": "fastapi_14099",
+  "repo": "fastapi/fastapi",
+  "source_files": 739,
+  "gold_existing_source_files": [
+    "fastapi/applications.py",
+    "fastapi/routing.py"
+  ],
+  "eligible": true,
+  "identifier_count": 5,
+  "identifiers": [
+    "StreamingResponse",
+    "yield",
+    "UploadFile",
+    "AsyncExitStack",
+    "WebSockets"
+  ],
+  "seconds": 1.2866629580967128,
+  "rankings": {
+    "first_identifier": {
+      "top10": [
+        "docs_src/custom_response/tutorial007.py",
+        "docs_src/custom_response/tutorial008.py",
+        "fastapi/responses.py"
+      ],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    },
+    "identifier_counts": {
+      "top10": [
+        "fastapi/routing.py",
+        "fastapi/dependencies/utils.py",
+        "fastapi/datastructures.py",
+        "docs_src/custom_response/tutorial007.py",
+        "docs_src/custom_response/tutorial008.py",
+        "docs_src/dependencies/tutorial008.py",
+        "docs_src/dependencies/tutorial008_an.py",
+        "docs_src/dependencies/tutorial008_an_py39.py",
+        "docs_src/dependencies/tutorial009.py",
+        "docs_src/request_files/tutorial001_03.py"
+      ],
+      "hit@1": true,
+      "hit@5": true,
+      "hit@10": true
+    },
+    "bm25": {
+      "top10": [
+        "docs_src/custom_response/tutorial007.py",
+        "fastapi/datastructures.py",
+        "fastapi/background.py",
+        "fastapi/exception_handlers.py",
+        "fastapi/responses.py",
+        "fastapi/__init__.py",
+        "docs_src/custom_response/tutorial008.py",
+        "fastapi/exceptions.py",
+        "docs_src/dependencies/tutorial008.py",
+        "docs_src/dependencies/tutorial009.py"
+      ],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    },
+    "fusion": {
+      "top10": [
+        "docs_src/custom_response/tutorial007.py",
+        "fastapi/datastructures.py",
+        "docs_src/custom_response/tutorial008.py",
+        "docs_src/dependencies/tutorial008.py",
+        "docs_src/dependencies/tutorial008_an.py",
+        "fastapi/dependencies/utils.py",
+        "docs_src/dependencies/tutorial009.py",
+        "fastapi/routing.py",
+        "docs_src/dependencies/tutorial008_an_py39.py",
+        "fastapi/responses.py"
+      ],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": true
+    }
+  }
+}

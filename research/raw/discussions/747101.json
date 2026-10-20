@@ -1,0 +1,47 @@
+{
+  "topic": {
+    "id": 747101,
+    "title": "Kaggle Error — submission ID 56913370",
+    "url": "/competitions/gemma-4-developer-agent/discussion/747101",
+    "postDate": "2026-10-08T05:37:54.413550700Z",
+    "authorName": "songhahaha66",
+    "authorUrl": "https://www.kaggle.com/songhahaha66",
+    "commentCount": 5,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Hi <a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a>, my submission <strong>56913370</strong> failed with \"Kaggle Error\", showing only \"A system error.\" Could you please explain what exactly happened and why this submission failed? Thanks!</p>"
+  },
+  "comments": [
+    {
+      "id": 3535657,
+      "authorName": "Matterhorn3838",
+      "postDate": "2026-10-09T02:01:19.937Z",
+      "content": "<p>This is because the CPU/GPU run time has gone over the limit of 9 hours, therefore there is a Kaggle Error</p>"
+    },
+    {
+      "id": 3535603,
+      "authorName": "Vodolay",
+      "postDate": "2026-10-08T23:39:48.363Z",
+      "content": "<p>Same here, <a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a>. My last three submissions all ended with “A system error” after roughly 15 hours: 56889914 (Oct 6), 56895480 (Oct 7) and 56925429 (Oct 8). I don’t think I hit the 12-hour limit: my notebook runs take about 2 minutes per task on 4×L4, and the latest submission caps every task at 3 minutes, so 120 tasks should finish in about 6 hours plus setup. Like others in this thread and in “submission is running for 15h”, I can’t tell from the error whether the problem is on my side or the platform’s, which makes it hard to know whether to keep submitting. Any update on the cause, or guidance on how to proceed, would be much appreciated. Thanks!</p>"
+    },
+    {
+      "id": 3535017,
+      "authorName": "Nonjabulo Ntombelo",
+      "postDate": "2026-10-08T07:56:35.303Z",
+      "content": "<p>Same here. </p>"
+    },
+    {
+      "id": 3535015,
+      "authorName": "WarRusher",
+      "postDate": "2026-10-08T07:50:44.567Z",
+      "content": "<p>Same here, <a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a>. Two submissions of the same archive failed with \"A system error. Please try resubmitting to resolve the error and contact Kaggle Support if it persists.\":</p>\n<p>56891430, submitted 2026-10-06 21:49 UTC\n56915152, submitted 2026-10-07 15:42 UTC (a byte-identical resubmit, same sha256)</p>\n<p>Our previous archive (56845285, 5 Oct) scored normally. The new one changes only prompt text and drops two tools (read_file and edit_file) from agent.yaml. eval_config.yaml and sampling.yaml are byte-identical.</p>\n<p>The archive validates and compiles with the released wheelhouse. It also ran all 57 trusted tasks end to end in a Kaggle notebook (L4x4, same model and wheels) without a single harness error.</p>\n<p>Could you check whether these failed on the platform side or on something in our archive? If it's our archive, any hint at which stage failed (compile, inference or scoring) would let us fix it rather than spend submissions bisecting. And if it was platform-side, could the submissions be re-run? Thanks!</p>"
+    },
+    {
+      "id": 3534953,
+      "authorName": "Abiram Bharathi S.A",
+      "postDate": "2026-10-08T05:55:56.947Z",
+      "content": "<p>in my submission also yesterday cause  kaggle error </p>"
+    }
+  ],
+  "next_page_token": ""
+}

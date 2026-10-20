@@ -1,0 +1,90 @@
+{
+  "task_id": "fastapi_14360",
+  "repo": "fastapi/fastapi",
+  "source_files": 763,
+  "gold_existing_source_files": [
+    "fastapi/dependencies/utils.py"
+  ],
+  "eligible": true,
+  "identifier_count": 7,
+  "identifiers": [
+    "alias",
+    "values",
+    "field",
+    "name",
+    "key",
+    "input",
+    "processed_keys"
+  ],
+  "seconds": 1.9074143238831311,
+  "rankings": {
+    "first_identifier": {
+      "top10": [
+        "docs_src/path_params_numeric_validations/tutorial001.py",
+        "docs_src/path_params_numeric_validations/tutorial001_an.py",
+        "docs_src/path_params_numeric_validations/tutorial001_an_py310.py",
+        "docs_src/path_params_numeric_validations/tutorial001_an_py39.py",
+        "docs_src/path_params_numeric_validations/tutorial001_py310.py",
+        "docs_src/query_params_str_validations/tutorial009.py",
+        "docs_src/query_params_str_validations/tutorial009_an.py",
+        "docs_src/query_params_str_validations/tutorial009_an_py310.py",
+        "docs_src/query_params_str_validations/tutorial009_an_py39.py",
+        "docs_src/query_params_str_validations/tutorial009_py310.py"
+      ],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    },
+    "identifier_counts": {
+      "top10": [
+        "fastapi/dependencies/utils.py",
+        "fastapi/applications.py",
+        "fastapi/_compat/v2.py",
+        "fastapi/param_functions.py",
+        "fastapi/routing.py",
+        "fastapi/utils.py",
+        "fastapi/openapi/utils.py",
+        "fastapi/encoders.py",
+        "fastapi/_compat/v1.py",
+        "fastapi/openapi/docs.py"
+      ],
+      "hit@1": true,
+      "hit@5": true,
+      "hit@10": true
+    },
+    "bm25": {
+      "top10": [
+        "fastapi/param_functions.py",
+        "fastapi/dependencies/utils.py",
+        "fastapi/applications.py",
+        "fastapi/routing.py",
+        "fastapi/openapi/models.py",
+        "fastapi/security/api_key.py",
+        "fastapi/encoders.py",
+        "fastapi/_compat/v2.py",
+        "fastapi/utils.py",
+        "fastapi/_compat/model_field.py"
+      ],
+      "hit@1": false,
+      "hit@5": true,
+      "hit@10": true
+    },
+    "fusion": {
+      "top10": [
+        "fastapi/dependencies/utils.py",
+        "fastapi/param_functions.py",
+        "fastapi/applications.py",
+        "fastapi/routing.py",
+        "fastapi/_compat/v2.py",
+        "fastapi/utils.py",
+        "fastapi/encoders.py",
+        "fastapi/openapi/models.py",
+        "fastapi/security/api_key.py",
+        "fastapi/openapi/utils.py"
+      ],
+      "hit@1": true,
+      "hit@5": true,
+      "hit@10": true
+    }
+  }
+}

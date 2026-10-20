@@ -1,0 +1,16 @@
+{
+  "topic": {
+    "id": 747906,
+    "title": "Do we have to lose a day because of Kaggle problems?",
+    "url": "/competitions/gemma-4-developer-agent/discussion/747906",
+    "postDate": "2026-10-09T22:28:04.179800400Z",
+    "authorName": "MY",
+    "authorUrl": "https://www.kaggle.com/mikhailyurasov",
+    "votes": 1,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Hello!</p>\n<p>My Oct 8 submission is pending for 24h by now and I am not allowed to submit Oct 9 one (I get  FAILED_PRECONDITION error)!</p>\n<p>if Oct 8 will not be scored within next 1h 40m, I will lose a day. Why do I have to lose a day?</p>\n<p>It doesn't feel like a fair play when teams are randomly disadvantaged.</p>"
+  },
+  "comments": [],
+  "next_page_token": ""
+}

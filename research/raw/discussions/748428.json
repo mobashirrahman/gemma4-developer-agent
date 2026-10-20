@@ -1,0 +1,75 @@
+{
+  "topic": {
+    "id": 748428,
+    "title": "A few scoring-setup questions, so we can test offline and lean less on the queue",
+    "url": "/competitions/gemma-4-developer-agent/discussion/748428",
+    "postDate": "2026-10-12T01:48:01.910363700Z",
+    "authorName": "John Soliva",
+    "authorUrl": "https://www.kaggle.com/johnsoliva",
+    "votes": 2,
+    "commentCount": 8,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Hi to the host team, thank you for the queue fixes, reruns and steady answers over the past weeks. We know the L4 pool is stretched.</p>\n<p>With ~33 h queue waits, many of us want to validate offline as faithfully as possible and submit less often. Anything you can share on the following would help (nothing about hidden task identities):</p>\n<ol>\n<li>Verification timeout. In <a href=\"https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/745805\" target=\"_blank\">https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/745805</a> (Q3) you mentioned double-checking whether timeout_seconds from eval_config.yaml also bounds the verification pytest on the scorer. Any outcome from that check?</li>\n<li>Sandbox. Do hidden tasks run in the same sandbox as the published harness (Docker, same image and Python version)? Also asked in <a href=\"https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/747704\" target=\"_blank\">https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/747704</a> and <a href=\"https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/745975\" target=\"_blank\">https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/745975</a></li>\n<li>Task filtering. Could you share rough criteria for how the hidden tasks were \"more rigorously filtered\" (e.g. tests fail before the gold patch and pass after; repo type or size)? That would let us build representative local sets from public repos.</li>\n<li>Version notes. When the scorer's harness packages change, could a one-line note be posted here?</li>\n</ol>\n<p>In case it's helpful, we are glad to try any local-validation guidance and report back. Thanks again.</p>"
+  },
+  "comments": [
+    {
+      "id": 3537307,
+      "authorName": "Ryan Holbrook",
+      "postDate": "2026-10-12T11:05:43.143Z",
+      "content": "<p>Hi <a href=\"/johnsoliva\" target=\"_blank\">@johnsoliva</a>,</p>\n<p>Thanks for the questions. The discussion board has been busy, and I've missed a few posts.</p>\n<ol>\n<li>A participant's <code>eval_config.yaml</code> doesn't affect scoring. The only thing the scorer gets are the submitted patches. The <code>pytest</code> run in the scorer gets a timeout of 300 seconds to prevent hung tests from killing the whole submission. The gold patches finish well within this time.</li>\n<li>It's the same sandbox but different wheels.</li>\n<li>Yes, fail before gold patch and pass after. There are a variety of repos of varying sizes and domains. Some repos have more tasks than others. The tasks were filtered by running a strong commercial on them with a simple config and keeping only those tasks it either succeeded at or failed by one assertion (typically some solvable edge case).</li>\n<li>Yes, I will try to be better about this.</li>\n</ol>",
+      "votes": 3,
+      "replies": [
+        {
+          "id": 3537323,
+          "authorName": "John Soliva",
+          "postDate": "2026-10-12T11:36:42.107Z",
+          "content": "<p>Thank you, that's very helpful. One small check, if I may: do the <code>evaluation:</code> caps in eval_config.yaml still apply during the agent phase, with only the scoring step ignoring them? Thanks again for the version notes.</p>",
+          "replies": [
+            {
+              "id": 3537362,
+              "authorName": "Ryan Holbrook",
+              "postDate": "2026-10-12T12:36:41.370Z",
+              "content": "<p>Yes, the <code>eval_config.yaml</code> applies when the agent is running.</p>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3537344,
+      "authorName": "Young Uk Song",
+      "postDate": "2026-10-12T12:05:19.950Z",
+      "content": "<p>Hello to the host team, and thank you, Ryan, for the detailed answers above; they help a lot with offline validation.</p>\n<p>May we add three small follow-up questions about the sandbox, from reading the public harness? Nothing here asks about the hidden tasks themselves, and we fully understand if some details cannot be shared.</p>\n<p>(1) Does \"the same sandbox\" include the README's network_mode \"none\" for the containers? We ask because the public sandbox/setup.py retries the editable install without --no-index when the offline attempt fails, so the answer affects how we budget time against the 12-hour limit.</p>\n<p>(2) Does the editable install of /workspace succeed for the hidden repositories in the scoring sandbox, or do some of them import the workspace only through the path file that setup.py --fast-path writes?</p>\n<p>(3) Is enable_sandbox_testing left at its default (true) in the scoring run, so that the agent can run pytest inside its sandbox?</p>\n<p>Thank you again for your time.</p>",
+      "replies": [
+        {
+          "id": 3537380,
+          "authorName": "Ryan Holbrook",
+          "postDate": "2026-10-12T13:01:03.210Z",
+          "content": "<ol>\n<li>There is no network timeout delay during container setup.</li>\n<li>Yes, it can run pytest in its sandbox.</li>\n</ol>",
+          "replies": [
+            {
+              "id": 3537401,
+              "authorName": "Young Uk Song",
+              "postDate": "2026-10-12T13:55:00.357Z",
+              "content": "<p>Thank you for the clear answers. That settles the setup-time and sandbox-testing questions for us. If you are able to say: in the scoring sandbox, can a hidden repository's tests import the package under test in the usual way (e.g. installed in place), or should we not rely on that? No worries at all if this can't be shared. Thanks again.</p>"
+            },
+            {
+              "id": 3537459,
+              "authorName": "Ryan Holbrook",
+              "postDate": "2026-10-12T16:02:03.507Z",
+              "content": "<p>Yes, you can rely on the package under test (and its pre-cached test dependencies) being importable in-place in both the agent sandbox and the verification sandbox.</p>"
+            },
+            {
+              "id": 3538003,
+              "authorName": "yocyber-code",
+              "postDate": "2026-10-13T14:31:38.407Z",
+              "content": "<p><a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a> Thank you for these answers. Two short follow-ups, both about matching the scoring run offline. Neither is about the hidden tasks, and one line each would settle them.</p>\n<p><strong>1. Which sandbox manager runs the agent phase?</strong></p>\n<p>You wrote \"It's the same sandbox but different wheels.\" The public harness has two managers, and they prepare a task differently:</p>\n<ul>\n<li><code>sandbox='docker'</code> (<code>ContainerManager</code>, the default in <code>swegemma/config.py</code>): the image from <code>docker/Dockerfile.sandbox</code> (<code>python:3.13-slim</code>), <code>pip install -e /workspace</code>, then <code>sandbox/setup.py --fast-path</code>.</li>\n<li><code>sandbox='subprocess'</code> (<code>SubprocessManager</code>, what the Getting Started notebook passes): a venv on the notebook's own Python (3.12 on Kaggle); <code>install_editable_package</code> and <code>install_test_dependencies</code> in <code>harness/container_setup.py</code> return early for it.</li>\n</ul>\n<p>Does the scoring run use Docker or subprocess while the agent is working? If one fact is easier to give: is <code>python3</code> in the agent's sandbox 3.13 or 3.12? (Asked before in <a href=\"https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/747704\" target=\"_blank\">https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/747704</a>, no answer yet.)</p>\n<p><strong>2. Which compaction threshold?</strong></p>\n<p><code>HARNESS_README</code> 7.2 gives <code>EventsCompactionConfig(compaction_interval=15, overlap_size=2, token_threshold=32768, event_retention_size=5)</code>. The Getting Started notebook (current version) passes <code>token_threshold=14336</code>. Which value does the scoring run use today: 32768 or 14336? (Asked in <a href=\"https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/748584\" target=\"_blank\">https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/748584</a>, no staff answer yet.)</p>\n<p>Thanks again.</p>"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "next_page_token": ""
+}

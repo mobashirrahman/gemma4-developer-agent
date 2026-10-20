@@ -1,0 +1,60 @@
+{
+  "task_id": "rich_3278",
+  "repo": "Textualize/rich",
+  "source_files": 124,
+  "gold_existing_source_files": [
+    "rich/ansi.py"
+  ],
+  "eligible": true,
+  "identifier_count": 0,
+  "identifiers": [],
+  "seconds": 0.5203983050305396,
+  "rankings": {
+    "first_identifier": {
+      "top10": [],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    },
+    "identifier_counts": {
+      "top10": [],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    },
+    "bm25": {
+      "top10": [
+        "rich/_inspect.py",
+        "rich/__init__.py",
+        "rich/markup.py",
+        "rich/jupyter.py",
+        "examples/tree.py",
+        "tools/make_emoji.py",
+        "rich/json.py",
+        "rich/prompt.py",
+        "rich/text.py",
+        "rich/color.py"
+      ],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    },
+    "fusion": {
+      "top10": [
+        "rich/_inspect.py",
+        "rich/__init__.py",
+        "rich/markup.py",
+        "rich/jupyter.py",
+        "examples/tree.py",
+        "tools/make_emoji.py",
+        "rich/json.py",
+        "rich/prompt.py",
+        "rich/text.py",
+        "rich/color.py"
+      ],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    }
+  }
+}

@@ -1,0 +1,6 @@
+kaggle==2.2.4
+requests==2.34.2
+PyYAML==6.0.3
+nbformat==5.11.1
+numpy==2.5.4
+pandas==3.0.6

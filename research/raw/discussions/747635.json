@@ -1,0 +1,33 @@
+{
+  "topic": {
+    "id": 747635,
+    "title": "Submission PENDING for over 27 hours",
+    "url": "/competitions/gemma-4-developer-agent/discussion/747635",
+    "postDate": "2026-10-09T06:53:55.642277500Z",
+    "authorName": "Pham Hoa Anh Nam",
+    "authorUrl": "https://www.kaggle.com/anhnamphamhoa",
+    "votes": 2,
+    "commentCount": 2,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Submission <strong>56931486</strong> in <strong>gemma-4-developer-agent</strong>, submitted on <strong>2026-10-08 at 03:18:23 UTC</strong>, has remained <strong>PENDING for over 27 hours</strong>, with no score or error message. It also blocks new submissions with “Your team already has 1 pending submissions; please wait for one to finish scoring,” despite an available daily quota. Could you check whether this evaluation job is stuck and advise how to proceed?</p>"
+  },
+  "comments": [
+    {
+      "id": 3535758,
+      "authorName": "Chloe",
+      "postDate": "2026-10-09T07:05:27.467Z",
+      "content": "<p>I'm also experiencing the same problem \n<img src=\"https://www.googleapis.com/download/storage/v1/b/kaggle-forum-message-attachments/o/inbox%2F26719890%2F6bec88907c404ff466465f5811155fd9%2FScreenshot%202026-10-09%20200354.png?generation=1791529472617585&amp;alt=media\" alt=\"\"></p>",
+      "replies": [
+        {
+          "id": 3535761,
+          "authorName": "Pham Hoa Anh Nam",
+          "postDate": "2026-10-09T07:12:10.863Z",
+          "content": "<p>Haha, I'm not alone anymore!</p>",
+          "votes": 1
+        }
+      ]
+    }
+  ],
+  "next_page_token": ""
+}

@@ -1,0 +1,83 @@
+{
+  "topic": {
+    "id": 743715,
+    "title": "computing resources",
+    "url": "/competitions/gemma-4-developer-agent/discussion/743715",
+    "postDate": "2026-09-26T14:58:44.801396600Z",
+    "authorName": "Saurabh Dasgupta",
+    "authorUrl": "https://www.kaggle.com/dasgupsa500",
+    "commentCount": 10,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>i have a macbook m1 pro. is that enough for this competition? so my only free resources are kaggle gpu and people are getting timed out. do i need to us cloud computing? ree\nthank you in advance</p>"
+  },
+  "comments": [
+    {
+      "id": 3528864,
+      "authorName": "Joseph Ayanda",
+      "postDate": "2026-09-26T18:06:02.933Z",
+      "content": "<p>Is there a supported way to use the competition's four L4 GPUs in a private research notebook with no competition data source mounted, or with an official sanitized development-only resource instead?</p>\n<p>We want to use only the permitted Gemma model, approved wheelhouse and development tasks while keeping reference fixes, verification tests and held-out tasks inaccessible during generation. Standard sanitized-only notebooks currently offer T4 x2, while attaching the competition source enables L4 x4. Does Kaggle provide an entitlement-only competition association, an approved private template, or a sanitized resource that grants L4 x4 access? Please also clarify the applicable free quota and notebook storage limits.</p>\n<p>This is an access/configuration question; no solution code, model output, private data or credentials will be included.</p>",
+      "replies": [
+        {
+          "id": 3528870,
+          "authorName": "JohnParkerson",
+          "postDate": "2026-09-26T18:22:42.227Z",
+          "content": "<p>Competition source has to be attached. Notebook can be private, but it needs to be attached. Of course, don’t abuse it for something outside this competition, since Kaggle staff can eject you by their discretion. </p>"
+        }
+      ]
+    },
+    {
+      "id": 3528824,
+      "authorName": "JohnParkerson",
+      "postDate": "2026-09-26T16:02:39.997Z",
+      "content": "<p>You probably can’t post train locally. You may be able to run the model for inference and A/B, but probably need cloud for SFT and RL.</p>",
+      "replies": [
+        {
+          "id": 3528830,
+          "authorName": "Saurabh Dasgupta",
+          "postDate": "2026-09-26T16:15:57.633Z",
+          "content": "<p>Thank you John. That leaves me out. Unfortunately I don't have resources for online computing. \nThe people likely to win this competition do! \nThanks again John.</p>",
+          "replies": [
+            {
+              "id": 3528868,
+              "authorName": "JohnParkerson",
+              "postDate": "2026-09-26T18:21:04.643Z",
+              "content": "<p>Yeah MLX would probably be slow for inference anyways. Of course, CUDA is always preferred, with tensor cores, but you could post train on the Kaggle GPUs, and run the customized harness with your own laptop to improve it, but in my experience even with my 128gb m4 MacBook, it’ll probably overheat and shut off (which would stop your iterations), so I have my own 64gb rig of Nvidia GPUs. I also was using oMLX, which is essentially one of the most optimized inference stacks for Metal. </p>"
+            },
+            {
+              "id": 3528872,
+              "authorName": "Justin Scott",
+              "postDate": "2026-09-26T18:30:24.383Z",
+              "content": "<p>Modal offers $30 of free credits a month. I typically have run SFT/RL on their systems costing about $5-8 per a run. Caveat being it is cost beneficial once you have all the setup kinks figured out. Ping me on here I'll share my open source work on Modal and using Gemma and Qwen based models on Modal which should save you a few days of pain if you want! I'm working on my setup for this competition on Modal right now and if it's not to much of a giveaway I can open source those scripts for this competition as well. </p>\n<p>Having your SFT/RL regime and data organized and ready to go will save you compute cost and resources. </p>"
+            },
+            {
+              "id": 3528880,
+              "authorName": "JohnParkerson",
+              "postDate": "2026-09-26T18:59:14.340Z",
+              "content": "<p>Lowkey could I get your setup? I still need resources for post training. </p>"
+            },
+            {
+              "id": 3528881,
+              "authorName": "Justin Scott",
+              "postDate": "2026-09-26T19:02:26.037Z",
+              "content": "<p><a href=\"https://github.com/jscott3201/llm-tuning\" target=\"_blank\">LLM Tuning</a> <a href=\"https://github.com/jscott3201/Model-Tuning\" target=\"_blank\">Gemma Tuning</a></p>\n<p>This should be enough to get past the hard part with Modal. For the sake of the competition I won't dive into my data mix and overall setup but this should make getting into Modal and going with Gemma pretty much out the box easier. I've built MLX/Metal inference engines around the Gemma models (Hyperion Project) so seeing this competition was a fun one to get into for me haha</p>"
+            },
+            {
+              "id": 3528883,
+              "authorName": "Saurabh Dasgupta",
+              "postDate": "2026-09-26T19:06:18.003Z",
+              "content": "<p>Thanks John. Will wait for another competition!</p>"
+            },
+            {
+              "id": 3528885,
+              "authorName": "Saurabh Dasgupta",
+              "postDate": "2026-09-26T19:07:05.667Z",
+              "content": "<p>Thank you so much for your offer Justin. I'll defo hit u up in another competition. </p>"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "next_page_token": ""
+}

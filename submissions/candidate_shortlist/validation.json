@@ -1,0 +1,14 @@
+{
+  "compiled_agent": "shortlist_workflow",
+  "models": [
+    "gemma-4-31b-it-qat-w4a16-ct"
+  ],
+  "compiler": "adk-submission 0.2.13",
+  "google_adk": "1.36.1",
+  "scope": "Official schema/compiler with placeholder host tools; no model inference or score measured",
+  "sha256": "08c92a1d5f4a5cc17c9d4e70c9ff965438468eed24ce61ff689620a82d984d3c",
+  "bytes": 7475,
+  "source": "verracodeguacas/gemma-4-agent-budget-fit-single-agent",
+  "variant": "candidate_shortlist",
+  "public_score_evidence": "Unscored candidate; the baseline submission 57085975 scored 0.18 public. Helper v2 (boilerplate cleaning + auxiliary-tree penalty) passes local parity and file-recall ablations; model behavior is unmeasured. See research/analysis/localization_ablation_summary.json."
+}

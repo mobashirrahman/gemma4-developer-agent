@@ -1,0 +1,52 @@
+{
+  "created_at": "2026-10-15T08:04:25.608472+00:00",
+  "experiment": "cpu-confirmation-screen-v1",
+  "model": "gemma-4-12b-it-qat-w4a16-ct",
+  "candidate_task_ids": [
+    "rich_4070",
+    "rich_3061",
+    "rich_3718",
+    "rich_3043",
+    "rich_3472",
+    "rich_4076",
+    "fastapi_14099",
+    "fastapi_14459",
+    "fastapi_14463",
+    "fastapi_14303",
+    "fastapi_14487",
+    "fastapi_11355"
+  ],
+  "arms": {
+    "budget_fit": {
+      "agent.yaml": "a36e37ee4ccf658ed65fa8e7bbb7ae6e5661f49e2a7e23156d08e1df4334734d",
+      "configs/sampling.yaml": "571a934e89911734927533f1d36cbcc7b8d493592febe63b217e911cf7ed4926",
+      "eval_config.yaml": "916cf6cb34a6cc3de39837fa72cac681599b9ac2a3ee0b893adadfd36474c531",
+      "prompts/system.md": "475cc9b7fcc0dc295532f5cb5e1928f26a491f501837ad08b1c79bdbe1a3eaa4"
+    },
+    "edit_recovery": {
+      "agent.yaml": "a36e37ee4ccf658ed65fa8e7bbb7ae6e5661f49e2a7e23156d08e1df4334734d",
+      "configs/sampling.yaml": "571a934e89911734927533f1d36cbcc7b8d493592febe63b217e911cf7ed4926",
+      "eval_config.yaml": "916cf6cb34a6cc3de39837fa72cac681599b9ac2a3ee0b893adadfd36474c531",
+      "prompts/system.md": "079b044e4d9c5e21b27f15d9b898cb36babf9100ae5743d7eb12cfff2e6ce9f1"
+    }
+  },
+  "constant_settings": {
+    "temperature": 0.2,
+    "top_p": 0.95,
+    "thinking_budget": 4096,
+    "include_thoughts": true,
+    "max_output_tokens": 8192,
+    "max_tool_calls": 28,
+    "max_time_minutes": 8,
+    "max_turns": 80,
+    "timeout_seconds": 240
+  },
+  "changed_factor": "System prompt edit protocol; all other files identical",
+  "screen": "Gold patch must pass; empty patch must fail with failing tests, not collection/setup errors",
+  "sampling_note": "Diagnostic tasks selected before outcomes. Not an unbiased accuracy estimate.",
+  "session_hard_limit_seconds": 5400,
+  "session_soft_limit_seconds": 2400,
+  "maximum_gpu_quota_hours": 0,
+  "environment": "Repository src/ before root on sandbox PYTHONPATH; CPU-control-verified local environment repair",
+  "docker_image": "gcr.io/kaggle-private-byod/python@sha256:37c64f7dd9c54116ecd1bcc88817c5469b88387388fade02bfa8bf3fc647d461"
+}

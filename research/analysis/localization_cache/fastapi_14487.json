@@ -1,0 +1,60 @@
+{
+  "task_id": "fastapi_14487",
+  "repo": "fastapi/fastapi",
+  "source_files": 789,
+  "gold_existing_source_files": [
+    "docs_src/handling_errors/tutorial004.py"
+  ],
+  "eligible": true,
+  "identifier_count": 0,
+  "identifiers": [],
+  "seconds": 1.4090292959008366,
+  "rankings": {
+    "first_identifier": {
+      "top10": [],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    },
+    "identifier_counts": {
+      "top10": [],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    },
+    "bm25": {
+      "top10": [
+        "fastapi/routing.py",
+        "fastapi/applications.py",
+        "fastapi/exceptions.py",
+        "fastapi/encoders.py",
+        "fastapi/param_functions.py",
+        "docs_src/custom_request_and_route/tutorial002_py39.py",
+        "docs_src/custom_request_and_route/tutorial002.py",
+        "docs_src/custom_request_and_route/tutorial002_py310.py",
+        "fastapi/openapi/docs.py",
+        "docs_src/custom_request_and_route/tutorial002_an_py39.py"
+      ],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    },
+    "fusion": {
+      "top10": [
+        "fastapi/routing.py",
+        "fastapi/applications.py",
+        "fastapi/exceptions.py",
+        "fastapi/encoders.py",
+        "fastapi/param_functions.py",
+        "docs_src/custom_request_and_route/tutorial002_py39.py",
+        "docs_src/custom_request_and_route/tutorial002.py",
+        "docs_src/custom_request_and_route/tutorial002_py310.py",
+        "fastapi/openapi/docs.py",
+        "docs_src/custom_request_and_route/tutorial002_an_py39.py"
+      ],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    }
+  }
+}

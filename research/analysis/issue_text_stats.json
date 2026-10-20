@@ -1,0 +1,16 @@
+{
+  "swebench_probe_n16": {
+    "n": 16,
+    "median_chars": 1633,
+    "median_identifier_terms": 6.0,
+    "pct_with_backticks": 88,
+    "pct_with_error_text": 56
+  },
+  "competition_dev_129": {
+    "n": 129,
+    "median_chars": 418,
+    "median_identifier_terms": 2,
+    "pct_with_backticks": 59,
+    "pct_with_error_text": 13
+  }
+}

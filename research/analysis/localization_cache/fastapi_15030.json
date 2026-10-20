@@ -1,0 +1,86 @@
+{
+  "task_id": "fastapi_15030",
+  "repo": "fastapi/fastapi",
+  "source_files": 513,
+  "gold_existing_source_files": [
+    "fastapi/openapi/utils.py",
+    "fastapi/responses.py",
+    "fastapi/routing.py"
+  ],
+  "eligible": true,
+  "identifier_count": 1,
+  "identifiers": [
+    "FastAPI"
+  ],
+  "seconds": 1.5214468899648637,
+  "rankings": {
+    "first_identifier": {
+      "top10": [
+        "docs_src/additional_responses/tutorial001_py310.py",
+        "docs_src/additional_responses/tutorial002_py310.py",
+        "docs_src/additional_responses/tutorial003_py310.py",
+        "docs_src/additional_responses/tutorial004_py310.py",
+        "docs_src/additional_status_codes/tutorial001_an_py310.py",
+        "docs_src/additional_status_codes/tutorial001_py310.py",
+        "docs_src/advanced_middleware/tutorial001_py310.py",
+        "docs_src/advanced_middleware/tutorial002_py310.py",
+        "docs_src/advanced_middleware/tutorial003_py310.py",
+        "docs_src/app_testing/app_a_py310/main.py"
+      ],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    },
+    "identifier_counts": {
+      "top10": [
+        "docs_src/app_testing/tutorial004_py310.py",
+        "docs_src/events/tutorial003_py310.py",
+        "docs_src/path_operation_advanced_configuration/tutorial002_py310.py",
+        "docs_src/schema_extra_example/tutorial005_an_py310.py",
+        "docs_src/schema_extra_example/tutorial005_py310.py",
+        "docs_src/sub_applications/tutorial001_py310.py",
+        "fastapi/__init__.py",
+        "fastapi/applications.py",
+        "fastapi/background.py",
+        "fastapi/datastructures.py"
+      ],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    },
+    "bm25": {
+      "top10": [
+        "fastapi/background.py",
+        "fastapi/openapi/docs.py",
+        "docs_src/events/tutorial002_py310.py",
+        "docs_src/events/tutorial001_py310.py",
+        "docs_src/events/tutorial003_py310.py",
+        "docs_src/request_files/tutorial001_02_py310.py",
+        "docs_src/events/__init__.py",
+        "docs_src/request_files/tutorial001_02_an_py310.py",
+        "fastapi/security/api_key.py",
+        "docs_src/dataclasses_/tutorial002_py310.py"
+      ],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    },
+    "fusion": {
+      "top10": [
+        "docs_src/events/tutorial003_py310.py",
+        "fastapi/background.py",
+        "fastapi/openapi/docs.py",
+        "fastapi/applications.py",
+        "fastapi/exceptions.py",
+        "fastapi/security/api_key.py",
+        "fastapi/routing.py",
+        "fastapi/datastructures.py",
+        "fastapi/param_functions.py",
+        "fastapi/security/oauth2.py"
+      ],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": true
+    }
+  }
+}

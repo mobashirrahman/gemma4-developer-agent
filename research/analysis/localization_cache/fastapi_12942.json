@@ -1,0 +1,84 @@
+{
+  "task_id": "fastapi_12942",
+  "repo": "fastapi/fastapi",
+  "source_files": 742,
+  "gold_existing_source_files": [
+    "fastapi/_compat.py"
+  ],
+  "eligible": true,
+  "identifier_count": 12,
+  "identifiers": [
+    "dessert",
+    "Annotated",
+    "Dessert",
+    "Body",
+    "BaseModel",
+    "time_to_cook",
+    "num_ingredients",
+    "ApplePie",
+    "PumpkinPie",
+    "get_discriminator_value",
+    "FastAPI",
+    "model_dump"
+  ],
+  "seconds": 1.3792485289741307,
+  "rankings": {
+    "first_identifier": {
+      "top10": [],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    },
+    "identifier_counts": {
+      "top10": [
+        "fastapi/dependencies/utils.py",
+        "docs_src/body_multiple_params/tutorial003_an.py",
+        "docs_src/body_multiple_params/tutorial003_an_py310.py",
+        "docs_src/body_multiple_params/tutorial003_an_py39.py",
+        "docs_src/body_multiple_params/tutorial004_an.py",
+        "docs_src/body_multiple_params/tutorial004_an_py310.py",
+        "docs_src/body_multiple_params/tutorial004_an_py39.py",
+        "docs_src/schema_extra_example/tutorial005_an.py",
+        "docs_src/schema_extra_example/tutorial005_an_py310.py",
+        "docs_src/schema_extra_example/tutorial005_an_py39.py"
+      ],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    },
+    "bm25": {
+      "top10": [
+        "fastapi/openapi/utils.py",
+        "fastapi/encoders.py",
+        "fastapi/dependencies/utils.py",
+        "fastapi/param_functions.py",
+        "fastapi/_compat.py",
+        "fastapi/openapi/models.py",
+        "fastapi/utils.py",
+        "fastapi/types.py",
+        "fastapi/params.py",
+        "fastapi/exceptions.py"
+      ],
+      "hit@1": false,
+      "hit@5": true,
+      "hit@10": true
+    },
+    "fusion": {
+      "top10": [
+        "fastapi/dependencies/utils.py",
+        "fastapi/_compat.py",
+        "fastapi/param_functions.py",
+        "fastapi/exceptions.py",
+        "fastapi/routing.py",
+        "fastapi/applications.py",
+        "docs_src/schema_extra_example/tutorial005_an.py",
+        "docs_src/body_multiple_params/tutorial003_an.py",
+        "fastapi/encoders.py",
+        "docs_src/schema_extra_example/tutorial005_an_py39.py"
+      ],
+      "hit@1": false,
+      "hit@5": true,
+      "hit@10": true
+    }
+  }
+}

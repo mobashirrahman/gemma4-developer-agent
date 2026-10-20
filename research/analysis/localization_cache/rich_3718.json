@@ -1,0 +1,84 @@
+{
+  "task_id": "rich_3718",
+  "repo": "Textualize/rich",
+  "source_files": 124,
+  "gold_existing_source_files": [
+    "rich/panel.py"
+  ],
+  "eligible": true,
+  "identifier_count": 1,
+  "identifiers": [
+    "Panel"
+  ],
+  "seconds": 0.8699348571244627,
+  "rankings": {
+    "first_identifier": {
+      "top10": [
+        "examples/columns.py",
+        "examples/dynamic_progress.py",
+        "examples/fullscreen.py",
+        "examples/group.py",
+        "examples/group2.py",
+        "examples/jobs.py",
+        "examples/justify2.py",
+        "examples/live_progress.py",
+        "examples/screen.py",
+        "examples/spinners.py"
+      ],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    },
+    "identifier_counts": {
+      "top10": [
+        "examples/fullscreen.py",
+        "examples/group.py",
+        "examples/group2.py",
+        "examples/jobs.py",
+        "examples/live_progress.py",
+        "rich/_inspect.py",
+        "rich/panel.py",
+        "rich/traceback.py",
+        "rich/tree.py",
+        "examples/columns.py"
+      ],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": true
+    },
+    "bm25": {
+      "top10": [
+        "rich/console.py",
+        "rich/_inspect.py",
+        "rich/errors.py",
+        "rich/__main__.py",
+        "rich/__init__.py",
+        "examples/fullscreen.py",
+        "rich/segment.py",
+        "rich/syntax.py",
+        "rich/style.py",
+        "rich/_fileno.py"
+      ],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    },
+    "fusion": {
+      "top10": [
+        "examples/fullscreen.py",
+        "rich/_inspect.py",
+        "examples/live_progress.py",
+        "rich/__main__.py",
+        "rich/console.py",
+        "rich/panel.py",
+        "examples/jobs.py",
+        "examples/dynamic_progress.py",
+        "examples/group.py",
+        "examples/group2.py"
+      ],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": true
+    }
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "task_id": "rich_4070",
+  "repo": "Textualize/rich",
+  "source_files": 146,
+  "gold_existing_source_files": [
+    "rich/_emoji_replace.py",
+    "rich/console.py",
+    "rich/emoji.py",
+    "rich/logging.py",
+    "rich/protocol.py",
+    "rich/repr.py",
+    "rich/segment.py",
+    "rich/syntax.py",
+    "rich/theme.py"
+  ],
+  "eligible": true,
+  "identifier_count": 24,
+  "identifiers": [
+    "rich",
+    "console",
+    "Console",
+    "logging",
+    "RichHandler",
+    "TYPE_CHECKING",
+    "Traceback",
+    "emit",
+    "rich_tracebacks",
+    "True",
+    "__future__",
+    "annotations",
+    "ConsoleRenderable",
+    "Highlighter",
+    "FormatTimeCallable",
+    "pathlib",
+    "Path",
+    "path",
+    "basename",
+    "inspect",
+    "isclass",
+    "isinstance",
+    "currentframe",
+    "sys"
+  ],
+  "seconds": 0.297421369003132,
+  "rankings": {
+    "first_identifier": {
+      "top10": [
+        "benchmarks/benchmarks.py",
+        "benchmarks/snippets.py",
+        "docs/source/conf.py",
+        "examples/attrs.py",
+        "examples/bars.py",
+        "examples/columns.py",
+        "examples/cp_progress.py",
+        "examples/downloader.py",
+        "examples/dynamic_progress.py",
+        "examples/exception.py"
+      ],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    },
+    "identifier_counts": {
+      "top10": [
+        "rich/console.py",
+        "rich/logging.py",
+        "rich/traceback.py",
+        "rich/pretty.py",
+        "rich/syntax.py",
+        "rich/progress.py",
+        "rich/live.py",
+        "rich/markdown.py",
+        "rich/_log_render.py",
+        "rich/default_styles.py"
+      ],
+      "hit@1": true,
+      "hit@5": true,
+      "hit@10": true
+    },
+    "bm25": {
+      "top10": [
+        "rich/console.py",
+        "rich/logging.py",
+        "rich/traceback.py",
+        "rich/default_styles.py",
+        "rich/_inspect.py",
+        "rich/pretty.py",
+        "rich/syntax.py",
+        "docs/source/conf.py",
+        "rich/markdown.py",
+        "rich/progress.py"
+      ],
+      "hit@1": true,
+      "hit@5": true,
+      "hit@10": true
+    },
+    "fusion": {
+      "top10": [
+        "rich/console.py",
+        "rich/logging.py",
+        "rich/traceback.py",
+        "rich/pretty.py",
+        "rich/syntax.py",
+        "rich/default_styles.py",
+        "rich/progress.py",
+        "rich/markdown.py",
+        "rich/live.py",
+        "rich/__init__.py"
+      ],
+      "hit@1": true,
+      "hit@5": true,
+      "hit@10": true
+    }
+  }
+}

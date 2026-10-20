@@ -1,0 +1,93 @@
+[
+  {
+    "ref": "mdmobashirrahman/gemma-4-paired-edit-recovery",
+    "status": "KernelWorkerStatus.COMPLETE",
+    "checked_at": "2026-10-15T06:02:13.543087+00:00",
+    "analysis": {
+      "scope": "Small diagnostic panel; not an accuracy estimate or leaderboard score.",
+      "records": 16,
+      "inference_runs": 4,
+      "arms": {
+        "budget_fit": {
+          "n": 2,
+          "resolved": 2,
+          "errors": 0,
+          "mean_seconds": 338.552566156
+        },
+        "edit_recovery": {
+          "n": 2,
+          "resolved": 2,
+          "errors": 0,
+          "mean_seconds": 286.49815846549996
+        }
+      },
+      "pairs": [
+        {
+          "task_id": "rich_2725",
+          "budget_fit": true,
+          "edit_recovery": true
+        },
+        {
+          "task_id": "rich_3278",
+          "budget_fit": true,
+          "edit_recovery": true
+        }
+      ],
+      "paired": {
+        "a": "budget_fit",
+        "b": "edit_recovery",
+        "a_only": 0,
+        "b_only": 0,
+        "exact_sign_p": 1.0
+      }
+    }
+  },
+  {
+    "ref": "mdmobashirrahman/gemma-4-task-controls",
+    "status": "KernelWorkerStatus.COMPLETE",
+    "checked_at": "2026-10-15T06:02:33.679141+00:00",
+    "analysis": {
+      "scope": "Small diagnostic panel; not an accuracy estimate or leaderboard score.",
+      "records": 20,
+      "inference_runs": 0,
+      "arms": {},
+      "pairs": []
+    }
+  },
+  {
+    "ref": "mdmobashirrahman/gemma-4-src-layout-controls",
+    "status": "KernelWorkerStatus.COMPLETE",
+    "checked_at": "2026-10-11T22:20:16.245200+00:00",
+    "analysis": {
+      "scope": "Small diagnostic panel; not an accuracy estimate or leaderboard score.",
+      "records": 8,
+      "inference_runs": 0,
+      "arms": {},
+      "pairs": []
+    }
+  },
+  {
+    "ref": "mdmobashirrahman/gemma-4-panel-controls",
+    "status": "KernelWorkerStatus.COMPLETE",
+    "checked_at": "2026-10-15T06:32:54.855433+00:00",
+    "analysis": {
+      "scope": "Small diagnostic panel; not an accuracy estimate or leaderboard score.",
+      "records": 24,
+      "inference_runs": 0,
+      "arms": {},
+      "pairs": []
+    }
+  },
+  {
+    "ref": "mdmobashirrahman/gemma-4-confirmation-controls",
+    "status": "KernelWorkerStatus.COMPLETE",
+    "checked_at": "2026-10-15T08:10:57.316920+00:00",
+    "analysis": {
+      "scope": "Small diagnostic panel; not an accuracy estimate or leaderboard score.",
+      "records": 24,
+      "inference_runs": 0,
+      "arms": {},
+      "pairs": []
+    }
+  }
+]

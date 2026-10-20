@@ -1,0 +1,67 @@
+{
+  "topic": {
+    "id": 747248,
+    "title": " fastapi tasks can't pass even with the gold patch",
+    "url": "/competitions/gemma-4-developer-agent/discussion/747248",
+    "postDate": "2026-10-08T12:29:23.347452500Z",
+    "authorName": "Nur",
+    "authorUrl": "https://www.kaggle.com/mkrimenurgm",
+    "votes": 8,
+    "commentCount": 8,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<h1>Scoring environment: pydantic fails to import (no <code>typing-inspection</code> wheel), so fastapi tasks can't pass even with the gold patch</h1>\n<p>Hi all, and a question for the hosts.</p>\n<p>While reproducing the scoring pipeline locally I found that the evaluation container, as defined by the public\nharness, can't import pydantic. If I'm reading it right, almost every fastapi task is unsolvable, even with the\nreference patch. That would also explain why the public LB is so compressed </p>\n<h2>What the harness does (swegemma 0.2.7)</h2>\n<ul>\n<li>Verification runs in <code>docker/Dockerfile.public</code>, which is <code>python:3.13-slim</code> plus pytest and a few build backends.</li>\n<li><code>container_setup._ensure_container_site_packages</code> → <code>_inspect_wheels_dir</code> → <code>_deduplicate_wheels</code> keeps the\n<strong>highest py3.13-compatible version of each package</strong> in <code>wheels/</code> and unpacks those into\n<code>/usr/local/lib/python3.13/site-packages</code>. That happens once, with the same set for every task.</li>\n<li><code>sandbox/setup.py --fast-path</code> then adds the workspace through a <code>.pth</code> file. No dependencies are resolved per task.</li>\n</ul>\n<h2>The problem</h2>\n<p><code>wheels/</code> contains <code>pydantic-2.13.4</code> and <code>pydantic_core-2.46.4</code>, but <strong>no <code>typing_inspection</code> wheel</strong>. pydantic ≥ 2.11\nrequires it, so any test that imports fastapi fails at collection:</p>\n<pre><code>tests/test_x.py:1: in &lt;module&gt;\n    from fastapi import FastAPI\nfastapi/exceptions.py:5: in &lt;module&gt;\n    from pydantic import BaseModel, create_model\n.../site-packages/pydantic/errors.py:9: in &lt;module&gt;\n    from typing_inspection.introspection import Qualifier\nE   ModuleNotFoundError: No module named 'typing_inspection'\n</code></pre>\n<p>A second, smaller effect: <code>wheels/</code> also contains releases of the repos under test (fastapi, requests, httpx, rich).\nBecause those are unpacked into site-packages, which comes before the <code>.pth</code>-added <code>/workspace</code> on <code>sys.path</code>, some\ntests import the bundled release instead of the patched repo (<code>src/</code>-layout requests, and httpx). A gold patch can\nthen have no effect (e.g. httpx_3672: <code>module 'httpx' has no attribute 'Stream'</code>).</p>\n<h2>Gold-patch check on the 129 public tasks</h2>\n<p>I applied each task's reference <code>patch</code> in a local copy of this setup (Python 3.13, newest wheel per package from the\nprovided <code>wheels/</code>, the harness's own setup and verification code):</p>\n<table>\n<thead>\n<tr>\n<th>repo</th>\n<th>tasks</th>\n<th>resolved with the gold patch</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>fastapi</td>\n<td>67</td>\n<td>1</td>\n</tr>\n<tr>\n<td>rich</td>\n<td>48</td>\n<td>39</td>\n</tr>\n<tr>\n<td>requests</td>\n<td>13</td>\n<td>3</td>\n</tr>\n<tr>\n<td>httpx</td>\n<td>1</td>\n<td>0</td>\n</tr>\n<tr>\n<td><strong>total</strong></td>\n<td><strong>129</strong></td>\n<td><strong>43 (33%)</strong></td>\n</tr>\n</tbody>\n</table>\n<p>The one fastapi task that passes (fastapi_15661) is the one whose test doesn't import pydantic. Re-scoring my own\nagent's patches in this setup gives ~12%, which matches my public LB score. So I believe this reflects what the real\nscorer does, though I can't see it directly.</p>\n<h2>Questions for the hosts</h2>\n<ol>\n<li>Is this intended?</li>\n<li>If not, could <code>typing_inspection</code> be added to <code>wheels/</code>? Could the repo-under-test's own wheel be excluded from injection, or <code>/workspace</code> be put ahead of site-packages? Those two fixes would let gold patches pass again.</li>\n<li>Will the private split be scored in the same environment as the public one, and will any fix be applied before the final deadline (and to already-submitted entries)?</li>\n</ol>\n<p>Happy to share more details or the exact reproduction steps. Thanks!</p>"
+  },
+  "comments": [
+    {
+      "id": 3535945,
+      "authorName": "Ryan Holbrook",
+      "postDate": "2026-10-09T13:30:32.293Z",
+      "content": "<p>Hi <a href=\"/mkrimenurgm\" target=\"_blank\">@mkrimenurgm</a>, I'm working on fixing up the set of training tasks. None of the repos in the training tasks are present in the test set, however. I can verify that every task in the test set is solvable and validates at 100% with a \"gold patch\" submission.</p>",
+      "votes": 2,
+      "replies": [
+        {
+          "id": 3535992,
+          "authorName": "Nur",
+          "postDate": "2026-10-09T14:57:52.967Z",
+          "content": "<p>Thank you so much!</p>"
+        }
+      ]
+    },
+    {
+      "id": 3535315,
+      "authorName": "Haoyu Wang",
+      "postDate": "2026-10-08T15:54:55.130Z",
+      "content": "<p>Thank you for sharing this. I also have the same issue.\n<a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a>, could you help with the questions? Many thanks…</p>",
+      "votes": 1
+    },
+    {
+      "id": 3535279,
+      "authorName": "Ahmad Hassan",
+      "postDate": "2026-10-08T15:19:13.840Z",
+      "content": "<p>I think this notebook can help you: </p>\n<p><a href=\"https://www.kaggle.com/code/busyaprime/119-of-129-sound-the-gemma-4-grader-rebuilt\" target=\"_blank\">https://www.kaggle.com/code/busyaprime/119-of-129-sound-the-gemma-4-grader-rebuilt</a></p>",
+      "votes": 1,
+      "replies": [
+        {
+          "id": 3535419,
+          "authorName": "Nur",
+          "postDate": "2026-10-08T17:39:33.137Z",
+          "content": "<p>thank you! i also created a similar env but its still a problem if they use unknown environment for scoring. It's important to create a local gym before getting into the juicy stuff.</p>",
+          "replies": [
+            {
+              "id": 3535950,
+              "postDate": "2026-10-09T13:37:51.973Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3535421,
+      "authorName": "Nur",
+      "postDate": "2026-10-08T17:42:07.910Z",
+      "content": "<p>We need the exact wheel where all of the tests pass with a gold patch, or else we will moving kinda blind. \nThank you regardless <a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a> I love this competition!</p>"
+    }
+  ],
+  "next_page_token": ""
+}

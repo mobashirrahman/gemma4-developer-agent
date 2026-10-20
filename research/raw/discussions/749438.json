@@ -1,0 +1,15 @@
+{
+  "topic": {
+    "id": 749438,
+    "title": "Gemma 4 Developer Agent: Early Baseline Notes",
+    "url": "/competitions/gemma-4-developer-agent/discussion/749438",
+    "postDate": "2026-10-14T22:01:13.143006800Z",
+    "authorName": "\u4e60\u8fd1\u5e73\u6eda\u4e0b\u53f0",
+    "authorUrl": "https://www.kaggle.com/june4ever",
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>We are exploring practical ways to make lightweight coding agents more reliable when working on real repository issues. This early baseline is intended to be evaluated on actual outcomes, with particular attention to correctness and consistency.</p>"
+  },
+  "comments": [],
+  "next_page_token": ""
+}

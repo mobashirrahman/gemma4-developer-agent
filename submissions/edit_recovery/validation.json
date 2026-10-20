@@ -1,0 +1,14 @@
+{
+  "compiled_agent": "swe_agent",
+  "models": [
+    "gemma-4-31b-it-qat-w4a16-ct"
+  ],
+  "compiler": "adk-submission 0.2.13",
+  "google_adk": "1.36.1",
+  "scope": "Official schema/compiler with placeholder host tools; no model inference or score measured",
+  "sha256": "edbd3b580469802795d1c1b876e7c532b0d94d0c72f84264e5010c0f86c4104e",
+  "bytes": 3492,
+  "source": "verracodeguacas/gemma-4-agent-budget-fit-single-agent",
+  "variant": "edit_recovery",
+  "public_score_evidence": "Unscored experiment; paired 31B screen tied 2/2 on the two valid tasks (edit_recovery faster on both); not promoted. Baseline submission 57085975 scored 0.18 public."
+}

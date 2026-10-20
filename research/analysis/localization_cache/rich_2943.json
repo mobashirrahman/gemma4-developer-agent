@@ -1,0 +1,60 @@
+{
+  "task_id": "rich_2943",
+  "repo": "Textualize/rich",
+  "source_files": 124,
+  "gold_existing_source_files": [
+    "rich/style.py"
+  ],
+  "eligible": true,
+  "identifier_count": 0,
+  "identifiers": [],
+  "seconds": 0.5114528129342943,
+  "rankings": {
+    "first_identifier": {
+      "top10": [],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    },
+    "identifier_counts": {
+      "top10": [],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    },
+    "bm25": {
+      "top10": [
+        "rich/style.py",
+        "rich/segment.py",
+        "rich/text.py",
+        "rich/__main__.py",
+        "examples/export.py",
+        "benchmarks/benchmarks.py",
+        "rich/control.py",
+        "rich/_export_format.py",
+        "rich/console.py",
+        "rich/file_proxy.py"
+      ],
+      "hit@1": true,
+      "hit@5": true,
+      "hit@10": true
+    },
+    "fusion": {
+      "top10": [
+        "rich/style.py",
+        "rich/segment.py",
+        "rich/text.py",
+        "rich/__main__.py",
+        "examples/export.py",
+        "benchmarks/benchmarks.py",
+        "rich/control.py",
+        "rich/_export_format.py",
+        "rich/console.py",
+        "rich/file_proxy.py"
+      ],
+      "hit@1": true,
+      "hit@5": true,
+      "hit@10": true
+    }
+  }
+}

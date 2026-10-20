@@ -1,0 +1,24 @@
+{
+  "topic": {
+    "id": 747641,
+    "title": " Submission 56947406 stuck in PENDING for 20+ hours and previous submissions throw kaggle error.",
+    "url": "/competitions/gemma-4-developer-agent/discussion/747641",
+    "postDate": "2026-10-09T07:14:57.739969400Z",
+    "authorName": "Anon",
+    "authorUrl": "https://www.kaggle.com/huggkurz",
+    "votes": 6,
+    "commentCount": 1,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Issue Summary:</p>\n<ol>\n<li><p>20+ Hours Stuck in PENDING: Submission 56947406 has been in SubmissionStatus.PENDING for over 20 hours.</p></li>\n<li><p>Prior Ingestion Failures: My two prior submissions also failed:</p>\n<p>• 56896526 (2026-10-07 01:28 UTC) – \"A system error. Please try resubmitting to resolve the error…\"</p>\n<p>• 56917263 (2026-10-07 17:17 UTC) – \"A system error. Please try resubmitting to resolve the error…\"</p></li>\n</ol>\n<p><img src=\"https://www.googleapis.com/download/storage/v1/b/kaggle-forum-message-attachments/o/inbox%2F31442040%2F2c70b4e3685c8b21d01a562b33649d06%2FScreenshot_20261009_124211.png?generation=1791530125109778&amp;alt=media\" alt=\"\"></p>\n<p><img src=\"https://www.googleapis.com/download/storage/v1/b/kaggle-forum-message-attachments/o/inbox%2F31442040%2Fdaf83785d8bf804a72f15125d5620755%2FScreenshot_20261009_123018.png?generation=1791530137590364&amp;alt=media\" alt=\"\"></p>"
+  },
+  "comments": [
+    {
+      "id": 3535800,
+      "authorName": "DeepPanda™",
+      "postDate": "2026-10-09T08:33:00.530Z",
+      "content": "<p><a href=\"https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/747519?_gl=1*1wculy1*_ga*MjEzNzUzODU3NC4xNzg5MTUxMTM0*_ga_T7QHS60L4Q*czE3OTE1MzIwMDMkbzQwJGcxJHQxNzkxNTM0NTQ1JGo0MyRsMCRoMA\" target=\"_blank\">https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/747519?_gl=1*1wculy1*_ga*MjEzNzUzODU3NC4xNzg5MTUxMTM0*_ga_T7QHS60L4Q*czE3OTE1MzIwMDMkbzQwJGcxJHQxNzkxNTM0NTQ1JGo0MyRsMCRoMA</a> Is it included in the error?</p>"
+    }
+  ],
+  "next_page_token": ""
+}

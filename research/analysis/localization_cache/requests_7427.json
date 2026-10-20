@@ -1,0 +1,68 @@
+{
+  "task_id": "requests_7427",
+  "repo": "psf/requests",
+  "source_files": 22,
+  "gold_existing_source_files": [
+    "src/requests/utils.py"
+  ],
+  "eligible": true,
+  "identifier_count": 1,
+  "identifiers": [
+    "no_proxy"
+  ],
+  "seconds": 0.3877726988866925,
+  "rankings": {
+    "first_identifier": {
+      "top10": [
+        "src/requests/sessions.py",
+        "src/requests/utils.py"
+      ],
+      "hit@1": false,
+      "hit@5": true,
+      "hit@10": true
+    },
+    "identifier_counts": {
+      "top10": [
+        "src/requests/sessions.py",
+        "src/requests/utils.py"
+      ],
+      "hit@1": false,
+      "hit@5": true,
+      "hit@10": true
+    },
+    "bm25": {
+      "top10": [
+        "src/requests/utils.py",
+        "src/requests/cookies.py",
+        "src/requests/sessions.py",
+        "src/requests/structures.py",
+        "src/requests/help.py",
+        "src/requests/adapters.py",
+        "src/requests/models.py",
+        "src/requests/compat.py",
+        "src/requests/auth.py",
+        "src/requests/api.py"
+      ],
+      "hit@1": true,
+      "hit@5": true,
+      "hit@10": true
+    },
+    "fusion": {
+      "top10": [
+        "src/requests/utils.py",
+        "src/requests/sessions.py",
+        "src/requests/cookies.py",
+        "src/requests/structures.py",
+        "src/requests/help.py",
+        "src/requests/adapters.py",
+        "src/requests/models.py",
+        "src/requests/compat.py",
+        "src/requests/auth.py",
+        "src/requests/api.py"
+      ],
+      "hit@1": true,
+      "hit@5": true,
+      "hit@10": true
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "task_id": "fastapi_15745",
+  "repo": "fastapi/fastapi",
+  "source_files": 521,
+  "gold_existing_source_files": [
+    "docs_src/path_operation_advanced_configuration/tutorial002_py310.py",
+    "fastapi/applications.py",
+    "fastapi/openapi/utils.py",
+    "fastapi/routing.py"
+  ],
+  "eligible": true,
+  "identifier_count": 12,
+  "identifiers": [
+    "APIRouter",
+    "APIRoute",
+    "router",
+    "include_router",
+    "other_router",
+    "routes",
+    "subrouter",
+    "mainrouter",
+    "matches",
+    "handle",
+    "FastAPI",
+    "GitHub"
+  ],
+  "seconds": 1.9478266360238194,
+  "rankings": {
+    "first_identifier": {
+      "top10": [
+        "docs_src/bigger_applications/app_an_py310/internal/admin.py",
+        "docs_src/bigger_applications/app_an_py310/routers/items.py",
+        "docs_src/bigger_applications/app_an_py310/routers/users.py",
+        "docs_src/custom_request_and_route/tutorial003_py310.py",
+        "docs_src/openapi_callbacks/tutorial001_py310.py",
+        "fastapi/__init__.py",
+        "fastapi/applications.py",
+        "fastapi/routing.py"
+      ],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": true
+    },
+    "identifier_counts": {
+      "top10": [
+        "fastapi/routing.py",
+        "fastapi/applications.py",
+        "docs_src/custom_request_and_route/tutorial003_py310.py",
+        "docs_src/bigger_applications/app_an_py310/main.py",
+        "docs_src/path_operation_advanced_configuration/tutorial002_py310.py",
+        "fastapi/openapi/utils.py",
+        "docs_src/bigger_applications/app_an_py310/routers/items.py",
+        "docs_src/bigger_applications/app_an_py310/routers/users.py",
+        "docs_src/custom_request_and_route/tutorial001_an_py310.py",
+        "docs_src/custom_request_and_route/tutorial001_py310.py"
+      ],
+      "hit@1": true,
+      "hit@5": true,
+      "hit@10": true
+    },
+    "bm25": {
+      "top10": [
+        "fastapi/applications.py",
+        "fastapi/routing.py",
+        "fastapi/security/oauth2.py",
+        "fastapi/param_functions.py",
+        "fastapi/openapi/utils.py",
+        "fastapi/sse.py",
+        "scripts/docs.py",
+        "fastapi/encoders.py",
+        "scripts/doc_parsing_utils.py",
+        "scripts/notify_translations.py"
+      ],
+      "hit@1": true,
+      "hit@5": true,
+      "hit@10": true
+    },
+    "fusion": {
+      "top10": [
+        "fastapi/applications.py",
+        "fastapi/routing.py",
+        "fastapi/openapi/utils.py",
+        "docs_src/custom_request_and_route/tutorial003_py310.py",
+        "fastapi/param_functions.py",
+        "docs_src/path_operation_advanced_configuration/tutorial002_py310.py",
+        "fastapi/security/oauth2.py",
+        "docs_src/bigger_applications/app_an_py310/routers/items.py",
+        "fastapi/encoders.py",
+        "docs_src/bigger_applications/app_an_py310/main.py"
+      ],
+      "hit@1": true,
+      "hit@5": true,
+      "hit@10": true
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "task_id": "rich_3006",
+  "repo": "Textualize/rich",
+  "source_files": 124,
+  "gold_existing_source_files": [
+    "rich/repr.py"
+  ],
+  "eligible": true,
+  "identifier_count": 0,
+  "identifiers": [],
+  "seconds": 0.5102179928217083,
+  "rankings": {
+    "first_identifier": {
+      "top10": [],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    },
+    "identifier_counts": {
+      "top10": [],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    },
+    "bm25": {
+      "top10": [
+        "docs/source/conf.py",
+        "examples/rainbow.py",
+        "rich/_inspect.py",
+        "rich/_ratio.py",
+        "rich/layout.py",
+        "examples/fullscreen.py",
+        "rich/prompt.py",
+        "rich/console.py",
+        "benchmarks/snippets.py",
+        "rich/pretty.py"
+      ],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    },
+    "fusion": {
+      "top10": [
+        "docs/source/conf.py",
+        "examples/rainbow.py",
+        "rich/_inspect.py",
+        "rich/_ratio.py",
+        "rich/layout.py",
+        "examples/fullscreen.py",
+        "rich/prompt.py",
+        "rich/console.py",
+        "benchmarks/snippets.py",
+        "rich/pretty.py"
+      ],
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false
+    }
+  }
+}

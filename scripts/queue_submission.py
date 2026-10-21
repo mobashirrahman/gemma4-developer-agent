@@ -1,7 +1,7 @@
 """Queue a submission: submit a fixed, hash-verified archive as soon as Kaggle allows it.
 
 Watches competition submission limits and submits at the first moment
-numAllowedNow >= 1 (daily counter reset and any pending submission resolved).
+numAllowedNow >= 1 and no submission is PENDING.
 Logs every check to research/raw/queued_submission_log.txt.
 """
 import argparse
@@ -46,17 +46,22 @@ def main():
         allowed = num_allowed_now(limits)
         stamp = datetime.now(timezone.utc).isoformat()
         recent = []
+        pending = 0
         try:
-            for s in (api.competition_submissions(COMP, page_size=3) or [])[:2]:
+            subs = api.competition_submissions(COMP, page_size=10) or []
+            pending = sum('PENDING' in str(s.status) for s in subs)
+            for s in subs[:2]:
                 recent.append({'ref': s.ref, 'status': str(s.status), 'public': s.public_score or ''})
-        except Exception as exc:  # noqa: BLE001 - status logging must not break the queue
+        except Exception as exc:  # noqa: BLE001 - if status is unknown, do not submit blind
             recent.append({'status_error': str(exc)[:120]})
-        line = (f'{stamp} allowed_now={allowed} '
+            pending = 1
+        line = (f'{stamp} allowed_now={allowed} pending={pending} '
                 f'limits={limits.to_dict() if hasattr(limits, "to_dict") else limits} recent={recent}')
         print(line, flush=True)
         with log.open('a') as fh:
             fh.write(line + '\n')
-        if allowed >= 1:
+        # Kaggle rejects (HTTP 400) a submit while any submission is still PENDING.
+        if allowed >= 1 and pending == 0:
             api.competition_submit(str(archive), args.message, COMP)
             stamp = datetime.now(timezone.utc).isoformat()
             result = f'{stamp} SUBMITTED {args.file} sha256={digest}'

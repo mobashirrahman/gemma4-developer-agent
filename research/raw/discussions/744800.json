@@ -7,12 +7,19 @@
     "authorName": "Madhukar Devarasetti",
     "authorUrl": "https://www.kaggle.com/madhukardevarasetti",
     "votes": 4,
-    "commentCount": 4,
+    "commentCount": 6,
     "forumName": "Google - The Gemma 4 Developer Agent Competition",
     "forumId": 11630393,
     "content": "<p>Hi <a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a>, my submission from notebook notebook35c2b989ac (version DMV4, submitted on 1 Oct) ended with \"Notebook Threw Exception\" and no score. Its commit run succeeded (91 s), and in that run validate_directory, validate_single_declared_model and compile_submission (wheelhouse v25) all passed. The same notebook design scored on 28, 29 and 30 Sep; this version only changed prompt text.</p>\n<p>Could you check what raised in this run, and whether it was on the scorer side (for example during today's patches)? If so, a rerun would be much appreciated. Thanks!!</p>"
   },
   "comments": [
+    {
+      "id": 3537470,
+      "authorName": "Muhammad Ayan",
+      "postDate": "2026-10-12T16:24:56.300Z",
+      "content": "<p><a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a> I am facing \"notebook threw an exception\" for previous 2 submission approx 3 days. but the problem is I didn't submitted a notebook I submitted a .zip directly. I don't think anything there can throw any exception. Could you please check what caused this.</p>",
+      "votes": -1
+    },
     {
       "id": 3530911,
       "authorName": "Shengkai Su",
@@ -21,8 +28,14 @@
       "votes": 1
     },
     {
+      "id": 3537467,
+      "authorName": "Ahmad Hassan",
+      "postDate": "2026-10-12T16:21:21.670Z",
+      "content": "<p><a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a> +1 same here.</p>"
+    },
+    {
       "id": 3533043,
-      "authorName": "Dat LQ.",
+      "authorName": "degen",
       "postDate": "2026-10-05T10:12:25.607Z",
       "content": "<p>+1 same here</p>"
     },

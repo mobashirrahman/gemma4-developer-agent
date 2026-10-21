@@ -1,0 +1,15 @@
+{
+  "topic": {
+    "id": 750670,
+    "title": "Submission 57367196: Notebook Threw Exception - request for failing stage",
+    "url": "/competitions/gemma-4-developer-agent/discussion/750670",
+    "postDate": "2026-10-19T12:58:43.179909300Z",
+    "authorName": "Aman",
+    "authorUrl": "https://www.kaggle.com/atlasar",
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Hi Kaggle team,</p>\n<p>Our Gemma 4 Developer Agent submission 57367196 (2026-10-18 19:54 UTC) ended with “Notebook Threw Exception” and no score. The API provides only: “Your notebook hit an unhandled error while rerunning your code.”</p>\n<p>The submitted submission.zip has SHA-256 ff2cf536d2cf1a182bb99eea95416cf4bc34055753250c8d21ee6bc355781ee0. It passes offline package validation with adk_submission 0.2.13 and swegemma 0.2.11, but we cannot reproduce or locate the scored-run exception because its traceback is unavailable to us.</p>\n<p>Could you share the failing stage and exception type, or a redacted traceback? We do not need hidden task content. This would help us distinguish a package/configuration issue from a runner issue.</p>\n<p>Thank you,\nTeam Void</p>"
+  },
+  "comments": [],
+  "next_page_token": ""
+}

@@ -1,0 +1,24 @@
+{
+  "topic": {
+    "id": 749953,
+    "title": "Request: publish top-agent episode/replay datasets (as in Orbit Wars / Pokémon TCG)",
+    "url": "/competitions/gemma-4-developer-agent/discussion/749953",
+    "postDate": "2026-10-16T14:43:45.825980600Z",
+    "authorName": "Astraeus",
+    "authorUrl": "https://www.kaggle.com/astraeusdotdev",
+    "commentCount": 1,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Would the team consider publishing periodic episode/replay datasets for top-performing agents, like the staff-published daily episode datasets in Orbit Wars (\"Orbit Wars top-10% daily episode replay datasets\") and the Pokémon TCG AI Battle Challenge (\"Daily Top Episodes Datasets\")?</p>\n<p>The public episodes endpoint returns \"No episodes found\" for leaderboard submissions, so there's currently no way to study how the strongest agents actually solve tasks. Trajectories from top agents would enable imitation learning, strategy analysis, and much stronger post-competition writeups — and there's clear community appetite for it (several threads on training-data generation are active right now).</p>\n<p>Even a weekly top-10% snapshot, or a post-competition full dump, would be hugely valuable to everyone working on agent quality here. Thanks for considering!</p>"
+  },
+  "comments": [
+    {
+      "id": 3539810,
+      "authorName": "Ryan Holbrook",
+      "postDate": "2026-10-16T15:02:53.270Z",
+      "content": "<p>Hi <a href=\"/astraeusdotdev\" target=\"_blank\">@astraeusdotdev</a>,</p>\n<p>It's an interesting idea! And you're right that while we do publish replays for agents in our simulation competitions, there's nothing similar for traditional competitions. Unfortunately, I don't think this will be possible, at least for this competition, since publishing the replays on the test set would also publish significant parts of the test set itself. (In fact, someone could use published traces to intentionally exfiltrate all or most of the test data.)</p>\n<p>I do like the idea though. Perhaps something similar could work with a different setup.</p>",
+      "votes": 1
+    }
+  ],
+  "next_page_token": ""
+}

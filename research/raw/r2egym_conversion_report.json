@@ -1,0 +1,99 @@
+{
+  "created_at": "2026-10-21T00:48:18.803651+00:00",
+  "dataset": "R2E-Gym/R2EGym-SFT-Trajectories",
+  "split": "train",
+  "source_files": [
+    "data/sft/r2egym/raw/data/train-00000-of-00001.parquet"
+  ],
+  "license": {
+    "spdx": null,
+    "stated_on_card": false,
+    "source": "https://huggingface.co/datasets/R2E-Gym/R2EGym-SFT-Trajectories (README has no license field; HF card_data.license is None). Treat as unlicensed until confirmed."
+  },
+  "teacher_note": "Reportedly Claude 3.5 Sonnet per the R2E-Gym paper; not on the dataset card; unverified.",
+  "rows_read": 3231,
+  "converted": 3057,
+  "kept": 3010,
+  "dropped": 221,
+  "keep_rate": 0.9316,
+  "drop_reasons": {
+    "conversion": {
+      "unknown_tool:<empty>": 53,
+      "trailing_call_without_result": 95,
+      "file_editor_view_concise": 4,
+      "file_editor_create_missing_file_text": 1,
+      "file_editor_str_replace_unsupported_param": 18,
+      "execute_bash_without_cmd": 1,
+      "file_editor_view_unsupported_param": 1,
+      "file_editor_unknown_command": 1
+    },
+    "filter_exclusive": {
+      "too_many_assistant_turns": 47
+    }
+  },
+  "filter_failed_checks_overlapping": {
+    "too_many_assistant_turns": 47
+  },
+  "criteria": {
+    "allowed_tools": [
+      "edit_file",
+      "get_code_subgraph",
+      "get_status",
+      "read_file",
+      "run_command",
+      "search_similar_code",
+      "submit_patch",
+      "write_file"
+    ],
+    "edit_file_old_string": "must be a non-empty string",
+    "max_assistant_turns": 40,
+    "resolved": "not applied: dataset has no resolved flag; rows assumed successful but unverified"
+  },
+  "tool_usage_converted": {
+    "run_command": 17665,
+    "read_file": 13727,
+    "write_file": 3558,
+    "edit_file": 9805,
+    "submit_patch": 3057
+  },
+  "original_tool_usage_converted": {
+    "search": 4951,
+    "file_editor:view": 13727,
+    "file_editor:create": 3558,
+    "execute_bash": 12714,
+    "file_editor:str_replace": 9805,
+    "finish": 3057
+  },
+  "tool_usage_kept": {
+    "run_command": 16910,
+    "read_file": 13404,
+    "write_file": 3471,
+    "edit_file": 9087,
+    "submit_patch": 3010
+  },
+  "original_tool_usage_kept": {
+    "search": 4869,
+    "file_editor:view": 13404,
+    "file_editor:create": 3471,
+    "execute_bash": 12041,
+    "file_editor:str_replace": 9087,
+    "finish": 3010
+  },
+  "kept_assistant_turns": {
+    "min": 7,
+    "max": 40,
+    "mean": 15.2
+  },
+  "diagnostics": {
+    "rows_with_nudge_user_turn": 54,
+    "rows_without_finish_call": 97
+  },
+  "fidelity_caveats_kept": {
+    "read_file_condensed_outline_observations": 3831,
+    "rows_with_condensed_outline": 2895,
+    "search_calls_mapped_to_grep": 4869,
+    "note_search": "observations keep the search tool format, not grep output",
+    "note_condensed": "whole-file view without view_range returns a condensed outline in the teacher environment; read_file would return file text instead"
+  },
+  "note": "Aggregate counts only; no trajectory content. Sample conversion pipeline; no training and no quality claim. Rows are assumed successful SFT data (no resolved flag). System message dropped; inject the deployed prompt at training time. Only /testbed/ path prefixes are stripped: bare /testbed in prose and observation headers remains. Search observations keep the search tool format although the call is grep -rnF."
+}

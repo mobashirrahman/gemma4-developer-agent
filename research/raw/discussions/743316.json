@@ -43,7 +43,7 @@
     },
     {
       "id": 3528944,
-      "authorName": "Dat LQ.",
+      "authorName": "degen",
       "postDate": "2026-09-26T23:47:32.207Z",
       "content": "<p>1) Well, at least you have a single 16GB GPU! I'm crying over here being GPU-poor. </p>\n<p>2) The more challenging, the better. </p>\n<p>3) Small models will be supported. The goal of the competition is to have a setup that works for inference on consumer hardware, not about how to train it. </p>"
     }

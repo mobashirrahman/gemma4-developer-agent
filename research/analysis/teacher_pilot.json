@@ -1,0 +1,198 @@
+{
+ "tasks": [
+  "httpx_2659",
+  "httpx_3187",
+  "httpx_2990",
+  "httpx_2723",
+  "httpx_2986",
+  "rich_2799",
+  "rich_2844",
+  "rich_2923",
+  "fastapi_15077",
+  "requests_6356"
+ ],
+ "task_mix": {
+  "httpx": 5,
+  "rich": 3,
+  "fastapi": 1,
+  "requests": 1
+ },
+ "limits": {
+  "max_minutes": 20,
+  "max_tool_calls": 40,
+  "concurrency": 2
+ },
+ "models": {
+  "opencode/glm-5.3-flash-free": {
+   "n": 10,
+   "resolved": 5,
+   "resolve_rate": 0.5,
+   "mean_wall_s": 366.0,
+   "mean_tool_calls": 17.5,
+   "mean_reasoning_chars": 47052.6,
+   "mean_tokens_out": 6729,
+   "mean_retry_steps": 6.8,
+   "throttling_events": 0,
+   "runs_with_throttle_error": 0,
+   "failures_by_cause": {
+    "tests_fail": 4,
+    "wall_timeout": 1
+   },
+   "by_repo": {
+    "httpx": "1/5",
+    "rich": "2/3",
+    "fastapi": "1/1",
+    "requests": "1/1"
+   },
+   "submitted_patch": 9,
+   "used_builtin_tool": 1,
+   "per_task": {
+    "fastapi_15077": {
+     "resolved": true,
+     "cause": null,
+     "calls": 22,
+     "wall": 247.7
+    },
+    "httpx_2659": {
+     "resolved": false,
+     "cause": "tests_fail",
+     "calls": 23,
+     "wall": 498.9
+    },
+    "httpx_2723": {
+     "resolved": false,
+     "cause": "tests_fail",
+     "calls": 14,
+     "wall": 159.2
+    },
+    "httpx_2986": {
+     "resolved": true,
+     "cause": null,
+     "calls": 13,
+     "wall": 250.8
+    },
+    "httpx_2990": {
+     "resolved": false,
+     "cause": "tests_fail",
+     "calls": 9,
+     "wall": 166.2
+    },
+    "httpx_3187": {
+     "resolved": false,
+     "cause": "wall_timeout",
+     "calls": 29,
+     "wall": 1230.1
+    },
+    "requests_6356": {
+     "resolved": true,
+     "cause": null,
+     "calls": 17,
+     "wall": 221.1
+    },
+    "rich_2799": {
+     "resolved": true,
+     "cause": null,
+     "calls": 12,
+     "wall": 293.1
+    },
+    "rich_2844": {
+     "resolved": false,
+     "cause": "tests_fail",
+     "calls": 14,
+     "wall": 279.5
+    },
+    "rich_2923": {
+     "resolved": true,
+     "cause": null,
+     "calls": 22,
+     "wall": 313.4
+    }
+   }
+  },
+  "opencode/deepseek-v4.1-flash-free": {
+   "n": 10,
+   "resolved": 9,
+   "resolve_rate": 0.9,
+   "mean_wall_s": 45.5,
+   "mean_tool_calls": 14.6,
+   "mean_reasoning_chars": 15728.5,
+   "mean_tokens_out": 1670,
+   "mean_retry_steps": 1.0,
+   "throttling_events": 0,
+   "runs_with_throttle_error": 0,
+   "failures_by_cause": {
+    "tests_fail": 1
+   },
+   "by_repo": {
+    "httpx": "4/5",
+    "rich": "3/3",
+    "fastapi": "1/1",
+    "requests": "1/1"
+   },
+   "submitted_patch": 10,
+   "used_builtin_tool": 0,
+   "per_task": {
+    "fastapi_15077": {
+     "resolved": true,
+     "cause": null,
+     "calls": 27,
+     "wall": 73.6
+    },
+    "httpx_2659": {
+     "resolved": true,
+     "cause": null,
+     "calls": 12,
+     "wall": 35.1
+    },
+    "httpx_2723": {
+     "resolved": true,
+     "cause": null,
+     "calls": 18,
+     "wall": 30.4
+    },
+    "httpx_2986": {
+     "resolved": true,
+     "cause": null,
+     "calls": 9,
+     "wall": 30.9
+    },
+    "httpx_2990": {
+     "resolved": false,
+     "cause": "tests_fail",
+     "calls": 13,
+     "wall": 44.5
+    },
+    "httpx_3187": {
+     "resolved": true,
+     "cause": null,
+     "calls": 22,
+     "wall": 88.6
+    },
+    "requests_6356": {
+     "resolved": true,
+     "cause": null,
+     "calls": 20,
+     "wall": 62.2
+    },
+    "rich_2799": {
+     "resolved": true,
+     "cause": null,
+     "calls": 7,
+     "wall": 26.7
+    },
+    "rich_2844": {
+     "resolved": true,
+     "cause": null,
+     "calls": 11,
+     "wall": 47.9
+    },
+    "rich_2923": {
+     "resolved": true,
+     "cause": null,
+     "calls": 7,
+     "wall": 15.6
+    }
+   }
+  }
+ }
+}

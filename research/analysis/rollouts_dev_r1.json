@@ -1,0 +1,600 @@
+{
+  "slug": "gemma-4-rollouts-dev-r1",
+  "k": 3,
+  "dev_tasks": 53,
+  "attempts_recorded": 159,
+  "attempts_valid": 150,
+  "infrastructure_errors": 9,
+  "tasks_covered": 53,
+  "overall_solve_rate": 0.4533333333333333,
+  "mean_pass_at_1": 0.46,
+  "mean_pass_at_k": 0.5283018867924528,
+  "rejected_call_rate": 0.03705991352686844,
+  "tool_calls_total": 3238,
+  "rejected_calls_total": 120,
+  "mean_wall_seconds": 312.12033804456667,
+  "mean_agent_seconds": 312.05721803981334,
+  "sampling": {
+    "temperature": 0.2,
+    "top_p": 0.95,
+    "thinking_budget": 4096,
+    "max_output_tokens": 8192
+  },
+  "sampling_note": "Agent temperature is 0.2 (non-zero): the agent config is used unchanged for every attempt; no override applied. Attempts differ only through sampling randomness.",
+  "per_task": {
+    "fastapi_13537": {
+      "attempts": 3,
+      "resolved": [
+        true,
+        true,
+        true
+      ],
+      "pass_at_1": 1.0,
+      "pass_at_k": 1.0,
+      "mean_resolve_rate": 1.0
+    },
+    "fastapi_13920": {
+      "attempts": 3,
+      "resolved": [
+        false,
+        false,
+        false
+      ],
+      "pass_at_1": 0.0,
+      "pass_at_k": 0.0,
+      "mean_resolve_rate": 0.0
+    },
+    "fastapi_14258": {
+      "attempts": 3,
+      "resolved": [
+        false,
+        false,
+        false
+      ],
+      "pass_at_1": 0.0,
+      "pass_at_k": 0.0,
+      "mean_resolve_rate": 0.0
+    },
+    "fastapi_14301": {
+      "attempts": 3,
+      "resolved": [
+        true,
+        true,
+        true
+      ],
+      "pass_at_1": 1.0,
+      "pass_at_k": 1.0,
+      "mean_resolve_rate": 1.0
+    },
+    "fastapi_14372": {
+      "attempts": 3,
+      "resolved": [
+        false,
+        false,
+        true
+      ],
+      "pass_at_1": 0.0,
+      "pass_at_k": 1.0,
+      "mean_resolve_rate": 0.3333333333333333
+    },
+    "fastapi_14448": {
+      "attempts": 3,
+      "resolved": [
+        false,
+        false,
+        false
+      ],
+      "pass_at_1": 0.0,
+      "pass_at_k": 0.0,
+      "mean_resolve_rate": 0.0
+    },
+    "fastapi_14463": {
+      "attempts": 3,
+      "resolved": [
+        true,
+        true,
+        true
+      ],
+      "pass_at_1": 1.0,
+      "pass_at_k": 1.0,
+      "mean_resolve_rate": 1.0
+    },
+    "fastapi_14487": {
+      "attempts": 3,
+      "resolved": [
+        false,
+        false,
+        false
+      ],
+      "pass_at_1": 0.0,
+      "pass_at_k": 0.0,
+      "mean_resolve_rate": 0.0
+    },
+    "fastapi_14492": {
+      "attempts": 3,
+      "resolved": [
+        true,
+        true,
+        true
+      ],
+      "pass_at_1": 1.0,
+      "pass_at_k": 1.0,
+      "mean_resolve_rate": 1.0
+    },
+    "fastapi_14616": {
+      "attempts": 3,
+      "resolved": [
+        false,
+        false,
+        false
+      ],
+      "pass_at_1": 0.0,
+      "pass_at_k": 0.0,
+      "mean_resolve_rate": 0.0
+    },
+    "fastapi_14786": {
+      "attempts": 3,
+      "resolved": [
+        true,
+        true,
+        true
+      ],
+      "pass_at_1": 1.0,
+      "pass_at_k": 1.0,
+      "mean_resolve_rate": 1.0
+    },
+    "fastapi_14794": {
+      "attempts": 3,
+      "resolved": [
+        true,
+        true,
+        true
+      ],
+      "pass_at_1": 1.0,
+      "pass_at_k": 1.0,
+      "mean_resolve_rate": 1.0
+    },
+    "fastapi_15588": {
+      "attempts": 3,
+      "resolved": [
+        false,
+        false,
+        false
+      ],
+      "pass_at_1": 0.0,
+      "pass_at_k": 0.0,
+      "mean_resolve_rate": 0.0
+    },
+    "fastapi_15589": {
+      "attempts": 3,
+      "resolved": [
+        false,
+        true,
+        true
+      ],
+      "pass_at_1": 0.0,
+      "pass_at_k": 1.0,
+      "mean_resolve_rate": 0.6666666666666666
+    },
+    "fastapi_15800": {
+      "attempts": 3,
+      "resolved": [
+        false,
+        false,
+        false
+      ],
+      "pass_at_1": 0.0,
+      "pass_at_k": 0.0,
+      "mean_resolve_rate": 0.0
+    },
+    "fastapi_5077": {
+      "attempts": 3,
+      "resolved": [
+        false,
+        true,
+        true
+      ],
+      "pass_at_1": 0.0,
+      "pass_at_k": 1.0,
+      "mean_resolve_rate": 0.6666666666666666
+    },
+    "fastapi_5624": {
+      "attempts": 3,
+      "resolved": [
+        true,
+        false,
+        false
+      ],
+      "pass_at_1": 1.0,
+      "pass_at_k": 1.0,
+      "mean_resolve_rate": 0.3333333333333333
+    },
+    "fastapi_9425": {
+      "attempts": 3,
+      "resolved": [
+        true,
+        true,
+        true
+      ],
+      "pass_at_1": 1.0,
+      "pass_at_k": 1.0,
+      "mean_resolve_rate": 1.0
+    },
+    "fastapi_9555": {
+      "attempts": 3,
+      "resolved": [
+        true,
+        true,
+        true
+      ],
+      "pass_at_1": 1.0,
+      "pass_at_k": 1.0,
+      "mean_resolve_rate": 1.0
+    },
+    "fastapi_9753": {
+      "attempts": 3,
+      "resolved": [
+        true,
+        false,
+        true
+      ],
+      "pass_at_1": 1.0,
+      "pass_at_k": 1.0,
+      "mean_resolve_rate": 0.6666666666666666
+    },
+    "httpx_3672": {
+      "attempts": 3,
+      "resolved": [
+        true,
+        false,
+        true
+      ],
+      "pass_at_1": 1.0,
+      "pass_at_k": 1.0,
+      "mean_resolve_rate": 0.6666666666666666
+    },
+    "requests_6644": {
+      "attempts": 3,
+      "resolved": [
+        true,
+        true,
+        true
+      ],
+      "pass_at_1": 1.0,
+      "pass_at_k": 1.0,
+      "mean_resolve_rate": 1.0
+    },
+    "requests_7205": {
+      "attempts": 3,
+      "resolved": [
+        true,
+        true,
+        true
+      ],
+      "pass_at_1": 1.0,
+      "pass_at_k": 1.0,
+      "mean_resolve_rate": 1.0
+    },
+    "requests_7315": {
+      "attempts": 3,
+      "resolved": [
+        true,
+        true,
+        true
+      ],
+      "pass_at_1": 1.0,
+      "pass_at_k": 1.0,
+      "mean_resolve_rate": 1.0
+    },
+    "requests_7427": {
+      "attempts": 3,
+      "resolved": [
+        false,
+        true,
+        true
+      ],
+      "pass_at_1": 0.0,
+      "pass_at_k": 1.0,
+      "mean_resolve_rate": 0.6666666666666666
+    },
+    "rich_2943": {
+      "attempts": 3,
+      "resolved": [
+        true,
+        true,
+        true
+      ],
+      "pass_at_1": 1.0,
+      "pass_at_k": 1.0,
+      "mean_resolve_rate": 1.0
+    },
+    "rich_3006": {
+      "attempts": 3,
+      "resolved": [
+        true,
+        true,
+        true
+      ],
+      "pass_at_1": 1.0,
+      "pass_at_k": 1.0,
+      "mean_resolve_rate": 1.0
+    },
+    "rich_3043": {
+      "attempts": 3,
+      "resolved": [
+        true,
+        false,
+        false
+      ],
+      "pass_at_1": 1.0,
+      "pass_at_k": 1.0,
+      "mean_resolve_rate": 0.3333333333333333
+    },
+    "rich_3052": {
+      "attempts": 3,
+      "resolved": [
+        false,
+        false,
+        false
+      ],
+      "pass_at_1": 0.0,
+      "pass_at_k": 0.0,
+      "mean_resolve_rate": 0.0
+    },
+    "rich_3061": {
+      "attempts": 3,
+      "resolved": [
+        false,
+        false,
+        false
+      ],
+      "pass_at_1": 0.0,
+      "pass_at_k": 0.0,
+      "mean_resolve_rate": 0.0
+    },
+    "rich_3063": {
+      "attempts": 3,
+      "resolved": [
+        false,
+        false,
+        false
+      ],
+      "pass_at_1": 0.0,
+      "pass_at_k": 0.0,
+      "mean_resolve_rate": 0.0
+    },
+    "rich_3180": {
+      "attempts": 2,
+      "resolved": [
+        false,
+        false
+      ],
+      "pass_at_1": 0.0,
+      "pass_at_k": 0.0,
+      "mean_resolve_rate": 0.0
+    },
+    "rich_3278": {
+      "attempts": 3,
+      "resolved": [
+        true,
+        true,
+        false
+      ],
+      "pass_at_1": 1.0,
+      "pass_at_k": 1.0,
+      "mean_resolve_rate": 0.6666666666666666
+    },
+    "rich_3470": {
+      "attempts": 3,
+      "resolved": [
+        false,
+        false,
+        false
+      ],
+      "pass_at_1": 0.0,
+      "pass_at_k": 0.0,
+      "mean_resolve_rate": 0.0
+    },
+    "rich_3471": {
+      "attempts": 3,
+      "resolved": [
+        false,
+        false,
+        false
+      ],
+      "pass_at_1": 0.0,
+      "pass_at_k": 0.0,
+      "mean_resolve_rate": 0.0
+    },
+    "rich_3472": {
+      "attempts": 3,
+      "resolved": [
+        false,
+        false,
+        false
+      ],
+      "pass_at_1": 0.0,
+      "pass_at_k": 0.0,
+      "mean_resolve_rate": 0.0
+    },
+    "rich_3506": {
+      "attempts": 1,
+      "resolved": [
+        true
+      ],
+      "pass_at_1": null,
+      "pass_at_k": 1.0,
+      "mean_resolve_rate": 1.0
+    },
+    "rich_3518": {
+      "attempts": 3,
+      "resolved": [
+        true,
+        true,
+        true
+      ],
+      "pass_at_1": 1.0,
+      "pass_at_k": 1.0,
+      "mean_resolve_rate": 1.0
+    },
+    "rich_3521": {
+      "attempts": 1,
+      "resolved": [
+        false
+      ],
+      "pass_at_1": 0.0,
+      "pass_at_k": 0.0,
+      "mean_resolve_rate": 0.0
+    },
+    "rich_3535": {
+      "attempts": 3,
+      "resolved": [
+        false,
+        false,
+        false
+      ],
+      "pass_at_1": 0.0,
+      "pass_at_k": 0.0,
+      "mean_resolve_rate": 0.0
+    },
+    "rich_3675": {
+      "attempts": 3,
+      "resolved": [
+        false,
+        false,
+        false
+      ],
+      "pass_at_1": 0.0,
+      "pass_at_k": 0.0,
+      "mean_resolve_rate": 0.0
+    },
+    "rich_3718": {
+      "attempts": 3,
+      "resolved": [
+        true,
+        true,
+        true
+      ],
+      "pass_at_1": 1.0,
+      "pass_at_k": 1.0,
+      "mean_resolve_rate": 1.0
+    },
+    "rich_3777": {
+      "attempts": 3,
+      "resolved": [
+        true,
+        false,
+        false
+      ],
+      "pass_at_1": 1.0,
+      "pass_at_k": 1.0,
+      "mean_resolve_rate": 0.3333333333333333
+    },
+    "rich_3782": {
+      "attempts": 3,
+      "resolved": [
+        false,
+        false,
+        false
+      ],
+      "pass_at_1": 0.0,
+      "pass_at_k": 0.0,
+      "mean_resolve_rate": 0.0
+    },
+    "rich_3894": {
+      "attempts": 3,
+      "resolved": [
+        true,
+        true,
+        true
+      ],
+      "pass_at_1": 1.0,
+      "pass_at_k": 1.0,
+      "mean_resolve_rate": 1.0
+    },
+    "rich_3934": {
+      "attempts": 3,
+      "resolved": [
+        false,
+        false,
+        false
+      ],
+      "pass_at_1": 0.0,
+      "pass_at_k": 0.0,
+      "mean_resolve_rate": 0.0
+    },
+    "rich_3935": {
+      "attempts": 2,
+      "resolved": [
+        false,
+        false
+      ],
+      "pass_at_1": null,
+      "pass_at_k": 0.0,
+      "mean_resolve_rate": 0.0
+    },
+    "rich_3938": {
+      "attempts": 3,
+      "resolved": [
+        false,
+        false,
+        false
+      ],
+      "pass_at_1": 0.0,
+      "pass_at_k": 0.0,
+      "mean_resolve_rate": 0.0
+    },
+    "rich_3944": {
+      "attempts": 1,
+      "resolved": [
+        false
+      ],
+      "pass_at_1": null,
+      "pass_at_k": 0.0,
+      "mean_resolve_rate": 0.0
+    },
+    "rich_3953": {
+      "attempts": 2,
+      "resolved": [
+        false,
+        false
+      ],
+      "pass_at_1": 0.0,
+      "pass_at_k": 0.0,
+      "mean_resolve_rate": 0.0
+    },
+    "rich_4070": {
+      "attempts": 3,
+      "resolved": [
+        false,
+        false,
+        false
+      ],
+      "pass_at_1": 0.0,
+      "pass_at_k": 0.0,
+      "mean_resolve_rate": 0.0
+    },
+    "rich_4075": {
+      "attempts": 3,
+      "resolved": [
+        false,
+        false,
+        false
+      ],
+      "pass_at_1": 0.0,
+      "pass_at_k": 0.0,
+      "mean_resolve_rate": 0.0
+    },
+    "rich_4077": {
+      "attempts": 3,
+      "resolved": [
+        true,
+        true,
+        true
+      ],
+      "pass_at_1": 1.0,
+      "pass_at_k": 1.0,
+      "mean_resolve_rate": 1.0
+    }
+  }
+}

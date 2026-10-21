@@ -6,7 +6,8 @@
     "postDate": "2026-09-25T18:09:46.200681200Z",
     "authorName": "Ayush Thakur",
     "authorUrl": "https://www.kaggle.com/ayuraj",
-    "commentCount": 3,
+    "votes": 1,
+    "commentCount": 4,
     "forumName": "Google - The Gemma 4 Developer Agent Competition",
     "forumId": 11630393,
     "content": "<p>Running <code>kaggle competitions download -c gemma-4-developer-agent</code> gives me <code>404 Client Error: Not Found for url: https://api.kaggle.com/v1/competitions.CompetitionApiService/DownloadDataFiles</code>. The same is true when I used </p>\n<pre><code>import kagglehub; path = kagglehub.competition_download('gemma-4-developer-agent')\n</code></pre>\n<p>Is this known?</p>"
@@ -31,6 +32,13 @@
               "content": "<p>That's unlikely, unfortunately.</p>"
             }
           ]
+        },
+        {
+          "id": 3537884,
+          "authorName": "icfoer",
+          "postDate": "2026-10-13T08:28:35.323Z",
+          "content": "<p>Still broken</p>",
+          "votes": 1
         }
       ]
     }

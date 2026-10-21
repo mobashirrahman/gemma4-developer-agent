@@ -6,24 +6,59 @@
     "postDate": "2026-10-13T01:22:53.425517200Z",
     "authorName": "Shoto",
     "authorUrl": "https://www.kaggle.com/bloodymonday",
-    "votes": 3,
-    "commentCount": 2,
+    "votes": 4,
+    "commentCount": 7,
     "forumName": "Google - The Gemma 4 Developer Agent Competition",
     "forumId": 11630393,
-    "content": "<p>Hi everyone!</p>\n<p>I\u2019m currently exploring how to generate high-quality training data. One challenge I\u2019ve been thinking about is that having a correct patch doesn\u2019t necessarily tell us how an agent should navigate the repository, select tools, or decide what to do next. I\u2019m considering several approaches:</p>\n<ul>\n<li>LLM-generated trajectories: Using stronger models as teachers.</li>\n<li>Programmatic supervision: Deriving training signals from reference patches, repository graphs, and tests.</li>\n<li>Graph RL: Learning navigation policies through exploration, rewards, or expert feedback.</li>\n</ul>\n<p>I\u2019d really appreciate any insights.</p>\n<p>Thanks!</p>"
+    "content": "<p>Hi everyone!</p>\n<p>I’m currently exploring how to generate high-quality training data. One challenge I’ve been thinking about is that having a correct patch doesn’t necessarily tell us how an agent should navigate the repository, select tools, or decide what to do next. I’m considering several approaches:</p>\n<ul>\n<li>LLM-generated trajectories: Using stronger models as teachers.</li>\n<li>Programmatic supervision: Deriving training signals from reference patches, repository graphs, and tests.</li>\n<li>Graph RL: Learning navigation policies through exploration, rewards, or expert feedback.</li>\n</ul>\n<p>I’d really appreciate any insights.</p>\n<p>Thanks!</p>"
   },
   "comments": [
     {
       "id": 3538342,
       "authorName": "hsiaosuan",
       "postDate": "2026-10-14T02:13:42.907Z",
-      "content": "<p>I think both rejection-sampled traces from the Gemma model + a few stronger teacher distills can make the model less verbose and self-doubting. Then we do RL on the SFT checkpoint to improve solving accuracy that's our team's plan. </p>"
+      "content": "<p>I think both rejection-sampled traces from the Gemma model + a few stronger teacher distills can make the model less verbose and self-doubting. Then we do RL on the SFT checkpoint to improve solving accuracy that's our team's plan. </p>",
+      "votes": 3,
+      "replies": [
+        {
+          "id": 3539174,
+          "authorName": "Shoto",
+          "postDate": "2026-10-15T14:08:53.360Z",
+          "content": "<p>Rejection-sampled Gemma trajectories combined with stronger teacher distillation is a solid approach. I'm curious about is trajectory quality. A successful patch doesn't necessarily mean the agent took an efficient path through the repository. Are you planning to use primarily outcome-based rewards (e.g., tests passing), or also process-level rewards for intermediate decisions like file selection and tool usage?</p>"
+        }
+      ]
     },
     {
       "id": 3538190,
       "authorName": "Aneesh Lade",
       "postDate": "2026-10-13T20:10:51.693Z",
-      "content": "<p>I am also trying to understand this. One thing i thought about is using gemma 31 B  model in the harness and generate the data and obvio for fine tuning i am planing to do all my initial exp on smaller model  but the issue over here is i am unable to get what to do if 31B model doesn't solve a lot of task which is actually possible, also online rl in the provided env is i dont think so possible so afaik there is only one way that is generate trajectories, the rejection and then fine tuning. PLZ enlighten me if I am wrong. </p>"
+      "content": "<p>I am also trying to understand this. One thing i thought about is using gemma 31 B  model in the harness and generate the data and obvio for fine tuning i am planing to do all my initial exp on smaller model  but the issue over here is i am unable to get what to do if 31B model doesn't solve a lot of task which is actually possible, also online rl in the provided env is i dont think so possible so afaik there is only one way that is generate trajectories, the rejection and then fine tuning. PLZ enlighten me if I am wrong. </p>",
+      "replies": [
+        {
+          "id": 3539177,
+          "authorName": "Shoto",
+          "postDate": "2026-10-15T14:13:02.237Z",
+          "content": "<p>I agree that generating trajectories, filtering successful ones, and then doing SFT is a strong baseline. My concern is that this creates a bottleneck, which if the 31B teacher can't solve a task, we may end up wasting training signals. I also think that full online RL inside the competition harness seems difficult, but I think we can optimize a navigation policy offline using graph-based rewards without requiring the 31B model to solve every task first.</p>",
+          "replies": [
+            {
+              "id": 3539206,
+              "authorName": "Aneesh Lade",
+              "postDate": "2026-10-15T15:15:58.637Z",
+              "content": "<p>i don't think we would be able to use graph based tools to a large extent. In another discussion i read that a lot of graph tools are not that great, i am also planning to do some experiments to check if graph based tools are good or not. \ntake a look at this discussion <a href=\"https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/742911\" target=\"_blank\">https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/742911</a> \nAlso could you plz explain me how can we optimize graph based trajectories?</p>"
+            },
+            {
+              "id": 3539823,
+              "postDate": "2026-10-16T15:27:47.833Z"
+            },
+            {
+              "id": 3539824,
+              "authorName": "Shoto",
+              "postDate": "2026-10-16T15:28:33.007Z",
+              "content": "<p>this is a huge take away, worth creating this discussion post, thank you. the optimization i was talking about is to use reference patches as supervision. we can identify the relevant files/functions, generate candidate navigation paths through the repository graph, and reward trajectories that reach those targets with fewer tool calls.</p>"
+            }
+          ]
+        }
+      ]
     }
   ],
   "next_page_token": ""

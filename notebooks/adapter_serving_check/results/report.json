@@ -1,0 +1,282 @@
+{
+  "generated": "2026-10-20T14:07:51.878276+00:00",
+  "phaseA_base_repeat_vs_base": [
+    {
+      "prompt": 0,
+      "text_equal": true,
+      "tokens_equal": true,
+      "first_top20_max_delta": 0.0,
+      "aligned_mean_abs_logprob_delta": 0.0
+    },
+    {
+      "prompt": 1,
+      "text_equal": true,
+      "tokens_equal": true,
+      "first_top20_max_delta": 0.0,
+      "aligned_mean_abs_logprob_delta": 0.0
+    },
+    {
+      "prompt": 2,
+      "text_equal": true,
+      "tokens_equal": true,
+      "first_top20_max_delta": 0.0,
+      "aligned_mean_abs_logprob_delta": 0.0
+    }
+  ],
+  "lora_server_base_vs_nolora_base": [
+    {
+      "prompt": 0,
+      "text_equal": true,
+      "tokens_equal": true,
+      "first_top20_max_delta": 0.0,
+      "aligned_mean_abs_logprob_delta": 0.0
+    },
+    {
+      "prompt": 1,
+      "text_equal": true,
+      "tokens_equal": true,
+      "first_top20_max_delta": 0.0,
+      "aligned_mean_abs_logprob_delta": 0.0
+    },
+    {
+      "prompt": 2,
+      "text_equal": true,
+      "tokens_equal": true,
+      "first_top20_max_delta": 0.0,
+      "aligned_mean_abs_logprob_delta": 0.0
+    }
+  ],
+  "phaseB_base_repeat_vs_base": [
+    {
+      "prompt": 0,
+      "text_equal": true,
+      "tokens_equal": true,
+      "first_top20_max_delta": 0.0,
+      "aligned_mean_abs_logprob_delta": 0.0
+    },
+    {
+      "prompt": 1,
+      "text_equal": true,
+      "tokens_equal": true,
+      "first_top20_max_delta": 0.0,
+      "aligned_mean_abs_logprob_delta": 0.0
+    },
+    {
+      "prompt": 2,
+      "text_equal": true,
+      "tokens_equal": true,
+      "first_top20_max_delta": 0.0,
+      "aligned_mean_abs_logprob_delta": 0.0
+    }
+  ],
+  "probe_zero_vs_base": [
+    {
+      "prompt": 0,
+      "text_equal": true,
+      "tokens_equal": true,
+      "first_top20_max_delta": 0.0,
+      "aligned_mean_abs_logprob_delta": 0.0
+    },
+    {
+      "prompt": 1,
+      "text_equal": true,
+      "tokens_equal": true,
+      "first_top20_max_delta": 0.0,
+      "aligned_mean_abs_logprob_delta": 0.0
+    },
+    {
+      "prompt": 2,
+      "text_equal": true,
+      "tokens_equal": true,
+      "first_top20_max_delta": 0.0,
+      "aligned_mean_abs_logprob_delta": 0.0
+    }
+  ],
+  "probe_small_vs_base": [
+    {
+      "prompt": 0,
+      "text_equal": true,
+      "tokens_equal": true,
+      "first_top20_max_delta": 7.124351501464844,
+      "aligned_mean_abs_logprob_delta": 0.0008497936337334977
+    },
+    {
+      "prompt": 1,
+      "text_equal": true,
+      "tokens_equal": true,
+      "first_top20_max_delta": 10.244910717010498,
+      "aligned_mean_abs_logprob_delta": 0.0238285456946998
+    },
+    {
+      "prompt": 2,
+      "text_equal": false,
+      "tokens_equal": false,
+      "first_top20_max_delta": 6.744849681854248,
+      "aligned_mean_abs_logprob_delta": 0.0020021748870059732
+    }
+  ],
+  "probe_strong_vs_base": [
+    {
+      "prompt": 0,
+      "text_equal": false,
+      "tokens_equal": false,
+      "first_top20_max_delta": null,
+      "aligned_mean_abs_logprob_delta": null
+    },
+    {
+      "prompt": 1,
+      "text_equal": false,
+      "tokens_equal": false,
+      "first_top20_max_delta": null,
+      "aligned_mean_abs_logprob_delta": null
+    },
+    {
+      "prompt": 2,
+      "text_equal": false,
+      "tokens_equal": false,
+      "first_top20_max_delta": null,
+      "aligned_mean_abs_logprob_delta": null
+    }
+  ],
+  "texts": {
+    "A_base": [
+      "3",
+      "```python\nimport re\n\ndef is_palindrome(s):\n    clean_s = re.sub(r'[^a-zA-Z0-9]', '', s).lower()\n    return clean_s == clean_s[::-1]\n```",
+      "Git rebase moves or combines a sequence of commits from one branch onto a new base commit, effectively rewriting the project history to create a linear line of progression."
+    ],
+    "B_base": [
+      "3",
+      "```python\nimport re\n\ndef is_palindrome(s):\n    clean_s = re.sub(r'[^a-zA-Z0-9]', '', s).lower()\n    return clean_s == clean_s[::-1]\n```",
+      "Git rebase moves or combines a sequence of commits from one branch onto a new base commit, effectively rewriting the project history to create a linear line of progression."
+    ],
+    "probe_zero": [
+      "3",
+      "```python\nimport re\n\ndef is_palindrome(s):\n    clean_s = re.sub(r'[^a-zA-Z0-9]', '', s).lower()\n    return clean_s == clean_s[::-1]\n```",
+      "Git rebase moves or combines a sequence of commits from one branch onto a new base commit, effectively rewriting the project history to create a linear line of progression."
+    ],
+    "probe_small": [
+      "3",
+      "```python\nimport re\n\ndef is_palindrome(s):\n    clean_s = re.sub(r'[^a-zA-Z0-9]', '', s).lower()\n    return clean_s == clean_s[::-1]\n```",
+      "Git rebase takes the same commits from one branch and \"replays\" them onto another branch, effectively rewriting the project history to create a linear sequence of commits."
+    ],
+    "probe_strong": [
+      " esk envi maz de etc centrallyAlder\u0627\u0644\u0645 CanRELATIVA por\u0d15\u0d47\u0d28\u0d4d\u0d26\u0d4d\u0d30\u0d02 Con\u0e1b\u0e23\u0e34 \uce74\ub4dc \u09b8\u09c7\u09a8\u09be because\u4f20\u7edf Iphone agricultura Con \u043d\u0435 \u043f\u044b\u0442\u0430 \u043a\u0430\u043b\u044c \u0437\u0430\u0449\u0438\u0442\u0430 \u0437\u0430\u0449\u0438\u0442\u0430 \u043d\u0435 preven Patric \u043f\u044b\u0442\u0430 \u0932\u0935\u0932\u0940 Shia\u0e2d\u0e1a\u0e1b\u0e23\u0e34 \u043d\u0435 Conditional \u062c\u0645\u064a\u0639Parliament \u043d\u0435\u0e1b\u0e23\u0e34 \ub41c \u042d\u043b\u044c \u043f\u044b\u0442\u0430 \u0435\u0432\u0440\u0435 Linguistic\u5b66\u5bb6\u0e1b\u0e23\u0e34 transferring Passed\u5b66\u5bb6\u300d \u042f\u043a\u0449\u043e por \u0aaa\u0abe\u0ab0\u0abf\u0a9c\u0abe Odishaotar\u0e1b\u0e23\u0e34 \u062e\u0648\u0631\u062f REACTIONSTARGETTINGTARGETTINGTARGETTING \u043d\u0435 \u043a\u0430\u043b\u044c",
+      "9 \u043e\u043d\u0438\u300d provides \u043d\u0435 \u043d\u0435 \u043d\u0435}]) \u09af\u09cc\u09a8 \u043d\u0435 \u043d\u0435\u3001\u8a33\uff09 \u043d\u0435\u062f\u0627\u062e\u0644 banc \u043f\u0440\u043ebora \u043d\u0435\u300d \u043d\u0435\u0e0a\u0e48\u0e27\u0e22ALess\ud835\udfefre\u0627\u0644\u0645 \u043f\u0440\u043eess\u00e4\u3067CEDBecause \u0435 providesSax \u043d\u0435 are \u043d\u0435 por\u7279\u5b9a\u306e Descriptive\u0e1b \u043d\u0435 por \u0441\u0440\u0435\u0434\u0438 Explor \u0432 \u0434\u0432\u0435\u0440\u0438 por \u0432CH \u0432\"\u060c \u043d\u0435 \u043d\u0435 \u0432 \u0432TR \u043d\u0435 \u043d\u0435 \u043d\u0435 \u043d\u0435",
+      "\u0938\u094d\u092e\u0948\u092a\u0926\u0940 \u043b\u043e\u0433\u043e\u5b66\u5bb6 em uma las are \u0432 \u0633\u0644\u0645 uma Linguistic charming uma are\u8457\u540d\u7684 Legendary inputText uma las has\u8457\u540d\u7684 has because uma uma have maz has has uma has uma uma John If It uma uma had uma uma\u8457\u540d\u7684\u3001BecauseBecauseBecause This uma If has\u8457\u540d\u7684 This This uma are This v\u1edbi has provides This has are maz has"
+    ]
+  },
+  "lora_flags": {
+    "enable_lora": true,
+    "max_loras": "3",
+    "max_lora_rank": "8"
+  },
+  "served_ids": [
+    "/kaggle/input/models/google/gemma-4/other/gemma-4-31b-it-qat-w4a16-ct/2",
+    "probe_small",
+    "probe_strong",
+    "probe_zero"
+  ],
+  "startup_seconds": {
+    "no_adapter": 360.4406594889999,
+    "with_adapters": 269.323090558
+  },
+  "vram_mib_per_gpu_used_total": {
+    "A_after_start": [
+      [
+        20609,
+        23034
+      ],
+      [
+        20609,
+        23034
+      ],
+      [
+        20609,
+        23034
+      ],
+      [
+        20609,
+        23034
+      ]
+    ],
+    "A_after_probe": [
+      [
+        20609,
+        23034
+      ],
+      [
+        20609,
+        23034
+      ],
+      [
+        20609,
+        23034
+      ],
+      [
+        20609,
+        23034
+      ]
+    ],
+    "B_after_start": [
+      [
+        21131,
+        23034
+      ],
+      [
+        21131,
+        23034
+      ],
+      [
+        21131,
+        23034
+      ],
+      [
+        21131,
+        23034
+      ]
+    ],
+    "B_after_probe": [
+      [
+        21131,
+        23034
+      ],
+      [
+        21131,
+        23034
+      ],
+      [
+        21131,
+        23034
+      ],
+      [
+        21131,
+        23034
+      ]
+    ]
+  },
+  "probe_seconds": {
+    "A": {
+      "base_warmup": 6.360112186000038,
+      "base": 2.3663930860000164,
+      "base_repeat": 2.3690997779999634
+    },
+    "B": {
+      "base_warmup": 2.885237505999953,
+      "warmup_probe_zero": 2.7987071089999063,
+      "warmup_probe_small": 2.839471101000072,
+      "warmup_probe_strong": 5.747492372000011,
+      "base": 2.4063641550000057,
+      "probe_zero": 2.7687143609999794,
+      "probe_small": 2.7974868000000015,
+      "probe_strong": 5.676445171999944,
+      "base_repeat": 2.3969828479999933
+    }
+  },
+  "verdict": {
+    "adapter_loaded_and_routed": true,
+    "zero_adapter_changes_output": false,
+    "small_adapter_changes_output": true,
+    "strong_adapter_changes_output": true,
+    "base_deterministic": true
+  }
+}

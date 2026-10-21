@@ -1,0 +1,32 @@
+{
+  "topic": {
+    "id": 750597,
+    "title": "If training Gemma4 31b, which checkpoint are people using: unquantized or the competition checkpoint? ",
+    "url": "/competitions/gemma-4-developer-agent/discussion/750597",
+    "postDate": "2026-10-19T05:47:26.902123800Z",
+    "authorName": "TheFusionCube",
+    "authorUrl": "https://www.kaggle.com/thefusioncube",
+    "votes": 1,
+    "commentCount": 2,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>If training Gemma4 31b, which checkpoint are people using: unquantized or the competition checkpoint? </p>"
+  },
+  "comments": [
+    {
+      "id": 3541017,
+      "authorName": "RISHAV KUMAR",
+      "postDate": "2026-10-19T11:03:48.827Z",
+      "content": "<p>you can't use the competetion checkpoint its unfinetunable, use the same QAT checkpoint just unquantized one.</p>",
+      "replies": [
+        {
+          "id": 3541141,
+          "authorName": "TheFusionCube",
+          "postDate": "2026-10-19T15:39:28.557Z",
+          "content": "<p>Yeah just checking</p>"
+        }
+      ]
+    }
+  ],
+  "next_page_token": ""
+}

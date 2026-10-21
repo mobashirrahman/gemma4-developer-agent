@@ -1,0 +1,130 @@
+{
+ "created": "2026-10-21",
+ "n_tasks": 150,
+ "by_repo": {
+  "fastapi/fastapi": 37,
+  "encode/httpx": 37,
+  "psf/requests": 38,
+  "Textualize/rich": 38
+ },
+ "by_mutation_type": {
+  "swap_arguments": 25,
+  "flip_boolean": 22,
+  "drop_branch": 41,
+  "change_string": 18,
+  "flip_comparison": 30,
+  "remove_early_return": 8,
+  "off_by_one": 6
+ },
+ "by_repo_and_type": {
+  "fastapi/fastapi": {
+   "swap_arguments": 4,
+   "flip_boolean": 8,
+   "drop_branch": 10,
+   "change_string": 9,
+   "flip_comparison": 4,
+   "remove_early_return": 2
+  },
+  "encode/httpx": {
+   "flip_comparison": 9,
+   "change_string": 3,
+   "drop_branch": 11,
+   "off_by_one": 3,
+   "swap_arguments": 6,
+   "flip_boolean": 4,
+   "remove_early_return": 1
+  },
+  "psf/requests": {
+   "drop_branch": 10,
+   "flip_comparison": 6,
+   "change_string": 5,
+   "swap_arguments": 10,
+   "flip_boolean": 5,
+   "remove_early_return": 2
+  },
+  "Textualize/rich": {
+   "drop_branch": 10,
+   "swap_arguments": 5,
+   "flip_comparison": 11,
+   "flip_boolean": 5,
+   "off_by_one": 3,
+   "change_string": 1,
+   "remove_early_return": 3
+  }
+ },
+ "issue_source": {
+  "template": 150
+ },
+ "max_tasks_per_function": 2,
+ "snapshots": {
+  "fastapi": "fastapi_15800",
+  "httpx": "httpx_3672",
+  "requests": "requests_7427",
+  "rich": "rich_4077"
+ },
+ "heldout_ids_used": 0,
+ "rejection_reasons_by_repo": {
+  "requests": {
+   "too_central(>80 covering tests)": 80,
+   "no_mutation_sites": 35,
+   "no_covering_test_fails(equivalent/untested)": 42,
+   "too_many_failures(>10)": 17,
+   "function_yielded_nothing": 8,
+   "test_run_failed": 6,
+   "per_file_cap": 23
+  },
+  "fastapi": {
+   "too_central(>80 covering tests)": 137,
+   "no_mutation_sites": 49,
+   "no_covering_test_fails(equivalent/untested)": 48,
+   "function_yielded_nothing": 27,
+   "too_many_failures(>10)": 12,
+   "setup_or_collection_error": 8,
+   "non_covering_tests_in_file_fail": 10,
+   "per_file_cap": 18,
+   "function_not_found": 1,
+   "flaky_on_rerun": 1,
+   "no_pass_to_pass": 1,
+   "test_run_failed": 3,
+   "type_cap": 14
+  },
+  "httpx": {
+   "too_many_failures(>10)": 25,
+   "function_yielded_nothing": 27,
+   "no_mutation_sites": 47,
+   "no_covering_test_fails(equivalent/untested)": 60,
+   "setup_or_collection_error": 7,
+   "no_pass_to_pass": 1,
+   "test_run_failed": 6,
+   "type_cap": 12,
+   "per_file_cap": 1
+  },
+  "rich": {
+   "no_mutation_sites": 29,
+   "too_central(>80 covering tests)": 12,
+   "no_covering_test_fails(equivalent/untested)": 37,
+   "function_yielded_nothing": 7,
+   "function_not_found": 4,
+   "too_many_failures(>10)": 11,
+   "mutant_timeout(infinite loop)": 1,
+   "type_cap": 1
+  }
+ },
+ "rejection_reasons_total": {
+  "too_central(>80 covering tests)": 229,
+  "no_mutation_sites": 160,
+  "no_covering_test_fails(equivalent/untested)": 187,
+  "too_many_failures(>10)": 65,
+  "function_yielded_nothing": 69,
+  "test_run_failed": 15,
+  "per_file_cap": 42,
+  "setup_or_collection_error": 15,
+  "non_covering_tests_in_file_fail": 10,
+  "function_not_found": 5,
+  "flaky_on_rerun": 1,
+  "no_pass_to_pass": 2,
+  "type_cap": 27,
+  "mutant_timeout(infinite loop)": 1
+ },
+ "schema_note": "base_commit is the real snapshot; buggy tree = base_commit + bug_patch (synth_tasks.materialize); patch = fix; test_patch empty"
+}

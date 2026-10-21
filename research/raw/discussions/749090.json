@@ -7,12 +7,18 @@
     "authorName": "Nick Knyazev",
     "authorUrl": "https://www.kaggle.com/rumata",
     "votes": -1,
-    "commentCount": 2,
+    "commentCount": 3,
     "forumName": "Google - The Gemma 4 Developer Agent Competition",
     "forumId": 11630393,
     "content": "<p>As somehow submission check still ongoing for more than 24 hours, I couldn't submit other predictions. It in worst-case scenario should be abandoned after 12h, isn't it? \nDid anyone else experienced the same problem? Any ideas how it can be solved?</p>"
   },
   "comments": [
+    {
+      "id": 3540520,
+      "authorName": "Dron Adhikari",
+      "postDate": "2026-10-18T06:46:30.413Z",
+      "content": "<p>is this issue still going on??</p>"
+    },
     {
       "id": 3538421,
       "authorName": "Syurolh",

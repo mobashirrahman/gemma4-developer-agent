@@ -1,0 +1,19 @@
+{
+  "compiled_agent": "swe_baseline_agent",
+  "adapters_discovered": {
+    "probe_small": 8
+  },
+  "resolver_calls": [
+    [
+      "probe_small",
+      "openai/probe_small"
+    ],
+    [
+      "probe_small",
+      "openai/probe_small"
+    ]
+  ],
+  "agent_model": "openai/probe_small",
+  "submission_bytes": 122557361,
+  "under_3GiB": true
+}

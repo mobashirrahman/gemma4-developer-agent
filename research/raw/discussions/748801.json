@@ -6,18 +6,22 @@
     "postDate": "2026-10-13T05:06:13.714116900Z",
     "authorName": "Amanie El-Hajj",
     "authorUrl": "https://www.kaggle.com/aelhajj",
-    "votes": 2,
-    "commentCount": 1,
+    "votes": 3,
+    "commentCount": 2,
     "forumName": "Google - The Gemma 4 Developer Agent Competition",
     "forumId": 11630393,
-    "content": "<p>The data page describes the .npz files as 256-d \u201cdense semantic vector features\u201d per graph node, used by search_similar_code. Could you share how they were produced, so participants can generate matching embeddings for other repositories ?</p>\n<p>Specifically:</p>\n<p>Which model or method (a text/code embedding model, or a graph method such as node2vec)?\nWhat input per node (the text field, the name, both, a prompt prefix)?\nAny post-processing: truncation to 256 dims, normalization, centring?</p>"
+    "content": "<p>The data page describes the .npz files as 256-d “dense semantic vector features” per graph node, used by search_similar_code. Could you share how they were produced, so participants can generate matching embeddings for other repositories ?</p>\n<p>Specifically:</p>\n<p>Which model or method (a text/code embedding model, or a graph method such as node2vec)?\nWhat input per node (the text field, the name, both, a prompt prefix)?\nAny post-processing: truncation to 256 dims, normalization, centring?</p>"
   },
   "comments": [
     {
-      "id": 3538673,
+      "id": 3540407,
       "authorName": "Amanie El-Hajj",
-      "postDate": "2026-10-14T17:07:04.127Z",
-      "content": "<p>Bumping this, since no answers, is it possible to have some information about this ? Otherwise it would be hard to leverage this tool.</p>"
+      "postDate": "2026-10-17T21:02:28.747Z",
+      "content": "<p>Update, for anyone interested in this:</p>\n<p>I have tried Gemma embeddings, newest ones too, and I can't get any closer than 50% match on the existing embeddings. </p>"
+    },
+    {
+      "id": 3538673,
+      "postDate": "2026-10-14T17:07:04.127Z"
     }
   ],
   "next_page_token": ""

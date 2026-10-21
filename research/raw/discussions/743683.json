@@ -6,41 +6,13 @@
     "postDate": "2026-09-26T12:01:49.976290200Z",
     "authorName": "Ryan Holbrook",
     "authorUrl": "https://www.kaggle.com/ryanholbrook",
-    "votes": 21,
-    "commentCount": 93,
+    "votes": 22,
+    "commentCount": 98,
     "forumName": "Google - The Gemma 4 Developer Agent Competition",
     "forumId": 11630393,
     "content": "<p>Hi everyone,</p>\n<p>Some submissions since yesterday were failing with <code>\"Your notebook has requested more CPU, GPU or TPU resources than are available.\"</code> I believe I've resolved the issue, though please let me know if you're still having issues. I will rerun the affected submissions on Monday so that you won't be losing a submission.</p>"
   },
   "comments": [
-    {
-      "id": 3536754,
-      "authorName": "Andrey Akulin",
-      "postDate": "2026-10-11T06:43:48.590Z",
-      "content": "<p>Hi. Can you please take a look at my submission. It is running for 2 days already. Thanks</p>",
-      "votes": -1
-    },
-    {
-      "id": 3536727,
-      "authorName": "astha singh",
-      "postDate": "2026-10-11T05:20:06.027Z",
-      "content": "<p>Hi, my S4 submission has remained at “Notebook Running” for approximately two days. It was submitted on October 9 and uses the single-agent shell repair loop. The submission details still show no score or more specific execution status.</p>\n<p>Could you please confirm whether this is waiting for L4x4 resources, actively executing, or stalled during evaluation? If it is stuck because of the current queueing issue, is a rerun possible?</p>\n<p>I have not submitted a duplicate. Thank you.</p>",
-      "votes": -1
-    },
-    {
-      "id": 3536488,
-      "authorName": "Lavin Wins",
-      "postDate": "2026-10-10T14:08:41.550Z",
-      "content": "<p>My submission is running for 14hours +</p>",
-      "votes": -1
-    },
-    {
-      "id": 3536388,
-      "authorName": "Kevin E R MILLE",
-      "postDate": "2026-10-10T09:36:28.747Z",
-      "content": "<p><a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a> Submission 56960867, account kevinermille, has remained PENDING since October 8, 15:40 UTC, with no score or error. ( 42h ago)</p>\n<p>A new submission is rejected because our team already has one pending submission, despite today’s allowance being unused.</p>\n<p>Could you please cancel/reset 56960867 only and release the pending slot, ideally before 08:00 HKT / 00:00 UTC? Please preserve our other submissions.</p>",
-      "votes": -1
-    },
     {
       "id": 3536035,
       "authorName": "Sundareswaran Rajaguru",
@@ -54,6 +26,28 @@
       "postDate": "2026-10-08T08:37:41.190Z",
       "content": "<p>Hi <a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a>, our two submissions ended in ERROR with \"A system error. Please try resubmitting to resolve the error and contact Kaggle Support if it persists.\":</p>\n<p>56888287 (Oct 6, 18:28 UTC)\n56907342 (Oct 7, 09:48 UTC)\nBoth are config-only bundles (agent.yaml, one prompt, sampling.yaml, eval_config.yaml; no adapters or skills), validated with the current wheelhouse, with 5.0- and 4.0-minute per-task caps. That is well within 12 h even at 120 tasks. This looks like the same pattern as #746480. Could you check whether these were infrastructure failures and, if so, include them in the rerun or restore the slots? Thanks!</p>",
       "votes": 3
+    },
+    {
+      "id": 3537604,
+      "authorName": "ghassan chebli",
+      "postDate": "2026-10-12T19:55:08.367Z",
+      "content": "<p>Hi there, my submission has been running for 17hr, any help or suggestions?</p>",
+      "votes": -1,
+      "replies": [
+        {
+          "id": 3537718,
+          "authorName": "Kino Lutor",
+          "postDate": "2026-10-13T00:31:16.143Z",
+          "content": "<p>The same problem</p>"
+        }
+      ]
+    },
+    {
+      "id": 3537603,
+      "authorName": "Andrey Akulin",
+      "postDate": "2026-10-12T19:53:44.803Z",
+      "content": "<p>Hello again. Can you please take a look at my submission. It is running for 1 day already. Thanks</p>",
+      "votes": -1
     },
     {
       "id": 3535319,
@@ -78,6 +72,20 @@
       ]
     },
     {
+      "id": 3534851,
+      "authorName": "Manny_Jain",
+      "postDate": "2026-10-08T03:23:58.270Z",
+      "content": "<p>Hi <a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a> ok, our two submission failed the same way. Both ended in ERROR with \"A system error. Please try resubmitting to resolve the error and contact Kaggle Support if it persists.\":</p>\n<p>56887814 (Oct 6, 18:03 UTC), \n56905362 (Oct 7, 08:22 UTC): </p>\n<p>Both are YAML/prompt bundles, and both pass the harness's submission checks locally. Our two earlier submissions (56795767, 56833374) scored normally. Could you include both in the rerun? Thanks!</p>",
+      "votes": 1
+    },
+    {
+      "id": 3534815,
+      "authorName": "Zhan Billy",
+      "postDate": "2026-10-08T02:23:48.307Z",
+      "content": "<p>Hi <a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a>, my submission 56885658 (Oct 6, 16:20 UTC) ended in ERROR with \"A system error. Please try resubmitting…\" after about 15 hours, the same pattern as #746480. It is a config-only bundle with the two sample adapters, 8 min/task and 28 tool calls. Could you include it in the rerun? Thank you so much!</p>",
+      "votes": 1
+    },
+    {
       "id": 3535280,
       "authorName": "Lasme",
       "postDate": "2026-10-08T15:21:18.440Z",
@@ -94,10 +102,10 @@
       ]
     },
     {
-      "id": 3534851,
-      "authorName": "Manny_Jain",
-      "postDate": "2026-10-08T03:23:58.270Z",
-      "content": "<p>Hi <a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a> ok, our two submission failed the same way. Both ended in ERROR with \"A system error. Please try resubmitting to resolve the error and contact Kaggle Support if it persists.\":</p>\n<p>56887814 (Oct 6, 18:03 UTC), \n56905362 (Oct 7, 08:22 UTC): </p>\n<p>Both are YAML/prompt bundles, and both pass the harness's submission checks locally. Our two earlier submissions (56795767, 56833374) scored normally. Could you include both in the rerun? Thanks!</p>",
+      "id": 3534581,
+      "authorName": "yashraj2308",
+      "postDate": "2026-10-07T20:26:16.583Z",
+      "content": "<p>for all those who are having gpu running out issues you can use google collab and link your kaggle notebook to google collab which will provide few extra compute hours</p>",
       "votes": 1
     },
     {
@@ -115,11 +123,11 @@
       "votes": 2
     },
     {
-      "id": 3534815,
-      "authorName": "Zhan Billy",
-      "postDate": "2026-10-08T02:23:48.307Z",
-      "content": "<p>Hi <a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a>, my submission 56885658 (Oct 6, 16:20 UTC) ended in ERROR with \"A system error. Please try resubmitting…\" after about 15 hours, the same pattern as #746480. It is a config-only bundle with the two sample adapters, 8 min/task and 28 tool calls. Could you include it in the rerun? Thank you so much!</p>",
-      "votes": 1
+      "id": 3537050,
+      "authorName": "Nir Aberman",
+      "postDate": "2026-10-11T19:06:35.717Z",
+      "content": "<p>what to do please? my submission is scoring for 48h? i cant submit until this is resolved</p>",
+      "votes": -1
     },
     {
       "id": 3534879,
@@ -134,13 +142,6 @@
       "postDate": "2026-10-08T03:51:32.130Z",
       "content": "<p>Hi <a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a>, our submission from Oct 7 (description \"h1f: shell-only single agent, numbered calls…\", file submission.zip) ended in ERROR with \"A system error. Please try resubmitting to resolve the error and contact Kaggle Support if it persists.\" after roughly 21 hours, the same pattern described in #746480. It is a config-only bundle (agent.yaml, one prompt, sampling.yaml, eval_config.yaml; no adapters or skills), tools run_command and submit_patch only, with max_time_minutes 8, max_tool_calls 100 and timeout_seconds 300. A bundle of the same structure (different prompt) scored normally on Oct 5 (0.12), so this does not look specific to our configuration. We resubmitted the same bundle today and have not changed it. Could you check whether this was an infrastructure failure and, if so, include it in the rerun or restore the slot? Happy to provide anything else useful. Thanks!</p>",
       "votes": 2
-    },
-    {
-      "id": 3534581,
-      "authorName": "yashraj2308",
-      "postDate": "2026-10-07T20:26:16.583Z",
-      "content": "<p>for all those who are having gpu running out issues you can use google collab and link your kaggle notebook to google collab which will provide few extra compute hours</p>",
-      "votes": 1
     },
     {
       "id": 3534101,
@@ -158,11 +159,39 @@
       ]
     },
     {
+      "id": 3536754,
+      "authorName": "Andrey Akulin",
+      "postDate": "2026-10-11T06:43:48.590Z",
+      "content": "<p>Hi. Can you please take a look at my submission. It is running for 2 days already. Thanks</p>",
+      "votes": -1
+    },
+    {
+      "id": 3536727,
+      "authorName": "astha singh",
+      "postDate": "2026-10-11T05:20:06.027Z",
+      "content": "<p>Hi, my S4 submission has remained at “Notebook Running” for approximately two days. It was submitted on October 9 and uses the single-agent shell repair loop. The submission details still show no score or more specific execution status.</p>\n<p>Could you please confirm whether this is waiting for L4x4 resources, actively executing, or stalled during evaluation? If it is stuck because of the current queueing issue, is a rerun possible?</p>\n<p>I have not submitted a duplicate. Thank you.</p>",
+      "votes": -1
+    },
+    {
       "id": 3534068,
       "authorName": "vovshvl",
       "postDate": "2026-10-07T09:25:02.783Z",
       "content": "<p>My submission  has just failed after 15 h with kaggle error, so is there smth that can be done to resolve it ?</p>",
       "votes": 2
+    },
+    {
+      "id": 3536488,
+      "authorName": "Lavin Wins",
+      "postDate": "2026-10-10T14:08:41.550Z",
+      "content": "<p>My submission is running for 14hours +</p>",
+      "votes": -1
+    },
+    {
+      "id": 3536388,
+      "authorName": "Kevin E R MILLE",
+      "postDate": "2026-10-10T09:36:28.747Z",
+      "content": "<p><a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a> Submission 56960867, account kevinermille, has remained PENDING since October 8, 15:40 UTC, with no score or error. ( 42h ago)</p>\n<p>A new submission is rejected because our team already has one pending submission, despite today’s allowance being unused.</p>\n<p>Could you please cancel/reset 56960867 only and release the pending slot, ideally before 08:00 HKT / 00:00 UTC? Please preserve our other submissions.</p>",
+      "votes": -1
     },
     {
       "id": 3529441,
@@ -213,7 +242,7 @@
           "authorName": "Nir Aberman",
           "postDate": "2026-10-09T17:50:08.977Z",
           "content": "<p>will submissions be returned or the deadline extended? my submission is \"scoring\" for 2 days and i cant submit until it ends.</p>",
-          "votes": 1
+          "votes": 2
         }
       ]
     },
@@ -249,6 +278,18 @@
       ]
     },
     {
+      "id": 3537760,
+      "authorName": "dongfangdaguo",
+      "postDate": "2026-10-13T03:16:11.430Z",
+      "content": "<p>Hi Kaggle team,</p>\n<p>I'm experiencing repeated \"Kaggle Error\" failures when submitting to the Gemma 4 Developer Agent Competition.</p>\n<p><strong>Notebook:</strong> <a href=\"https://www.kaggle.com/code/dongfangdaguo/notebook4dac4495b7\" target=\"_blank\">https://www.kaggle.com/code/dongfangdaguo/notebook4dac4495b7</a></p>\n<p><strong>Failed submissions:</strong></p>\n<ul>\n<li>Version 3: Two failures</li>\n<li>Version 6: One failure</li>\n</ul>\n<p>The notebook itself runs successfully. Version 6 completed in 23.4 seconds using 4×L4 GPUs with Internet disabled.</p>\n<p>The output file <code>submission.zip</code> was generated successfully (7,981 bytes). I also verified that all six files match my original submission and that the Agent configuration passes the official compiler.</p>\n<p>However, the competition submissions return \"Kaggle Error\" without a detailed explanation.</p>\n<p>Could you please check the evaluation backend logs and clarify whether this is an infrastructure issue or a problem with my submission configuration?</p>\n<p>If these submissions were affected by the reported infrastructure issues, would they be eligible for re-evaluation?</p>\n<p>Thank you very much for your help!</p>"
+    },
+    {
+      "id": 3537663,
+      "authorName": "tominister",
+      "postDate": "2026-10-12T22:11:23.660Z",
+      "content": "<p>Hi <a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a>, could you please check the pending submission for account tominister? It was uploaded on October 12, 2026 at 05:32:37 UTC (submission.zip) and has shown \"Notebook Running\" / \"Scoring…\" for about 17 hours, with no score or error visible. Could you confirm whether it is waiting for L4x4 resources, actively evaluating, or stalled? I have not canceled or resubmitted it. Please preserve the existing scored submissions. Thank you.</p>"
+    },
+    {
       "id": 3536308,
       "authorName": "Kavin57447",
       "postDate": "2026-10-10T04:49:55.930Z",
@@ -268,33 +309,23 @@
     },
     {
       "id": 3535551,
-      "authorName": "F G",
-      "postDate": "2026-10-08T21:32:53.697Z",
-      "content": "<p>One more failed submission: </p>\n<p>id 56926568\n  submitted 2026-10-08 00:43 UTC\n  \"A system error. Please try resubmitting to resolve the error and contact\n   Kaggle Support if it persists.\"</p>\n<p>Could this one be rerun too? Happy to resubmit instead if that's simpler. Thanks!</p>"
+      "postDate": "2026-10-08T21:32:53.697Z"
     },
     {
       "id": 3535527,
-      "authorName": "AjitDaGeniusGuy",
-      "postDate": "2026-10-08T20:23:14.717Z",
-      "content": "<p>Hi <a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a>, our two submissions ended in ERROR with \"A system error. Please try resubmitting…\": 56905816 (Oct 7, 08:40 UTC) and 56925222 (Oct 8, 00:05 UTC). Both are the same bundle (agent.yaml, one prompt, sampling.yaml, eval_config.yaml + one rank-16 LoRA adapter), validated with adk-submission 0.2.12 and run end-to-end in our 4xL4 notebook with the official Evaluator. A bundle of the same structure (56840627, Oct 5) scored normally. Could you include them in the rerun or restore the slots? Thanks!</p>"
+      "postDate": "2026-10-08T20:23:14.717Z"
     },
     {
       "id": 3535523,
-      "authorName": "Andrey Akulin",
-      "postDate": "2026-10-08T20:17:31.187Z",
-      "content": "<p>Hi <a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a>, our submission 56894410 (Oct 7, 00:06 UTC) ended in ERROR with “A system error. Please try resubmitting…” — same pattern as #746480 (long run, then Kaggle Error). Could you check whether this was an infrastructure failure and rerun it? Thanks!</p>"
+      "postDate": "2026-10-08T20:17:31.187Z"
     },
     {
       "id": 3535494,
-      "authorName": "Yodharin Monplub",
-      "postDate": "2026-10-08T19:15:02Z",
-      "content": "<p>Hi, our submission 56903298 (Oct 7, 07:02 UTC) ended in ERROR with \"A system error. Please try resubmitting to resolve the error and contact Kaggle Support if it persists.\", the same message as many reports in this thread. It is a config-only bundle (agent.yaml, sub-agent yaml, prompts, sampling and eval_config files; no adapters or skills) that validated with the current wheelhouse (adk-submission 0.2.12), and a bundle of the same structure (submission 56865276, Oct 6) scored normally. Could you include 56903298 in the rerun or restore the daily slot? Thank you!</p>"
+      "postDate": "2026-10-08T19:15:02Z"
     },
     {
       "id": 3535466,
-      "authorName": "ispromashka",
-      "postDate": "2026-10-08T18:33:55.903Z",
-      "content": "<p>Hi <a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a>, two of our submissions ended in ERROR with \"A system error. Please try resubmitting…\" after ~15 h, the same pattern as #746480:</p>\n<ul>\n<li>56894391 (Oct 7, 00:06 UTC)<ul>\n<li>56925242 (Oct 8, 00:05 UTC)</li></ul></li>\n</ul>\n<p>Both are config-only bundles (no adapters, no skills) with a 5-minute task cap. They compile with adk-submission 0.2.12 and run end to end in our 4×L4 notebook with the official Evaluator (~2.8 min per task). Our Oct 6 submission 56864745 with the same structure scored normally. Could you include them in the rerun or restore the slots? Thanks!</p>"
+      "postDate": "2026-10-08T18:33:55.903Z"
     },
     {
       "id": 3535458,
@@ -343,10 +374,6 @@
     {
       "id": 3535202,
       "postDate": "2026-10-08T13:15:12.410Z"
-    },
-    {
-      "id": 3535185,
-      "postDate": "2026-10-08T12:51:34.380Z"
     },
     {
       "id": 3535167,
@@ -510,6 +537,10 @@
     {
       "id": 3528765,
       "postDate": "2026-09-26T12:53:15.053Z"
+    },
+    {
+      "id": 3535185,
+      "postDate": "2026-10-08T12:51:34.380Z"
     },
     {
       "id": 3529255,

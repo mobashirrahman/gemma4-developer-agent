@@ -20,6 +20,7 @@ no training, and no claim that converted data improves anything.
 from collections import Counter
 from datetime import datetime, timezone
 import argparse
+import glob
 import json
 from pathlib import Path
 import urllib.request
@@ -33,6 +34,23 @@ def fetch_rows(offset, length=100, split='tool'):
            f'&config=default&split={split}&offset={offset}&length={length}')
     with urllib.request.urlopen(url, timeout=120) as response:
         return json.loads(response.read().decode())
+
+
+def read_parquet_rows(pattern, limit):
+    """Yield up to `limit` rows from local parquet shards, shaped like datasets-server rows."""
+    import pyarrow.parquet as pq
+    paths = sorted(glob.glob(str(ROOT / pattern)))
+    if not paths:
+        raise SystemExit(f'no parquet files match {pattern}')
+    columns = ['messages', 'instance_id', 'traj_id', 'resolved', 'model']
+    seen = 0
+    for path in paths:
+        for batch in pq.ParquetFile(path).iter_batches(batch_size=256, columns=columns):
+            for row in batch.to_pylist():
+                if seen >= limit:
+                    return
+                seen += 1
+                yield row
 
 
 def text_of(content):
@@ -131,17 +149,23 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('--rows', type=int, default=50)
     parser.add_argument('--resolved-only', action='store_true')
+    parser.add_argument('--parquet', default=None,
+                        help='Read rows from local parquet instead of datasets-server. Path or glob, '
+                             'relative to repo root, e.g. data/sft/swe_smith/raw/data/tool-*.parquet')
     parser.add_argument('--out', default='research/analysis/trajectories/swe_smith_converted_sample.jsonl')
     parser.add_argument('--report', default='research/raw/swe_smith_conversion_report.json')
     args = parser.parse_args()
-    rows, offset = [], 0
-    while len(rows) < args.rows:
-        page = fetch_rows(offset, min(100, args.rows - len(rows)))
-        batch = [x['row'] for x in page.get('rows', [])]
-        rows.extend(batch)
-        if len(batch) < 100:
-            break
-        offset += 100
+    if args.parquet:
+        rows = list(read_parquet_rows(args.parquet, args.rows))
+    else:
+        rows, offset = [], 0
+        while len(rows) < args.rows:
+            page = fetch_rows(offset, min(100, args.rows - len(rows)))
+            batch = [x['row'] for x in page.get('rows', [])]
+            rows.extend(batch)
+            if len(batch) < 100:
+                break
+            offset += 100
     if args.resolved_only:
         rows = [r for r in rows if r.get('resolved')]
     converted, reasons = [], Counter()
@@ -160,7 +184,8 @@ def main():
     out.write_text('\n'.join(json.dumps(r) for r in converted) + '\n')
     report = {
         'created_at': datetime.now(timezone.utc).isoformat(),
-        'dataset': DATASET, 'split': 'tool', 'rows_fetched': len(rows),
+        'dataset': DATASET, 'split': 'tool', 'source': args.parquet or 'datasets-server',
+        'rows_fetched': len(rows),
         'converted': len(converted), 'dropped': sum(reasons.values()), 'drop_reasons': dict(reasons),
         'tool_usage': dict(tool_usage),
         'mean_messages_per_trajectory': round(sum(len(r['messages']) for r in converted) / max(1, len(converted)), 1),

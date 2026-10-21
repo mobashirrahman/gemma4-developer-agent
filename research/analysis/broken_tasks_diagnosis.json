@@ -1,0 +1,1075 @@
+{
+ "note": "baseline = old teacher_envs (py3.12); v2 = data/task_envs py3.13 per-task recipes (scripts/build_task_envs.py)",
+ "official_env": {
+  "image": "python:3.13-slim",
+  "deps": "data/competition/wheels, highest wheel per dist (setup.py), repo+subdirs on sys.path",
+  "container_runtime_available": false,
+  "runtime_probe": "docker/podman/apptainer/singularity absent on bio01-19 nodes probed; bwrap fails uid map; udocker installs and pulls python:3.13-slim, PRoot works when invoked directly but udocker wrapper swallows output; host python3.13 venvs used instead"
+ },
+ "tasks": {
+  "rich_3296": {
+   "baseline_exit_codes": {
+    "gold": 1,
+    "empty": 1
+   },
+   "panel_reason": "gold patch did not pass (test_exit_code=1)",
+   "baseline_cause": "pygments_version_output_mismatch",
+   "status_v2": "unfixed",
+   "env_recipe": "rich_bf21a9e8",
+   "v2_gold_exits": [
+    1,
+    1
+   ],
+   "v2_empty_exits": [
+    1,
+    1
+   ],
+   "remaining_reason": "rich snapshot output depends on pygments version; official wheelhouse only has pygments 2.20/2.21, gold fails with both"
+  },
+  "fastapi_14349": {
+   "baseline_exit_codes": {
+    "gold": 1,
+    "empty": 1
+   },
+   "panel_reason": "gold patch did not pass (test_exit_code=2)",
+   "baseline_cause": "starlette_too_new (Router.__init__ on_startup; unpinned starlette>=1)",
+   "status_v2": "fixed_valid",
+   "env_recipe": "fastapi_dbe86ffc",
+   "v2_gold_exits": [
+    0,
+    0
+   ],
+   "v2_empty_exits": [
+    1,
+    1
+   ],
+   "remaining_reason": null
+  },
+  "fastapi_14430": {
+   "baseline_exit_codes": {
+    "gold": 1,
+    "empty": 1
+   },
+   "panel_reason": "gold patch did not pass (test_exit_code=2)",
+   "baseline_cause": "starlette_too_new (Router.__init__ on_startup; unpinned starlette>=1)",
+   "status_v2": "fixed_valid",
+   "env_recipe": "fastapi_1f4252a7",
+   "v2_gold_exits": [
+    0,
+    0
+   ],
+   "v2_empty_exits": [
+    1,
+    1
+   ],
+   "remaining_reason": null
+  },
+  "fastapi_14297": {
+   "baseline_exit_codes": {
+    "gold": 2,
+    "empty": 2
+   },
+   "panel_reason": "gold patch did not pass (test_exit_code=2)",
+   "baseline_cause": "starlette_too_new (Router.__init__ on_startup; unpinned starlette>=1)",
+   "status_v2": "fixed_valid",
+   "env_recipe": "fastapi_1f4252a7",
+   "v2_gold_exits": [
+    0,
+    0
+   ],
+   "v2_empty_exits": [
+    1,
+    1
+   ],
+   "remaining_reason": null
+  },
+  "requests_7328": {
+   "baseline_exit_codes": {
+    "gold": 1,
+    "empty": 1
+   },
+   "panel_reason": "gold patch did not pass (test_exit_code=1)",
+   "baseline_cause": "requests_proxy_env_and_urllib3 (HTTP_PROXY set by local harness; urllib3 2.7 behaviour)",
+   "status_v2": "fixed_valid",
+   "env_recipe": "requests_bf21a9e8",
+   "v2_gold_exits": [
+    0,
+    0
+   ],
+   "v2_empty_exits": [
+    1,
+    1
+   ],
+   "remaining_reason": null
+  },
+  "requests_7505": {
+   "baseline_exit_codes": {
+    "gold": 0,
+    "empty": 1
+   },
+   "panel_reason": "gold patch did not pass (test_exit_code=1)",
+   "baseline_cause": "empty_fails_at_collection_or_env_flip (earlier exit mismatch)",
+   "status_v2": "fixed_valid",
+   "env_recipe": "requests_bf21a9e8",
+   "v2_gold_exits": [
+    0,
+    0
+   ],
+   "v2_empty_exits": [
+    1,
+    1
+   ],
+   "remaining_reason": null
+  },
+  "fastapi_14099": {
+   "baseline_exit_codes": {
+    "gold": 2,
+    "empty": 2
+   },
+   "panel_reason": "gold patch did not pass (test_exit_code=2)",
+   "baseline_cause": "starlette_too_new (Router.__init__ on_startup; unpinned starlette>=1)",
+   "status_v2": "fixed_valid",
+   "env_recipe": "fastapi_88b55583",
+   "v2_gold_exits": [
+    0,
+    0
+   ],
+   "v2_empty_exits": [
+    1,
+    1
+   ],
+   "remaining_reason": null
+  },
+  "fastapi_14459": {
+   "baseline_exit_codes": {
+    "gold": 2,
+    "empty": 2
+   },
+   "panel_reason": "gold patch did not pass (test_exit_code=2)",
+   "baseline_cause": "starlette_too_new (Router.__init__ on_startup; unpinned starlette>=1)",
+   "status_v2": "fixed_valid",
+   "env_recipe": "fastapi_1f4252a7",
+   "v2_gold_exits": [
+    0,
+    0
+   ],
+   "v2_empty_exits": [
+    1,
+    1
+   ],
+   "remaining_reason": null
+  },
+  "fastapi_14303": {
+   "baseline_exit_codes": {
+    "gold": 2,
+    "empty": 2
+   },
+   "panel_reason": "gold patch did not pass (test_exit_code=2)",
+   "baseline_cause": "starlette_too_new (Router.__init__ on_startup; unpinned starlette>=1)",
+   "status_v2": "fixed_valid",
+   "env_recipe": "fastapi_1f4252a7",
+   "v2_gold_exits": [
+    0,
+    0
+   ],
+   "v2_empty_exits": [
+    1,
+    1
+   ],
+   "remaining_reason": null
+  },
+  "fastapi_11355": {
+   "baseline_exit_codes": {
+    "gold": 1,
+    "empty": 1
+   },
+   "panel_reason": "gold patch did not pass (test_exit_code=2)",
+   "baseline_cause": "starlette_too_new (Router.__init__ on_startup; unpinned starlette>=1)",
+   "status_v2": "fixed_valid",
+   "env_recipe": "fastapi_1f4252a7",
+   "v2_gold_exits": [
+    0,
+    0
+   ],
+   "v2_empty_exits": [
+    1,
+    1
+   ],
+   "remaining_reason": null
+  },
+  "rich_3469": {
+   "baseline_exit_codes": {
+    "gold": 1,
+    "empty": 1
+   },
+   "panel_reason": "gold patch did not pass (test_exit_code=1)",
+   "baseline_cause": "pygments_version_output_mismatch",
+   "status_v2": "unfixed",
+   "env_recipe": "rich_bf21a9e8",
+   "v2_gold_exits": [
+    1,
+    1
+   ],
+   "v2_empty_exits": [
+    1,
+    1
+   ],
+   "remaining_reason": "rich snapshot output depends on pygments version; official wheelhouse only has pygments 2.20/2.21, gold fails with both"
+  },
+  "rich_3772": {
+   "baseline_exit_codes": {
+    "gold": 0,
+    "empty": -15
+   },
+   "panel_reason": "empty patch failed non-behaviorally (test_exit_code=124)",
+   "baseline_cause": "empty_hang_timeout",
+   "status_v2": "fixed_valid",
+   "env_recipe": "rich_bf21a9e8",
+   "v2_gold_exits": [
+    0,
+    0
+   ],
+   "v2_empty_exits": [
+    1,
+    1
+   ],
+   "remaining_reason": null
+  },
+  "rich_4006": {
+   "baseline_exit_codes": {
+    "gold": 0,
+    "empty": -15
+   },
+   "panel_reason": "empty patch failed non-behaviorally (test_exit_code=124)",
+   "baseline_cause": "empty_hang_timeout",
+   "status_v2": "gold_ok_empty_hangs",
+   "env_recipe": "rich_bf21a9e8",
+   "v2_gold_exits": [
+    0,
+    0
+   ],
+   "v2_empty_exits": [
+    -9,
+    -9
+   ],
+   "remaining_reason": null
+  },
+  "rich_3480": {
+   "baseline_exit_codes": {
+    "gold": 0,
+    "empty": -9
+   },
+   "panel_reason": "empty patch failed non-behaviorally (test_exit_code=124)",
+   "baseline_cause": "empty_hang_timeout",
+   "status_v2": "fixed_valid",
+   "env_recipe": "rich_bf21a9e8",
+   "v2_gold_exits": [
+    0,
+    0
+   ],
+   "v2_empty_exits": [
+    1,
+    1
+   ],
+   "remaining_reason": null
+  },
+  "fastapi_14964": {
+   "baseline_exit_codes": {
+    "gold": 2,
+    "empty": 2
+   },
+   "panel_reason": "gold patch did not pass (test_exit_code=2)",
+   "baseline_cause": "missing_module:sqlalchemy",
+   "status_v2": "fixed_valid",
+   "env_recipe": "fastapi_656a5e7b",
+   "v2_gold_exits": [
+    0,
+    0
+   ],
+   "v2_empty_exits": [
+    1,
+    1
+   ],
+   "remaining_reason": null
+  },
+  "fastapi_14371": {
+   "baseline_exit_codes": {
+    "gold": 2,
+    "empty": 2
+   },
+   "panel_reason": "gold patch did not pass (test_exit_code=2)",
+   "baseline_cause": "starlette_too_new (Router.__init__ on_startup; unpinned starlette>=1)",
+   "status_v2": "fixed_valid",
+   "env_recipe": "fastapi_1f4252a7",
+   "v2_gold_exits": [
+    0,
+    0
+   ],
+   "v2_empty_exits": [
+    1,
+    1
+   ],
+   "remaining_reason": null
+  },
+  "fastapi_14262": {
+   "baseline_exit_codes": {
+    "gold": 2,
+    "empty": 2
+   },
+   "panel_reason": "gold patch did not pass (test_exit_code=2)",
+   "baseline_cause": "starlette_too_new (Router.__init__ on_startup; unpinned starlette>=1)",
+   "status_v2": "fixed_collection_fail",
+   "env_recipe": "fastapi_dbe86ffc",
+   "v2_gold_exits": [
+    0,
+    0
+   ],
+   "v2_empty_exits": [
+    2,
+    2
+   ],
+   "remaining_reason": null
+  },
+  "fastapi_14455": {
+   "baseline_exit_codes": {
+    "gold": 2,
+    "empty": 2
+   },
+   "panel_reason": "gold patch did not pass (test_exit_code=2)",
+   "baseline_cause": "starlette_too_new (Router.__init__ on_startup; unpinned starlette>=1)",
+   "status_v2": "fixed_valid",
+   "env_recipe": "fastapi_1f4252a7",
+   "v2_gold_exits": [
+    0,
+    0
+   ],
+   "v2_empty_exits": [
+    1,
+    1
+   ],
+   "remaining_reason": null
+  },
+  "fastapi_14485": {
+   "baseline_exit_codes": {
+    "gold": 1,
+    "empty": 1
+   },
+   "panel_reason": "gold patch did not pass (test_exit_code=2)",
+   "baseline_cause": "starlette_too_new (Router.__init__ on_startup; unpinned starlette>=1)",
+   "status_v2": "fixed_valid",
+   "env_recipe": "fastapi_1f4252a7",
+   "v2_gold_exits": [
+    0,
+    0
+   ],
+   "v2_empty_exits": [
+    1,
+    1
+   ],
+   "remaining_reason": null
+  },
+  "fastapi_13713": {
+   "baseline_exit_codes": {
+    "gold": 2,
+    "empty": 2
+   },
+   "panel_reason": "gold patch did not pass (test_exit_code=2)",
+   "baseline_cause": "starlette_too_new (Router.__init__ on_startup; unpinned starlette>=1)",
+   "status_v2": "fixed_valid",
+   "env_recipe": "fastapi_88b55583",
+   "v2_gold_exits": [
+    0,
+    0
+   ],
+   "v2_empty_exits": [
+    1,
+    1
+   ],
+   "remaining_reason": null
+  },
+  "fastapi_14360": {
+   "baseline_exit_codes": {
+    "gold": 2,
+    "empty": 2
+   },
+   "panel_reason": "gold patch did not pass (test_exit_code=2)",
+   "baseline_cause": "starlette_too_new (Router.__init__ on_startup; unpinned starlette>=1)",
+   "status_v2": "fixed_valid",
+   "env_recipe": "fastapi_1f4252a7",
+   "v2_gold_exits": [
+    0,
+    0
+   ],
+   "v2_empty_exits": [
+    1,
+    1
+   ],
+   "remaining_reason": null
+  },
+  "fastapi_14512": {
+   "baseline_exit_codes": {
+    "gold": 1,
+    "empty": 1
+   },
+   "panel_reason": "gold patch did not pass (test_exit_code=2)",
+   "baseline_cause": "starlette_too_new (Router.__init__ on_startup; unpinned starlette>=1)",
+   "status_v2": "fixed_valid",
+   "env_recipe": "fastapi_1f4252a7",
+   "v2_gold_exits": [
+    0,
+    0
+   ],
+   "v2_empty_exits": [
+    1,
+    1
+   ],
+   "remaining_reason": null
+  },
+  "fastapi_15030": {
+   "baseline_exit_codes": {
+    "gold": 0,
+    "empty": 2
+   },
+   "panel_reason": "gold patch did not pass (test_exit_code=2)",
+   "baseline_cause": "empty_fails_at_collection_or_env_flip (earlier exit mismatch)",
+   "status_v2": "fixed_collection_fail",
+   "env_recipe": "fastapi_0e18760c",
+   "v2_gold_exits": [
+    0,
+    0
+   ],
+   "v2_empty_exits": [
+    2,
+    2
+   ],
+   "remaining_reason": null
+  },
+  "fastapi_14266": {
+   "baseline_exit_codes": {
+    "gold": 2,
+    "empty": 2
+   },
+   "panel_reason": "gold patch did not pass (test_exit_code=2)",
+   "baseline_cause": "starlette_too_new (Router.__init__ on_startup; unpinned starlette>=1)",
+   "status_v2": "fixed_valid",
+   "env_recipe": "fastapi_dbe86ffc",
+   "v2_gold_exits": [
+    0,
+    0
+   ],
+   "v2_empty_exits": [
+    1,
+    1
+   ],
+   "remaining_reason": null
+  },
+  "fastapi_13207": {
+   "baseline_exit_codes": {
+    "gold": 1,
+    "empty": 1
+   },
+   "panel_reason": "gold patch did not pass (test_exit_code=2)",
+   "baseline_cause": "starlette_too_new (Router.__init__ on_startup; unpinned starlette>=1)",
+   "status_v2": "fixed_valid",
+   "env_recipe": "fastapi_1f4252a7",
+   "v2_gold_exits": [
+    0,
+    0
+   ],
+   "v2_empty_exits": [
+    1,
+    1
+   ],
+   "remaining_reason": null
+  },
+  "fastapi_14962": {
+   "baseline_exit_codes": {
+    "gold": 1,
+    "empty": 1
+   },
+   "panel_reason": "gold patch did not pass (test_exit_code=2)",
+   "baseline_cause": "missing_module:ujson",
+   "status_v2": "fixed_valid",
+   "env_recipe": "fastapi_656a5e7b",
+   "v2_gold_exits": [
+    0,
+    0
+   ],
+   "v2_empty_exits": [
+    1,
+    1
+   ],
+   "remaining_reason": null
+  },
+  "fastapi_15785": {
+   "baseline_exit_codes": {
+    "gold": 1,
+    "empty": 2
+   },
+   "panel_reason": "gold patch did not pass (test_exit_code=1)",
+   "baseline_cause": "async_tests_need_anyio_plugin (harness disables anyio)",
+   "status_v2": "unfixed",
+   "env_recipe": "fastapi_0e18760c",
+   "v2_gold_exits": [
+    1,
+    1
+   ],
+   "v2_empty_exits": [
+    2,
+    2
+   ],
+   "remaining_reason": "tests are async and need the anyio plugin, which the official harness disables (-p no:anyio): cannot pass officially either"
+  },
+  "fastapi_14953": {
+   "baseline_exit_codes": {
+    "gold": 0,
+    "empty": 1
+   },
+   "panel_reason": "gold patch did not pass (test_exit_code=2)",
+   "baseline_cause": "empty_fails_at_collection_or_env_flip (earlier exit mismatch)",
+   "status_v2": "fixed_valid",
+   "env_recipe": "fastapi_656a5e7b",
+   "v2_gold_exits": [
+    0,
+    0
+   ],
+   "v2_empty_exits": [
+    1,
+    1
+   ],
+   "remaining_reason": null
+  },
+  "requests_7433": {
+   "baseline_exit_codes": {
+    "gold": 0,
+    "empty": 1
+   },
+   "panel_reason": "gold patch did not pass (test_exit_code=1)",
+   "baseline_cause": "empty_fails_at_collection_or_env_flip (earlier exit mismatch)",
+   "status_v2": "fixed_valid",
+   "env_recipe": "requests_bf21a9e8",
+   "v2_gold_exits": [
+    0,
+    0
+   ],
+   "v2_empty_exits": [
+    1,
+    1
+   ],
+   "remaining_reason": null
+  },
+  "requests_6592": {
+   "baseline_exit_codes": {
+    "gold": 1,
+    "empty": 1
+   },
+   "panel_reason": "gold patch did not pass (test_exit_code=1)",
+   "baseline_cause": "requests_proxy_env_and_urllib3 (HTTP_PROXY set by local harness; urllib3 2.7 behaviour)",
+   "status_v2": "unfixed",
+   "env_recipe": "requests_bf21a9e8",
+   "v2_gold_exits": [
+    1,
+    1
+   ],
+   "v2_empty_exits": [
+    1,
+    1
+   ],
+   "remaining_reason": "test_redirecting_to_bad_url / pool-for-tls tests fail under urllib3 2.7.0 (only official wheel) - gold fails"
+  },
+  "rich_3130": {
+   "baseline_exit_codes": {
+    "gold": 1,
+    "empty": 1
+   },
+   "panel_reason": "gold patch did not pass (test_exit_code=1)",
+   "baseline_cause": "pygments_version_output_mismatch",
+   "status_v2": "unfixed",
+   "env_recipe": "rich_bf21a9e8",
+   "v2_gold_exits": [
+    1,
+    1
+   ],
+   "v2_empty_exits": [
+    1,
+    1
+   ],
+   "remaining_reason": "rich snapshot output depends on pygments version; official wheelhouse only has pygments 2.20/2.21, gold fails with both"
+  },
+  "rich_3064": {
+   "baseline_exit_codes": {
+    "gold": 1,
+    "empty": 1
+   },
+   "panel_reason": "gold patch did not pass (test_exit_code=1)",
+   "baseline_cause": "pygments_version_output_mismatch",
+   "status_v2": "unfixed",
+   "env_recipe": "rich_bf21a9e8",
+   "v2_gold_exits": [
+    1,
+    1
+   ],
+   "v2_empty_exits": [
+    1,
+    1
+   ],
+   "remaining_reason": "rich snapshot output depends on pygments version; official wheelhouse only has pygments 2.20/2.21, gold fails with both"
+  },
+  "fastapi_15745": {
+   "baseline_exit_codes": {
+    "gold": 1,
+    "empty": 2
+   },
+   "panel_reason": "gold patch did not pass (test_exit_code=2)",
+   "baseline_cause": "async_tests_need_anyio_plugin (harness disables anyio)",
+   "status_v2": "unfixed",
+   "env_recipe": "fastapi_0e18760c",
+   "v2_gold_exits": [
+    1,
+    1
+   ],
+   "v2_empty_exits": [
+    2,
+    2
+   ],
+   "remaining_reason": "tests are async and need the anyio plugin, which the official harness disables (-p no:anyio): cannot pass officially either"
+  },
+  "fastapi_14609": {
+   "baseline_exit_codes": {
+    "gold": 1,
+    "empty": 2
+   },
+   "panel_reason": "gold patch did not pass (test_exit_code=2)",
+   "baseline_cause": "starlette_too_new (Router.__init__ on_startup; unpinned starlette>=1)",
+   "status_v2": "fixed_collection_fail",
+   "env_recipe": "fastapi_1f4252a7",
+   "v2_gold_exits": [
+    0,
+    0
+   ],
+   "v2_empty_exits": [
+    2,
+    2
+   ],
+   "remaining_reason": null
+  },
+  "fastapi_14356": {
+   "baseline_exit_codes": {
+    "gold": 2,
+    "empty": 2
+   },
+   "panel_reason": "gold patch did not pass (test_exit_code=2)",
+   "baseline_cause": "starlette_too_new (Router.__init__ on_startup; unpinned starlette>=1)",
+   "status_v2": "unfixed",
+   "env_recipe": "fastapi_1f4252a7",
+   "v2_gold_exits": [
+    1,
+    1
+   ],
+   "v2_empty_exits": [
+    1,
+    1
+   ],
+   "remaining_reason": "gold still fails in tests/test_tutorial header-param-model (pydantic/starlette behavioural mismatch with only official wheels)"
+  },
+  "fastapi_14791": {
+   "baseline_exit_codes": {
+    "gold": 2,
+    "empty": 2
+   },
+   "panel_reason": "gold patch did not pass (test_exit_code=2)",
+   "baseline_cause": "starlette_too_new (Router.__init__ on_startup; unpinned starlette>=1)",
+   "status_v2": "fixed_valid",
+   "env_recipe": "fastapi_1f4252a7",
+   "v2_gold_exits": [
+    0,
+    0
+   ],
+   "v2_empty_exits": [
+    1,
+    1
+   ],
+   "remaining_reason": null
+  },
+  "fastapi_14482": {
+   "baseline_exit_codes": {
+    "gold": 1,
+    "empty": 1
+   },
+   "panel_reason": "gold patch did not pass (test_exit_code=2)",
+   "baseline_cause": "starlette_too_new (Router.__init__ on_startup; unpinned starlette>=1)",
+   "status_v2": "fixed_valid",
+   "env_recipe": "fastapi_1f4252a7",
+   "v2_gold_exits": [
+    0,
+    0
+   ],
+   "v2_empty_exits": [
+    1,
+    1
+   ],
+   "remaining_reason": null
+  },
+  "fastapi_14851": {
+   "baseline_exit_codes": {
+    "gold": 0,
+    "empty": 1
+   },
+   "panel_reason": "empty patch passed",
+   "baseline_cause": "empty_fails_at_collection_or_env_flip (earlier exit mismatch)",
+   "status_v2": "unfixed",
+   "env_recipe": "fastapi_1f4252a7",
+   "v2_gold_exits": [
+    0,
+    0
+   ],
+   "v2_empty_exits": [
+    0,
+    0
+   ],
+   "remaining_reason": "empty patch also passes: tests do not flip (no behavioural F2P)"
+  },
+  "fastapi_14583": {
+   "baseline_exit_codes": {
+    "gold": 2,
+    "empty": 2
+   },
+   "panel_reason": "gold patch did not pass (test_exit_code=2)",
+   "baseline_cause": "starlette_too_new (Router.__init__ on_startup; unpinned starlette>=1)",
+   "status_v2": "fixed_valid",
+   "env_recipe": "fastapi_1f4252a7",
+   "v2_gold_exits": [
+    0,
+    0
+   ],
+   "v2_empty_exits": [
+    1,
+    1
+   ],
+   "remaining_reason": null
+  },
+  "requests_6629": {
+   "baseline_exit_codes": {
+    "gold": 1,
+    "empty": 1
+   },
+   "panel_reason": "gold patch did not pass (test_exit_code=1)",
+   "baseline_cause": "requests_proxy_env_and_urllib3 (HTTP_PROXY set by local harness; urllib3 2.7 behaviour)",
+   "status_v2": "unfixed",
+   "env_recipe": "requests_bf21a9e8",
+   "v2_gold_exits": [
+    1,
+    1
+   ],
+   "v2_empty_exits": [
+    1,
+    1
+   ],
+   "remaining_reason": "test_redirecting_to_bad_url / pool-for-tls tests fail under urllib3 2.7.0 (only official wheel) - gold fails"
+  },
+  "requests_7502": {
+   "baseline_exit_codes": {
+    "gold": 0,
+    "empty": 1
+   },
+   "panel_reason": "gold patch did not pass (test_exit_code=1)",
+   "baseline_cause": "empty_fails_at_collection_or_env_flip (earlier exit mismatch)",
+   "status_v2": "fixed_valid",
+   "env_recipe": "requests_bf21a9e8",
+   "v2_gold_exits": [
+    0,
+    0
+   ],
+   "v2_empty_exits": [
+    1,
+    1
+   ],
+   "remaining_reason": null
+  },
+  "rich_3486": {
+   "baseline_exit_codes": {
+    "gold": 0,
+    "empty": 1
+   },
+   "panel_reason": "gold patch did not pass (test_exit_code=0)",
+   "baseline_cause": "empty_fails_at_collection_or_env_flip (earlier exit mismatch)",
+   "status_v2": "fixed_valid",
+   "env_recipe": "rich_bf21a9e8",
+   "v2_gold_exits": [
+    0,
+    0
+   ],
+   "v2_empty_exits": [
+    1,
+    1
+   ],
+   "remaining_reason": null
+  },
+  "rich_3930": {
+   "baseline_exit_codes": {
+    "gold": 0,
+    "empty": 2
+   },
+   "panel_reason": "empty patch failed non-behaviorally (test_exit_code=2)",
+   "baseline_cause": "empty_fails_at_collection_or_env_flip (earlier exit mismatch)",
+   "status_v2": "fixed_collection_fail",
+   "env_recipe": "rich_bf21a9e8",
+   "v2_gold_exits": [
+    0,
+    0
+   ],
+   "v2_empty_exits": [
+    2,
+    2
+   ],
+   "remaining_reason": null
+  },
+  "fastapi_15661": {
+   "baseline_exit_codes": {
+    "gold": 2,
+    "empty": 2
+   },
+   "panel_reason": "empty patch failed non-behaviorally (test_exit_code=2)",
+   "baseline_cause": "missing_module:typer",
+   "status_v2": "fixed_collection_fail",
+   "env_recipe": "fastapi_0e18760c",
+   "v2_gold_exits": [
+    0,
+    0
+   ],
+   "v2_empty_exits": [
+    2,
+    2
+   ],
+   "remaining_reason": null
+  },
+  "fastapi_12942": {
+   "baseline_exit_codes": {
+    "gold": 1,
+    "empty": 1
+   },
+   "panel_reason": "gold patch did not pass (test_exit_code=2)",
+   "baseline_cause": "starlette_too_new (Router.__init__ on_startup; unpinned starlette>=1)",
+   "status_v2": "fixed_valid",
+   "env_recipe": "fastapi_88b55583",
+   "v2_gold_exits": [
+    0,
+    0
+   ],
+   "v2_empty_exits": [
+    1,
+    1
+   ],
+   "remaining_reason": null
+  },
+  "fastapi_14605": {
+   "baseline_exit_codes": {
+    "gold": 2,
+    "empty": 2
+   },
+   "panel_reason": "gold patch did not pass (test_exit_code=2)",
+   "baseline_cause": "starlette_too_new (Router.__init__ on_startup; unpinned starlette>=1)",
+   "status_v2": "fixed_collection_fail",
+   "env_recipe": "fastapi_1f4252a7",
+   "v2_gold_exits": [
+    0,
+    0
+   ],
+   "v2_empty_exits": [
+    2,
+    2
+   ],
+   "remaining_reason": null
+  },
+  "fastapi_14077": {
+   "baseline_exit_codes": {
+    "gold": 2,
+    "empty": 2
+   },
+   "panel_reason": "empty patch passed",
+   "baseline_cause": "starlette_too_new (Router.__init__ on_startup; unpinned starlette>=1)",
+   "status_v2": "unfixed",
+   "env_recipe": "fastapi_2e495116",
+   "v2_gold_exits": [
+    0,
+    0
+   ],
+   "v2_empty_exits": [
+    0,
+    0
+   ],
+   "remaining_reason": "empty patch also passes: tests do not flip (no behavioural F2P)"
+  },
+  "fastapi_14246": {
+   "baseline_exit_codes": {
+    "gold": 2,
+    "empty": 2
+   },
+   "panel_reason": "gold patch did not pass (test_exit_code=2)",
+   "baseline_cause": "starlette_too_new (Router.__init__ on_startup; unpinned starlette>=1)",
+   "status_v2": "fixed_valid",
+   "env_recipe": "fastapi_dbe86ffc",
+   "v2_gold_exits": [
+    0,
+    0
+   ],
+   "v2_empty_exits": [
+    1,
+    1
+   ],
+   "remaining_reason": null
+  },
+  "fastapi_15023": {
+   "baseline_exit_codes": {
+    "gold": 0,
+    "empty": 1
+   },
+   "panel_reason": "gold patch did not pass (test_exit_code=2)",
+   "baseline_cause": "empty_fails_at_collection_or_env_flip (earlier exit mismatch)",
+   "status_v2": "fixed_valid",
+   "env_recipe": "fastapi_0e18760c",
+   "v2_gold_exits": [
+    0,
+    0
+   ],
+   "v2_empty_exits": [
+    1,
+    1
+   ],
+   "remaining_reason": null
+  },
+  "fastapi_14361": {
+   "baseline_exit_codes": {
+    "gold": 1,
+    "empty": 1
+   },
+   "panel_reason": "gold patch did not pass (test_exit_code=2)",
+   "baseline_cause": "starlette_too_new (Router.__init__ on_startup; unpinned starlette>=1)",
+   "status_v2": "fixed_valid",
+   "env_recipe": "fastapi_1f4252a7",
+   "v2_gold_exits": [
+    0,
+    0
+   ],
+   "v2_empty_exits": [
+    1,
+    1
+   ],
+   "remaining_reason": null
+  },
+  "fastapi_14978": {
+   "baseline_exit_codes": {
+    "gold": 0,
+    "empty": 2
+   },
+   "panel_reason": "gold patch did not pass (test_exit_code=2)",
+   "baseline_cause": "empty_fails_at_collection_or_env_flip (earlier exit mismatch)",
+   "status_v2": "fixed_collection_fail",
+   "env_recipe": "fastapi_656a5e7b",
+   "v2_gold_exits": [
+    0,
+    0
+   ],
+   "v2_empty_exits": [
+    2,
+    2
+   ],
+   "remaining_reason": null
+  },
+  "fastapi_14186": {
+   "baseline_exit_codes": {
+    "gold": 2,
+    "empty": 2
+   },
+   "panel_reason": "gold patch did not pass (test_exit_code=2)",
+   "baseline_cause": "starlette_too_new (Router.__init__ on_startup; unpinned starlette>=1)",
+   "status_v2": "fixed_collection_fail",
+   "env_recipe": "fastapi_88b55583",
+   "v2_gold_exits": [
+    0,
+    0
+   ],
+   "v2_empty_exits": [
+    2,
+    2
+   ],
+   "remaining_reason": null
+  },
+  "fastapi_15763": {
+   "baseline_exit_codes": {
+    "gold": 1,
+    "empty": 1
+   },
+   "panel_reason": "gold patch did not pass (test_exit_code=1)",
+   "baseline_cause": "async_tests_need_anyio_plugin (harness disables anyio)",
+   "status_v2": "unfixed",
+   "env_recipe": "fastapi_0e18760c",
+   "v2_gold_exits": [
+    1,
+    1
+   ],
+   "v2_empty_exits": [
+    1,
+    1
+   ],
+   "remaining_reason": "tests are async and need the anyio plugin, which the official harness disables (-p no:anyio): cannot pass officially either"
+  },
+  "fastapi_13786": {
+   "baseline_exit_codes": {
+    "gold": 2,
+    "empty": 2
+   },
+   "panel_reason": "gold patch did not pass (test_exit_code=2)",
+   "baseline_cause": "starlette_too_new (Router.__init__ on_startup; unpinned starlette>=1)",
+   "status_v2": "fixed_valid",
+   "env_recipe": "fastapi_1f4252a7",
+   "v2_gold_exits": [
+    0,
+    0
+   ],
+   "v2_empty_exits": [
+    1,
+    1
+   ],
+   "remaining_reason": null
+  },
+  "requests_6757": {
+   "baseline_exit_codes": {
+    "gold": 1,
+    "empty": 2
+   },
+   "panel_reason": "gold patch did not pass (test_exit_code=1)",
+   "baseline_cause": "requests_proxy_env_and_urllib3 (HTTP_PROXY set by local harness; urllib3 2.7 behaviour)",
+   "status_v2": "unfixed",
+   "env_recipe": "requests_bf21a9e8",
+   "v2_gold_exits": [
+    1,
+    1
+   ],
+   "v2_empty_exits": [
+    2,
+    2
+   ],
+   "remaining_reason": "test_redirecting_to_bad_url / pool-for-tls tests fail under urllib3 2.7.0 (only official wheel) - gold fails"
+  },
+  "requests_6589": {
+   "baseline_exit_codes": {
+    "gold": 1,
+    "empty": 1
+   },
+   "panel_reason": "gold patch did not pass (test_exit_code=1)",
+   "baseline_cause": "requests_proxy_env_and_urllib3 (HTTP_PROXY set by local harness; urllib3 2.7 behaviour)",
+   "status_v2": "unfixed",
+   "env_recipe": "requests_bf21a9e8",
+   "v2_gold_exits": [
+    1,
+    1
+   ],
+   "v2_empty_exits": [
+    1,
+    1
+   ],
+   "remaining_reason": "test_redirecting_to_bad_url / pool-for-tls tests fail under urllib3 2.7.0 (only official wheel) - gold fails"
+  }
+ }
+}

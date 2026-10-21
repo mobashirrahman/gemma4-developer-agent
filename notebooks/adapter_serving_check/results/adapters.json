@@ -1,0 +1,32 @@
+{
+  "probe_zero": {
+    "a_std": 0.02,
+    "b_std": 0.0,
+    "rank": 8,
+    "alpha": 16,
+    "tensors": 820,
+    "bytes": 122551344,
+    "sha256": "8b3c9881e807329440a306cdb241a9aaa181444bda1d9da73f06ce2b5d319851",
+    "b_nonzero": false
+  },
+  "probe_small": {
+    "a_std": 0.02,
+    "b_std": 0.02,
+    "rank": 8,
+    "alpha": 16,
+    "tensors": 820,
+    "bytes": 122551344,
+    "sha256": "2cda92b62a76bcb8f626f0adb4751a02d0db0bbbbc4a037e7590eec60fd6acb7",
+    "b_nonzero": true
+  },
+  "probe_strong": {
+    "a_std": 0.02,
+    "b_std": 1.0,
+    "rank": 8,
+    "alpha": 16,
+    "tensors": 820,
+    "bytes": 122551344,
+    "sha256": "41e0b06b47326e9a1153377638aa5188521fd87258bf813e18303c59c2d0cb50",
+    "b_nonzero": true
+  }
+}

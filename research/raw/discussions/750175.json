@@ -1,0 +1,15 @@
+{
+  "topic": {
+    "id": 750175,
+    "title": " Does patch verification include existing regression tests outside test_patch?",
+    "url": "/competitions/gemma-4-developer-agent/discussion/750175",
+    "postDate": "2026-10-17T04:50:05.912300100Z",
+    "authorName": "Geremie Yeo",
+    "authorUrl": "https://www.kaggle.com/yeoyunsianggeremie",
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>On the public task <code>fastapi_15589</code>, Gemma 4 31B generated this patch </p>\n<pre><code>diff --git a/fastapi/dependencies/utils.py b/fastapi/dependencies/utils.py\nindex 7c6558c69..aec6209b6 100644\n--- a/fastapi/dependencies/utils.py\n+++ b/fastapi/dependencies/utils.py\n@@ -830,6 +830,8 @@ def request_params_to_args(\n     for key in received_params.keys():\n         if key not in processed_keys:\n             if isinstance(received_params, (ImmutableMultiDict, Headers)):\n+                if isinstance(received_params, Headers) and default_convert_underscores and \"_\" in key:\n+                    continue\n                 value = received_params.getlist(key)\n                 if isinstance(value, list) and (len(value) == 1):\n                     params_to_process[key] = value[0]\n</code></pre>\n<p>It passes all 7 designated verification tests and receives resolved=True using the grader from <code>swegemma==0.2.11</code>. However, running the existing repository suite shows 2 regressions: the original snapshot passes 3,129 tests, while the patched version passes 3,127 and fails 2.</p>\n<p>Is verification intentionally limited to the test files selected by <code>test_patch</code>, or does hidden-set scoring also run additional regression tests? </p>"
+  },
+  "comments": [],
+  "next_page_token": ""
+}

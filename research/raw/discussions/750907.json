@@ -1,0 +1,16 @@
+{
+  "topic": {
+    "id": 750907,
+    "title": "Looking for 1–2 teammates — TPU eval engine that matches the scorer + LoRA pipeline (0.17)",
+    "url": "/competitions/gemma-4-developer-agent/discussion/750907",
+    "postDate": "2026-10-20T04:39:28.259154300Z",
+    "authorName": "Mehmood Zafar",
+    "authorUrl": "https://www.kaggle.com/mehmoodzafar",
+    "votes": -3,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Hi all, I'm looking for 1–2 serious teammates for the main track (and the paper track).</p>\n<p>What I have so far:</p>\n<ul>\n<li>Public LB 0.17 (ADK agent on Gemma 4 31B, many prompt/skill ablations with run logs)</li>\n<li>A free evaluation engine: Gemma 4 31B served with vllm-tpu on Kaggle TPU v5e-8, running the same tasks as the scorer. Its results match real GPU runs (21 vs 21–22 on the same 51 tasks), so we can test ideas without burning GPU quota</li>\n<li>A LoRA self-distillation pipeline (training on the agent's o![![![&gt;](YouTube video url to embed)](YouTube video url to embed)](YouTube video url to embed)wn successful trajectories with thinking, exported to PEFT, verified to load in the scorer's vLLM)</li>\n<li>Failure analysis: the agent finds the right file in ~90% of tasks; most losses are wrong/incomplete fixes</li>\n</ul>\n<p>What I'm looking for:</p>\n<ul>\n<li>Someone with time to run experiments (each teammate's weekly Kaggle GPU/TPU quota roughly doubles how fast we can test ideas)</li>\n<li>A score of 0.17+ or your own ideas/compute is a plus, but not required</li>\n</ul>\n<p>How I'd like to work:</p>\n<ul>\n<li>Equal prize split (Kaggle default), agreed in writing before merging</li>\n<li>Pick the final 2 submissions by held-out evidence, not public LB luck</li>\n<li>Short trial collaboration first (on public info only, per competition rules), then merge before the Nov 25 deadline</li>\n</ul>\n<p>Comment here or message me if interested.</p>"
+  },
+  "comments": [],
+  "next_page_token": ""
+}

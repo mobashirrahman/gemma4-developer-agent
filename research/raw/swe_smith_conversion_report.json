@@ -1,19 +1,24 @@
 {
-  "created_at": "2026-10-15T08:49:43.797430+00:00",
+  "created_at": "2026-10-20T13:53:03.266700+00:00",
   "dataset": "SWE-bench/SWE-smith-trajectories",
   "split": "tool",
-  "rows_fetched": 200,
-  "converted": 200,
-  "dropped": 0,
-  "drop_reasons": {},
-  "tool_usage": {
-    "run_command": 2272,
-    "read_file": 1176,
-    "write_file": 562,
-    "edit_file": 805,
-    "submit_patch": 392
+  "source": "data/sft/swe_smith/raw/data/tool-*.parquet",
+  "rows_fetched": 24100,
+  "converted": 24009,
+  "dropped": 91,
+  "drop_reasons": {
+    "editor_command:insert": 83,
+    "editor_command:undo_edit": 7,
+    "editor_command:grep -n \"model_validator\" /testbed/pydantic/mypy.py": 1
   },
-  "mean_messages_per_trajectory": 52.1,
-  "resolved_share": 0.745,
+  "tool_usage": {
+    "run_command": 106110,
+    "read_file": 70648,
+    "write_file": 26026,
+    "edit_file": 56376,
+    "submit_patch": 14271
+  },
+  "mean_messages_per_trajectory": 63.1,
+  "resolved_share": 0.391,
   "note": "Sample conversion pipeline only; no training, no quality claim. System message dropped; inject the deployed prompt at training time."
 }

@@ -1,0 +1,33 @@
+{
+  "total": 249,
+  "per_repo": {
+    "fastapi/fastapi": 19,
+    "Textualize/rich": 68,
+    "psf/requests": 11,
+    "encode/httpx": 151
+  },
+  "exclusions": {
+    "dev_pr_number": 43,
+    "no_test_files": 209,
+    "issue_other_repo": 7,
+    "no_source_py (docs/other only)": 28,
+    "no_static_f2p": 14,
+    "binary_diff": 1,
+    "dev_base_commit": 1,
+    "merge_commit_missing": 1,
+    "before_since": 72
+  },
+  "date_range": [
+    "2016-10-31T13:45:59Z",
+    "2026-03-08T16:39:54Z"
+  ],
+  "since": "2016-01-01",
+  "sim_threshold": 0.6,
+  "licenses": {
+    "fastapi/fastapi": "MIT",
+    "Textualize/rich": "MIT",
+    "psf/requests": "Apache-2.0",
+    "encode/httpx": "BSD-3-Clause"
+  },
+  "notes": "FAIL_TO_PASS_candidates are static (added/modified tests); unvalidated. base_commit = first parent of merge commit."
+}

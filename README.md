@@ -1,9 +1,10 @@
 # Gemma 4 Developer Agent workspace
 
-The first leaderboard submission is **57085975**, submitted October 11, 2026. It is the exact, credited Budget-Fit single-agent archive; its SHA-256 matches the independently published reference. It is scored: **public 0.18**, matching the independently reported result for this archive. On the 15 October leaderboard refresh two teams led at 0.24 with a large 0.18 field; our row was around 213th of 400+ listed teams. A second submission, **57220391**, carries the public SuperAgent prompt protocol (prompt-only variant of the baseline) and is pending.
+The first leaderboard submission is **57085975**, submitted October 11, 2026. It is the exact, credited Budget-Fit single-agent archive; its SHA-256 matches the independently published reference. It is scored: **public 0.18**, matching the independently reported result for this archive. On the 15 October leaderboard refresh two teams led at 0.24 with a large 0.18 field; our row was around 213th of 400+ listed teams. Two prompt-only probes followed: **57220391** (public SuperAgent protocol) scored **0.10**, and **57253584** (optimized prompt v2) scored **0.15**; neither beat the baseline.
 
 - [Private CPU packaging notebook](https://www.kaggle.com/code/mdmobashirrahman/gemma-4-budget-fit-baseline)
 - [Latest status update, 15 October](docs/status_update_20261015.md)
+- [Forum scan and next-move assessment, 20 October](docs/discussion_scan_20261020.md)
 - [Competition analysis and experiment recommendations](docs/competition_analysis.md)
 - [Hardware and training assessment](docs/hardware.md)
 - [Development and evaluation instructions](docs/runbook.md)

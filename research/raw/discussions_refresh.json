@@ -1,0 +1,22 @@
+{
+  "fetched_at": "2026-10-20T13:50:54.362425+00:00",
+  "competition": "gemma-4-developer-agent",
+  "total_topics": 236,
+  "new_topics": [],
+  "updated_topics": [
+    {
+      "id": 750961,
+      "title": "Has anyone achieved reliable gains from LoRA trajectory SFT on Gemma 4 coding agents?",
+      "last_comment_post_date": "2026-10-20T13:02:40.986Z"
+    }
+  ],
+  "fetched": [
+    {
+      "id": 750961,
+      "title": "Has anyone achieved reliable gains from LoRA trajectory SFT on Gemma 4 coding agents?",
+      "comments": 0,
+      "kind": "updated"
+    }
+  ],
+  "errors": []
+}

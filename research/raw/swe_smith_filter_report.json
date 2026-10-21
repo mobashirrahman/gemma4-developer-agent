@@ -1,0 +1,52 @@
+{
+  "created_at": "2026-10-20T13:53:18.119116+00:00",
+  "dataset": "SWE-bench/SWE-smith-trajectories",
+  "license": {
+    "spdx": "MIT",
+    "source": "HF dataset card metadata (license: mit) and README at https://huggingface.co/datasets/SWE-bench/SWE-smith-trajectories"
+  },
+  "input": "data/sft/swe_smith/converted.jsonl",
+  "output": "data/sft/swe_smith/filtered.jsonl",
+  "criteria": {
+    "resolved": true,
+    "allowed_tools": [
+      "edit_file",
+      "get_code_subgraph",
+      "get_status",
+      "read_file",
+      "run_command",
+      "search_similar_code",
+      "submit_patch",
+      "write_file"
+    ],
+    "edit_file_old_string": "must be a non-empty string",
+    "max_assistant_turns": 40
+  },
+  "rows_read": 24009,
+  "kept": 8044,
+  "dropped": 15965,
+  "keep_rate": 0.335,
+  "drop_reasons_exclusive": {
+    "unresolved": 14615,
+    "too_many_assistant_turns": 1318,
+    "edit_missing_old_string": 32
+  },
+  "failed_checks_overlapping": {
+    "unresolved": 14615,
+    "too_many_assistant_turns": 5994,
+    "edit_missing_old_string": 102
+  },
+  "kept_tool_usage": {
+    "run_command": 25015,
+    "read_file": 14979,
+    "write_file": 6551,
+    "edit_file": 10277,
+    "submit_patch": 5068
+  },
+  "kept_assistant_turns": {
+    "min": 4,
+    "max": 40,
+    "mean": 21.2
+  },
+  "note": "Aggregate counts only; no trajectory content or tokens. Sample conversion pipeline; no training and no quality claim."
+}

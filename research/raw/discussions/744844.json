@@ -6,13 +6,27 @@
     "postDate": "2026-10-01T06:52:10.496611500Z",
     "authorName": "Amanie El-Hajj",
     "authorUrl": "https://www.kaggle.com/aelhajj",
-    "votes": 1,
-    "commentCount": 2,
+    "votes": 5,
+    "commentCount": 5,
     "forumName": "Google - The Gemma 4 Developer Agent Competition",
     "forumId": 11630393,
     "content": "<p>The competition model (gemma-4-31b-it-qat-w4a16-ct, version 2, files dated 2026-06-05) ships the\noriginal chat_template.jinja. On 2026-07-15, Google replaced it in the same HF repo (google/gemma-4-31B-it-qat-w4a16-ct, commit 88c0905) with the canonical Gemma 4 template.</p>\n<p>Google reports better tool-calling reliability with the refresh.</p>\n<p>Submissions can't change the template: the harness starts vLLM without --chat-template and the generation config has no template field. Loops and malformed tool calls are a large share of failures for every agent here, so this would help all teams equally.</p>\n<p>Would the organizers consider serving the updated template (or passing --chat-template) for scoring?</p>\n<p>Weights are unchanged; it is a single-file swap.</p>"
   },
   "comments": [
+    {
+      "id": 3537123,
+      "authorName": "Zacchaeus",
+      "postDate": "2026-10-11T23:16:49.867Z",
+      "content": "<p>cc <a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a> could you please take a look? Thank you!</p>",
+      "replies": [
+        {
+          "id": 3537388,
+          "authorName": "Ryan Holbrook",
+          "postDate": "2026-10-12T13:12:23.933Z",
+          "content": "<p>I will investigate!</p>"
+        }
+      ]
+    },
     {
       "id": 3531961,
       "authorName": "Zacchaeus",
@@ -24,6 +38,12 @@
           "authorName": "Amanie El-Hajj",
           "postDate": "2026-10-03T05:57:46.450Z",
           "content": "<p>Some errors are still expected with a 31B model, but at least an update will resolve the bigger ones that are already readily fixed.</p>"
+        },
+        {
+          "id": 3537477,
+          "authorName": "tammamalasha",
+          "postDate": "2026-10-12T16:32:04.890Z",
+          "content": "<p>Thanks for sharing this and for taking the time to reproduce the issue.</p>\n<p>I'm wondering how much this could affect the agents during evaluation, especially when they make several tool calls in a row.\n<a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a> \nDo we know if the competition harness actually encounters this situation, where an assistant message contains both text and a tool call?</p>\n<p>I've noticed that agents can sometimes get stuck repeating tool calls or producing invalid ones, and I'm trying to understand how much of that comes from the model itself versus the way the conversation is handled.</p>\n<p>It would also be interesting to know whether the organizers plan to check this issue alongside the July template update.</p>\n<p>Has anyone tested whether fixing the template changes the actual success rate of the agents, rather than just the formatting?</p>"
         }
       ]
     }

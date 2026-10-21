@@ -1,0 +1,16 @@
+{
+  "topic": {
+    "id": 750573,
+    "title": "OOD-45: 45 post-release tasks to check if your agent's local score carries over",
+    "url": "/competitions/gemma-4-developer-agent/discussion/750573",
+    "postDate": "2026-10-18T23:45:17.154363700Z",
+    "authorName": "Rodrigo Stachlewski Palma",
+    "authorUrl": "https://www.kaggle.com/rodrigospalma",
+    "votes": 2,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Tuning on the 129 public tasks tells you little about unseen repositories, so I built a held-out split: 45 bug fixes from 17 Python projects, merged after the Gemma 4 release, in the swegemma format.</p>\n<p>Two things I found while validating it that may affect your local numbers:</p>\n<ul>\n<li>In a Kaggle notebook the harness installs no task dependencies: the gold patch resolves only 61 of the 104 public tasks there. The dataset ships a runner that fixes this (gold 44/45 on OOD-45).</li>\n<li>43 of 45 mined statements carried part of the fix. Each task has the original text and a rewrite as a user report.</li>\n</ul>\n<p>Dataset: <a href=\"https://www.kaggle.com/datasets/rodrigospalma/ood45-bugfix-split\" target=\"_blank\">https://www.kaggle.com/datasets/rodrigospalma/ood45-bugfix-split</a></p>\n<p>Notebook (set <code>USER_SUBMISSION_DIR</code> to your submission): <a href=\"https://www.kaggle.com/code/rodrigospalma/ood45-evaluate-your-agent\" target=\"_blank\">https://www.kaggle.com/code/rodrigospalma/ood45-evaluate-your-agent</a></p>\n<p>Feedback and bug reports welcome.</p>"
+  },
+  "comments": [],
+  "next_page_token": ""
+}

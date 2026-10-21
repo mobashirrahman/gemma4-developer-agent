@@ -32,7 +32,7 @@
           "authorName": "Oleksii Zhukov",
           "postDate": "2026-09-28T17:05:39.793Z",
           "content": "<p>Hi <a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a> , a follow-up on this:</p>\n<blockquote>\n  <p>Currently, hitting the 12-hour limit will error, but I'm planning on a fix that will score unfinished tasks as 0.</p>\n</blockquote>\n<p>Is this fix live yet? I'd also like to raise a side effect that concerns me.</p>\n<p>Right now, going over 12 hours errors the whole submission, and I've hit that couple days ago. So every team has to fit all ~120 tasks into the limit. And part of my research in this competition so far has been about this optimization. With unfinished tasks scored as 0, a submission could instead spend most of the 12 hours on say the first 30-40 tasks and never start the rest. The tasks are clearly hard for the model, so a lot more time per task might solve more of those early tasks than a run that gives every task an equal share.</p>\n<ul>\n<li>Is \"solve as many tasks as possible within 12 hours, however the time is split\" the intended goal, or should a good submission attempt every task?</li>\n<li>Do tasks run in the same order every time, and are public and private tasks mixed through that order? If the public tasks come first, a submission that only reaches the early tasks could look strong on the public leaderboard and then collapse on the private one.</li>\n<li>If this isn't intended, would you consider a required per-task time cap, or some other way to reward attempting every task? For example, instead of giving 0 to unattempted tasks they receive some negative score.</li>\n</ul>",
-          "votes": 1,
+          "votes": 2,
           "replies": [
             {
               "id": 3533177,

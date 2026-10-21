@@ -1,0 +1,15 @@
+{
+  "topic": {
+    "id": 750493,
+    "title": "Notebook threw exception errors 😭😔",
+    "url": "/competitions/gemma-4-developer-agent/discussion/750493",
+    "postDate": "2026-10-18T14:46:13.199067300Z",
+    "authorName": "salluri shekar",
+    "authorUrl": "https://www.kaggle.com/antony365",
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>\"My submission failed with 'Notebook Threw Exception'. The zip is byte-identical to my previous successful run. This is a Kaggle backend failure (as confirmed in Discussion 744807). Please rerun my submission or reset my daily allowance. I shouldn't be penalized for a platform outage.\"</p>"
+  },
+  "comments": [],
+  "next_page_token": ""
+}

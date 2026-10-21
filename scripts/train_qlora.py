@@ -154,7 +154,8 @@ def load_model(path, args):
                                bnb_4bit_compute_dtype=torch.bfloat16,
                                llm_int8_skip_modules=['vision_tower', 'embed_vision', 'audio_tower', 'embed_audio',
                                                       'multi_modal_projector', 'lm_head'])
-    max_memory = {i: args.gpu_weight_cap for i in range(n_gpu)}
+    caps = args.gpu_weight_cap.split(',')  # one value for all GPUs, or one per GPU (GPU 0 also holds the bf16 embeddings)
+    max_memory = {i: caps[i] if len(caps) > 1 else caps[0] for i in range(n_gpu)}
     kw = dict(**({} if prequant else {'quantization_config': quant}), device_map='auto', max_memory=max_memory, trust_remote_code=False)
     try:
         model = AutoModelForCausalLM.from_pretrained(path, dtype=torch.bfloat16, **kw)
@@ -312,6 +313,7 @@ def main():
                 print(f'first-window loss {first_loss:.3f} (random init would be ~12.5)', flush=True)
                 assert first_loss < 8.0, 'base weights look uninitialised (key-prefix mismatch on load?)'
             del logits, loss_sum
+            torch.cuda.empty_cache()  # long windows fragment GPU 0 (OOM at an 8172-token window)
             if args.time_limit_min and (time.time() - t_loop) / 60 > args.time_limit_min:
                 stop = True
                 break

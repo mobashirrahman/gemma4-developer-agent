@@ -104,6 +104,8 @@ def write_config(wd: Path, task: dict, args, state: Path):
     }
     (wd / 'opencode.json').write_text(json.dumps(cfg, indent=1))
     (wd / 'AGENTS.md').write_text(system_prompt(args.max_tool_calls, args.max_minutes))
+    with open(wd / '.git/info/exclude', 'a') as f:  # keep OpenCode files out of `git status` the teacher sees
+        f.write('\nopencode.json\nAGENTS.md\n.opencode/\n')
 
 
 def kill_group(p: subprocess.Popen):

@@ -167,6 +167,18 @@ def events_to_messages(events_path: Path, prompt: str):
     return messages, problems
 
 
+def normalize_paths(obj, iid):
+    """Real OpenCode task paths (shown to the teacher by OpenCode) -> /workspace and /tmp, as in the real harness."""
+    pat = re.compile(r'(?:/[\w.-]+)*/gemma4_teacher_work/runs/[^/\s]+/' + re.escape(iid) + r'(\.tmp)?(?![\w-])')
+    if isinstance(obj, str):
+        return pat.sub(lambda m: '/tmp' if m.group(1) else '/workspace', obj)
+    if isinstance(obj, list):
+        return [normalize_paths(x, iid) for x in obj]
+    if isinstance(obj, dict):
+        return {k: normalize_paths(v, iid) for k, v in obj.items()}
+    return obj
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('runs', help='run dir containing <model>/<instance>/result.json')
@@ -194,6 +206,10 @@ def main():
         msgs, problems = events_to_messages(rp.parent / f'events{n}.jsonl', (rp.parent / 'prompt.txt').read_text())
         if problems:
             drops['has_' + '+'.join(sorted(problems))] += 1
+            continue
+        msgs = normalize_paths(msgs, r['instance_id'])
+        if 'workspace.tmp' in json.dumps(msgs) or 'gemma4_teacher_work' in json.dumps(msgs):
+            drops['path_artifact'] += 1  # teacher saw a path the real harness never shows
             continue
         stats = {}
         if a.scrub:

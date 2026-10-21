@@ -389,6 +389,82 @@ def swe_messages(rec, own_prompt):
 
 
 # ---------------------------------------------------------------- main
+def teacher_messages(rec, own_prompt):
+    """teacher/convert.py record -> chat messages + masked (rejected-call) indices. Parallel calls are serialised into
+    single-call turns (as the deployed agent emits them); the turn's reasoning goes on its first call. The task
+    budget block is replaced with the deployed one."""
+    ms = rec['messages']
+    user = ms[0]['message']
+    b0, b1 = own_prompt.index('## Task Budget'), own_prompt.index('## Execution Environment Rules')
+    t0, t1 = user.find('## Task Budget'), user.find('## Execution Environment Rules')
+    if t0 >= 0 and t1 > t0:
+        user = user[:t0] + own_prompt[b0:b1] + user[t1:]
+    out, masked = [{'role': 'user', 'content': user}], set()
+    i = 1
+    while i < len(ms):
+        m = ms[i]
+        if m['role'] != 'assistant':
+            return None, None  # orphan tool turn
+        calls = m.get('tool_calls') or []
+        results = []
+        j = i + 1
+        while j < len(ms) and ms[j]['role'] == 'tool':
+            results.append(ms[j]['content'])
+            j += 1
+        if len(results) != len(calls):
+            return None, None
+        thought = (m.get('thinking') or '').strip()
+        if not calls:
+            a = {'role': 'assistant', 'content': m.get('message') or ''}
+            if thought:
+                a['reasoning_content'] = thought
+            out.append(a)
+        for k, (c, res) in enumerate(zip(calls, results)):
+            a = {'role': 'assistant', 'content': '',
+                 'tool_calls': [{'type': 'function', 'function': {'name': c['name'], 'arguments': c['arguments']}}]}
+            if k == 0 and thought:
+                a['reasoning_content'] = thought
+            out.append(a)
+            out.append({'role': 'tool', 'content': res})
+            if classify(res) in ('missing_argument', 'no_change', 'edit_error') or malformed(c['name'], c['arguments']):
+                masked.add(len(out) - 2)
+        i = j
+    return out, masked
+
+
+def fill_teacher(tok, recs, system_prompt, own_prompt, window, max_tokens, max_masked=3):
+    """Shortest first, one trajectory per task before any second sample, until max_tokens."""
+    size = lambda r: len(json.dumps(r['messages']))  # noqa: E731
+    first, seen = [], set()
+    for r in sorted(recs, key=size):
+        first.append((r['instance_id'] in seen, size(r), r))
+        seen.add(r['instance_id'])
+    rows, drops, toks = [], collections.Counter(), 0
+    for _, _, r in sorted(first, key=lambda x: x[:2]):
+        if toks >= max_tokens:
+            drops['over_token_cap'] += 1
+            continue
+        msgs, masked = teacher_messages(r, own_prompt)
+        if msgs is None:
+            drops['bad_structure'] += 1
+            continue
+        if len(masked) > max_masked:
+            drops['rejected>3'] += 1
+            continue
+        wins, over = window_trajectory(tok, [{'role': 'system', 'content': system_prompt}] + msgs,
+                                       {g + 1 for g in masked}, window)
+        if over or not wins:
+            drops['unit_over_window'] += 1
+            continue
+        for wi, w in enumerate(wins):
+            n, tt = trainable_token_count(tok, w['text'], w['train_spans'])
+            rows.append({'id': f"deepseek_teacher:{r['instance_id']}:s{r.get('sample', 0)}:w{wi}", 'source': 'deepseek_teacher',
+                         'task_id': r['instance_id'], 'window_index': wi, 'tokens': n, 'trainable_tokens': tt,
+                         'text': w['text'], 'train_spans': w['train_spans'], 'messages': w['messages']})
+            toks += n
+    return rows, drops
+
+
 def neutral_pool(path):
     """Load a neutral-format external trajectory file (SWE-smith / R2E-Gym style); [] if absent."""
     p = ROOT / path
@@ -464,6 +540,7 @@ def main():
     ap.add_argument('--ext-frac', type=float, default=0.40, help='share of B tokens from SWE-smith + R2E-Gym combined')
     ap.add_argument('--roundtrip-n', type=int, default=12)
     ap.add_argument('--teacher-glob', default='research/analysis/trajectories/teacher_[!p]*.jsonl')
+    ap.add_argument('--teacher-max-tokens', type=int, default=0, help='cap on teacher tokens in A (0 = own-rollout token count)')
     ap.add_argument('--r2e', default='data/sft/r2egym/filtered.jsonl')
     args = ap.parse_args()
     tok = load_tokenizer()
@@ -501,12 +578,17 @@ def main():
     a_rows = list(own_rows)
     teacher_note = 'no teacher_*.jsonl exports found; A = own rollouts only (extend with --teacher-glob later)'
     if teacher_files:
-        pool = []
+        recs = []
         for f in teacher_files:
-            pool += [r for r in (json.loads(l) for l in open(f)) if swe_candidate(r)]
-        t_rows, *_ = fill_external(tok, pool, 'deepseek_teacher', 10**12, system_prompt, own_prompt, args.window)
+            sample = int(m.group(1)) if (m := re.search(r'_s(\d+)\.jsonl$', f)) else 0
+            recs += [{**r, 'sample': sample} for r in (json.loads(l) for l in open(f)) if r.get('resolved')]
+        assert not ({r['instance_id'] for r in recs} & heldout), 'held-out task in teacher data'
+        own_tokens = sum(r['tokens'] for r in own_rows)
+        cap = args.teacher_max_tokens or own_tokens  # default: teacher <= own tokens (keeps A trainable in one session)
+        t_rows, t_drops = fill_teacher(tok, recs, system_prompt, own_prompt, args.window, cap)
         a_rows += t_rows
-        teacher_note = f'{len(t_rows)} teacher windows from {len(teacher_files)} files'
+        teacher_note = (f'{len(t_rows)} teacher windows from {len({r["id"].rsplit(":", 1)[0] for r in t_rows})} '
+                        f'trajectories ({len(teacher_files)} files); dropped {dict(t_drops)}')
     a_tokens = sum(r['tokens'] for r in a_rows)
 
     # B: A + SWE-smith + R2E-Gym at ext_frac of B tokens, split evenly (all to SWE-smith if R2E absent)

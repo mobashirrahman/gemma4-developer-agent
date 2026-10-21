@@ -264,8 +264,10 @@ def make_shims(ctx: Ctx) -> Path:
 def sandbox_argv(ctx: Ctx, command: str) -> tuple[list[str], dict]:
     """Landlock-confined bash. /workspace and /tmp in the command map to the task dirs."""
     ws, tmp = str(ctx.workdir), str(ctx.tmpdir)
-    command = re.sub(r'(?<![\w.-])/workspace(?![\w.-])', ws, command)
-    command = re.sub(r'(?<![\w.-])/tmp(?![\w.-])', tmp, command)
+    # one pass: the task dirs themselves may live under /tmp, so a second /tmp rewrite would corrupt them
+    # (OpenCode also shows the teacher the real task path; real paths are kept as-is, i.e. aliases of /workspace)
+    pat = re.compile(f'({re.escape(tmp)}|{re.escape(ws)})' + r'|(?<![\w.-])/(workspace|tmp)(?![\w.-])')
+    command = pat.sub(lambda m: m.group(1) or (ws if m.group(2) == 'workspace' else tmp), command)
     path = '/usr/local/bin:/usr/bin:/bin'
     if ctx.venv:
         path = f'{ctx.venv}/bin:' + path
@@ -325,7 +327,8 @@ def run_command(ctx: Ctx, command: str) -> str:
     code, out, e, timed_out = run_sandboxed(argv, env, t, str(ctx.workdir))
     if timed_out:
         return err('TimeoutExceeded', f'Command timed out after {t} seconds')
-    back = lambda x: x.replace(str(ctx.workdir), '/workspace').replace(str(ctx.tmpdir), '/tmp')  # noqa: E731
+    hide = re.compile(r'^.*(opencode\.json|AGENTS\.md|\.opencode\b).*\n?', re.M)  # teacher-only files, absent in the real harness
+    back = lambda x: hide.sub('', x.replace(str(ctx.tmpdir), '/tmp').replace(str(ctx.workdir), '/workspace'))  # noqa: E731
     out, e = back(out)[:MAX_STDOUT], back(e)[:MAX_STDOUT]
     if code != 0:
         return err('CommandError', e if e else out, {'stdout': out, 'stderr': e, 'exit_code': code})

@@ -1,0 +1,26 @@
+{
+  "id": "prvsiyan/gemma-4-agent-bundles-side-by-side-what-changes",
+  "id_no": 141152525,
+  "title": "Gemma-4 Agent Bundles Side by Side: What Changes",
+  "code_file": "gemma-4-agent-bundles-side-by-side-what-changes.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [],
+  "dataset_sources": [
+    "muhammedidris28/gemma4-agent-runs"
+  ],
+  "kernel_sources": [
+    "flexonafft/gemma-4-budget-aware-coding-agent-v2",
+    "cosmorin/gemma-4-idris-v24-e07-faithful-replica"
+  ],
+  "competition_sources": [
+    "gemma-4-developer-agent"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:17b2fc7f27c25c6c2fd4230ec8e66097ab2b89fc88e1e4d6f338b72e1ee0bc3e",
+  "machine_shape": "None"
+}

@@ -1,0 +1,28 @@
+{
+ "compiled_agent": "swe_agent",
+ "models": [
+  "gemma-4-31b-it-qat-w4a16-ct"
+ ],
+ "compiler": "adk-submission 0.2.13",
+ "google_adk": "1.36.1",
+ "scope": "Official schema/compiler with placeholder host tools; no model inference or score measured",
+ "variant": "budget_fit_31b_theirs",
+ "model": "gemma-4-31b-it-qat-w4a16-ct",
+ "base_agent": "agents/budget_fit (scored 57085975 = 0.18, 57440472 = 0.20)",
+ "changed_files": [
+  "prompts/system.md"
+ ],
+ "unchanged_files": [
+  "agent.yaml",
+  "eval_config.yaml",
+  "configs/sampling.yaml"
+ ],
+ "prompt_source": "flexonafft/gemma-4-budget-aware-coding-agent-v2 (Igor Zharov), which credits matterhorn3838/gemma-4-superagent",
+ "prompt_additions": [],
+ "prompt_sha256": "7f8dde62578a247ffbfc1a519b712ae65849fcfae1ee70c49e0628cab74cbef6",
+ "sha256": "91ab8a0cf0aaafb1afc8823d2353c29208f8086d43d0dc7c63ae641116161e69",
+ "bytes": 3712,
+ "weight_edit": false,
+ "public_score": null,
+ "status": "compiled, unscored; verbatim public prompt control"
+}

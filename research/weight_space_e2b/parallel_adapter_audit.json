@@ -1,0 +1,13 @@
+{
+  "saved_adapter_finite": true,
+  "relative_factor_reconstruction_error": 0.002666834509000182,
+  "delta_norm": 0.7467507123947144,
+  "changed_coordinates": 18874368,
+  "rank": 1,
+  "shape": [
+    1536,
+    12288
+  ],
+  "full_model_forward": false,
+  "scope": "Independent CPU reconstruction from saved directions and actual adapter factors; not worker kernel output equivalence"
+}

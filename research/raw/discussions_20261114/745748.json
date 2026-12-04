@@ -1,0 +1,16 @@
+{
+  "topic": {
+    "id": 745748,
+    "title": "[Resource & Benchmark] 50 Multi-Turn Gemma 4 SWE-bench Trajectories + Closed-Loop TFD-Agent Framework",
+    "url": "/competitions/gemma-4-developer-agent/discussion/745748",
+    "postDate": "2026-10-04T05:24:41.308455900Z",
+    "authorName": "Raja Rajak",
+    "authorUrl": "https://www.kaggle.com/rajrajak99",
+    "votes": 1,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Hi everyone,</p>\n<p>To contribute to the Gemma 4 Developer Agent community and support reproducibility, we have released an open-source trajectory benchmark dataset alongside our research notebook.</p>\n<h3>🌟 Key Open-Source Artifacts:</h3>\n<ul>\n<li>📦 <strong>Dataset (50 Clean Trajectories):</strong> <a href=\"https://www.kaggle.com/datasets/rajrajak99/gemma-4-tfd-agentic-trajectories\" target=\"_blank\">Gemma 4 TFD Agentic Trajectories &amp; Benchmark</a></li>\n<li>📓 <strong>Research Notebook / Architecture:</strong> <a href=\"https://www.kaggle.com/code/rajrajak99/tfd-agent-autonomous-swe-bench-resolution-with-ge\" target=\"_blank\">TFD-Agent: Autonomous SWE-bench Resolution with Gemma 4</a></li>\n<li>💻 <strong>Open-Source Code:</strong> <a href=\"https://github.com/rajrajak99/gemma4-tfd-agent\" target=\"_blank\">GitHub Repository</a></li>\n</ul>\n<hr>\n<h3>🔍 What is in this Resource?</h3>\n<ol>\n<li><strong>50 Granular Agentic Trajectories:</strong> Contains multi-turn tool invocations (<code>search_similar_code</code>, <code>get_code_neighbors</code>, <code>edit_file</code>, and isolated bash reproduction) across real-world Python repositories.</li>\n<li><strong>Closed-Loop Verification Signals:</strong> Full test-feedback loops showing how the agent detects regression failures and refines patches dynamically.</li>\n<li><strong>Graph Tool Diagnostics:</strong> Case studies comparing direct string-search localization against AST code-graph traversal (<code>networkx</code> dependency subgraphs).</li>\n</ol>\n<h3>💡 Why this helps competitors:</h3>\n<ul>\n<li><strong>LoRA &amp; SFT Fine-Tuning:</strong> If you are fine-tuning Gemma 4 31B, standard instruction pairs often lack multi-turn agent coherence. These trajectories provide end-to-end multi-turn demonstrations formatted for SFT.</li>\n<li><strong>Failure Mode Analysis:</strong> Review where agents stall or exceed step limits to tune your <code>thinking_budget</code> and turn ceilings.</li>\n</ul>\n<p>We would love to hear feedback from fellow competitors and researchers. Feel free to explore the dataset and fork the notebook! </p>\n<p><strong>Let us know in the comments: what context window and thinking budget configuration is giving you the best stability on the hidden split?</strong></p>"
+  },
+  "comments": [],
+  "next_page_token": ""
+}

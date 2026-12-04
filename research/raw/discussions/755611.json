@@ -1,0 +1,16 @@
+{
+  "topic": {
+    "id": 755611,
+    "title": "Are the reported LoRA issues fixed? I don't see any updates.",
+    "url": "/competitions/gemma-4-developer-agent/discussion/755611",
+    "postDate": "2026-11-04T03:54:25.650250100Z",
+    "authorName": "xz",
+    "authorUrl": "https://www.kaggle.com/xiaoz259",
+    "votes": 3,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>I am reading through the forum and the reported issues including slower decoding speed and shorter context length. The current eval setup is also severely under-ultilizing the 4xL4 GPU.</p>"
+  },
+  "comments": [],
+  "next_page_token": ""
+}

@@ -1,0 +1,24 @@
+{
+  "topic": {
+    "id": 755291,
+    "title": "Where 76% of a 300-second agent budget actually goes (4 trace audits)",
+    "url": "/competitions/gemma-4-developer-agent/discussion/755291",
+    "postDate": "2026-11-03T06:01:19.523882500Z",
+    "authorName": "XingLing",
+    "authorUrl": "https://www.kaggle.com/xingling666",
+    "votes": 2,
+    "commentCount": 1,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Audited four Gemma-4-12B runs on fastapi. Wall-clock is 76% pure decode at 17.25 tok/s — least-squares fit dt = 0.78 + 0.058·ct, r² = 0.9996 over 39 normal steps. </p>\n<p>8 of 43 steps hold 56% of the budget, in two shapes: 4 restatements of a file just read (1,788 tokens / 104 s in one message), and 4 prefill spikes (82 s for 251 tokens). Same cost, opposite cause — you can't tell them apart without decomposing.</p>\n<p>The one I didn't expect: read_file truncates at 150 lines. fastapi/params.py is 754 lines, was read 6 times, still never fully seen — and 1,152 lines across four runs were fetched twice. </p>\n<p>Three rules follow: never restate a file after read_file, always pass both start_line and end_line (the cap is 150, so anything over ~400 lines needs grep first), and treat any single step over 60 s as a prompt bug rather than a model limitation.</p>\n<p>Notebook runs in 20 s, no GPU: <a href=\"https://www.kaggle.com/code/xingling666/a-300-second-budget-is-5-000-output-tokens\" target=\"_blank\">https://www.kaggle.com/code/xingling666/a-300-second-budget-is-5-000-output-tokens</a></p>"
+  },
+  "comments": [
+    {
+      "id": 3549386,
+      "authorName": "XingLing",
+      "postDate": "2026-11-03T14:04:50.007Z",
+      "content": "<p>I compared the declared configs of three public submissions (0.20 / 0.18 / 0.05). Only the model size separates them — 8192 / 4096 / 8 min / 240 s is identical across all three, including the one at 0.05. There are also three settings that silently do nothing, with a checker you can run on your own agent.yaml:<a href=\"https://www.kaggle.com/code/xingling666/same-8-minutes-scores-from-0-05-to-0-20\" target=\"_blank\">https://www.kaggle.com/code/xingling666/same-8-minutes-scores-from-0-05-to-0-20</a></p>"
+    }
+  ],
+  "next_page_token": ""
+}

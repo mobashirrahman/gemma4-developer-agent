@@ -1,0 +1,24 @@
+{
+  "topic": {
+    "id": 754783,
+    "title": "in EventsCompactionConfig: LlmEventSummarizer drops all tool calls and tool responses",
+    "url": "/competitions/gemma-4-developer-agent/discussion/754783",
+    "postDate": "2026-11-01T16:35:44.710041700Z",
+    "authorName": "carlesoctav",
+    "authorUrl": "https://www.kaggle.com/carlesoctav",
+    "votes": 5,
+    "commentCount": 1,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>When context compaction triggers, LlmEventSummarizer._format_events_for_prompt() formats the event history for the summarization LLM by only checking:</p>\n<pre><code>   for part in content.parts:\n       if part.text:\n           text += part.text\n</code></pre>\n<p>Because tool-calling turns store actions in part.function_call and tool results in part.function_response (with part.text often being empty or None), the summarizer completely ignores\n all tool invocations and tool outputs.\nIn software engineering benchmarks (like SWE-bench / Harbor), over 90% of turns are tool executions (read_file, run_command, edit_file).\n When compaction runs:</p>\n<ol>\n<li>The summarizer is fed only the initial user prompt, completely blind to all the commands, tests, and edits the agent performed.</li>\n<li>The summarizer outputs: \"Task assigned, but no actions or code changes have been made yet.\"</li>\n<li>The agent receives this truncated history, loses its execution context, and either loops from scratch or terminates prematurely.</li>\n</ol>"
+  },
+  "comments": [
+    {
+      "id": 3551312,
+      "authorName": "Jack Yu",
+      "postDate": "2026-11-07T02:27:25.477Z",
+      "content": "<p>This is a real concern since most of the context up to the time of compaction are tool calls. Good news is that usually a tool call has its reasoning content, which will be read by compaction, so most tool call is not totally forgotten. What might be forgotten is the tool call result. If the agent didn't paraphrase the previous tool call result before its next action, the result is forgotten forever. </p>\n<p>But it seems like the competition host will not upgrade to ADK v2. So expect the same compaction behavior as is. See organizer's reply: <a href=\"https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/748287\" target=\"_blank\">https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/748287</a></p>\n<p>But this is another evidence to support upgrading to ADK v2, if <a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a> decides to upgrade (please do 🙏).</p>"
+    }
+  ],
+  "next_page_token": ""
+}

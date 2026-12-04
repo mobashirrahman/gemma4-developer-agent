@@ -1,0 +1,16 @@
+{
+  "topic": {
+    "id": 747708,
+    "title": "Submission stuck in \"Running\" for 30+ hours, blocking new submissions (pending limit)",
+    "url": "/competitions/gemma-4-developer-agent/discussion/747708",
+    "postDate": "2026-10-09T11:53:57.771616200Z",
+    "authorName": "Nir Aberman",
+    "authorUrl": "https://www.kaggle.com/niraberman",
+    "votes": 3,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Hi <a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a> and Kaggle team,\nI have a submission that has been in \"Running/Scoring\" for more than 30 hours, and because of the new pending-submission limit I can't submit anything else.\nDetails\nSubmission ID: [paste the ID from My Submissions]\nSubmitted: 2026-10-08, around [time] UTC\nArchive: a byte-identical resubmit (sha256 eff43dd2…) of my 2026-10-07 submission. The 10-07 run first ended in \"Kaggle Error\", and batch recovery later scored it at 0.10. Since both are the same archive, I resubmitted the same archive after the error, before the recovery fix was announced.\nRuntime: it uses an 8-minute per-task cap. In my own notebook runs on 4×L4, the full 120 tasks finish well within 12 hours.\nQuestions\nIs this submission still waiting in the queue, actually running, or stuck?\nIf it is stuck, could you cancel it or finish scoring it, so the pending slot is released?\nWill the days it blocks count against my daily submissions, or can those slots be restored?\nThank you for the update on the queue issues and for the work on recovering affected runs.</p>"
+  },
+  "comments": [],
+  "next_page_token": ""
+}

@@ -1,0 +1,30 @@
+{
+  "topic": {
+    "id": 757244,
+    "title": "Clarification: Small Model Prize deadline",
+    "url": "/competitions/gemma-4-developer-agent/discussion/757244",
+    "postDate": "2026-11-09T10:09:34.995567Z",
+    "authorName": "Gagan Deep",
+    "authorUrl": "https://www.kaggle.com/gagandeep1",
+    "votes": 2,
+    "commentCount": 2,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>The Small Model Development section says, “Same submission deadlines apply as the main track prizes,” implying December 2. However, the paragraph immediately below says submissions must be made by November 12.<br>\nCould Kaggle staff please confirm the deadline for E2B/E4B bonus-prize submissions: November 12 or December 2? The Timeline identifies November 12 as the optional paper deadline.\n<a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a> </p>"
+  },
+  "comments": [
+    {
+      "id": 3552377,
+      "authorName": "Altcont Altul",
+      "postDate": "2026-11-09T17:19:17.490Z",
+      "content": "<p>Could the competition organizers please confirm whether November 12, 2026 at 23:59 UTC applies only to the Paper Track, with December 2, 2026 at 23:59 UTC remaining the final deadline for scored agent submissions, including the E2B/E4B Small Model Prize? The Timeline and bonus-prize announcement indicate this, but the Prizes section also says \"Submissions must be made by November 12, 2026 at 11:59PM UTC.\" Please clarify which submissions that sentence covers. Thank you.</p>"
+    },
+    {
+      "id": 3552209,
+      "authorName": "Smart Manoj",
+      "postDate": "2026-11-09T10:27:02.907Z",
+      "content": "<p>December 2. That section should be inserted above the Paper section.</p>"
+    }
+  ],
+  "next_page_token": ""
+}

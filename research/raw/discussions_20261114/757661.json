@@ -1,0 +1,23 @@
+{
+  "topic": {
+    "id": 757661,
+    "title": "Question about the scoring environment for the reference patches",
+    "url": "/competitions/gemma-4-developer-agent/discussion/757661",
+    "postDate": "2026-11-10T09:53:23.120920900Z",
+    "authorName": "larry54321zhao",
+    "authorUrl": "https://www.kaggle.com/larry54321zhao",
+    "commentCount": 1,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>We audited the published tasks by running each task's own reference patch through the\norganiser's verifier in the reference notebook sandbox. Two test-only dependencies are absent\nfrom the mounted wheelhouse: inline_snapshot and dirty_equals (their closure also needs\nasttokens and executing). 34 of the 129 published tasks fail with import errors because of\nthem, and a further 12 psf/requests tasks fail on an httpbin fixture.</p>\n<p>Could you confirm whether the hidden scoring container provisions these packages (or an\nhttpbin service) differently from the notebook environment? We are not asking for a fix -\nwe report the ceiling as a property of the reference notebook sandbox - but the answer\ndetermines whether our measured ceiling of 74/129 applies to scoring, or whether it is lower\nthan what the scorer can actually resolve.</p>\n<p>Thanks!</p>"
+  },
+  "comments": [
+    {
+      "id": 3552799,
+      "authorName": "larry54321zhao",
+      "postDate": "2026-11-10T10:10:26.087Z",
+      "content": "<p>Related: HARNESS_README describes a two-container lifecycle with a 4 GiB / 2 vCPU\nverification container. Could you confirm whether that container image includes\ninline_snapshot, dirty_equals and a working httpbin fixture?</p>"
+    }
+  ],
+  "next_page_token": ""
+}

@@ -1,0 +1,11 @@
+a,b,metric,reps_a,reps_b,tasks,a_more,b_more,sign_p
+v4bg,v4bc,resolved,123,123,40,6,4,0.75
+v4bg,v4b,resolved,123,123,40,4,8,0.39
+v4bc,v4b,resolved,123,123,40,6,7,1
+v4bg,v4bc,malformed,123,123,40,11,9,0.82
+v4bg,v4bc,loop,123,123,40,5,4,1
+v4bgf,v4bc,resolved,123,123,40,2,8,0.11
+v4bgf,v4bg,resolved,123,123,40,2,9,0.065
+v4bgf,v4b,resolved,123,123,40,3,12,0.035
+v4bgf,v4bc,malformed,123,123,40,11,10,1
+v4bgf,v4bc,loop,123,123,40,6,4,0.75

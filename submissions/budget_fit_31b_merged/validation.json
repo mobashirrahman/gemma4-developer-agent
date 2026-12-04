@@ -1,0 +1,32 @@
+{
+ "compiled_agent": "swe_agent",
+ "models": [
+  "gemma-4-31b-it-qat-w4a16-ct"
+ ],
+ "compiler": "adk-submission 0.2.13",
+ "google_adk": "1.36.1",
+ "scope": "Official schema/compiler with placeholder host tools; no model inference or score measured",
+ "variant": "budget_fit_31b_merged",
+ "model": "gemma-4-31b-it-qat-w4a16-ct",
+ "base_agent": "agents/budget_fit (scored 57085975 = 0.18, 57440472 = 0.20)",
+ "changed_files": [
+  "prompts/system.md"
+ ],
+ "unchanged_files": [
+  "agent.yaml",
+  "eval_config.yaml",
+  "configs/sampling.yaml"
+ ],
+ "prompt_source": "flexonafft/gemma-4-budget-aware-coding-agent-v2 (Igor Zharov), which credits matterhorn3838/gemma-4-superagent",
+ "prompt_additions": [
+  "HARD LIMITS: never write_file an existing file",
+  "final check: git diff --stat/--numstat plus a >40-net-line truncation abort",
+  "decision rules: never revert a plausible fix to submit an empty patch"
+ ],
+ "prompt_sha256": "082ab29ca63c0c5bfcdab812f58ab8b1eb18b6294da7104ad8524e649a113776",
+ "sha256": "5b198e372b564090964ac658b70cd37324ebc26c4768fb92c34507d1064a6687",
+ "bytes": 3923,
+ "weight_edit": false,
+ "public_score": null,
+ "status": "compiled, unscored; prompt-only variant of the 0.20 baseline"
+}

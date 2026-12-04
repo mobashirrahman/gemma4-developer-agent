@@ -1,0 +1,16 @@
+{
+  "topic": {
+    "id": 758289,
+    "title": "Does the scorer serve with the vLLM / swegemma / adk-submission versions from the wheelhouse dataset?",
+    "url": "/competitions/gemma-4-developer-agent/discussion/758289",
+    "postDate": "2026-11-12T04:42:30.643045500Z",
+    "authorName": "FOYSAL",
+    "authorUrl": "https://www.kaggle.com/foysalemonshanto",
+    "votes": 1,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p><a href=\"/elanlearns\" target=\"_blank\">@elanlearns</a> \nHi, a quick clarification question for the hosts.\nHARNESS_README §3.1 lists the scorer's vLLM settings (TP=4, gpu_memory_utilization=0.80, max_model_len=32768, gemma4 tool/reasoning parsers, enable_lora with max_loras=8 / max_lora_rank=128), but not the package versions.</p>\n<p>The wheelhouse dataset metric/gemma-4-developer-agent-wheelhouse currently contains vllm 0.19.1, swegemma 0.2.11, adk-submission 0.2.13 and transformers 5.13.1.</p>\n<p>Is the scoring environment pinned to exactly these wheels? If the scorer uses different versions, or if they may change before the final evaluation, could you share which ones? This matters for anyone training LoRA adapters, because tokenization and chat-template rendering must match the served stack token for token.</p>\n<p>Thanks!</p>"
+  },
+  "comments": [],
+  "next_page_token": ""
+}

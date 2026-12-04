@@ -1,0 +1,15 @@
+{
+  "topic": {
+    "id": 745249,
+    "title": "Missing python-multipart dependency in the FastAPI task environment",
+    "url": "/competitions/gemma-4-developer-agent/discussion/745249",
+    "postDate": "2026-10-02T19:56:12.582721Z",
+    "authorName": "RISHAV KUMAR",
+    "authorUrl": "https://www.kaggle.com/atomstack001",
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Is omitting python-multipart from the provided wheels intentional or an oversight? FastAPI task fastapi_14616 uses Form(), but the offline sandbox has no python-multipart wheel, so the reproduction fails.</p>"
+  },
+  "comments": [],
+  "next_page_token": ""
+}

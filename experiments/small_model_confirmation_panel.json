@@ -1,0 +1,12 @@
+{
+  "panel": [
+    "rich_3935",
+    "rich_3180",
+    "fastapi_15589",
+    "fastapi_13537",
+    "requests_7315",
+    "requests_7205"
+  ],
+  "seed": 20261111,
+  "note": "Two each Rich/FastAPI/Requests, fresh relative to panelA; only dev HTTPX task is already in panelA."
+}

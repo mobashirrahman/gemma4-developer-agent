@@ -1,0 +1,16 @@
+{
+  "compiled_agent": "patchsmith",
+  "models": [
+    "gemma-4-31b-it-qat-w4a16-ct"
+  ],
+  "compiler": "adk-submission 0.2.13",
+  "google_adk": "1.36.1",
+  "scope": "Official schema/compiler with placeholder host tools; no model inference or score measured",
+  "sha256": "f8c48dec0cd0d5c8f01e7740bbd8ba1302443db7d7322ea74e46cbdf31535441",
+  "bytes": 3201,
+  "source": "https://www.kaggle.com/code/hanifnoerrofiq/patchsmith-gemma-4-developer-agent",
+  "variant": "lit_ps_evidence_7min",
+  "public_score_evidence": "unscored",
+  "change": "Patchsmith plus the unstated-contract evidence rule",
+  "prompt_chars": 5122
+}

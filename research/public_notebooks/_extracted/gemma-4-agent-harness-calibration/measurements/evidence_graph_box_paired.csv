@@ -1,0 +1,7 @@
+arm,repeat,tasks,arm_only,v4bc_only,sign_p
+v4bg,1,40,1,1,1
+v4bg,2,40,5,3,0.73
+v4bg,3,40,3,2,1
+v4bgf,1,40,2,4,0.69
+v4bgf,2,40,2,3,1
+v4bgf,3,40,2,5,0.45

@@ -1,0 +1,42 @@
+{
+  "topic": {
+    "id": 757993,
+    "title": "Kaggle notebook runtime issue",
+    "url": "/competitions/gemma-4-developer-agent/discussion/757993",
+    "postDate": "2026-11-11T10:59:53.321383Z",
+    "authorName": "kush1235",
+    "authorUrl": "https://www.kaggle.com/kush1235",
+    "votes": 9,
+    "commentCount": 4,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>My submission.zip from approximately November 9 still shows “Notebook Running” after two days, with no score or error. My previous two submissions succeeded. Could you check whether this submission is progressing or needs a rerun?</p>"
+  },
+  "comments": [
+    {
+      "id": 3553789,
+      "authorName": "Kaz",
+      "postDate": "2026-11-12T07:45:49.047Z",
+      "content": "<p>Same, cant submit for 2 days.😭</p>"
+    },
+    {
+      "id": 3553345,
+      "authorName": "FakeEyes2W",
+      "postDate": "2026-11-11T13:30:25.317Z",
+      "content": "<p>same. My submission has been running for 52 hrs</p>"
+    },
+    {
+      "id": 3553324,
+      "authorName": "Qiyu_Ma",
+      "postDate": "2026-11-11T12:37:31.100Z",
+      "content": "<p>It happens to me too. My submission has been running for more than 40 hours.</p>"
+    },
+    {
+      "id": 3553307,
+      "authorName": "Muhmad KwaZulu gorilla",
+      "postDate": "2026-11-11T11:46:15.520Z",
+      "content": "<p>Imagine waiting 20 hours for a TPU server, just for it to die in 5 minutes violentally </p>"
+    }
+  ],
+  "next_page_token": ""
+}

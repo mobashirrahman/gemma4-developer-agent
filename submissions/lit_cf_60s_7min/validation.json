@@ -1,0 +1,16 @@
+{
+  "compiled_agent": "swe_agent",
+  "models": [
+    "gemma-4-31b-it-qat-w4a16-ct"
+  ],
+  "compiler": "adk-submission 0.2.13",
+  "google_adk": "1.36.1",
+  "scope": "Official schema/compiler with placeholder host tools; no model inference or score measured",
+  "sha256": "e1a21d56a43fe2891f5b605419354c9a14ba52fa0728840570f4cae784fa96b5",
+  "bytes": 2397,
+  "source": "https://www.kaggle.com/code/kashyapsinhgohil/contract-first-gemma-4-scorecard",
+  "variant": "lit_cf_60s_7min",
+  "public_score_evidence": "unscored",
+  "change": "contract-first prompt unchanged except the stated cap; 60 s commands, 7 min",
+  "prompt_chars": 3240
+}

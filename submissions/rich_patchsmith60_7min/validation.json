@@ -1,0 +1,15 @@
+{
+  "compiled_agent": "patchsmith",
+  "models": [
+    "gemma-4-31b-it-qat-w4a16-ct"
+  ],
+  "compiler": "adk-submission 0.2.13",
+  "google_adk": "1.36.1",
+  "scope": "Official schema/compiler with placeholder host tools; no model inference or score measured",
+  "sha256": "80e4be25a76e0fd59ef0c609a909b4c6c47fbef710a2e226aeb4eca514d08342",
+  "bytes": 3108,
+  "source": "patchsmith60_8k exact parent with max_time_minutes=7 only",
+  "variant": "rich_patchsmith60_7min",
+  "public_score_evidence": "Safety variant of the author-reported 0.22 parent; unscored. Credits: hanifnoerrofiq + denpugovkin.",
+  "credits": "Patchsmith runtime by hanifnoerrofiq; exact 0.22 archive and exp023 by denpugovkin; Apache-2.0."
+}

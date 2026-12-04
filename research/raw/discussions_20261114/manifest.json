@@ -1,0 +1,10 @@
+{
+  "snapshot": "2026-11-14",
+  "competition": "gemma-4-developer-agent",
+  "topics": 342,
+  "archived_thread_files": 343,
+  "topics_sha256": "259a2a1cfcc6c3a14f23aac9ac1b1f58ad75b874232e0b21c89c337255c4bbe8",
+  "refresh_report": "research/raw/discussions_refresh_20261114.json",
+  "index": "research/DISCUSSIONS.md",
+  "note": "Raw JSON copy of every archived thread; comments and replies included. The live forum may have newer posts after the snapshot."
+}

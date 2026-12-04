@@ -1,0 +1,16 @@
+{
+  "topic": {
+    "id": 758729,
+    "title": "Public repo with our agent configs and run data",
+    "url": "/competitions/gemma-4-developer-agent/discussion/758729",
+    "postDate": "2026-11-12T19:33:29.566340600Z",
+    "authorName": "Muhand Alsaiari",
+    "authorUrl": "https://www.kaggle.com/muhandalsaiari",
+    "votes": 1,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Sharing our repo publicly, as rule 3.6b asks:\n<a href=\"https://github.com/muhandalsaiari/araswe-sandbox/tree/araswe\" target=\"_blank\">https://github.com/muhandalsaiari/araswe-sandbox/tree/araswe</a></p>\n<p>It holds the agent configs and experiment data from our paper-track work\n(Gemma 4 12B runs on the public dev tasks). Licence: Apache-2.0.</p>"
+  },
+  "comments": [],
+  "next_page_token": ""
+}

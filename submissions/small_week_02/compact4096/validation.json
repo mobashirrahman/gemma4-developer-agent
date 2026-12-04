@@ -1,0 +1,20 @@
+{
+  "compiled_agent": "swe_agent",
+  "models": [
+    "gemma-4-e2b-it-qat-w4a16-ct"
+  ],
+  "compiler": "adk-submission 0.2.13",
+  "google_adk": "1.36.1",
+  "scope": "Official schema/compiler with placeholder host tools; no model inference or score measured",
+  "sha256": "2f344f04109023c37b0a80fc65529b490c2cae26bbd130f9f4099ed178dcb125",
+  "bytes": 1317,
+  "variant": "compact4096",
+  "source": "agents/small_week_02/compact4096",
+  "files": [
+    "agent.yaml",
+    "configs/sampling.yaml",
+    "eval_config.yaml",
+    "prompts/system.md"
+  ],
+  "public_score": null
+}

@@ -1,0 +1,45 @@
+{
+  "topic": {
+    "id": 750270,
+    "title": "How to format the training data for SFT ?",
+    "url": "/competitions/gemma-4-developer-agent/discussion/750270",
+    "postDate": "2026-10-17T14:31:04.351227Z",
+    "authorName": "RISHAV KUMAR",
+    "authorUrl": "https://www.kaggle.com/atomstack001",
+    "commentCount": 4,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>How are u guys formatting the SFT data and also how much data are u generating which is working for SFT ?</p>"
+  },
+  "comments": [
+    {
+      "id": 3540365,
+      "authorName": "Aneesh Lade",
+      "postDate": "2026-10-17T18:28:58.583Z",
+      "content": "<p>How did you generate data ?</p>",
+      "replies": [
+        {
+          "id": 3541146,
+          "authorName": "RISHAV KUMAR",
+          "postDate": "2026-10-19T15:45:08.340Z",
+          "content": "<p>I used haiku 5.5 but that was not useful at all.</p>",
+          "replies": [
+            {
+              "id": 3541229,
+              "authorName": "Aneesh Lade",
+              "postDate": "2026-10-19T18:53:29.170Z",
+              "content": "<p>What do u mean it was not useful? Did the data have no successful trajectories or something else? Another thing is we can't use other models to generate data afaik</p>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3540277,
+      "authorName": "RISHAV KUMAR",
+      "postDate": "2026-10-17T14:34:16.187Z",
+      "content": "<p>are u guys doing direct GRPO or SFT followed by GRPO?</p>"
+    }
+  ],
+  "next_page_token": ""
+}

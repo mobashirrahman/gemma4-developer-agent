@@ -1,0 +1,15 @@
+{
+  "status": "corrected calibration v3 running; parallel 24-pair negative evidence audited",
+  "current_kernel": "mdmobashirrahman/gemma-4-weight-space-e2b",
+  "version": 3,
+  "next_command": ".venv/bin/python scripts/collect_weight_space_e2b.py --version 3",
+  "ready_archive": "submissions/budget_fit_e2b/submission.zip",
+  "archive_status": "unchanged, compiled, unscored E2B",
+  "parallel_edit_recommendation": "do not promote: 0/24 vs 0/24 and one sanity regression",
+  "no_new_candidate_selected": true,
+  "do_not_restart": [
+    "12B screens",
+    "prompt screens",
+    "Opus experiments"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "compiled_agent": "patchsmith",
+  "models": [
+    "gemma-4-31b-it-qat-w4a16-ct"
+  ],
+  "compiler": "adk-submission 0.2.13",
+  "google_adk": "1.36.1",
+  "scope": "Official schema/compiler with placeholder host tools; no model inference or score measured",
+  "sha256": "927e4104f04dcc212421df590a3190bb1675e536f1543192850c970f916ebb31",
+  "bytes": 8723,
+  "source": "denpugovkin/gemma-4-repair-lab-compare-before-you-submit",
+  "variant": "rich_patchsmith16k",
+  "public_score_evidence": "One-variable candidate: exp021 parent with max_output_tokens 8192->16384 only; unscored.",
+  "source_ref": "denpugovkin/gemma-4-repair-lab-compare-before-you-submit",
+  "source_note": "Exact exp021 parent with max_output_tokens 8192->16384 only; unscored.",
+  "credits": "Patchsmith runtime by hanifnoerrofiq; exact 0.22 archive and exp023 candidate published by denpugovkin; Apache-2.0."
+}

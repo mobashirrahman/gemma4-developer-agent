@@ -47,7 +47,7 @@ assert sys.version_info[:2] == (3, 12), "Official wheelhouse requires Python 3.1
 '''
 
 CELLS['install'] = r'''
-import glob, importlib, os, subprocess
+import glob, importlib, os, subprocess, time
 from pathlib import Path
 
 os.environ['LITELLM_LOCAL_MODEL_COST_MAP'] = 'True'
@@ -59,7 +59,29 @@ os.environ['VLLM_NO_USAGE_STATS'] = '1'
 os.environ['OTEL_SDK_DISABLED'] = 'true'
 os.environ['PYTORCH_CUDA_ALLOC_CONF'] = 'expandable_segments:True'
 
-WHEELHOUSE_DIR = Path('/kaggle/input/datasets/metric/gemma-4-developer-agent-wheelhouse')
+# Kaggle rolls out two mount layouts; resolve the wheelhouse instead of assuming one.
+# Mounts can also appear a few seconds late, so poll before failing.
+def _wheel_candidates():
+    cands = [Path('/kaggle/input/datasets/metric/gemma-4-developer-agent-wheelhouse'),
+             Path('/kaggle/input/gemma-4-developer-agent-wheelhouse')]
+    cands += [Path(p).parent for p in glob.glob('/kaggle/input/**/adk_submission-*.whl', recursive=True)]
+    return cands
+
+WHEELHOUSE_DIR = None
+for _attempt in range(40):
+    for _p in _wheel_candidates():
+        try:
+            if _p.is_dir() and any(_p.glob('*.whl')):
+                WHEELHOUSE_DIR = _p
+                break
+        except OSError:
+            pass
+    if WHEELHOUSE_DIR is not None:
+        break
+    time.sleep(3)
+assert WHEELHOUSE_DIR is not None, (
+    'wheelhouse not mounted; /kaggle/input = ' + repr(sorted(p.name for p in Path('/kaggle/input').glob('*'))))
+print('wheelhouse:', WHEELHOUSE_DIR)
 for pth_pattern in ('/usr/local/lib/python*/dist-packages/*cutlass*.pth',
                     '/usr/local/lib/python*/site-packages/*cutlass*.pth'):
     for pth in glob.glob(pth_pattern):
@@ -69,7 +91,14 @@ for pth_pattern in ('/usr/local/lib/python*/dist-packages/*cutlass*.pth',
             pass
 tmp_whl = Path('/tmp/wheelhouse')
 tmp_whl.mkdir(parents=True, exist_ok=True)
-for w in WHEELHOUSE_DIR.glob('*.whl'):
+_wheel_files = []
+for _attempt in range(20):
+    _wheel_files = sorted(WHEELHOUSE_DIR.glob('*.whl'))
+    if _wheel_files:
+        break
+    time.sleep(3)
+assert _wheel_files, f'no wheels visible in {WHEELHOUSE_DIR}'
+for w in _wheel_files:
     if 'cutlass' in w.name.lower():
         continue
     target_name = (w.name.replace('cu128', '+cu128')

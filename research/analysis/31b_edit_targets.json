@@ -1,0 +1,814 @@
+{
+ "source_index": "outputs/opus_ws/trace_mining.json",
+ "model": "gemma-4-31b",
+ "unique_traces": 183,
+ "rows_before_dedup": 362,
+ "overall": {
+  "n": 179,
+  "resolved": 77,
+  "rate": 0.4302
+ },
+ "total_edits": 489,
+ "total_escaped_edits": 79,
+ "total_escaped_edit_failures": 4,
+ "total_old_string_failures": 31,
+ "total_old_string_recovered": 30,
+ "total_backtick_closer_errors": 35,
+ "total_backtick_recovered": 35,
+ "edit_level": {
+  "escaped": {
+   "edits": 79,
+   "old_string_failures": 4,
+   "failure_rate": 0.0506
+  },
+  "plain": {
+   "edits": 410,
+   "old_string_failures": 27,
+   "failure_rate": 0.0659
+  },
+  "relative_risk": 0.769
+ },
+ "signatures": [
+  {
+   "name": "escaped_edit",
+   "description": "edit_file arguments contain a backslash-escaped quote (\\\")",
+   "with": {
+    "n": 35,
+    "resolved": 7,
+    "rate": 0.2
+   },
+   "without": {
+    "n": 144,
+    "resolved": 70,
+    "rate": 0.4861
+   },
+   "risk_difference_pp": -28.6,
+   "fisher_p": 0.0022,
+   "localizable": true,
+   "within_task": {
+    "tasks_with_both": 20,
+    "signature_better": 2,
+    "signature_worse": 4,
+    "tie": 14
+   },
+   "per_repo": {
+    "Textualize/rich": {
+     "with": {
+      "n": 23,
+      "resolved": 5,
+      "rate": 0.2174
+     },
+     "without": {
+      "n": 72,
+      "resolved": 23,
+      "rate": 0.3194
+     }
+    },
+    "encode/httpx": {
+     "with": {
+      "n": 1,
+      "resolved": 1,
+      "rate": 1.0
+     },
+     "without": {
+      "n": 2,
+      "resolved": 1,
+      "rate": 0.5
+     }
+    },
+    "fastapi/fastapi": {
+     "with": {
+      "n": 11,
+      "resolved": 1,
+      "rate": 0.0909
+     },
+     "without": {
+      "n": 57,
+      "resolved": 34,
+      "rate": 0.5965
+     }
+    },
+    "psf/requests": {
+     "with": {
+      "n": 0,
+      "resolved": 0,
+      "rate": null
+     },
+     "without": {
+      "n": 13,
+      "resolved": 12,
+      "rate": 0.9231
+     }
+    },
+    "unknown": {
+     "with": {
+      "n": 0,
+      "resolved": 0,
+      "rate": null
+     },
+     "without": {
+      "n": 0,
+      "resolved": 0,
+      "rate": null
+     }
+    }
+   },
+   "edit_level": {
+    "edits": 79,
+    "failures": 4,
+    "failure_rate": 0.0506
+   }
+  },
+  {
+   "name": "escaped_edit_failure",
+   "description": "an escaped-quote edit_file immediately failed with old_string not found",
+   "with": {
+    "n": 4,
+    "resolved": 2,
+    "rate": 0.5
+   },
+   "without": {
+    "n": 175,
+    "resolved": 75,
+    "rate": 0.4286
+   },
+   "risk_difference_pp": 7.1,
+   "fisher_p": 1.0,
+   "localizable": true,
+   "within_task": {
+    "tasks_with_both": 2,
+    "signature_better": 1,
+    "signature_worse": 0,
+    "tie": 1
+   },
+   "per_repo": {
+    "Textualize/rich": {
+     "with": {
+      "n": 2,
+      "resolved": 1,
+      "rate": 0.5
+     },
+     "without": {
+      "n": 93,
+      "resolved": 27,
+      "rate": 0.2903
+     }
+    },
+    "encode/httpx": {
+     "with": {
+      "n": 1,
+      "resolved": 1,
+      "rate": 1.0
+     },
+     "without": {
+      "n": 2,
+      "resolved": 1,
+      "rate": 0.5
+     }
+    },
+    "fastapi/fastapi": {
+     "with": {
+      "n": 1,
+      "resolved": 0,
+      "rate": 0.0
+     },
+     "without": {
+      "n": 67,
+      "resolved": 35,
+      "rate": 0.5224
+     }
+    },
+    "psf/requests": {
+     "with": {
+      "n": 0,
+      "resolved": 0,
+      "rate": null
+     },
+     "without": {
+      "n": 13,
+      "resolved": 12,
+      "rate": 0.9231
+     }
+    },
+    "unknown": {
+     "with": {
+      "n": 0,
+      "resolved": 0,
+      "rate": null
+     },
+     "without": {
+      "n": 0,
+      "resolved": 0,
+      "rate": null
+     }
+    }
+   }
+  },
+  {
+   "name": "backtick_closer",
+   "description": "read_file path closed with a backtick (Source path ...`,start_line)",
+   "with": {
+    "n": 10,
+    "resolved": 5,
+    "rate": 0.5
+   },
+   "without": {
+    "n": 169,
+    "resolved": 72,
+    "rate": 0.426
+   },
+   "risk_difference_pp": 7.4,
+   "fisher_p": 0.7471,
+   "localizable": true,
+   "within_task": {
+    "tasks_with_both": 5,
+    "signature_better": 2,
+    "signature_worse": 0,
+    "tie": 3
+   },
+   "per_repo": {
+    "Textualize/rich": {
+     "with": {
+      "n": 3,
+      "resolved": 1,
+      "rate": 0.3333
+     },
+     "without": {
+      "n": 92,
+      "resolved": 27,
+      "rate": 0.2935
+     }
+    },
+    "encode/httpx": {
+     "with": {
+      "n": 0,
+      "resolved": 0,
+      "rate": null
+     },
+     "without": {
+      "n": 3,
+      "resolved": 2,
+      "rate": 0.6667
+     }
+    },
+    "fastapi/fastapi": {
+     "with": {
+      "n": 7,
+      "resolved": 4,
+      "rate": 0.5714
+     },
+     "without": {
+      "n": 61,
+      "resolved": 31,
+      "rate": 0.5082
+     }
+    },
+    "psf/requests": {
+     "with": {
+      "n": 0,
+      "resolved": 0,
+      "rate": null
+     },
+     "without": {
+      "n": 13,
+      "resolved": 12,
+      "rate": 0.9231
+     }
+    },
+    "unknown": {
+     "with": {
+      "n": 0,
+      "resolved": 0,
+      "rate": null
+     },
+     "without": {
+      "n": 0,
+      "resolved": 0,
+      "rate": null
+     }
+    }
+   }
+  },
+  {
+   "name": "old_string_failure",
+   "description": "any edit_file failed with old_string not found",
+   "with": {
+    "n": 16,
+    "resolved": 4,
+    "rate": 0.25
+   },
+   "without": {
+    "n": 163,
+    "resolved": 73,
+    "rate": 0.4479
+   },
+   "risk_difference_pp": -19.8,
+   "fisher_p": 0.1857,
+   "localizable": true,
+   "within_task": {
+    "tasks_with_both": 9,
+    "signature_better": 2,
+    "signature_worse": 2,
+    "tie": 5
+   },
+   "per_repo": {
+    "Textualize/rich": {
+     "with": {
+      "n": 9,
+      "resolved": 3,
+      "rate": 0.3333
+     },
+     "without": {
+      "n": 86,
+      "resolved": 25,
+      "rate": 0.2907
+     }
+    },
+    "encode/httpx": {
+     "with": {
+      "n": 1,
+      "resolved": 1,
+      "rate": 1.0
+     },
+     "without": {
+      "n": 2,
+      "resolved": 1,
+      "rate": 0.5
+     }
+    },
+    "fastapi/fastapi": {
+     "with": {
+      "n": 6,
+      "resolved": 0,
+      "rate": 0.0
+     },
+     "without": {
+      "n": 62,
+      "resolved": 35,
+      "rate": 0.5645
+     }
+    },
+    "psf/requests": {
+     "with": {
+      "n": 0,
+      "resolved": 0,
+      "rate": null
+     },
+     "without": {
+      "n": 13,
+      "resolved": 12,
+      "rate": 0.9231
+     }
+    },
+    "unknown": {
+     "with": {
+      "n": 0,
+      "resolved": 0,
+      "rate": null
+     },
+     "without": {
+      "n": 0,
+      "resolved": 0,
+      "rate": null
+     }
+    }
+   }
+  },
+  {
+   "name": "budget_exhausted",
+   "description": "the 28-call budget was exhausted",
+   "with": {
+    "n": 23,
+    "resolved": 1,
+    "rate": 0.0435
+   },
+   "without": {
+    "n": 156,
+    "resolved": 76,
+    "rate": 0.4872
+   },
+   "risk_difference_pp": -44.4,
+   "fisher_p": 0.0,
+   "localizable": false,
+   "within_task": {
+    "tasks_with_both": 10,
+    "signature_better": 0,
+    "signature_worse": 2,
+    "tie": 8
+   },
+   "per_repo": {
+    "Textualize/rich": {
+     "with": {
+      "n": 15,
+      "resolved": 0,
+      "rate": 0.0
+     },
+     "without": {
+      "n": 80,
+      "resolved": 28,
+      "rate": 0.35
+     }
+    },
+    "encode/httpx": {
+     "with": {
+      "n": 0,
+      "resolved": 0,
+      "rate": null
+     },
+     "without": {
+      "n": 3,
+      "resolved": 2,
+      "rate": 0.6667
+     }
+    },
+    "fastapi/fastapi": {
+     "with": {
+      "n": 7,
+      "resolved": 0,
+      "rate": 0.0
+     },
+     "without": {
+      "n": 61,
+      "resolved": 35,
+      "rate": 0.5738
+     }
+    },
+    "psf/requests": {
+     "with": {
+      "n": 1,
+      "resolved": 1,
+      "rate": 1.0
+     },
+     "without": {
+      "n": 12,
+      "resolved": 11,
+      "rate": 0.9167
+     }
+    },
+    "unknown": {
+     "with": {
+      "n": 0,
+      "resolved": 0,
+      "rate": null
+     },
+     "without": {
+      "n": 0,
+      "resolved": 0,
+      "rate": null
+     }
+    }
+   }
+  },
+  {
+   "name": "no_submit",
+   "description": "the trace contains no submit_patch call",
+   "with": {
+    "n": 39,
+    "resolved": 4,
+    "rate": 0.1026
+   },
+   "without": {
+    "n": 140,
+    "resolved": 73,
+    "rate": 0.5214
+   },
+   "risk_difference_pp": -41.9,
+   "fisher_p": 0.0,
+   "localizable": false,
+   "within_task": {
+    "tasks_with_both": 12,
+    "signature_better": 1,
+    "signature_worse": 2,
+    "tie": 9
+   },
+   "per_repo": {
+    "Textualize/rich": {
+     "with": {
+      "n": 30,
+      "resolved": 2,
+      "rate": 0.0667
+     },
+     "without": {
+      "n": 65,
+      "resolved": 26,
+      "rate": 0.4
+     }
+    },
+    "encode/httpx": {
+     "with": {
+      "n": 0,
+      "resolved": 0,
+      "rate": null
+     },
+     "without": {
+      "n": 3,
+      "resolved": 2,
+      "rate": 0.6667
+     }
+    },
+    "fastapi/fastapi": {
+     "with": {
+      "n": 9,
+      "resolved": 2,
+      "rate": 0.2222
+     },
+     "without": {
+      "n": 59,
+      "resolved": 33,
+      "rate": 0.5593
+     }
+    },
+    "psf/requests": {
+     "with": {
+      "n": 0,
+      "resolved": 0,
+      "rate": null
+     },
+     "without": {
+      "n": 13,
+      "resolved": 12,
+      "rate": 0.9231
+     }
+    },
+    "unknown": {
+     "with": {
+      "n": 0,
+      "resolved": 0,
+      "rate": null
+     },
+     "without": {
+      "n": 0,
+      "resolved": 0,
+      "rate": null
+     }
+    }
+   }
+  },
+  {
+   "name": "empty_patch",
+   "description": "the recorded agent patch is empty",
+   "with": {
+    "n": 20,
+    "resolved": 0,
+    "rate": 0.0
+   },
+   "without": {
+    "n": 159,
+    "resolved": 77,
+    "rate": 0.4843
+   },
+   "risk_difference_pp": -48.4,
+   "fisher_p": 0.0,
+   "localizable": false,
+   "within_task": {
+    "tasks_with_both": 11,
+    "signature_better": 0,
+    "signature_worse": 3,
+    "tie": 8
+   },
+   "per_repo": {
+    "Textualize/rich": {
+     "with": {
+      "n": 18,
+      "resolved": 0,
+      "rate": 0.0
+     },
+     "without": {
+      "n": 77,
+      "resolved": 28,
+      "rate": 0.3636
+     }
+    },
+    "encode/httpx": {
+     "with": {
+      "n": 0,
+      "resolved": 0,
+      "rate": null
+     },
+     "without": {
+      "n": 3,
+      "resolved": 2,
+      "rate": 0.6667
+     }
+    },
+    "fastapi/fastapi": {
+     "with": {
+      "n": 2,
+      "resolved": 0,
+      "rate": 0.0
+     },
+     "without": {
+      "n": 66,
+      "resolved": 35,
+      "rate": 0.5303
+     }
+    },
+    "psf/requests": {
+     "with": {
+      "n": 0,
+      "resolved": 0,
+      "rate": null
+     },
+     "without": {
+      "n": 13,
+      "resolved": 12,
+      "rate": 0.9231
+     }
+    },
+    "unknown": {
+     "with": {
+      "n": 0,
+      "resolved": 0,
+      "rate": null
+     },
+     "without": {
+      "n": 0,
+      "resolved": 0,
+      "rate": null
+     }
+    }
+   }
+  },
+  {
+   "name": "repeated_call",
+   "description": "the exact same tool call was issued more than once",
+   "with": {
+    "n": 146,
+    "resolved": 72,
+    "rate": 0.4932
+   },
+   "without": {
+    "n": 33,
+    "resolved": 5,
+    "rate": 0.1515
+   },
+   "risk_difference_pp": 34.2,
+   "fisher_p": 0.0003,
+   "localizable": false,
+   "within_task": {
+    "tasks_with_both": 21,
+    "signature_better": 4,
+    "signature_worse": 1,
+    "tie": 16
+   },
+   "per_repo": {
+    "Textualize/rich": {
+     "with": {
+      "n": 73,
+      "resolved": 26,
+      "rate": 0.3562
+     },
+     "without": {
+      "n": 22,
+      "resolved": 2,
+      "rate": 0.0909
+     }
+    },
+    "encode/httpx": {
+     "with": {
+      "n": 2,
+      "resolved": 2,
+      "rate": 1.0
+     },
+     "without": {
+      "n": 1,
+      "resolved": 0,
+      "rate": 0.0
+     }
+    },
+    "fastapi/fastapi": {
+     "with": {
+      "n": 59,
+      "resolved": 32,
+      "rate": 0.5424
+     },
+     "without": {
+      "n": 9,
+      "resolved": 3,
+      "rate": 0.3333
+     }
+    },
+    "psf/requests": {
+     "with": {
+      "n": 12,
+      "resolved": 12,
+      "rate": 1.0
+     },
+     "without": {
+      "n": 1,
+      "resolved": 0,
+      "rate": 0.0
+     }
+    },
+    "unknown": {
+     "with": {
+      "n": 0,
+      "resolved": 0,
+      "rate": null
+     },
+     "without": {
+      "n": 0,
+      "resolved": 0,
+      "rate": null
+     }
+    }
+   }
+  },
+  {
+   "name": "repeated_failed_edit",
+   "description": "the exact same failing old_string was attempted more than once",
+   "with": {
+    "n": 3,
+    "resolved": 0,
+    "rate": 0.0
+   },
+   "without": {
+    "n": 176,
+    "resolved": 77,
+    "rate": 0.4375
+   },
+   "risk_difference_pp": -43.8,
+   "fisher_p": 0.2605,
+   "localizable": true,
+   "within_task": {
+    "tasks_with_both": 0,
+    "signature_better": 0,
+    "signature_worse": 0,
+    "tie": 0
+   },
+   "per_repo": {
+    "Textualize/rich": {
+     "with": {
+      "n": 0,
+      "resolved": 0,
+      "rate": null
+     },
+     "without": {
+      "n": 95,
+      "resolved": 28,
+      "rate": 0.2947
+     }
+    },
+    "encode/httpx": {
+     "with": {
+      "n": 0,
+      "resolved": 0,
+      "rate": null
+     },
+     "without": {
+      "n": 3,
+      "resolved": 2,
+      "rate": 0.6667
+     }
+    },
+    "fastapi/fastapi": {
+     "with": {
+      "n": 3,
+      "resolved": 0,
+      "rate": 0.0
+     },
+     "without": {
+      "n": 65,
+      "resolved": 35,
+      "rate": 0.5385
+     }
+    },
+    "psf/requests": {
+     "with": {
+      "n": 0,
+      "resolved": 0,
+      "rate": null
+     },
+     "without": {
+      "n": 13,
+      "resolved": 12,
+      "rate": 0.9231
+     }
+    },
+    "unknown": {
+     "with": {
+      "n": 0,
+      "resolved": 0,
+      "rate": null
+     },
+     "without": {
+      "n": 0,
+      "resolved": 0,
+      "rate": null
+     }
+    }
+   }
+  }
+ ],
+ "notes": [
+  "Trace-only screen; no weights, logits, or forward pass were used.",
+  "Deduplicated by trace content hash.",
+  "A signature is not a causal target just because its resolution rate is lower.",
+  "The trace format stores parsed tool calls, not raw token continuations."
+ ],
+ "screen": {
+  "candidate_signatures": [],
+  "recommend_31b_weight_edit": false,
+  "reason": "No signature both lowers resolution and is consistently worse within the same task; the strongest trace-only failures are recoverable syntax/planning events, not a demonstrated single direction."
+ }
+}

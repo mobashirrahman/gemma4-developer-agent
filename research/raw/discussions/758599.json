@@ -1,0 +1,24 @@
+{
+  "topic": {
+    "id": 758599,
+    "title": "Submission stuck in \"Notebook Running\" for 3 days, blocking all new submissions (ID 58169362)",
+    "url": "/competitions/gemma-4-developer-agent/discussion/758599",
+    "postDate": "2026-11-12T16:29:40.346883100Z",
+    "authorName": "cryptozenith",
+    "authorUrl": "https://www.kaggle.com/cryptozenith",
+    "votes": 3,
+    "commentCount": 1,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Our submission 58169362 to gemma-4-developer-agent was created on 2026-11-09 at 15:53 UTC and still shows \"Notebook Running\". The run limit is 12 hours. The Submissions page offers no way to cancel it.</p>\n<p>While it is pending, every new submission is rejected. CreateSubmission returns HTTP 400 FAILED_PRECONDITION: \"Submission not allowed: Your team already has 1 pending submissions; please wait for one to finish scoring.\" (last seen 2026-11-12, 16:28 UTC).</p>\n<p>Could you cancel or fail submission 58169362 so we can submit again? For your diagnosis: that bundle allowed up to 8 minutes per task, so the run may have exceeded the 12-hour limit without being terminated. Our current bundles use 4.5 minutes.</p>"
+  },
+  "comments": [
+    {
+      "id": 3554623,
+      "authorName": "wei pei xuan",
+      "postDate": "2026-11-13T10:01:43.153Z",
+      "content": "<p>Same problem, also a November 9 submission.</p>\n<p>Team: ubiluby\nSubmitted: 2026-11-09 15:07:36 UTC\nStatus: PENDING (\"Notebook Running\") for ~96 hours. No score, no terminal error.\nThe Submissions page offers no cancel or withdraw action.</p>\n<p>While it is pending, every new submission is rejected:\n400 FAILED_PRECONDITION: \"Your team already has 1 pending submissions;\nplease wait for one to finish scoring.\"</p>\n<p>The bundle is config-only (agent.yaml + one prompt + sampling.yaml + one skill\nwith two Python scripts, no adapters), 5 minutes per task, validated against the\ncurrent wheelhouse. Others report the same, and my own earlier submissions on\n2026-10-26, 11-01, 11-03 and 11-04 all completed normally, so this looks\nspecific to the November 9 wave.</p>\n<p>Could this submission be cancelled or failed so the daily slot can be reused, or\nincluded in a rerun? It also looks like the 12h run limit was not enforced here.</p>"
+    }
+  ],
+  "next_page_token": ""
+}

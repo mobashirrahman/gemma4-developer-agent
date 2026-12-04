@@ -1,0 +1,24 @@
+{
+  "topic": {
+    "id": 758547,
+    "title": "Skill-only bundle scores 0.00 on the leaderboard but resolves tasks in the harness's Docker mode locally. Do skill scripts run on the scorer?",
+    "url": "/competitions/gemma-4-developer-agent/discussion/758547",
+    "postDate": "2026-11-12T14:58:15.757500200Z",
+    "authorName": "Chris",
+    "authorUrl": "https://www.kaggle.com/clanevil",
+    "votes": 1,
+    "commentCount": 1,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Hi <a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a>,</p>\n<p>Two of our submissions use one skill script as the agent's only tool besides <code>submit_patch</code> and <code>get_status</code> (a 190 KB standard-library Python script, called through <code>run_skill_script</code>). Both finished COMPLETE with a public score of 0.00. Our tool-based bundles score 0.13 to 0.17.</p>\n<p>Locally the same bundle resolves about 40% of the public tasks in the subprocess sandbox. It also resolves tasks with <code>swegemma eval --sandbox docker</code> on an image built from the competition's <code>Dockerfile.sandbox</code> (swegemma 0.2.11), including when we force the harness's fallback file-copy paths.</p>\n<p>Could you confirm whether <code>run_skill_script</code> executes in the scoring environment as it does in the public harness's Docker mode? Is there any known difference (file copy into the container, size of the script, gVisor) that would make a skill script return nothing there?</p>\n<p>Thanks!</p>"
+  },
+  "comments": [
+    {
+      "id": 3554256,
+      "authorName": "GabrielOchoa619",
+      "postDate": "2026-11-12T19:38:00.540Z",
+      "content": "<p>we also rely on run_skill_script to install a helper. Could the staff confirm whether skill scripts execute in the scorer’s Docker sandbox?”</p>"
+    }
+  ],
+  "next_page_token": ""
+}

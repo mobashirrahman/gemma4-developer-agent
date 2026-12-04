@@ -1,0 +1,16 @@
+{
+  "topic": {
+    "id": 752490,
+    "title": "Scorer sandbox/runtime parity and traceback request for unchanged 31B baseline",
+    "url": "/competitions/gemma-4-developer-agent/discussion/752490",
+    "postDate": "2026-10-25T05:02:48.175819Z",
+    "authorName": "Sukhendu Sain",
+    "authorUrl": "https://www.kaggle.com/ssain18",
+    "votes": 1,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Hi <a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a>,</p>\n<p>Could you help us close a few public-starter-to-scorer compatibility gaps?</p>\n<p>Our unchanged four-file gemma-4-31b-it-qat-w4a16-ct agent, without LoRA or custom Python, scored 0.17 in submission 57048083. Byte-identical reruns 57470232 and 57517887 later ended with an unhandled notebook exception and no score. Their exposed episode lists were empty. Archive SHA-256 starts 1cb73986bd9ad168.</p>\n<p>A private Kaggle GPU diagnostic now completes: the same baseline compiles, starts the model, executes native tools, passes all six empty/reference verification controls, and solves 2/3 audited public tasks. This uses starter v3's notebook image, wheelhouse v31, model /2, four L4s, TP4, gpu_memory_utilization=0.90, context32768 and VLLM_MEMORY_PROFILER_ESTIMATE_CUDAGRAPHS=1. Agent limits remain 8min/28tools/80turns, command240s and verifier300s.</p>\n<p>We recognize an important limitation: our diagnostic follows the starter's Python3.12 subprocess backend and adds repository-source import precedence. The published Dockerfiles specify Python3.13; the subprocess backend skips editable installation and test-dependency setup. These diagnostic additions are outside the scored ZIP. We are not claiming that 2/3 predicts hidden performance or that those earlier exceptions are fixed.</p>\n<p>Could you please clarify:</p>\n<ol>\n<li>What backend, Python version and sandbox image digest does each scoring phase currently use? Does the starter's same-configuration statement cover task setup as well as model serving?</li>\n<li>What is the supported way to reproduce repository dependency installation and src-layout import precedence? Is there a scorer-equivalent public CPU verification image or command?</li>\n<li>Does the deployed scorer use the current v31 core wheel artifacts, and what task concurrency, container resource limits and overall runtime limit apply?</li>\n<li>Could you inspect 57470232/57517887 and share the failing stage and exception traceback, with hidden task details redacted?</li>\n</ol>\n<p>The unchanged baseline was submitted again as 57616148 on October25 after this diagnostic; it was still pending at our last check. We can provide source/configuration hashes and diagnostic logs privately if useful. No hidden problems, tests or solutions are requested.</p>\n<p>Thank you.</p>"
+  },
+  "comments": [],
+  "next_page_token": ""
+}

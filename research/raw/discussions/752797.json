@@ -1,0 +1,30 @@
+{
+  "topic": {
+    "id": 752797,
+    "title": "Lora finetuning",
+    "url": "/competitions/gemma-4-developer-agent/discussion/752797",
+    "postDate": "2026-10-26T11:01:52.467815200Z",
+    "authorName": "yashraj2308",
+    "authorUrl": "https://www.kaggle.com/yashraj2308",
+    "votes": 1,
+    "commentCount": 2,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Does lora finetuning actually improve modals perfomance ..iam unable to get past the score of 0.05 tried multiple variations of Qlora + GRPO + AVSPO</p>"
+  },
+  "comments": [
+    {
+      "id": 3544990,
+      "authorName": "Timothy Sigafoos",
+      "postDate": "2026-10-26T16:16:17.240Z",
+      "content": "<p>I have had little to no change outside of noise using various adapters different data sets etc. Are others having a similar experience? (both on 31B and E4B</p>"
+    },
+    {
+      "id": 3544846,
+      "authorName": "VELVRIN",
+      "postDate": "2026-10-26T11:45:24.780Z",
+      "content": "<p>have you tried smaller models ?</p>"
+    }
+  ],
+  "next_page_token": ""
+}

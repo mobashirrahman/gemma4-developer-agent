@@ -1,0 +1,625 @@
+[
+  {
+    "ref": "ppksamy/getting-started-gemma-4-developer-agent-37765b",
+    "title": "Getting Started - Gemma 4 Developer Agent 37765b",
+    "author": "P.Priyadarshan",
+    "lastRunTime": "2026-11-14T12:00:43.467Z"
+  },
+  {
+    "ref": "flexonafft/gemma-4-budget-aware-coding-agent-lean-conte",
+    "title": "Gemma 4 | Budget-Aware Coding Agent: Lean Conte",
+    "author": "Igor Zharov",
+    "lastRunTime": "2026-11-14T10:41:45.553Z"
+  },
+  {
+    "ref": "sonalkhairnar/getting-started-gemma-4-developer-agent",
+    "title": "Getting Started - Gemma 4 Developer Agent",
+    "author": "Sonal Khairnar",
+    "lastRunTime": "2026-11-14T10:15:05.067Z"
+  },
+  {
+    "ref": "lnguynxinh2431/zaic-lm-e-221-linattn-syn-fit-smoke",
+    "title": "zaic-lm-e-221-linattn-syn-fit-smoke",
+    "author": "L\u01b0\u01a1ngUy\u00eanxinh2431",
+    "lastRunTime": "2026-11-14T09:52:06.527Z"
+  },
+  {
+    "ref": "honghien123/zaic-lm-e-201-asr-turbo-smoke",
+    "title": "zaic-lm-e-201-asr-turbo-smoke",
+    "author": "HongHien123",
+    "lastRunTime": "2026-11-14T09:51:24.973Z"
+  },
+  {
+    "ref": "fdih04/zaic-lm-e-220-linattn-lora-all-smoke",
+    "title": "zaic-lm-e-220-linattn-lora-all-smoke",
+    "author": "FDih04",
+    "lastRunTime": "2026-11-14T09:48:33.507Z"
+  },
+  {
+    "ref": "khesng/zaic-lm-e-200-asr-recipe-smoke",
+    "title": "zaic-lm-e-200-asr-recipe-smoke",
+    "author": "Kh\u1ecfe S\u1ed1ng",
+    "lastRunTime": "2026-11-14T09:48:33.477Z"
+  },
+  {
+    "ref": "nabi1912/zaic-lm-e-219-linattn-lora-fit-smoke",
+    "title": "zaic-lm-e-219-linattn-lora-fit-smoke",
+    "author": "Kh\u00e1nh B\u00f9i",
+    "lastRunTime": "2026-11-14T09:48:33.430Z"
+  },
+  {
+    "ref": "xuti1224/zaic-dm-e-256a-react-k4-p1-smoke",
+    "title": "zaic-dm-e-256a-react-k4-p1-smoke",
+    "author": "X\u1ec9u T\u00e0i",
+    "lastRunTime": "2026-11-14T09:40:35.240Z"
+  },
+  {
+    "ref": "cmtin12234/zaic-dm-e-255a-react-fp8-p1-smoke",
+    "title": "zaic-dm-e-255a-react-fp8-p1-smoke",
+    "author": "C\u1ea9m Ti\u00ean 12234",
+    "lastRunTime": "2026-11-14T09:40:00.420Z"
+  },
+  {
+    "ref": "tchaam/zaic-lm-e-230-oracle-dtype-4ep-smoke",
+    "title": "zaic-lm-e-230-oracle-dtype-4ep-smoke",
+    "author": "Tram Chau",
+    "lastRunTime": "2026-11-14T09:37:39.130Z"
+  },
+  {
+    "ref": "honghien123/zaic-dm-e-254b-stack-vllm032-smoke",
+    "title": "zaic-dm-e-254b-stack-vllm032-smoke",
+    "author": "HongHien123",
+    "lastRunTime": "2026-11-14T09:16:48.397Z"
+  },
+  {
+    "ref": "leehien12/zaic-dm-e-254a-stack-docker-smoke",
+    "title": "zaic-dm-e-254a-stack-docker-smoke",
+    "author": "Hien Le",
+    "lastRunTime": "2026-11-14T07:42:10.070Z"
+  },
+  {
+    "ref": "ndvntd/zaic-dm-e-252a-fix4-p2",
+    "title": "zaic-dm-e-252a-fix4-p2",
+    "author": "ND_VN_TD",
+    "lastRunTime": "2026-11-14T07:12:49.197Z"
+  },
+  {
+    "ref": "vandatvo/zaic-dm-e-252a-fix4-p1",
+    "title": "zaic-dm-e-252a-fix4-p1",
+    "author": "Van Dat Vo",
+    "lastRunTime": "2026-11-14T07:12:44.217Z"
+  },
+  {
+    "ref": "allankipruto/getting-started-gemma-4-developer-agent",
+    "title": "Getting Started - Gemma 4 Developer Agent",
+    "author": "Allan Kipruto",
+    "lastRunTime": "2026-11-14T07:06:43.413Z"
+  },
+  {
+    "ref": "xiaoazuzong/g4-tpu-lora-train-e4b3",
+    "title": "g4-tpu-lora-train-e4b3",
+    "author": "NineThree",
+    "lastRunTime": "2026-11-14T06:53:43.713Z"
+  },
+  {
+    "ref": "vandatvo/zaic-dm-e-252a-fix4-p1-smoke",
+    "title": "zaic-dm-e-252a-fix4-p1-smoke",
+    "author": "Van Dat Vo",
+    "lastRunTime": "2026-11-14T06:47:38.990Z",
+    "totalVotes": 1
+  },
+  {
+    "ref": "leehien12/zaic-lm-e-192b-ctrl-e177-4ep",
+    "title": "zaic-lm-e-192b-ctrl-e177-4ep",
+    "author": "Hien Le",
+    "lastRunTime": "2026-11-14T06:42:31.230Z"
+  },
+  {
+    "ref": "honghiendeptrai/zaic-lm-e-192-prompt-match-4ep",
+    "title": "zaic-lm-e-192-prompt-match-4ep",
+    "author": "Hi\u00ean H\u1ed3ng",
+    "lastRunTime": "2026-11-14T06:40:37.607Z"
+  },
+  {
+    "ref": "xuti1224/zaic-dm-e-251b-public-react-k1",
+    "title": "zaic-dm-e-251b-public-react-k1",
+    "author": "X\u1ec9u T\u00e0i",
+    "lastRunTime": "2026-11-14T06:24:21.660Z"
+  },
+  {
+    "ref": "xuti1224/zaic-dm-e-251a-react-full-k1-p3",
+    "title": "zaic-dm-e-251a-react-full-k1-p3",
+    "author": "X\u1ec9u T\u00e0i",
+    "lastRunTime": "2026-11-14T06:23:53.033Z"
+  },
+  {
+    "ref": "cmtin12234/zaic-dm-e-251a-react-full-k1-p2",
+    "title": "zaic-dm-e-251a-react-full-k1-p2",
+    "author": "C\u1ea9m Ti\u00ean 12234",
+    "lastRunTime": "2026-11-14T06:22:48.523Z"
+  },
+  {
+    "ref": "cmtin12234/zaic-dm-e-251a-react-full-k1-p1",
+    "title": "zaic-dm-e-251a-react-full-k1-p1",
+    "author": "C\u1ea9m Ti\u00ean 12234",
+    "lastRunTime": "2026-11-14T06:20:40.627Z"
+  },
+  {
+    "ref": "hstraw/zaic-dm-e-252c-public-fix4-smoke",
+    "title": "zaic-dm-e-252c-public-fix4-smoke",
+    "author": "HStraw",
+    "lastRunTime": "2026-11-14T06:15:03.580Z",
+    "totalVotes": 2
+  },
+  {
+    "ref": "nhtanhh/zaic-lm-e-193-fulltrain-prompt-match-smoke",
+    "title": "zaic-lm-e-193-fulltrain-prompt-match-smoke",
+    "author": "Nh\u1eadt Anhh",
+    "lastRunTime": "2026-11-14T06:08:19.737Z",
+    "totalVotes": 1
+  },
+  {
+    "ref": "leehien12/zaic-lm-e-192b-ctrl-e177-4ep-smoke",
+    "title": "zaic-lm-e-192b-ctrl-e177-4ep-smoke",
+    "author": "Hien Le",
+    "lastRunTime": "2026-11-14T06:07:48.120Z",
+    "totalVotes": 1
+  },
+  {
+    "ref": "honghiendeptrai/zaic-lm-e-192-prompt-match-4ep-smoke",
+    "title": "zaic-lm-e-192-prompt-match-4ep-smoke",
+    "author": "Hi\u00ean H\u1ed3ng",
+    "lastRunTime": "2026-11-14T06:07:41.153Z",
+    "totalVotes": 2
+  },
+  {
+    "ref": "cmtin12234/zaic-dm-e-251a-react-full-k1-p1-smoke",
+    "title": "zaic-dm-e-251a-react-full-k1-p1-smoke",
+    "author": "C\u1ea9m Ti\u00ean 12234",
+    "lastRunTime": "2026-11-14T06:02:51.553Z",
+    "totalVotes": 1
+  },
+  {
+    "ref": "adilshamim8/the-gemma-4-developer-agent-101",
+    "title": "The Gemma 4 Developer Agent - 101",
+    "author": "Adil Shamim",
+    "lastRunTime": "2026-11-14T05:57:37.620Z",
+    "totalVotes": 10
+  },
+  {
+    "ref": "jorgerome/gemmagraph-agent",
+    "title": "GemmaGraph-Agent",
+    "author": "Jorge Romero",
+    "lastRunTime": "2026-11-14T05:10:40.317Z",
+    "totalVotes": 1
+  },
+  {
+    "ref": "seanconnolly/gemma-4-developer-agent-v1",
+    "title": "Gemma 4 Developer Agent v1",
+    "author": "Sean Connolly",
+    "lastRunTime": "2026-11-14T04:40:38.147Z"
+  },
+  {
+    "ref": "sonminh1/zaic-lm-e-191-public-e184",
+    "title": "zaic-lm-e-191-public-e184",
+    "author": "S\u01a1n \u0110\u1eb7ng Minh",
+    "lastRunTime": "2026-11-14T04:16:40.073Z"
+  },
+  {
+    "ref": "fdih04/zaic-lm-e-190-public-e187",
+    "title": "zaic-lm-e-190-public-e187",
+    "author": "FDih04",
+    "lastRunTime": "2026-11-14T04:16:19.903Z"
+  },
+  {
+    "ref": "honghiendeptrai/zaic-lm-e-189-public-e186",
+    "title": "zaic-lm-e-189-public-e186",
+    "author": "Hi\u00ean H\u1ed3ng",
+    "lastRunTime": "2026-11-14T04:16:00.803Z"
+  },
+  {
+    "ref": "leehien12/zaic-lm-e-188-public-e185",
+    "title": "zaic-lm-e-188-public-e185",
+    "author": "Hien Le",
+    "lastRunTime": "2026-11-14T04:15:42.173Z",
+    "totalVotes": 2
+  },
+  {
+    "ref": "boristown/gemma-4-e2b-lora-fine-tuning-swe-agent-baseline",
+    "title": "Gemma 4 E2B LoRA Fine-Tuning & SWE-Agent Baseline",
+    "author": "\u6697\u9ed1AGI",
+    "lastRunTime": "2026-11-14T01:31:31.367Z",
+    "totalVotes": 67
+  },
+  {
+    "ref": "ccuuuuy/lb-0-22-4-config-files-no-training",
+    "title": "LB 0.22 | 4 config files, no training",
+    "author": "Dante",
+    "lastRunTime": "2026-11-14T01:10:20.617Z"
+  },
+  {
+    "ref": "ryanholbrook/gemma-4-developer-agent-small-model-leaderboard",
+    "title": "Gemma 4 Developer Agent Small Model Leaderboard",
+    "author": "Ryan Holbrook",
+    "lastRunTime": "2026-11-13T23:54:56.487Z",
+    "totalVotes": 88
+  },
+  {
+    "ref": "waqarahmedsheets/getting-started-gemma-4-developer-agent",
+    "title": "Getting Started - Gemma 4 Developer Agent",
+    "author": "Waqar Ahmed",
+    "lastRunTime": "2026-11-13T21:40:03.940Z"
+  },
+  {
+    "ref": "denpugovkin/gemma-4-repair-lab-compare-before-you-submit",
+    "title": "Gemma 4 Repair Lab: Compare Before You Submit",
+    "author": "Den Pugovkin",
+    "lastRunTime": "2026-11-13T21:37:40.440Z",
+    "totalVotes": 75
+  },
+  {
+    "ref": "evgendvorkin/can-gemma-4-become-a-software-engineer",
+    "title": "\ud83d\udc08\u200d\u2b1b Can Gemma 4 Become a Software Engineer?",
+    "author": "\u0414\u0432\u043e\u0440\u043a\u0438\u043d \u0415\u0432\u0433\u0435\u043d\u0438\u0439 \u0412\u043b\u0430\u0434\u0438\u043c\u0438\u0440\u043e\u0432\u0438\u0447",
+    "lastRunTime": "2026-11-13T21:28:27.700Z",
+    "totalVotes": 32
+  },
+  {
+    "ref": "crsuthikshnkumar/gemma4-testgraph-ai-code-comp-crsk",
+    "title": "Gemma4_TestGraph-AI_Code_Comp_CRSK",
+    "author": "C R Suthikshn Kumar",
+    "lastRunTime": "2026-11-13T16:09:10.380Z",
+    "totalVotes": 2
+  },
+  {
+    "ref": "sachchidanandadaki/gemma4-skill-agent",
+    "title": "Gemma4 skill agent",
+    "author": "Sachidanand",
+    "lastRunTime": "2026-11-13T15:17:09.610Z"
+  },
+  {
+    "ref": "leehien12/zaic-lm-e-187-fulltrain-12ep",
+    "title": "zaic-lm-e-187-fulltrain-12ep",
+    "author": "Hien Le",
+    "lastRunTime": "2026-11-13T15:09:50.100Z"
+  },
+  {
+    "ref": "wennni/notebookc4a334f923",
+    "title": "notebookc4a334f923",
+    "author": "Wennni",
+    "lastRunTime": "2026-11-13T15:00:23.940Z"
+  },
+  {
+    "ref": "cmtin12234/zaic-lm-e-184-fulltrain-syn-4ep",
+    "title": "zaic-lm-e-184-fulltrain-syn-4ep",
+    "author": "C\u1ea9m Ti\u00ean 12234",
+    "lastRunTime": "2026-11-13T14:57:12.943Z"
+  },
+  {
+    "ref": "nabi1912/zaic-dm-e-236b-shift-resolver2",
+    "title": "zaic-dm-e-236b-shift-resolver2",
+    "author": "Kh\u00e1nh B\u00f9i",
+    "lastRunTime": "2026-11-13T14:57:10.867Z"
+  },
+  {
+    "ref": "khesng/zaic-dm-e-236a-shift-champion",
+    "title": "zaic-dm-e-236a-shift-champion",
+    "author": "Kh\u1ecfe S\u1ed1ng",
+    "lastRunTime": "2026-11-13T14:54:14.853Z"
+  },
+  {
+    "ref": "tchaam/zaic-dm-e-250a-react-canon2-p3",
+    "title": "zaic-dm-e-250a-react-canon2-p3",
+    "author": "Tram Chau",
+    "lastRunTime": "2026-11-13T14:52:45.913Z",
+    "totalVotes": 1
+  },
+  {
+    "ref": "sonminh1/zaic-dm-e-250a-react-canon2-p2",
+    "title": "zaic-dm-e-250a-react-canon2-p2",
+    "author": "S\u01a1n \u0110\u1eb7ng Minh",
+    "lastRunTime": "2026-11-13T14:52:03.177Z"
+  },
+  {
+    "ref": "fdih04/zaic-dm-e-250a-react-canon2-p1",
+    "title": "zaic-dm-e-250a-react-canon2-p1",
+    "author": "FDih04",
+    "lastRunTime": "2026-11-13T14:50:27.180Z"
+  },
+  {
+    "ref": "honghiendeptrai/zaic-lm-e-186-fulltrain-6ep",
+    "title": "zaic-lm-e-186-fulltrain-6ep",
+    "author": "Hi\u00ean H\u1ed3ng",
+    "lastRunTime": "2026-11-13T14:45:52.193Z"
+  },
+  {
+    "ref": "cmtin12234/zaic-lm-e-185-fulltrain-3ep",
+    "title": "zaic-lm-e-185-fulltrain-3ep",
+    "author": "C\u1ea9m Ti\u00ean 12234",
+    "lastRunTime": "2026-11-13T14:45:49.187Z",
+    "totalVotes": 1
+  },
+  {
+    "ref": "leehien12/zaic-lm-e-183-public-e177",
+    "title": "zaic-lm-e-183-public-e177",
+    "author": "Hien Le",
+    "lastRunTime": "2026-11-13T14:43:28.517Z"
+  },
+  {
+    "ref": "hstraw/zaic-lm-e-181-recipe-12ep",
+    "title": "zaic-lm-e-181-recipe-12ep",
+    "author": "HStraw",
+    "lastRunTime": "2026-11-13T13:51:07.790Z"
+  },
+  {
+    "ref": "xuti1224/zaic-lm-e-180-seed-14ep",
+    "title": "zaic-lm-e-180-seed-14ep",
+    "author": "X\u1ec9u T\u00e0i",
+    "lastRunTime": "2026-11-13T13:50:42.103Z"
+  },
+  {
+    "ref": "nhtanhh/zaic-lm-e-182-recipe-16ep",
+    "title": "zaic-lm-e-182-recipe-16ep",
+    "author": "Nh\u1eadt Anhh",
+    "lastRunTime": "2026-11-13T13:49:03.230Z"
+  },
+  {
+    "ref": "honghien123/zaic-dm-e-249d-public-canon3",
+    "title": "zaic-dm-e-249d-public-canon3",
+    "author": "HongHien123",
+    "lastRunTime": "2026-11-13T13:40:04.637Z"
+  },
+  {
+    "ref": "xuti1224/zaic-dm-e-249c-confirm-canon3",
+    "title": "zaic-dm-e-249c-confirm-canon3",
+    "author": "X\u1ec9u T\u00e0i",
+    "lastRunTime": "2026-11-13T13:40:01.387Z"
+  },
+  {
+    "ref": "vandatvo/zaic-dm-e-249a-canon3-p2",
+    "title": "zaic-dm-e-249a-canon3-p2",
+    "author": "Van Dat Vo",
+    "lastRunTime": "2026-11-13T13:39:55.320Z"
+  },
+  {
+    "ref": "tchaam/zaic-lm-e-179-public-e172",
+    "title": "zaic-lm-e-179-public-e172",
+    "author": "Tram Chau",
+    "lastRunTime": "2026-11-13T13:39:42.830Z"
+  },
+  {
+    "ref": "ndvntd/zaic-dm-e-249a-canon3-p1",
+    "title": "zaic-dm-e-249a-canon3-p1",
+    "author": "ND_VN_TD",
+    "lastRunTime": "2026-11-13T13:39:06.277Z"
+  },
+  {
+    "ref": "pablodiegoo/gemma-4-developer-agent-starter-notebook",
+    "title": "Gemma 4 Developer Agent Starter Notebook",
+    "author": "Pablo Diego Pereira",
+    "lastRunTime": "2026-11-13T13:14:54.383Z",
+    "totalVotes": 1
+  },
+  {
+    "ref": "pablodiegoo/gemma-4-developer-agent-paper-starter-notebook",
+    "title": "Gemma 4 Developer Agent Paper Starter Notebook",
+    "author": "Pablo Diego Pereira",
+    "lastRunTime": "2026-11-13T13:14:43.743Z",
+    "totalVotes": 12
+  },
+  {
+    "ref": "hstraw/zaic-dm-e-248a-public-canon2",
+    "title": "zaic-dm-e-248a-public-canon2",
+    "author": "HStraw",
+    "lastRunTime": "2026-11-13T12:41:58.193Z"
+  },
+  {
+    "ref": "tchaam/zaic-lm-e-178-public-e175",
+    "title": "zaic-lm-e-178-public-e175",
+    "author": "Tram Chau",
+    "lastRunTime": "2026-11-13T12:40:24.577Z"
+  },
+  {
+    "ref": "ziadsamer/fork-of-generation-all-shards-gpu",
+    "title": "Fork of generation - all shards - GPU",
+    "author": "ziad Samer",
+    "lastRunTime": "2026-11-13T09:13:27.157Z",
+    "totalVotes": 2
+  },
+  {
+    "ref": "allankipruto/getting-started-gemma-4-developer-agent-adedc9",
+    "title": "Getting Started - Gemma 4 Developer Agent adedc9",
+    "author": "Allan Kipruto",
+    "lastRunTime": "2026-11-13T08:49:33.900Z"
+  },
+  {
+    "ref": "hstraw/zaic-dm-e-247a-confirm-canon2",
+    "title": "zaic-dm-e-247a-confirm-canon2",
+    "author": "HStraw",
+    "lastRunTime": "2026-11-13T08:28:46.777Z"
+  },
+  {
+    "ref": "fdih04/zaic-dm-e-245b-canon2-think-p2",
+    "title": "zaic-dm-e-245b-canon2-think-p2",
+    "author": "FDih04",
+    "lastRunTime": "2026-11-13T08:26:46.063Z"
+  },
+  {
+    "ref": "ndvntd/zaic-dm-e-245b-canon2-think-p1",
+    "title": "zaic-dm-e-245b-canon2-think-p1",
+    "author": "ND_VN_TD",
+    "lastRunTime": "2026-11-13T08:26:36.047Z"
+  },
+  {
+    "ref": "khesng/zaic-lm-e-177-synth-4ep",
+    "title": "zaic-lm-e-177-synth-4ep",
+    "author": "Kh\u1ecfe S\u1ed1ng",
+    "lastRunTime": "2026-11-13T07:21:19.100Z"
+  },
+  {
+    "ref": "nabi1912/zaic-lm-e-176-capacity-4ep",
+    "title": "zaic-lm-e-176-capacity-4ep",
+    "author": "Kh\u00e1nh B\u00f9i",
+    "lastRunTime": "2026-11-13T07:20:55.627Z"
+  },
+  {
+    "ref": "nhtanhh/zaic-lm-e-175-fulltrain-4ep",
+    "title": "zaic-lm-e-175-fulltrain-4ep",
+    "author": "Nh\u1eadt Anhh",
+    "lastRunTime": "2026-11-13T07:20:25.047Z"
+  },
+  {
+    "ref": "sonminh1/zaic-lm-e-174-seed-4ep",
+    "title": "zaic-lm-e-174-seed-4ep",
+    "author": "S\u01a1n \u0110\u1eb7ng Minh",
+    "lastRunTime": "2026-11-13T07:19:59.720Z"
+  },
+  {
+    "ref": "adityasantoshtayde/notebook218863d971",
+    "title": "notebook218863d971",
+    "author": "Aditya santosh Tayde",
+    "lastRunTime": "2026-11-13T06:01:11.537Z"
+  },
+  {
+    "ref": "annhuu/zaic-lm-e-172-recipe-14ep",
+    "title": "zaic-lm-e-172-recipe-14ep",
+    "author": "Ann Huu",
+    "lastRunTime": "2026-11-13T04:08:11.817Z"
+  },
+  {
+    "ref": "tchaam/zaic-lm-e-171-recipe-10ep",
+    "title": "zaic-lm-e-171-recipe-10ep",
+    "author": "Tram Chau",
+    "lastRunTime": "2026-11-13T04:07:15.723Z"
+  },
+  {
+    "ref": "lnguynxinh2431/zaic-lm-e-170-recipe-6-8ep",
+    "title": "zaic-lm-e-170-recipe-6-8ep",
+    "author": "L\u01b0\u01a1ngUy\u00eanxinh2431",
+    "lastRunTime": "2026-11-13T04:06:04.757Z"
+  },
+  {
+    "ref": "spiritofvishwakarma/gemma4-agent2",
+    "title": "gemma4-agent2",
+    "author": "Aditya Vishwakarma",
+    "lastRunTime": "2026-11-13T03:09:20.517Z",
+    "totalVotes": 4
+  },
+  {
+    "ref": "vandatvo/zaic-lm-e-169-public-e168",
+    "title": "zaic-lm-e-169-public-e168",
+    "author": "Van Dat Vo",
+    "lastRunTime": "2026-11-13T03:08:54.587Z"
+  },
+  {
+    "ref": "vandatvo/zaic-dm-e-246a-public-canon",
+    "title": "zaic-dm-e-246a-public-canon",
+    "author": "Van Dat Vo",
+    "lastRunTime": "2026-11-13T03:02:14.180Z"
+  },
+  {
+    "ref": "fdih04/zaic-dm-e-245a-canon-think-p2",
+    "title": "zaic-dm-e-245a-canon-think-p2",
+    "author": "FDih04",
+    "lastRunTime": "2026-11-13T03:01:52.103Z"
+  },
+  {
+    "ref": "ndvntd/zaic-dm-e-245a-canon-think-p1",
+    "title": "zaic-dm-e-245a-canon-think-p1",
+    "author": "ND_VN_TD",
+    "lastRunTime": "2026-11-13T02:58:12.967Z"
+  },
+  {
+    "ref": "grandmastashake/getting-started-gemma-4-developer-agent",
+    "title": "Getting Started - Gemma 4 Developer Agent",
+    "author": "Alex Smith",
+    "lastRunTime": "2026-11-13T00:39:05.887Z"
+  },
+  {
+    "ref": "moralfish/workbench-agent-smoke-evidence",
+    "title": "Workbench agent smoke evidence",
+    "author": "Nedal Elghamry",
+    "lastRunTime": "2026-11-12T23:31:00.287Z",
+    "totalVotes": 1
+  },
+  {
+    "ref": "maestro/gemma-4-boosted-to-direct-qlora-sft-to-dpo",
+    "title": "Gemma 4 Boosted-to-Direct QLoRA SFT to DPO",
+    "author": "sudhanshu parashar",
+    "lastRunTime": "2026-11-12T23:28:03.780Z"
+  },
+  {
+    "ref": "maestro/gemma-4-strategy-bundle-submission-helper",
+    "title": "Gemma 4 Strategy Bundle Submission Helper",
+    "author": "sudhanshu parashar",
+    "lastRunTime": "2026-11-12T23:24:25.927Z"
+  },
+  {
+    "ref": "dheyeong/supporting-notebook",
+    "title": "supporting_notebook",
+    "author": "Dhe Yeong",
+    "lastRunTime": "2026-11-12T22:51:58.577Z"
+  },
+  {
+    "ref": "akmalshahbaz/what-prompt-compression-removes",
+    "title": "What Prompt Compression Removes",
+    "author": "Akmal Khan",
+    "lastRunTime": "2026-11-12T22:50:54.637Z",
+    "totalVotes": 1
+  },
+  {
+    "ref": "matsumotoarcade/sunrise-v1-01",
+    "title": "sunrise v1.01",
+    "author": "Takashi Sato",
+    "lastRunTime": "2026-11-12T22:49:36.393Z"
+  },
+  {
+    "ref": "kazeneko77/gemma-4-budget-aware-coding-agent-v2",
+    "title": "Gemma 4 | Budget - Aware Coding Agent v2",
+    "author": "Kazeneko",
+    "lastRunTime": "2026-11-12T22:34:39.113Z"
+  },
+  {
+    "ref": "vecnull/sigma-swe",
+    "title": "SIGMA-SWE",
+    "author": "VecNull",
+    "lastRunTime": "2026-11-12T22:19:01.957Z"
+  },
+  {
+    "ref": "jannetakankshaekka/gemma4-action-format-study-d",
+    "title": "Gemma4 action format study d",
+    "author": "Jannet Akanksha Ekka",
+    "lastRunTime": "2026-11-12T22:06:33.130Z"
+  },
+  {
+    "ref": "subhammohanty005/reproducible-experiment-notebook",
+    "title": "Reproducible Experiment Notebook",
+    "author": "Subham Mohanty005",
+    "lastRunTime": "2026-11-12T21:37:51.887Z"
+  },
+  {
+    "ref": "jannetakankshaekka/gemma4-action-format-study-b",
+    "title": "Gemma4 action format study b",
+    "author": "Jannet Akanksha Ekka",
+    "lastRunTime": "2026-11-12T21:27:56.137Z"
+  },
+  {
+    "ref": "jannetakankshaekka/gemma4-action-format-study-c",
+    "title": "Gemma4 action format study c",
+    "author": "Jannet Akanksha Ekka",
+    "lastRunTime": "2026-11-12T21:21:55.000Z"
+  },
+  {
+    "ref": "cosmicmagnetar/gemma-4-read-once-tag-layer",
+    "title": "Gemma 4 Read-Once Tag Layer",
+    "author": "cosmicMagnetar",
+    "lastRunTime": "2026-11-12T20:59:42.837Z",
+    "totalVotes": 1
+  },
+  {
+    "ref": "cosmicmagnetar/gemma-4-code-graph-localization",
+    "title": "Gemma 4 Code-Graph Localization",
+    "author": "cosmicMagnetar",
+    "lastRunTime": "2026-11-12T20:55:05.887Z"
+  }
+]

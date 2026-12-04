@@ -1,0 +1,19 @@
+{
+  "kernel": "mdmobashirrahman/gemma-4-e4b-weight-repair",
+  "version": 3,
+  "timeout_seconds": 10800,
+  "accelerator": "NvidiaL4",
+  "started_at_utc": "2026-11-05T08:17:00Z",
+  "manifest": "notebooks/e4b_weight_repair/manifest.json",
+  "scope": "Private training and paired practice evaluation, no public submission",
+  "prior_errors": {
+    "v1": "wheelhouse mount path differed in new notebook",
+    "v2": "mounted SFT dataset contained only 253 of the expected 507 windows; hash check stopped before training"
+  },
+  "baseline_e4b_v2": {
+    "resolved": 1,
+    "n": 24
+  },
+  "current_result": null,
+  "launch_time_precision": "Approximate minute, from the push session"
+}

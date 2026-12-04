@@ -1,0 +1,16 @@
+{
+  "topic": {
+    "id": 757782,
+    "title": "Exact wheelhouse and L4×4 runtime metadata for the Gemma 4 Developer Agent competition",
+    "url": "/competitions/gemma-4-developer-agent/discussion/757782",
+    "postDate": "2026-11-10T19:00:39.182416300Z",
+    "authorName": "Alvaro Camacho De Pass",
+    "authorUrl": "https://www.kaggle.com/acamachodepass",
+    "votes": -3,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Hello Kaggle Support,</p>\n<p>I’m preparing a private, internet-off L4×4 timing probe for the Gemma 4 Developer Agent competition. Before launching anything, could you provide the following two records or exact read-only links to them?</p>\n<p><strong>1. Competition wheelhouse.</strong> Which immutable version of metric/gemma-4-developer-agent-wheelhouse corresponds to Kaggle dataset-version ID 19987205, referenced by the competition starter notebook? Please provide the version number and a complete manifest with each member’s relative path, exact byte size, and SHA-256 hash.</p>\n<p><strong>2. L4×4 runtime image.</strong> For my private notebook acamachodepass/notebook1a1aeb7917, which immutable runtime image can I select for a competition-attached, internet-off L4×4 batch? Please provide the supported UI setting or CLI/API field and value, the corresponding image ID or digest, and the package and native-library inventory for that exact image. The key entries are Python, PyTorch and its CUDA build, TorchVision, TorchAudio, CUDA toolkit and runtime, NCCL, CUTLASS, and LiteLLM. Please distinguish versions pinned by the image from host-dependent details such as the NVIDIA driver and GPU allocation.</p>\n<p>If any of these records are unavailable or a field can only be confirmed after allocation, please indicate which ones. This is a metadata request only. Please leave the notebook and its settings as they are.</p>\n<p>Thank you,</p>"
+  },
+  "comments": [],
+  "next_page_token": ""
+}

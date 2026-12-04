@@ -1,0 +1,32 @@
+{
+  "topic": {
+    "id": 758972,
+    "title": "Eval in kernel is 3x slower than API, vLLM Config to optimise speed",
+    "url": "/competitions/gemma-4-developer-agent/discussion/758972",
+    "postDate": "2026-11-13T05:56:05.172645800Z",
+    "authorName": "Bharat",
+    "authorUrl": "https://www.kaggle.com/bharat0",
+    "votes": 1,
+    "commentCount": 2,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>I was using ollama's cloud for running the eval. When my credits are over, I tried kaggle kernel to do the eval and found that it is 3x slower. Below are the comparision.\n<img src=\"https://www.googleapis.com/download/storage/v1/b/kaggle-forum-message-attachments/o/inbox%2F2411334%2F2e070ec94eee5715ba5ede030d61cc9e%2FScreenshot%20from%202026-11-13%2011-17-12.png?generation=1794548969740849&amp;alt=media\" alt=\"\"> </p>\n<p>It looks like we can optimise the speed with some vLLM config changes.\n<img src=\"https://www.googleapis.com/download/storage/v1/b/kaggle-forum-message-attachments/o/inbox%2F2411334%2F1bcce17493390b96e6e82d98d57d1475%2FScreenshot%20from%202026-11-13%2011-19-06.png?generation=1794549149826465&amp;alt=media\" alt=\"\"></p>\n<p>The above are AI recommended changes, but I'm not sure of the feasibility of it. If the organisers can look into optimising(If possible) then the models can do more iterations and maybe increase the leaderboard score.</p>\n<p>PS: At this point in the competition I'm not expecting any changes to be made, just putting forth an idea.</p>"
+  },
+  "comments": [
+    {
+      "id": 3554674,
+      "authorName": "mikelou1",
+      "postDate": "2026-11-13T12:41:35.233Z",
+      "content": "<p>the point of the competition is you cant edit vllm or the inference configs when testing the model so tps is fixed.</p>",
+      "replies": [
+        {
+          "id": 3554866,
+          "authorName": "Bharat",
+          "postDate": "2026-11-14T00:35:21.287Z",
+          "content": "<p>Yes, I agree tps is fixed and it may be increased for everyone within the same hardware limits.</p>"
+        }
+      ]
+    }
+  ],
+  "next_page_token": ""
+}

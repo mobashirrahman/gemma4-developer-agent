@@ -1,0 +1,23 @@
+{
+  "compiled_agent": "swe_agent",
+  "models": [
+    "gemma-4-31b-it-qat-w4a16-ct"
+  ],
+  "compiler": "adk-submission 0.2.13",
+  "google_adk": "1.36.1",
+  "scope": "Official schema/compiler with placeholder host tools; no model inference or score measured",
+  "sha256": "6d516e4d6bf2be45bb00fff76d432c56ef116dbf973e101e56ba225d25a9be9a",
+  "bytes": 2731,
+  "variant": "robustness_time6",
+  "source": "agents/robustness_time6",
+  "files": [
+    "agent.yaml",
+    "configs/sampling.yaml",
+    "eval_config.yaml",
+    "prompts/system.md"
+  ],
+  "public_score": null,
+  "inference_tested": false,
+  "experiment": "robustness_20261111",
+  "note": "Six-minute session, practical call/turn ceilings 1000/500; baseline Budget section removed. GPU inference unmeasured."
+}

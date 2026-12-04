@@ -1,0 +1,16 @@
+{
+  "topic": {
+    "id": 745998,
+    "title": "Note on Code Graphs for Async Functions",
+    "url": "/competitions/gemma-4-developer-agent/discussion/745998",
+    "postDate": "2026-10-05T17:37:49.016Z",
+    "authorName": "Elan Markowitz",
+    "authorUrl": "https://www.kaggle.com/elanlearns",
+    "votes": 7,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>There have been a number of discussion posts pointing out that <code>async def</code> functions are not included in the code graph tools. This is true and is an issue for some of the public tasks in fastapi and httpx. </p>\n<p>However, it is not an issue for any of the private repo tasks. </p>\n<p>None of the private repo tasks touch any functions defined with <code>async def</code>. Additionally, <code>async def</code> functions are rare within the private repos as a whole, at most 1.8% of functions. </p>\n<p>As a result, we will not be doing an update to the private tasks' code graphs. </p>"
+  },
+  "comments": [],
+  "next_page_token": ""
+}

@@ -1,0 +1,50 @@
+{
+  "topic": {
+    "id": 753084,
+    "title": "Submission still running after 24+ hours, is this normal?",
+    "url": "/competitions/gemma-4-developer-agent/discussion/753084",
+    "postDate": "2026-10-27T04:21:37.425397800Z",
+    "authorName": "Abhinav Varma V",
+    "authorUrl": "https://www.kaggle.com/abhinavvarmav",
+    "votes": 6,
+    "commentCount": 5,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Hi everyone,</p>\n<p>I submitted my notebook yesterday, and it's been over 24 hours, but the status still shows \"Notebook Running.\" I haven't received a score or any error message yet.</p>\n<p>Has anyone else experienced this? Is it normal for submissions to take this long, or could something be stuck?</p>\n<p>Also, is there a way to check the evaluation progress or access more detailed execution logs?</p>\n<p>Just wanted to check before doing anything else. Thanks!</p>"
+  },
+  "comments": [
+    {
+      "id": 3545444,
+      "authorName": "Cygnify",
+      "postDate": "2026-10-27T09:14:14.610Z",
+      "content": "<p>My submission took 22hrs to get a score, and it just said “Notebook Running” the whole time, so I think you’re fine. Didn’t see any way to check progress or logs either.\nBtw mine is E4B, no idea about 31B.</p>",
+      "votes": 1,
+      "replies": [
+        {
+          "id": 3545445,
+          "postDate": "2026-10-27T09:14:41.843Z"
+        }
+      ]
+    },
+    {
+      "id": 3545712,
+      "authorName": "VELVRIN",
+      "postDate": "2026-10-27T18:18:33.253Z",
+      "content": "<p>now what is the result like did it gave Time out error ?</p>",
+      "replies": [
+        {
+          "id": 3545738,
+          "authorName": "Abhinav Varma V",
+          "postDate": "2026-10-27T19:12:39.910Z",
+          "content": "<p>It ran successfully after 28–30 hours, but despite the upgrades I made, it performed worse than my previous result.</p>"
+        }
+      ]
+    },
+    {
+      "id": 3545557,
+      "postDate": "2026-10-27T14:22:34.307Z",
+      "votes": 1
+    }
+  ],
+  "next_page_token": ""
+}

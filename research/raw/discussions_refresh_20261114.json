@@ -1,0 +1,1379 @@
+{
+  "fetched_at": "2026-11-14T12:32:51.748399+00:00",
+  "competition": "gemma-4-developer-agent",
+  "total_topics": 342,
+  "new_topics": [
+    {
+      "id": 751104,
+      "title": "🌟Bonus Prize: Small Model Development ($10,000)",
+      "post_date": "2026-10-20T19:12:03.947Z",
+      "votes": 39,
+      "comment_count": 8
+    },
+    {
+      "id": 751264,
+      "title": "ServerStartupError: Inference server did not become healthy within 1200s.",
+      "post_date": "2026-10-21T06:47:07.753Z",
+      "votes": 3,
+      "comment_count": 3
+    },
+    {
+      "id": 751311,
+      "title": "Request to hosts: inference kernels",
+      "post_date": "2026-10-21T10:30:59.727Z",
+      "votes": 1,
+      "comment_count": 1
+    },
+    {
+      "id": 751339,
+      "title": "\"Notebook Threw Exception\" on a non-LoRA submission that validates and compiles locally",
+      "post_date": "2026-10-21T13:18:53.695Z",
+      "votes": 20,
+      "comment_count": 44
+    },
+    {
+      "id": 751487,
+      "title": "Local eval in a scorer-like sandbox: gold patches pass on 127/129 public tasks (was 52)",
+      "post_date": "2026-10-21T20:32:20.000Z",
+      "votes": 18,
+      "comment_count": 5
+    },
+    {
+      "id": 751560,
+      "title": "Request: let skill scripts reach the code-graph data",
+      "post_date": "2026-10-22T01:16:43.894Z",
+      "votes": 1,
+      "comment_count": 0
+    },
+    {
+      "id": 751596,
+      "title": "SFT / distillation LoRAs on Gemma 4 31B: loss falls a lot, solve rate doesn’t move. What would you try next?",
+      "post_date": "2026-10-22T05:40:02.089Z",
+      "votes": 5,
+      "comment_count": 2
+    },
+    {
+      "id": 751674,
+      "title": "How can we test the same Docker isolation used by the scorer ",
+      "post_date": "2026-10-22T12:57:46.742Z",
+      "votes": 1,
+      "comment_count": 1
+    },
+    {
+      "id": 751707,
+      "title": "-p no:anyio and four other scorer conventions make about a quarter of real fixes unpassable",
+      "post_date": "2026-10-22T15:01:25.535Z",
+      "votes": 1,
+      "comment_count": 2
+    },
+    {
+      "id": 751760,
+      "title": "Difficult part in this competition is dealing with wheels, agree or not?",
+      "post_date": "2026-10-22T17:58:28.624Z",
+      "votes": 6,
+      "comment_count": 2
+    },
+    {
+      "id": 751872,
+      "title": "Two consecutive \"unhandled error\" submissions with a prompt-only bundle that is byte-identical to a public 0.17–0.24 recipe — could a host share the traceback?",
+      "post_date": "2026-10-23T00:05:56.258Z",
+      "votes": 1,
+      "comment_count": 0
+    },
+    {
+      "id": 751944,
+      "title": "training datasets for SWE agents",
+      "post_date": "2026-10-23T06:05:23.483Z",
+      "votes": 2,
+      "comment_count": 0
+    },
+    {
+      "id": 751959,
+      "title": "[Open Benchmark Suite - 10.0 Usability] Trap-25 Bug Traps, 300 SWE Loop Pairs & W4A16 <|think|> Budget Sweep for Gemma 4 Agents",
+      "post_date": "2026-10-23T07:44:58.697Z",
+      "votes": 4,
+      "comment_count": 0
+    },
+    {
+      "id": 751973,
+      "title": "Our whole entry is public: configs, local runs, hidden scores (Apache-2.0)",
+      "post_date": "2026-10-23T09:15:01.183Z",
+      "votes": 2,
+      "comment_count": 3
+    },
+    {
+      "id": 751986,
+      "title": "Ay update on the search_similar_code tool ?",
+      "post_date": "2026-10-23T10:34:56.680Z",
+      "votes": 4,
+      "comment_count": 0
+    },
+    {
+      "id": 752017,
+      "title": "Current scorer contract: charged time limit, compaction settings, and repository split",
+      "post_date": "2026-10-23T12:55:44.413Z",
+      "votes": 4,
+      "comment_count": 2
+    },
+    {
+      "id": 752128,
+      "title": " E4B submission returned \"Submission Scoring Error: incorrect format\"",
+      "post_date": "2026-10-23T18:46:50.812Z",
+      "votes": 1,
+      "comment_count": 4
+    },
+    {
+      "id": 752220,
+      "title": "Two Final Submissions: is the private score the better of the two?",
+      "post_date": "2026-10-24T00:37:25.436Z",
+      "votes": 1,
+      "comment_count": 1
+    },
+    {
+      "id": 752239,
+      "title": "LoRA adapters on smaller variants (12B / E4B / E2B): confirmed on the scorer’s vLLM 0.19.1?",
+      "post_date": "2026-10-24T03:12:20.575Z",
+      "votes": 1,
+      "comment_count": 0
+    },
+    {
+      "id": 752282,
+      "title": "The submission with directory entries fails",
+      "post_date": "2026-10-24T08:09:46.638Z",
+      "votes": 3,
+      "comment_count": 0
+    },
+    {
+      "id": 752312,
+      "title": "Upvote if you have no success with LoRA so far, downvote otherwise",
+      "post_date": "2026-10-24T11:33:31.731Z",
+      "votes": -4,
+      "comment_count": 2
+    },
+    {
+      "id": 752490,
+      "title": "Scorer sandbox/runtime parity and traceback request for unchanged 31B baseline",
+      "post_date": "2026-10-25T05:02:48.175Z",
+      "votes": 1,
+      "comment_count": 0
+    },
+    {
+      "id": 752511,
+      "title": "Practical lessons: keeping a Gemma 4 agent inside time and tool-call budgets (what we changed after a timeout)",
+      "post_date": "2026-10-25T06:54:50.314Z",
+      "votes": 3,
+      "comment_count": 1
+    },
+    {
+      "id": 752513,
+      "title": "Rerunning \"Notebook threw exception\" notebooks",
+      "post_date": "2026-10-25T07:02:46.445Z",
+      "votes": 2,
+      "comment_count": 0
+    },
+    {
+      "id": 752671,
+      "title": "Check your agent config locally before you submit",
+      "post_date": "2026-10-25T20:53:07.504Z",
+      "votes": 4,
+      "comment_count": 0
+    },
+    {
+      "id": 752672,
+      "title": "Local notebook evaluation imports the installed package instead of the snapshot for some repos",
+      "post_date": "2026-10-25T21:14:17.433Z",
+      "votes": 1,
+      "comment_count": 0
+    },
+    {
+      "id": 752693,
+      "title": "Interested in teaming up? Please read our public Gemma smoke-test Code first",
+      "post_date": "2026-10-25T23:19:14.807Z",
+      "votes": -3,
+      "comment_count": 1
+    },
+    {
+      "id": 752797,
+      "title": "Lora finetuning",
+      "post_date": "2026-10-26T11:01:52.467Z",
+      "votes": 1,
+      "comment_count": 2
+    },
+    {
+      "id": 752848,
+      "title": "Why does nobody have a score of over 0.24?",
+      "post_date": "2026-10-26T15:09:24.994Z",
+      "votes": 12,
+      "comment_count": 10
+    },
+    {
+      "id": 752875,
+      "title": "RUNNING FOR 21 hr . NOW WHAT IS HAPPENING ? ",
+      "post_date": "2026-10-26T16:33:56.859Z",
+      "votes": 2,
+      "comment_count": 2
+    },
+    {
+      "id": 753084,
+      "title": "Submission still running after 24+ hours, is this normal?",
+      "post_date": "2026-10-27T04:21:37.425Z",
+      "votes": 6,
+      "comment_count": 5
+    },
+    {
+      "id": 753225,
+      "title": "Compaction summary call ignores the submission's temperature, top_p and top_k",
+      "post_date": "2026-10-27T16:33:15.798Z",
+      "votes": 1,
+      "comment_count": 0
+    },
+    {
+      "id": 753277,
+      "title": "Gemma's Copying Bug: A One-Tensor Repair",
+      "post_date": "2026-10-27T19:05:35.541Z",
+      "votes": 4,
+      "comment_count": 0
+    },
+    {
+      "id": 753388,
+      "title": "Anyone Have Success Loading LoRAs onto Gemma E4B?",
+      "post_date": "2026-10-28T01:39:03.447Z",
+      "votes": 1,
+      "comment_count": 0
+    },
+    {
+      "id": 753389,
+      "title": "Looking for a big-box teammate — Gemma 4 Developer Agent",
+      "post_date": "2026-10-28T01:39:36.890Z",
+      "votes": -3,
+      "comment_count": 0
+    },
+    {
+      "id": 753488,
+      "title": "want to fine tune the gemma 4 31B model but need computing no worrires ",
+      "post_date": "2026-10-28T08:59:10.398Z",
+      "votes": -3,
+      "comment_count": 0
+    },
+    {
+      "id": 753499,
+      "title": "Test-set problem statements: issue text or PR description?",
+      "post_date": "2026-10-28T10:54:12.237Z",
+      "votes": 1,
+      "comment_count": 0
+    },
+    {
+      "id": 753521,
+      "title": "Scorer's vLLM 0.19.1 drops Gemma 4 tool calls emitted before the thought channel closes (MRE)",
+      "post_date": "2026-10-28T12:38:01.418Z",
+      "votes": -2,
+      "comment_count": 0
+    },
+    {
+      "id": 753524,
+      "title": "How noisy is the public score? 58 tasks, 1 task = 0.017 (simulation + leaderboard stats)",
+      "post_date": "2026-10-28T12:48:48.691Z",
+      "votes": 6,
+      "comment_count": 2
+    },
+    {
+      "id": 753613,
+      "title": "This Competition stinks",
+      "post_date": "2026-10-28T18:58:37.297Z",
+      "votes": -2,
+      "comment_count": 1
+    },
+    {
+      "id": 753624,
+      "title": "Graph and embedding generation pipeline ",
+      "post_date": "2026-10-28T19:18:06.705Z",
+      "votes": 1,
+      "comment_count": 0
+    },
+    {
+      "id": 753793,
+      "title": "Is LoRA really helpful?",
+      "post_date": "2026-10-29T10:16:52.407Z",
+      "votes": 6,
+      "comment_count": 8
+    },
+    {
+      "id": 753973,
+      "title": "[BUG REPORT] tool parser can loop forever on an array tool argument, freezing the inference server for the rest of the run",
+      "post_date": "2026-10-29T23:20:44.660Z",
+      "votes": 9,
+      "comment_count": 5
+    },
+    {
+      "id": 754000,
+      "title": "Stuck Submission",
+      "post_date": "2026-10-30T01:06:05.673Z",
+      "votes": 3,
+      "comment_count": 0
+    },
+    {
+      "id": 754023,
+      "title": " stuck in 'Notebook Running' ",
+      "post_date": "2026-10-30T03:33:42.188Z",
+      "votes": 2,
+      "comment_count": 4
+    },
+    {
+      "id": 754294,
+      "title": "small model experiments",
+      "post_date": "2026-10-30T22:21:49.611Z",
+      "votes": 4,
+      "comment_count": 0
+    },
+    {
+      "id": 754295,
+      "title": "Will private leaderboard evaluation use multiple runs to reduce variance?",
+      "post_date": "2026-10-30T22:26:07.766Z",
+      "votes": 13,
+      "comment_count": 3
+    },
+    {
+      "id": 754586,
+      "title": "Which public tasks cannot pass in the scorer's sandbox? Four questions about the grading image",
+      "post_date": "2026-10-31T16:42:10.674Z",
+      "votes": -2,
+      "comment_count": 0
+    },
+    {
+      "id": 754594,
+      "title": "Clarification: Are model adaptation methods other than LoRA allowed?",
+      "post_date": "2026-10-31T17:18:14.274Z",
+      "votes": 1,
+      "comment_count": 0
+    },
+    {
+      "id": 754636,
+      "title": "Request to Hosts: Fix Harness Continuation Nudge, Context Duplication & Compaction Bugs Breaking complex agent orchestrations",
+      "post_date": "2026-10-31T23:17:43.946Z",
+      "votes": -1,
+      "comment_count": 3
+    },
+    {
+      "id": 754783,
+      "title": "in EventsCompactionConfig: LlmEventSummarizer drops all tool calls and tool responses",
+      "post_date": "2026-11-01T16:35:44.710Z",
+      "votes": 5,
+      "comment_count": 1
+    },
+    {
+      "id": 754811,
+      "title": "anybody crossed 0.2 threshold",
+      "post_date": "2026-11-01T19:24:13.556Z",
+      "votes": 2,
+      "comment_count": 1
+    },
+    {
+      "id": 754845,
+      "title": "Submission pending for 29+ hours",
+      "post_date": "2026-11-02T01:13:13.730Z",
+      "votes": 1,
+      "comment_count": 1
+    },
+    {
+      "id": 755066,
+      "title": "Stage 1 of wrapper engineering: settings, budgets and lessons",
+      "post_date": "2026-11-02T18:35:12.747Z",
+      "votes": 1,
+      "comment_count": 0
+    },
+    {
+      "id": 755172,
+      "title": "Public code of my entry: gemma4-swe-agent (Apache 2.0)",
+      "post_date": "2026-11-02T22:58:59.488Z",
+      "votes": 1,
+      "comment_count": 0
+    },
+    {
+      "id": 755183,
+      "title": "Why not cap submissions to once in two days",
+      "post_date": "2026-11-02T23:33:04.659Z",
+      "votes": 0,
+      "comment_count": 0
+    },
+    {
+      "id": 755289,
+      "title": "Fine tuning with Lora is the only way??!",
+      "post_date": "2026-11-03T05:49:33.664Z",
+      "votes": 3,
+      "comment_count": 0
+    },
+    {
+      "id": 755291,
+      "title": "Where 76% of a 300-second agent budget actually goes (4 trace audits)",
+      "post_date": "2026-11-03T06:01:19.523Z",
+      "votes": 2,
+      "comment_count": 1
+    },
+    {
+      "id": 755318,
+      "title": "Why has my notebook been submitting for more than a day. ",
+      "post_date": "2026-11-03T08:01:12.780Z",
+      "votes": -1,
+      "comment_count": 2
+    },
+    {
+      "id": 755391,
+      "title": "Important dataset inquiry for better model alignment",
+      "post_date": "2026-11-03T13:52:03.203Z",
+      "votes": 1,
+      "comment_count": 0
+    },
+    {
+      "id": 755527,
+      "title": "The queue time should improve once the ARC-2 backlogs are cleared",
+      "post_date": "2026-11-03T21:14:58.652Z",
+      "votes": 2,
+      "comment_count": 2
+    },
+    {
+      "id": 755542,
+      "title": "Sending public tasks to a hosted model provider: how should the Competition Data rule be read?",
+      "post_date": "2026-11-03T21:46:28.962Z",
+      "votes": 2,
+      "comment_count": 1
+    },
+    {
+      "id": 755554,
+      "title": "[fastapi_14186] Task unresolvable: required test skipped due to @needs_pydanticv1 and Pydantic v2 setup",
+      "post_date": "2026-11-03T22:28:16.773Z",
+      "votes": 1,
+      "comment_count": 0
+    },
+    {
+      "id": 755611,
+      "title": "Are the reported LoRA issues fixed? I don't see any updates.",
+      "post_date": "2026-11-04T03:54:25.650Z",
+      "votes": 3,
+      "comment_count": 0
+    },
+    {
+      "id": 755677,
+      "title": "Scoring zero when using LoRA adapters",
+      "post_date": "2026-11-04T08:14:01.595Z",
+      "votes": 6,
+      "comment_count": 10
+    },
+    {
+      "id": 756044,
+      "title": "Stuck pending / Notebook Timeout on g4da-submit-v2 — no Public Score, cannot resubmit",
+      "post_date": "2026-11-05T07:01:54.989Z",
+      "votes": 1,
+      "comment_count": 0
+    },
+    {
+      "id": 756051,
+      "title": "Tool-call serialization issue: edit_file repeatedly emitted without old_string",
+      "post_date": "2026-11-05T07:46:05.576Z",
+      "votes": 1,
+      "comment_count": 0
+    },
+    {
+      "id": 756315,
+      "title": "Community resource: pytest-verified context-selection harness + gemma4-locbench-v1 (probe set)",
+      "post_date": "2026-11-05T23:34:24.716Z",
+      "votes": 1,
+      "comment_count": 0
+    },
+    {
+      "id": 756336,
+      "title": "swegemma, which is built on Google’s ADK",
+      "post_date": "2026-11-06T00:40:01.183Z",
+      "votes": -1,
+      "comment_count": 0
+    },
+    {
+      "id": 756400,
+      "title": "Audit: 61 of 129 public tasks can't tell agents apart (+ open configs and data)",
+      "post_date": "2026-11-06T05:49:10.670Z",
+      "votes": 2,
+      "comment_count": 0
+    },
+    {
+      "id": 756433,
+      "title": "Public code: configs, trajectories and analysis scripts for a Gemma 4 E2B agent failure study",
+      "post_date": "2026-11-06T08:38:44.229Z",
+      "votes": 3,
+      "comment_count": 0
+    },
+    {
+      "id": 756438,
+      "title": "How you guys considering time allocations",
+      "post_date": "2026-11-06T09:14:24.472Z",
+      "votes": 4,
+      "comment_count": 1
+    },
+    {
+      "id": 756461,
+      "title": "Gold patches fail",
+      "post_date": "2026-11-06T11:59:07.349Z",
+      "votes": 1,
+      "comment_count": 1
+    },
+    {
+      "id": 756587,
+      "title": "Local evals: 27 public fastapi tasks can never pass in the sandbox",
+      "post_date": "2026-11-06T19:47:57.887Z",
+      "votes": 1,
+      "comment_count": 0
+    },
+    {
+      "id": 756607,
+      "title": "Team up: root cause of the edit_file old_string loss (+1-line fix) and a 286-task eval set — our GPU died, looking to merge before 11/25",
+      "post_date": "2026-11-06T21:12:24.548Z",
+      "votes": -1,
+      "comment_count": 2
+    },
+    {
+      "id": 756622,
+      "title": "How to get started with the solution development of this hackathon problem",
+      "post_date": "2026-11-06T22:20:40.315Z",
+      "votes": 1,
+      "comment_count": 1
+    },
+    {
+      "id": 756693,
+      "title": "Team merger: which score does the merged Team carry?",
+      "post_date": "2026-11-07T06:53:07.933Z",
+      "votes": -2,
+      "comment_count": 0
+    },
+    {
+      "id": 756792,
+      "title": "Are hand-constructed LoRA adapters acceptable (weight edit from activation analysis, not gradient descent)?",
+      "post_date": "2026-11-07T16:17:29.205Z",
+      "votes": 4,
+      "comment_count": 3
+    },
+    {
+      "id": 756963,
+      "title": "Question regarding timelimits ",
+      "post_date": "2026-11-08T09:49:40.823Z",
+      "votes": 1,
+      "comment_count": 0
+    },
+    {
+      "id": 757149,
+      "title": "Will agents get the contents of issue links and screenshots during offline evaluation?",
+      "post_date": "2026-11-09T04:12:47.575Z",
+      "votes": 2,
+      "comment_count": 2
+    },
+    {
+      "id": 757223,
+      "title": "Are LLM chat tools allowed for annotating our own agent trajectories?",
+      "post_date": "2026-11-09T08:42:20.670Z",
+      "votes": 1,
+      "comment_count": 0
+    },
+    {
+      "id": 757244,
+      "title": "Clarification: Small Model Prize deadline",
+      "post_date": "2026-11-09T10:09:34.995Z",
+      "votes": 2,
+      "comment_count": 2
+    },
+    {
+      "id": 757322,
+      "title": "Kernel Stopped working while running Evaluation then failure to submit to competition then failed to authorize session",
+      "post_date": "2026-11-09T15:08:42.094Z",
+      "votes": 2,
+      "comment_count": 0
+    },
+    {
+      "id": 757564,
+      "title": "Is in-sandbox testing (enable_sandbox_testing) on during scoring?",
+      "post_date": "2026-11-10T01:38:19.446Z",
+      "votes": 1,
+      "comment_count": 0
+    },
+    {
+      "id": 757588,
+      "title": "I reran a public 0.24 bundle unchanged and got 0.17 (data and short paper)",
+      "post_date": "2026-11-10T04:14:30.982Z",
+      "votes": 6,
+      "comment_count": 4
+    },
+    {
+      "id": 757626,
+      "title": "Probing the public/private split to reallocate time",
+      "post_date": "2026-11-10T06:23:04.571Z",
+      "votes": 4,
+      "comment_count": 6
+    },
+    {
+      "id": 757661,
+      "title": "Question about the scoring environment for the reference patches",
+      "post_date": "2026-11-10T09:53:23.120Z",
+      "votes": 0,
+      "comment_count": 1
+    },
+    {
+      "id": 757782,
+      "title": "Exact wheelhouse and L4×4 runtime metadata for the Gemma 4 Developer Agent competition",
+      "post_date": "2026-11-10T19:00:39.182Z",
+      "votes": -3,
+      "comment_count": 0
+    },
+    {
+      "id": 757783,
+      "title": "Rules clarification — Using competition training examples on DeepInfra and RunPod (§4.b)",
+      "post_date": "2026-11-10T19:03:54.264Z",
+      "votes": -3,
+      "comment_count": 0
+    },
+    {
+      "id": 757893,
+      "title": "To the organizers: 5 concrete scorer fixes, plus an audited task list",
+      "post_date": "2026-11-11T05:07:02.779Z",
+      "votes": 0,
+      "comment_count": 0
+    },
+    {
+      "id": 757993,
+      "title": "Kaggle notebook runtime issue",
+      "post_date": "2026-11-11T10:59:53.321Z",
+      "votes": 9,
+      "comment_count": 4
+    },
+    {
+      "id": 758218,
+      "title": "How many of the 129 tasks are solved by the agentless 0.22 scorer?",
+      "post_date": "2026-11-11T22:56:20.780Z",
+      "votes": 3,
+      "comment_count": 0
+    },
+    {
+      "id": 758289,
+      "title": "Does the scorer serve with the vLLM / swegemma / adk-submission versions from the wheelhouse dataset?",
+      "post_date": "2026-11-12T04:42:30.643Z",
+      "votes": 1,
+      "comment_count": 0
+    },
+    {
+      "id": 758547,
+      "title": "Skill-only bundle scores 0.00 on the leaderboard but resolves tasks in the harness's Docker mode locally. Do skill scripts run on the scorer?",
+      "post_date": "2026-11-12T14:58:15.757Z",
+      "votes": 1,
+      "comment_count": 1
+    },
+    {
+      "id": 758599,
+      "title": "Submission stuck in \"Notebook Running\" for 3 days, blocking all new submissions (ID 58169362)",
+      "post_date": "2026-11-12T16:29:40.346Z",
+      "votes": 3,
+      "comment_count": 1
+    },
+    {
+      "id": 758729,
+      "title": "Public repo with our agent configs and run data",
+      "post_date": "2026-11-12T19:33:29.566Z",
+      "votes": 1,
+      "comment_count": 0
+    },
+    {
+      "id": 758817,
+      "title": "Open toolkit for measuring noise in your agent runs",
+      "post_date": "2026-11-12T21:44:35.182Z",
+      "votes": 3,
+      "comment_count": 3
+    },
+    {
+      "id": 758821,
+      "title": "Open code and data: agent configs, weight-editing library and held-out task sets (Gemma 4 E4B)",
+      "post_date": "2026-11-12T21:51:09.352Z",
+      "votes": 3,
+      "comment_count": 0
+    },
+    {
+      "id": 758854,
+      "title": "Harness pitfalls: no async functions in the code graph; bad skill names score 0.00",
+      "post_date": "2026-11-12T22:54:42.508Z",
+      "votes": 1,
+      "comment_count": 0
+    },
+    {
+      "id": 758953,
+      "title": "Are only November 9 submissions stuck in the queue",
+      "post_date": "2026-11-13T03:30:37.297Z",
+      "votes": 5,
+      "comment_count": 3
+    },
+    {
+      "id": 758954,
+      "title": "Scorer minutes: a toolkit to convert time caps between GPUs and measure run to run noise",
+      "post_date": "2026-11-13T03:32:57.604Z",
+      "votes": 1,
+      "comment_count": 0
+    },
+    {
+      "id": 758968,
+      "title": "LoRA habit adapters changed the agent's behaviour offline but not the live score: three mechanisms",
+      "post_date": "2026-11-13T05:51:18.276Z",
+      "votes": 0,
+      "comment_count": 4
+    },
+    {
+      "id": 758969,
+      "title": "Three lessons from 22 submissions: a zip bug, LB noise, and E4B quitting early",
+      "post_date": "2026-11-13T05:54:42.702Z",
+      "votes": 2,
+      "comment_count": 0
+    },
+    {
+      "id": 758972,
+      "title": "Eval in kernel is 3x slower than API, vLLM Config to optimise speed",
+      "post_date": "2026-11-13T05:56:05.172Z",
+      "votes": 1,
+      "comment_count": 2
+    },
+    {
+      "id": 759154,
+      "title": "Testing configs offline on the 129 training tasks: my harness and results",
+      "post_date": "2026-11-14T01:00:56.280Z",
+      "votes": 0,
+      "comment_count": 0
+    },
+    {
+      "id": 759162,
+      "title": "Submission stuck in PENDING for 5 days — please help unblock (Ref: 58167516)",
+      "post_date": "2026-11-14T03:41:06.857Z",
+      "votes": 6,
+      "comment_count": 3
+    }
+  ],
+  "updated_topics": [
+    {
+      "id": 747519,
+      "title": "Update on \"Kaggle Error\" Submissions & Queue Delays",
+      "last_comment_post_date": "2026-11-14T10:46:43.806Z"
+    },
+    {
+      "id": 748287,
+      "title": "New Gemma 4 Models Available: 12B, E4B, and E2B",
+      "last_comment_post_date": "2026-11-13T02:51:59.870Z"
+    },
+    {
+      "id": 750490,
+      "title": "budget warning from harness - can it be given for all tool responses?",
+      "last_comment_post_date": "2026-11-12T11:57:58.263Z"
+    },
+    {
+      "id": 744354,
+      "title": "Thinking mode drops the model's thoughts between tool calls (vLLM ignores `reasoning_content`). Will the scoring environment be patched?",
+      "last_comment_post_date": "2026-11-12T07:13:09.273Z"
+    },
+    {
+      "id": 743683,
+      "title": "Rerunning Failed Submissions",
+      "last_comment_post_date": "2026-11-11T02:53:12.766Z"
+    },
+    {
+      "id": 744272,
+      "title": "Tool results reach the model double-JSON-encoded: a line of code with quotes turns into a wall of backslashes",
+      "last_comment_post_date": "2026-11-08T15:08:48.166Z"
+    },
+    {
+      "id": 748999,
+      "title": "Looking for a team or team mates",
+      "last_comment_post_date": "2026-11-08T10:42:11.140Z"
+    },
+    {
+      "id": 750907,
+      "title": "Looking for 1–2 teammates — TPU eval engine that matches the scorer + LoRA pipeline (0.17)",
+      "last_comment_post_date": "2026-11-07T00:01:09.423Z"
+    },
+    {
+      "id": 742807,
+      "title": "Clarification on distillation from external LLMs",
+      "last_comment_post_date": "2026-11-04T06:32:52.633Z"
+    },
+    {
+      "id": 747708,
+      "title": "Submission stuck in \"Running\" for 30+ hours, blocking new submissions (pending limit)",
+      "last_comment_post_date": "2026-11-03T18:03:53.090Z"
+    },
+    {
+      "id": 744566,
+      "title": "thinking_budget and seed are missing from HTTP requests in my wheelhouse test",
+      "last_comment_post_date": "2026-11-03T07:09:54.903Z"
+    },
+    {
+      "id": 749191,
+      "title": "Question about LoRA",
+      "last_comment_post_date": "2026-11-03T01:18:01.113Z"
+    },
+    {
+      "id": 750521,
+      "title": "Different public scores from an identical submission ZIP - reproducibility question",
+      "last_comment_post_date": "2026-11-01T08:18:18.480Z"
+    },
+    {
+      "id": 749114,
+      "title": "Question on the public Docker grading path: wheel selection for older base commits",
+      "last_comment_post_date": "2026-10-29T20:03:01.750Z"
+    },
+    {
+      "id": 748051,
+      "title": "The top of the leaderboard is dominated by those who trained LoRA's.",
+      "last_comment_post_date": "2026-10-29T14:01:32.783Z"
+    },
+    {
+      "id": 746336,
+      "title": "Possible server hang in vLLM 0.19.1’s Gemma 4 tool parser",
+      "last_comment_post_date": "2026-10-25T07:48:50.033Z"
+    },
+    {
+      "id": 747168,
+      "title": "Stronger models barely beat Gemma 4 31B in this harness — teacher comparison on 124 public tasks",
+      "last_comment_post_date": "2026-10-24T03:21:50.930Z"
+    },
+    {
+      "id": 746250,
+      "title": "Gemma 4 agent experiments: sampling, thinking, time limits, and tool ablations",
+      "last_comment_post_date": "2026-10-24T03:20:53.633Z"
+    },
+    {
+      "id": 747248,
+      "title": " fastapi tasks can't pass even with the gold patch",
+      "last_comment_post_date": "2026-10-23T04:04:21.933Z"
+    },
+    {
+      "id": 750974,
+      "title": "31B vs 12B vs E4B with the same agent files: a local comparison",
+      "last_comment_post_date": "2026-10-22T09:02:14.443Z"
+    },
+    {
+      "id": 745775,
+      "title": "Missing FastAPI test dependencies in the evaluation sandbox",
+      "last_comment_post_date": "2026-10-21T21:27:07.823Z"
+    },
+    {
+      "id": 744370,
+      "title": "FastApi tasks fail even with the gold patch, typing_inspection seems to be missing",
+      "last_comment_post_date": "2026-10-21T19:49:54.666Z"
+    },
+    {
+      "id": 750345,
+      "title": "Calibrating in a notebook? About a third of the fastapi tasks cannot pass there (missing test dependencies)",
+      "last_comment_post_date": "2026-10-21T19:43:12.380Z"
+    },
+    {
+      "id": 750713,
+      "title": "Fine-tuning Gemma 4 31B on 1,500 agent trajectories: LoRA scaling, budgets, and why my adapter lost to the base model",
+      "last_comment_post_date": "2026-10-21T17:44:20.926Z"
+    },
+    {
+      "id": 750961,
+      "title": "Has anyone achieved reliable gains from LoRA trajectory SFT on Gemma 4 coding agents?",
+      "last_comment_post_date": "2026-10-21T15:25:44.486Z"
+    },
+    {
+      "id": 748584,
+      "title": "Regarding the Compaction threshold",
+      "last_comment_post_date": "2026-10-21T11:57:09.196Z"
+    },
+    {
+      "id": 750887,
+      "title": "Submission with a skill scored 0.00 with no error",
+      "last_comment_post_date": "2026-10-21T03:14:23.256Z"
+    },
+    {
+      "id": 744844,
+      "title": "Updating the Gemma 4 template to have July 15th fixes",
+      "last_comment_post_date": "2026-10-20T19:40:06.340Z"
+    },
+    {
+      "id": 750905,
+      "title": "Submission stuck in judging",
+      "last_comment_post_date": "2026-10-20T14:38:26.573Z"
+    }
+  ],
+  "fetched": [
+    {
+      "id": 751104,
+      "title": "🌟Bonus Prize: Small Model Development ($10,000)",
+      "comments": 8,
+      "kind": "new"
+    },
+    {
+      "id": 751264,
+      "title": "ServerStartupError: Inference server did not become healthy within 1200s.",
+      "comments": 3,
+      "kind": "new"
+    },
+    {
+      "id": 751311,
+      "title": "Request to hosts: inference kernels",
+      "comments": 1,
+      "kind": "new"
+    },
+    {
+      "id": 751339,
+      "title": "\"Notebook Threw Exception\" on a non-LoRA submission that validates and compiles locally",
+      "comments": 41,
+      "kind": "new"
+    },
+    {
+      "id": 751487,
+      "title": "Local eval in a scorer-like sandbox: gold patches pass on 127/129 public tasks (was 52)",
+      "comments": 4,
+      "kind": "new"
+    },
+    {
+      "id": 751560,
+      "title": "Request: let skill scripts reach the code-graph data",
+      "comments": 0,
+      "kind": "new"
+    },
+    {
+      "id": 751596,
+      "title": "SFT / distillation LoRAs on Gemma 4 31B: loss falls a lot, solve rate doesn’t move. What would you try next?",
+      "comments": 2,
+      "kind": "new"
+    },
+    {
+      "id": 751674,
+      "title": "How can we test the same Docker isolation used by the scorer ",
+      "comments": 1,
+      "kind": "new"
+    },
+    {
+      "id": 751707,
+      "title": "-p no:anyio and four other scorer conventions make about a quarter of real fixes unpassable",
+      "comments": 2,
+      "kind": "new"
+    },
+    {
+      "id": 751760,
+      "title": "Difficult part in this competition is dealing with wheels, agree or not?",
+      "comments": 2,
+      "kind": "new"
+    },
+    {
+      "id": 751872,
+      "title": "Two consecutive \"unhandled error\" submissions with a prompt-only bundle that is byte-identical to a public 0.17–0.24 recipe — could a host share the traceback?",
+      "comments": 0,
+      "kind": "new"
+    },
+    {
+      "id": 751944,
+      "title": "training datasets for SWE agents",
+      "comments": 0,
+      "kind": "new"
+    },
+    {
+      "id": 751959,
+      "title": "[Open Benchmark Suite - 10.0 Usability] Trap-25 Bug Traps, 300 SWE Loop Pairs & W4A16 <|think|> Budget Sweep for Gemma 4 Agents",
+      "comments": 0,
+      "kind": "new"
+    },
+    {
+      "id": 751973,
+      "title": "Our whole entry is public: configs, local runs, hidden scores (Apache-2.0)",
+      "comments": 3,
+      "kind": "new"
+    },
+    {
+      "id": 751986,
+      "title": "Ay update on the search_similar_code tool ?",
+      "comments": 0,
+      "kind": "new"
+    },
+    {
+      "id": 752017,
+      "title": "Current scorer contract: charged time limit, compaction settings, and repository split",
+      "comments": 2,
+      "kind": "new"
+    },
+    {
+      "id": 752128,
+      "title": " E4B submission returned \"Submission Scoring Error: incorrect format\"",
+      "comments": 4,
+      "kind": "new"
+    },
+    {
+      "id": 752220,
+      "title": "Two Final Submissions: is the private score the better of the two?",
+      "comments": 1,
+      "kind": "new"
+    },
+    {
+      "id": 752239,
+      "title": "LoRA adapters on smaller variants (12B / E4B / E2B): confirmed on the scorer’s vLLM 0.19.1?",
+      "comments": 0,
+      "kind": "new"
+    },
+    {
+      "id": 752282,
+      "title": "The submission with directory entries fails",
+      "comments": 0,
+      "kind": "new"
+    },
+    {
+      "id": 752312,
+      "title": "Upvote if you have no success with LoRA so far, downvote otherwise",
+      "comments": 2,
+      "kind": "new"
+    },
+    {
+      "id": 752490,
+      "title": "Scorer sandbox/runtime parity and traceback request for unchanged 31B baseline",
+      "comments": 0,
+      "kind": "new"
+    },
+    {
+      "id": 752511,
+      "title": "Practical lessons: keeping a Gemma 4 agent inside time and tool-call budgets (what we changed after a timeout)",
+      "comments": 1,
+      "kind": "new"
+    },
+    {
+      "id": 752513,
+      "title": "Rerunning \"Notebook threw exception\" notebooks",
+      "comments": 0,
+      "kind": "new"
+    },
+    {
+      "id": 752671,
+      "title": "Check your agent config locally before you submit",
+      "comments": 0,
+      "kind": "new"
+    },
+    {
+      "id": 752672,
+      "title": "Local notebook evaluation imports the installed package instead of the snapshot for some repos",
+      "comments": 0,
+      "kind": "new"
+    },
+    {
+      "id": 752693,
+      "title": "Interested in teaming up? Please read our public Gemma smoke-test Code first",
+      "comments": 1,
+      "kind": "new"
+    },
+    {
+      "id": 752797,
+      "title": "Lora finetuning",
+      "comments": 2,
+      "kind": "new"
+    },
+    {
+      "id": 752848,
+      "title": "Why does nobody have a score of over 0.24?",
+      "comments": 8,
+      "kind": "new"
+    },
+    {
+      "id": 752875,
+      "title": "RUNNING FOR 21 hr . NOW WHAT IS HAPPENING ? ",
+      "comments": 2,
+      "kind": "new"
+    },
+    {
+      "id": 753084,
+      "title": "Submission still running after 24+ hours, is this normal?",
+      "comments": 5,
+      "kind": "new"
+    },
+    {
+      "id": 753225,
+      "title": "Compaction summary call ignores the submission's temperature, top_p and top_k",
+      "comments": 0,
+      "kind": "new"
+    },
+    {
+      "id": 753277,
+      "title": "Gemma's Copying Bug: A One-Tensor Repair",
+      "comments": 0,
+      "kind": "new"
+    },
+    {
+      "id": 753388,
+      "title": "Anyone Have Success Loading LoRAs onto Gemma E4B?",
+      "comments": 0,
+      "kind": "new"
+    },
+    {
+      "id": 753389,
+      "title": "Looking for a big-box teammate — Gemma 4 Developer Agent",
+      "comments": 0,
+      "kind": "new"
+    },
+    {
+      "id": 753488,
+      "title": "want to fine tune the gemma 4 31B model but need computing no worrires ",
+      "comments": 0,
+      "kind": "new"
+    },
+    {
+      "id": 753499,
+      "title": "Test-set problem statements: issue text or PR description?",
+      "comments": 0,
+      "kind": "new"
+    },
+    {
+      "id": 753521,
+      "title": "Scorer's vLLM 0.19.1 drops Gemma 4 tool calls emitted before the thought channel closes (MRE)",
+      "comments": 0,
+      "kind": "new"
+    },
+    {
+      "id": 753524,
+      "title": "How noisy is the public score? 58 tasks, 1 task = 0.017 (simulation + leaderboard stats)",
+      "comments": 2,
+      "kind": "new"
+    },
+    {
+      "id": 753613,
+      "title": "This Competition stinks",
+      "comments": 1,
+      "kind": "new"
+    },
+    {
+      "id": 753624,
+      "title": "Graph and embedding generation pipeline ",
+      "comments": 0,
+      "kind": "new"
+    },
+    {
+      "id": 753793,
+      "title": "Is LoRA really helpful?",
+      "comments": 7,
+      "kind": "new"
+    },
+    {
+      "id": 753973,
+      "title": "[BUG REPORT] tool parser can loop forever on an array tool argument, freezing the inference server for the rest of the run",
+      "comments": 5,
+      "kind": "new"
+    },
+    {
+      "id": 754000,
+      "title": "Stuck Submission",
+      "comments": 0,
+      "kind": "new"
+    },
+    {
+      "id": 754023,
+      "title": " stuck in 'Notebook Running' ",
+      "comments": 4,
+      "kind": "new"
+    },
+    {
+      "id": 754294,
+      "title": "small model experiments",
+      "comments": 0,
+      "kind": "new"
+    },
+    {
+      "id": 754295,
+      "title": "Will private leaderboard evaluation use multiple runs to reduce variance?",
+      "comments": 3,
+      "kind": "new"
+    },
+    {
+      "id": 754586,
+      "title": "Which public tasks cannot pass in the scorer's sandbox? Four questions about the grading image",
+      "comments": 0,
+      "kind": "new"
+    },
+    {
+      "id": 754594,
+      "title": "Clarification: Are model adaptation methods other than LoRA allowed?",
+      "comments": 0,
+      "kind": "new"
+    },
+    {
+      "id": 754636,
+      "title": "Request to Hosts: Fix Harness Continuation Nudge, Context Duplication & Compaction Bugs Breaking complex agent orchestrations",
+      "comments": 3,
+      "kind": "new"
+    },
+    {
+      "id": 754783,
+      "title": "in EventsCompactionConfig: LlmEventSummarizer drops all tool calls and tool responses",
+      "comments": 1,
+      "kind": "new"
+    },
+    {
+      "id": 754811,
+      "title": "anybody crossed 0.2 threshold",
+      "comments": 1,
+      "kind": "new"
+    },
+    {
+      "id": 754845,
+      "title": "Submission pending for 29+ hours",
+      "comments": 1,
+      "kind": "new"
+    },
+    {
+      "id": 755066,
+      "title": "Stage 1 of wrapper engineering: settings, budgets and lessons",
+      "comments": 0,
+      "kind": "new"
+    },
+    {
+      "id": 755172,
+      "title": "Public code of my entry: gemma4-swe-agent (Apache 2.0)",
+      "comments": 0,
+      "kind": "new"
+    },
+    {
+      "id": 755183,
+      "title": "Why not cap submissions to once in two days",
+      "comments": 0,
+      "kind": "new"
+    },
+    {
+      "id": 755289,
+      "title": "Fine tuning with Lora is the only way??!",
+      "comments": 0,
+      "kind": "new"
+    },
+    {
+      "id": 755291,
+      "title": "Where 76% of a 300-second agent budget actually goes (4 trace audits)",
+      "comments": 1,
+      "kind": "new"
+    },
+    {
+      "id": 755318,
+      "title": "Why has my notebook been submitting for more than a day. ",
+      "comments": 2,
+      "kind": "new"
+    },
+    {
+      "id": 755391,
+      "title": "Important dataset inquiry for better model alignment",
+      "comments": 0,
+      "kind": "new"
+    },
+    {
+      "id": 755527,
+      "title": "The queue time should improve once the ARC-2 backlogs are cleared",
+      "comments": 2,
+      "kind": "new"
+    },
+    {
+      "id": 755542,
+      "title": "Sending public tasks to a hosted model provider: how should the Competition Data rule be read?",
+      "comments": 1,
+      "kind": "new"
+    },
+    {
+      "id": 755554,
+      "title": "[fastapi_14186] Task unresolvable: required test skipped due to @needs_pydanticv1 and Pydantic v2 setup",
+      "comments": 0,
+      "kind": "new"
+    },
+    {
+      "id": 755611,
+      "title": "Are the reported LoRA issues fixed? I don't see any updates.",
+      "comments": 0,
+      "kind": "new"
+    },
+    {
+      "id": 755677,
+      "title": "Scoring zero when using LoRA adapters",
+      "comments": 9,
+      "kind": "new"
+    },
+    {
+      "id": 756044,
+      "title": "Stuck pending / Notebook Timeout on g4da-submit-v2 — no Public Score, cannot resubmit",
+      "comments": 0,
+      "kind": "new"
+    },
+    {
+      "id": 756051,
+      "title": "Tool-call serialization issue: edit_file repeatedly emitted without old_string",
+      "comments": 0,
+      "kind": "new"
+    },
+    {
+      "id": 756315,
+      "title": "Community resource: pytest-verified context-selection harness + gemma4-locbench-v1 (probe set)",
+      "comments": 0,
+      "kind": "new"
+    },
+    {
+      "id": 756336,
+      "title": "swegemma, which is built on Google’s ADK",
+      "comments": 0,
+      "kind": "new"
+    },
+    {
+      "id": 756400,
+      "title": "Audit: 61 of 129 public tasks can't tell agents apart (+ open configs and data)",
+      "comments": 0,
+      "kind": "new"
+    },
+    {
+      "id": 756433,
+      "title": "Public code: configs, trajectories and analysis scripts for a Gemma 4 E2B agent failure study",
+      "comments": 0,
+      "kind": "new"
+    },
+    {
+      "id": 756438,
+      "title": "How you guys considering time allocations",
+      "comments": 1,
+      "kind": "new"
+    },
+    {
+      "id": 756461,
+      "title": "Gold patches fail",
+      "comments": 1,
+      "kind": "new"
+    },
+    {
+      "id": 756587,
+      "title": "Local evals: 27 public fastapi tasks can never pass in the sandbox",
+      "comments": 0,
+      "kind": "new"
+    },
+    {
+      "id": 756607,
+      "title": "Team up: root cause of the edit_file old_string loss (+1-line fix) and a 286-task eval set — our GPU died, looking to merge before 11/25",
+      "comments": 2,
+      "kind": "new"
+    },
+    {
+      "id": 756622,
+      "title": "How to get started with the solution development of this hackathon problem",
+      "comments": 1,
+      "kind": "new"
+    },
+    {
+      "id": 756693,
+      "title": "Team merger: which score does the merged Team carry?",
+      "comments": 0,
+      "kind": "new"
+    },
+    {
+      "id": 756792,
+      "title": "Are hand-constructed LoRA adapters acceptable (weight edit from activation analysis, not gradient descent)?",
+      "comments": 3,
+      "kind": "new"
+    },
+    {
+      "id": 756963,
+      "title": "Question regarding timelimits ",
+      "comments": 0,
+      "kind": "new"
+    },
+    {
+      "id": 757149,
+      "title": "Will agents get the contents of issue links and screenshots during offline evaluation?",
+      "comments": 2,
+      "kind": "new"
+    }
+  ],
+  "errors": []
+}

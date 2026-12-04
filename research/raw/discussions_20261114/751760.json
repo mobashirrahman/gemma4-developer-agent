@@ -1,0 +1,33 @@
+{
+  "topic": {
+    "id": 751760,
+    "title": "Difficult part in this competition is dealing with wheels, agree or not?",
+    "url": "/competitions/gemma-4-developer-agent/discussion/751760",
+    "postDate": "2026-10-22T17:58:28.624515800Z",
+    "authorName": "Dennis",
+    "authorUrl": "https://www.kaggle.com/dennisfong",
+    "votes": 6,
+    "commentCount": 2,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>I think one of the most difficult parts in this competition is to get resolved=True when the model output the same patch as the golden patch. The scorer environment makes it resolved=False even with the exact golden patch.</p>\n<p>I spent a week to try to solve this problem but in vain. I found that some problems come from the wheels installation (incompatible python version) and unknown test cases (say you have patched a function, you need to run some tests or all? if all, there is no httpbin installed and no related wheels).</p>\n<p>The environment of the starter notebook is python 3.12 , while the vm is 3.13. The wheels are mostly compiled with 3.13 with some any.</p>\n<p>I have written a plain notebook to try to run all golden patches in the scorer environment. The result is not 100% resolved.</p>\n<p>You may refer to my notebook : <a href=\"https://www.kaggle.com/code/dennisfong/gemma-4-golden-patch-evaluation\" target=\"_blank\">https://www.kaggle.com/code/dennisfong/gemma-4-golden-patch-evaluation</a></p>\n<p>Anyone has idea?</p>"
+  },
+  "comments": [
+    {
+      "id": 3542984,
+      "authorName": "Nir Aberman",
+      "postDate": "2026-10-22T18:30:44.340Z",
+      "content": "<p>Thanks for sharing the full log, it makes the pattern easy to read.</p>\n<p>The 0/48 on rich has one cause: the resolver picks pytest 6.2.5 (conflicts=pytest), but the venv still sees the host's /usr/local/lib/python3.13/dist-packages/py.py. That shim comes from newer pytest and imports _pytest._py, which does not exist in 6.2.5, so collection dies before any test runs. Keeping host dist-packages off the venv path (or not letting rich fall back to pytest 6.2.5) should flip most of them.</p>\n<p>You may not need to rebuild this from scratch: zbigniewkirchner published \"Local eval in a scorer-like sandbox: gold patches pass on 127/129 public tasks (was 52)\". It replaces install_test_dependencies with a clean per-repo venv and adds a few calibrations (Pygments for some rich tasks, werkzeug 2.3 for the requests/httpbin tests, Python 3.12 for two tasks). Its 52 baseline matches what you are seeing, so this looks like a local-environment problem rather than the scorer rejecting gold patches.</p>\n<p>The part I am curious about: your fastapi failures (15785 / 15763 / 15745 on test_router_include_context, plus 14356 and 14186) don't look like the pytest issue. If you run them in that sandbox, do any still fail with the gold patch? And <a href=\"/zbigniewkirchner\" target=\"_blank\">@zbigniewkirchner</a>, which are the 2 tasks out of 129 that still fail for you?</p>",
+      "votes": 1,
+      "replies": [
+        {
+          "id": 3543957,
+          "authorName": "Varun Ambadi",
+          "postDate": "2026-10-24T12:53:35.937Z",
+          "content": "<p>Zbigniew's notebook <a href=\"https://www.kaggle.com/code/zbigniewkirchner/gemma-4-agent-do-gold-patches-pass-locally#The-2-tasks-no-environment-can-pass\" target=\"_blank\">clearly shows</a> that the two public tasks that are unable to pass are the ones with instance_id rich_3486, which is impossible to pass because one test function requires python version &lt; 3.11 while another test function of the same task requires python version &gt;= 3.11 and instance_id fastapi_14186, where two test functions of the same task demand different versions of pydantic. </p>"
+        }
+      ]
+    }
+  ],
+  "next_page_token": ""
+}

@@ -1,0 +1,23 @@
+{
+  "topic": {
+    "id": 749955,
+    "title": "Distribution of best public score per team, teams that submitted in the last 7 days (n = 1,860)",
+    "url": "/competitions/gemma-4-developer-agent/discussion/749955",
+    "postDate": "2026-10-16T14:46:55.076779Z",
+    "authorName": "Avery Wright",
+    "authorUrl": "https://www.kaggle.com/averywright",
+    "commentCount": 1,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p><img src=\"https://www.googleapis.com/download/storage/v1/b/kaggle-forum-message-attachments/o/inbox%2F14047490%2Fdd403e98fb917feda76f98409206e05d%2Fleaderboard_histogram_last7d.png?generation=1792161798846316&amp;alt=media\" alt=\"\"></p>"
+  },
+  "comments": [
+    {
+      "id": 3539802,
+      "authorName": "Avery Wright",
+      "postDate": "2026-10-16T14:48:50.603Z",
+      "content": "<p>idea from <a href=\"/bgalbraith\" target=\"_blank\">@bgalbraith</a> comment in a discussion</p>"
+    }
+  ],
+  "next_page_token": ""
+}

@@ -1,0 +1,45 @@
+{
+  "topic": {
+    "id": 758968,
+    "title": "LoRA habit adapters changed the agent's behaviour offline but not the live score: three mechanisms",
+    "url": "/competitions/gemma-4-developer-agent/discussion/758968",
+    "postDate": "2026-11-13T05:51:18.276330Z",
+    "authorName": "Nir Aberman",
+    "authorUrl": "https://www.kaggle.com/niraberman",
+    "commentCount": 4,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Sharing what did not work for us, in case it saves someone GPU days.\nBehaviour moved, score did not. A rank-8 LoRA trained on 442 \"edit now\" decision points from our own solved runs raised the edit rate at held-out edit-ready points from 0-2% to 67% (93% of edits valid). Live: 0.12, below its own base (0.15, 0.13). A zero-weight adapter in the same slot also scored 0.12.\nAdapters silence the thinking channel. With the adapter loaded, 0 of 109 calls carried reasoning content. Tool calls then leaked as plain text in 5 of 9 runs (similar to vLLM issue 39043).\nPost-edit training learned to check, not to stop. A follow-up trained on post-edit points repeated one test command up to 144 times and solved 1 of 9.\nBonus: the edit_file failures Kai reported (old_string lost when the edit contains a backtick) trace back to the chat template sorting tool arguments alphabetically, so new_string is rendered before old_string. Fixing it removed the broken calls in our archive but did not raise solves.\nDetails and data in our paper-track writeups: Find Early, Commit Late and Commit Anatomy.\nQuestion: has anyone seen a live gain from any adapter (LoRA, DPO, anything) that held over 2+ draws? Even a \"no\" helps.</p>"
+  },
+  "comments": [
+    {
+      "id": 3554629,
+      "authorName": "Mohammad Shadab Alam",
+      "postDate": "2026-11-13T10:14:37.180Z",
+      "content": "<p>My rank-8 LoRA  trained to enforce edit deadline + forced  get_code_neighbors , scores 0.17 more often than the base. </p>",
+      "replies": [
+        {
+          "id": 3554663,
+          "authorName": "Nir Aberman",
+          "postDate": "2026-11-13T12:04:21.403Z",
+          "content": "<p>Thanks, that is the first live gain report we have seen. Could you share: how many draws for the LoRA and for the base, and the mean of each? Which base bundle? And does your adapter keep the thinking channel (reasoning_content non-empty with the adapter loaded)? Ours went to 0 of 109 calls with reasoning, which is where our text leaks started</p>",
+          "replies": [
+            {
+              "id": 3554721,
+              "authorName": "Mohammad Shadab Alam",
+              "postDate": "2026-11-13T14:43:15.947Z",
+              "content": "<p>The thinking channel is kept: with the adapter loaded, reasoning is non-empty in all runs. \nI would check: \n(1) do your target sequences contain the thought tokens exactly as the server emits them, \n(2) are any rows empty-thought or template-thought, \n(3) was thinking enabled with the same budget at collection time as at serving time.</p>"
+            },
+            {
+              "id": 3554723,
+              "authorName": "Nir Aberman",
+              "postDate": "2026-11-13T14:50:50.073Z",
+              "content": "<p>Thank you, check (1) was it. Our training targets carried no reasoning at all (0 of 993 rows): our data builder kept only the tool call, so the adapter learned to skip thinking. Rebuilding with the served thought text next.</p>"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "next_page_token": ""
+}

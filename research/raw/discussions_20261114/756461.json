@@ -1,0 +1,25 @@
+{
+  "topic": {
+    "id": 756461,
+    "title": "Gold patches fail",
+    "url": "/competitions/gemma-4-developer-agent/discussion/756461",
+    "postDate": "2026-11-06T11:59:07.349756400Z",
+    "authorName": "Eutychus Mugambi",
+    "authorUrl": "https://www.kaggle.com/eutychusmugambi",
+    "votes": 1,
+    "commentCount": 1,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>In the Getting Started notebook’s sandbox, gold patches fail on about 43% of the public tasks, mostly because test dependencies are missing (inline_snapshot for fastapi; fixtures for requests, with ~190 collection/setup errors per run). Does the Kaggle scoring environment have these dependencies, so that those tasks are scoreable?</p>"
+  },
+  "comments": [
+    {
+      "id": 3551192,
+      "authorName": "Adam Johnson",
+      "postDate": "2026-11-06T18:34:51.733Z",
+      "content": "<p>They fail public not Private I believe was stated by the hosts.</p>",
+      "votes": 1
+    }
+  ],
+  "next_page_token": ""
+}

@@ -1,0 +1,15 @@
+{
+  "topic": {
+    "id": 749501,
+    "title": "Notebook threw exception error - LoRa",
+    "url": "/competitions/gemma-4-developer-agent/discussion/749501",
+    "postDate": "2026-10-15T05:44:27.791256200Z",
+    "authorName": "Saltice",
+    "authorUrl": "https://www.kaggle.com/saltice",
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Stuck at a problem when submitting with  LoRa it always shows this error \"Notebook Threw Exception\". Submissions without lora runs and scores well. Anybody who is submitting LoRa and scoring , can you tell any solution or your setup for LoRa?</p>"
+  },
+  "comments": [],
+  "next_page_token": ""
+}

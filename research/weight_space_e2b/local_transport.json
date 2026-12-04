@@ -1,0 +1,57 @@
+{
+  "zero": {
+    "purpose": "zero_control",
+    "module": "model.language_model.layers.0.mlp.down_proj",
+    "base_id": "google/gemma-4/other/gemma-4-e2b-it-qat-w4a16-ct/2",
+    "evidence": "Synthetic module-transport test; no behavioral diagnosis or beneficial edit claim",
+    "formula": "v=(W.T@unit(u))*mask; A=v[None,:]; B=-(strength/(alpha/r))*unit(u)[:,None]",
+    "strength": 0,
+    "rank": 1,
+    "alpha": 1.0,
+    "shape": [
+      1536,
+      6144
+    ],
+    "changed_coordinates": 0,
+    "delta_frobenius": 0.0,
+    "relative_delta_frobenius": 0.0,
+    "float32_relative_reconstruction_error": 0.0,
+    "bf16_factor_relative_error": 0.0,
+    "weight_float32_sha256": "3c09d93e7151a18d6ead0ecc6bac7f37c65aea2b4e3e6f9bbf484b723f990856",
+    "adapter_sha256": "8cb3a1aa97aff0c6b6a2efcd6e8be7d02c15959ec3b11801e3d1eb6c88cc4e18",
+    "reversal": "Unload adapter; the packed base is never changed.",
+    "selected_columns_range_inclusive": [
+      0,
+      6143
+    ]
+  },
+  "transport": {
+    "purpose": "transport_control",
+    "module": "model.language_model.layers.0.mlp.down_proj",
+    "base_id": "google/gemma-4/other/gemma-4-e2b-it-qat-w4a16-ct/2",
+    "evidence": "Synthetic module-transport test; no behavioral diagnosis or beneficial edit claim",
+    "formula": "v=(W.T@unit(u))*mask; A=v[None,:]; B=-(strength/(alpha/r))*unit(u)[:,None]",
+    "strength": 4,
+    "rank": 1,
+    "alpha": 1.0,
+    "shape": [
+      1536,
+      6144
+    ],
+    "changed_coordinates": 5409,
+    "delta_frobenius": 4.107553958892822,
+    "relative_delta_frobenius": 0.10247369110584259,
+    "float32_relative_reconstruction_error": 0.0,
+    "bf16_factor_relative_error": 0.0014257134171202779,
+    "weight_float32_sha256": "3c09d93e7151a18d6ead0ecc6bac7f37c65aea2b4e3e6f9bbf484b723f990856",
+    "adapter_sha256": "05a2dfea8b643c7c0561c9c9d33af4f71238a5c7a3113b439758468460517720",
+    "reversal": "Unload adapter; the packed base is never changed.",
+    "selected_columns_range_inclusive": [
+      0,
+      6143
+    ]
+  },
+  "seconds": 0.3748179539979901,
+  "cpu_peak_rss_kib": 778944,
+  "full_model_executed": false
+}

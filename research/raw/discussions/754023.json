@@ -1,0 +1,43 @@
+{
+  "topic": {
+    "id": 754023,
+    "title": " stuck in 'Notebook Running' ",
+    "url": "/competitions/gemma-4-developer-agent/discussion/754023",
+    "postDate": "2026-10-30T03:33:42.188881800Z",
+    "authorName": "SeanMmmmm",
+    "authorUrl": "https://www.kaggle.com/m471051638",
+    "votes": 2,
+    "commentCount": 4,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>\"Hi admins, my submission has been stuck in 'Notebook Running' for over 24 hours and blocking my team from submitting (Your team already has 1 pending submissions). Could you please help clear the zombie job? My team name is: [SeanMmmmm]\"</p>"
+  },
+  "comments": [
+    {
+      "id": 3547025,
+      "authorName": "Se Xi",
+      "postDate": "2026-10-30T05:28:38.383Z",
+      "content": "<p>well, my notebooks normally runs for 28-30 hours…but i got a score at the end of the day.</p>",
+      "votes": 1
+    },
+    {
+      "id": 3548285,
+      "authorName": "Renat",
+      "postDate": "2026-11-01T20:22:53.660Z",
+      "content": "<p>Same problem </p>"
+    },
+    {
+      "id": 3548233,
+      "authorName": "dxnnnnn",
+      "postDate": "2026-11-01T17:22:51.210Z",
+      "content": "<p>Hi hosts — same issue here, and I need the stuck pending job cleared so I can submit again.</p>\n<ul>\n<li>Kaggle username / team: dxnnnnn</li>\n<li>Competition: gemma-4-developer-agent</li>\n<li>Notebook g4da-submit-v1 Version 1 has been stuck in Notebook Running / Pending since 2026-11-01 01:48 UTC+8</li>\n<li>There is no cancel control in the UI, and the pending run blocks new submissions. I need to submit g4da-submit-v2.</li>\n<li>I already emailed <a href=\"mailto:support@kaggle.com\">support@kaggle.com</a> from <a href=\"mailto:971458759@qq.com\">971458759@qq.com</a> around 01:07 UTC+8 on 2026-11-02.</li>\n</ul>\n<p>Could an admin please cancel or clear that pending submission? Thank you.</p>"
+    },
+    {
+      "id": 3547013,
+      "authorName": "Henrik F",
+      "postDate": "2026-10-30T03:58:47.293Z",
+      "content": "<p>Same with my submission </p>"
+    }
+  ],
+  "next_page_token": ""
+}

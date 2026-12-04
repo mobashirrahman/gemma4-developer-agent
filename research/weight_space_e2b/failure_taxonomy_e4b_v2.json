@@ -1,0 +1,688 @@
+{
+ "source": "outputs/opus_ws/kaggle_e4b_base_v2/opus_ws",
+ "records": "outputs/opus_ws/kaggle_e4b_base_v2/opus_ws/records.json",
+ "note": "Retrospective classification of already-measured attempts; no new inference.",
+ "summary": {
+  "unchanged": {
+   "n": 24,
+   "buckets": {
+    "right_file_wrong_fix": 13,
+    "wrong_file": 5,
+    "edit_blocked": 3,
+    "edit_unsubmitted": 2,
+    "resolved": 1
+   },
+   "resolved": 1,
+   "resolved_rate": 0.042,
+   "mean_tool_calls": 15.42,
+   "mean_tool_errors": 3.67,
+   "empty_patches": 5,
+   "touched_gold_file": 14,
+   "never_submitted": 0,
+   "truncations": 0
+  }
+ },
+ "by_repo": {
+  "Textualize/rich": {
+   "right_file_wrong_fix": 8,
+   "edit_blocked": 3,
+   "edit_unsubmitted": 2,
+   "wrong_file": 1
+  },
+  "fastapi/fastapi": {
+   "right_file_wrong_fix": 5,
+   "wrong_file": 4,
+   "resolved": 1
+  }
+ },
+ "rows": [
+  {
+   "arm": "unchanged",
+   "task_id": "fastapi_14258",
+   "repo": "fastapi/fastapi",
+   "resolved": false,
+   "bucket": "wrong_file",
+   "tool_calls": 21,
+   "tool_errors": 7,
+   "edit_calls": 7,
+   "edit_ok": 1,
+   "submitted": true,
+   "patch_files": [
+    "fastapi/applications.py"
+   ],
+   "gold_files": [
+    "fastapi/routing.py"
+   ],
+   "touched_gold": [],
+   "patch_chars": 408,
+   "removed_lines": 0,
+   "added_lines": 1,
+   "truncation": false,
+   "elapsed_s": 2227.1
+  },
+  {
+   "arm": "unchanged",
+   "task_id": "fastapi_14306",
+   "repo": "fastapi/fastapi",
+   "resolved": false,
+   "bucket": "right_file_wrong_fix",
+   "tool_calls": 12,
+   "tool_errors": 0,
+   "edit_calls": 1,
+   "edit_ok": 1,
+   "submitted": true,
+   "patch_files": [
+    "fastapi/exceptions.py"
+   ],
+   "gold_files": [
+    "fastapi/exceptions.py",
+    "fastapi/routing.py"
+   ],
+   "touched_gold": [
+    "fastapi/exceptions.py"
+   ],
+   "patch_chars": 1236,
+   "removed_lines": 1,
+   "added_lines": 15,
+   "truncation": false,
+   "elapsed_s": 704.2
+  },
+  {
+   "arm": "unchanged",
+   "task_id": "fastapi_14448",
+   "repo": "fastapi/fastapi",
+   "resolved": false,
+   "bucket": "wrong_file",
+   "tool_calls": 8,
+   "tool_errors": 0,
+   "edit_calls": 1,
+   "edit_ok": 1,
+   "submitted": true,
+   "patch_files": [
+    "fastapi/routing.py"
+   ],
+   "gold_files": [
+    "fastapi/dependencies/models.py",
+    "fastapi/dependencies/utils.py"
+   ],
+   "touched_gold": [],
+   "patch_chars": 1098,
+   "removed_lines": 1,
+   "added_lines": 13,
+   "truncation": false,
+   "elapsed_s": 1681.4
+  },
+  {
+   "arm": "unchanged",
+   "task_id": "fastapi_14487",
+   "repo": "fastapi/fastapi",
+   "resolved": false,
+   "bucket": "wrong_file",
+   "tool_calls": 11,
+   "tool_errors": 1,
+   "edit_calls": 1,
+   "edit_ok": 1,
+   "submitted": true,
+   "patch_files": [
+    "docs_src/handling_errors/tutorial003.py"
+   ],
+   "gold_files": [
+    "docs_src/handling_errors/tutorial004.py"
+   ],
+   "touched_gold": [],
+   "patch_chars": 584,
+   "removed_lines": 1,
+   "added_lines": 1,
+   "truncation": false,
+   "elapsed_s": 2362.0
+  },
+  {
+   "arm": "unchanged",
+   "task_id": "fastapi_14616",
+   "repo": "fastapi/fastapi",
+   "resolved": false,
+   "bucket": "wrong_file",
+   "tool_calls": 17,
+   "tool_errors": 6,
+   "edit_calls": 8,
+   "edit_ok": 2,
+   "submitted": true,
+   "patch_files": [
+    "fastapi/params.py"
+   ],
+   "gold_files": [
+    "fastapi/dependencies/utils.py"
+   ],
+   "touched_gold": [],
+   "patch_chars": 701,
+   "removed_lines": 2,
+   "added_lines": 2,
+   "truncation": false,
+   "elapsed_s": 1189.1
+  },
+  {
+   "arm": "unchanged",
+   "task_id": "fastapi_14794",
+   "repo": "fastapi/fastapi",
+   "resolved": false,
+   "bucket": "right_file_wrong_fix",
+   "tool_calls": 8,
+   "tool_errors": 1,
+   "edit_calls": 1,
+   "edit_ok": 1,
+   "submitted": true,
+   "patch_files": [
+    "fastapi/dependencies/utils.py"
+   ],
+   "gold_files": [
+    "fastapi/dependencies/utils.py"
+   ],
+   "touched_gold": [
+    "fastapi/dependencies/utils.py"
+   ],
+   "patch_chars": 772,
+   "removed_lines": 1,
+   "added_lines": 10,
+   "truncation": false,
+   "elapsed_s": 2717.2
+  },
+  {
+   "arm": "unchanged",
+   "task_id": "fastapi_14873",
+   "repo": "fastapi/fastapi",
+   "resolved": false,
+   "bucket": "right_file_wrong_fix",
+   "tool_calls": 22,
+   "tool_errors": 6,
+   "edit_calls": 3,
+   "edit_ok": 2,
+   "submitted": true,
+   "patch_files": [
+    "fastapi/routing.py"
+   ],
+   "gold_files": [
+    "fastapi/routing.py"
+   ],
+   "touched_gold": [
+    "fastapi/routing.py"
+   ],
+   "patch_chars": 876,
+   "removed_lines": 0,
+   "added_lines": 4,
+   "truncation": false,
+   "elapsed_s": 3034.1
+  },
+  {
+   "arm": "unchanged",
+   "task_id": "fastapi_15800",
+   "repo": "fastapi/fastapi",
+   "resolved": false,
+   "bucket": "right_file_wrong_fix",
+   "tool_calls": 27,
+   "tool_errors": 7,
+   "edit_calls": 9,
+   "edit_ok": 6,
+   "submitted": true,
+   "patch_files": [
+    "fastapi/applications.py",
+    "fastapi/routing.py"
+   ],
+   "gold_files": [
+    "docs_src/frontend/tutorial001_py310.py",
+    "docs_src/frontend/tutorial002_py310.py",
+    "docs_src/frontend/tutorial003_py310.py",
+    "docs_src/frontend/tutorial004_py310.py",
+    "docs_src/frontend/tutorial005_py310.py",
+    "docs_src/frontend/tutorial006_py310.py",
+    "fastapi/applications.py",
+    "fastapi/routing.py"
+   ],
+   "touched_gold": [
+    "fastapi/applications.py",
+    "fastapi/routing.py"
+   ],
+   "patch_chars": 3330,
+   "removed_lines": 2,
+   "added_lines": 48,
+   "truncation": false,
+   "elapsed_s": 1963.7
+  },
+  {
+   "arm": "unchanged",
+   "task_id": "fastapi_9425",
+   "repo": "fastapi/fastapi",
+   "resolved": true,
+   "bucket": "resolved",
+   "tool_calls": 10,
+   "tool_errors": 0,
+   "edit_calls": 1,
+   "edit_ok": 1,
+   "submitted": true,
+   "patch_files": [
+    "fastapi/dependencies/utils.py"
+   ],
+   "gold_files": [
+    "fastapi/dependencies/utils.py"
+   ],
+   "touched_gold": [
+    "fastapi/dependencies/utils.py"
+   ],
+   "patch_chars": 516,
+   "removed_lines": 0,
+   "added_lines": 3,
+   "truncation": false,
+   "elapsed_s": 2411.8
+  },
+  {
+   "arm": "unchanged",
+   "task_id": "fastapi_9753",
+   "repo": "fastapi/fastapi",
+   "resolved": false,
+   "bucket": "right_file_wrong_fix",
+   "tool_calls": 9,
+   "tool_errors": 1,
+   "edit_calls": 2,
+   "edit_ok": 2,
+   "submitted": true,
+   "patch_files": [
+    "fastapi/dependencies/models.py"
+   ],
+   "gold_files": [
+    "fastapi/dependencies/models.py"
+   ],
+   "touched_gold": [
+    "fastapi/dependencies/models.py"
+   ],
+   "patch_chars": 858,
+   "removed_lines": 1,
+   "added_lines": 3,
+   "truncation": false,
+   "elapsed_s": 1637.1
+  },
+  {
+   "arm": "unchanged",
+   "task_id": "rich_3043",
+   "repo": "Textualize/rich",
+   "resolved": false,
+   "bucket": "edit_blocked",
+   "tool_calls": 12,
+   "tool_errors": 5,
+   "edit_calls": 5,
+   "edit_ok": 0,
+   "submitted": true,
+   "patch_files": [],
+   "gold_files": [
+    "rich/_export_format.py"
+   ],
+   "touched_gold": [],
+   "patch_chars": 0,
+   "removed_lines": 0,
+   "added_lines": 0,
+   "truncation": false,
+   "elapsed_s": 1270.8
+  },
+  {
+   "arm": "unchanged",
+   "task_id": "rich_3052",
+   "repo": "Textualize/rich",
+   "resolved": false,
+   "bucket": "right_file_wrong_fix",
+   "tool_calls": 18,
+   "tool_errors": 5,
+   "edit_calls": 7,
+   "edit_ok": 4,
+   "submitted": true,
+   "patch_files": [
+    "rich/prompt.py"
+   ],
+   "gold_files": [
+    "rich/prompt.py"
+   ],
+   "touched_gold": [
+    "rich/prompt.py"
+   ],
+   "patch_chars": 2390,
+   "removed_lines": 1,
+   "added_lines": 9,
+   "truncation": false,
+   "elapsed_s": 1527.4
+  },
+  {
+   "arm": "unchanged",
+   "task_id": "rich_3061",
+   "repo": "Textualize/rich",
+   "resolved": false,
+   "bucket": "right_file_wrong_fix",
+   "tool_calls": 11,
+   "tool_errors": 3,
+   "edit_calls": 1,
+   "edit_ok": 1,
+   "submitted": true,
+   "patch_files": [
+    "rich/text.py"
+   ],
+   "gold_files": [
+    "rich/text.py"
+   ],
+   "touched_gold": [
+    "rich/text.py"
+   ],
+   "patch_chars": 865,
+   "removed_lines": 6,
+   "added_lines": 3,
+   "truncation": false,
+   "elapsed_s": 2643.4
+  },
+  {
+   "arm": "unchanged",
+   "task_id": "rich_3067",
+   "repo": "Textualize/rich",
+   "resolved": false,
+   "bucket": "wrong_file",
+   "tool_calls": 31,
+   "tool_errors": 6,
+   "edit_calls": 2,
+   "edit_ok": 1,
+   "submitted": true,
+   "patch_files": [
+    "rich/style.py"
+   ],
+   "gold_files": [
+    "rich/highlighter.py"
+   ],
+   "touched_gold": [],
+   "patch_chars": 249,
+   "removed_lines": 0,
+   "added_lines": 1,
+   "truncation": false,
+   "elapsed_s": 2569.4
+  },
+  {
+   "arm": "unchanged",
+   "task_id": "rich_3470",
+   "repo": "Textualize/rich",
+   "resolved": false,
+   "bucket": "right_file_wrong_fix",
+   "tool_calls": 12,
+   "tool_errors": 0,
+   "edit_calls": 1,
+   "edit_ok": 1,
+   "submitted": true,
+   "patch_files": [
+    "rich/console.py"
+   ],
+   "gold_files": [
+    "rich/console.py"
+   ],
+   "touched_gold": [
+    "rich/console.py"
+   ],
+   "patch_chars": 512,
+   "removed_lines": 2,
+   "added_lines": 1,
+   "truncation": false,
+   "elapsed_s": 773.4
+  },
+  {
+   "arm": "unchanged",
+   "task_id": "rich_3521",
+   "repo": "Textualize/rich",
+   "resolved": false,
+   "bucket": "right_file_wrong_fix",
+   "tool_calls": 12,
+   "tool_errors": 5,
+   "edit_calls": 5,
+   "edit_ok": 4,
+   "submitted": true,
+   "patch_files": [
+    "rich/segment.py"
+   ],
+   "gold_files": [
+    "rich/segment.py"
+   ],
+   "touched_gold": [
+    "rich/segment.py"
+   ],
+   "patch_chars": 1308,
+   "removed_lines": 6,
+   "added_lines": 15,
+   "truncation": false,
+   "elapsed_s": 2880.5
+  },
+  {
+   "arm": "unchanged",
+   "task_id": "rich_3535",
+   "repo": "Textualize/rich",
+   "resolved": false,
+   "bucket": "edit_blocked",
+   "tool_calls": 30,
+   "tool_errors": 11,
+   "edit_calls": 1,
+   "edit_ok": 0,
+   "submitted": true,
+   "patch_files": [],
+   "gold_files": [
+    "rich/cells.py",
+    "rich/segment.py"
+   ],
+   "touched_gold": [],
+   "patch_chars": 0,
+   "removed_lines": 0,
+   "added_lines": 0,
+   "truncation": false,
+   "elapsed_s": 2093.7
+  },
+  {
+   "arm": "unchanged",
+   "task_id": "rich_3675",
+   "repo": "Textualize/rich",
+   "resolved": false,
+   "bucket": "right_file_wrong_fix",
+   "tool_calls": 13,
+   "tool_errors": 1,
+   "edit_calls": 1,
+   "edit_ok": 1,
+   "submitted": true,
+   "patch_files": [
+    "rich/console.py"
+   ],
+   "gold_files": [
+    "rich/console.py",
+    "rich/diagnose.py"
+   ],
+   "touched_gold": [
+    "rich/console.py"
+   ],
+   "patch_chars": 456,
+   "removed_lines": 0,
+   "added_lines": 2,
+   "truncation": false,
+   "elapsed_s": 1584.3
+  },
+  {
+   "arm": "unchanged",
+   "task_id": "rich_3782",
+   "repo": "Textualize/rich",
+   "resolved": false,
+   "bucket": "right_file_wrong_fix",
+   "tool_calls": 14,
+   "tool_errors": 1,
+   "edit_calls": 1,
+   "edit_ok": 1,
+   "submitted": true,
+   "patch_files": [
+    "rich/syntax.py"
+   ],
+   "gold_files": [
+    "rich/syntax.py"
+   ],
+   "touched_gold": [
+    "rich/syntax.py"
+   ],
+   "patch_chars": 498,
+   "removed_lines": 1,
+   "added_lines": 1,
+   "truncation": false,
+   "elapsed_s": 2928.7
+  },
+  {
+   "arm": "unchanged",
+   "task_id": "rich_3935",
+   "repo": "Textualize/rich",
+   "resolved": false,
+   "bucket": "edit_unsubmitted",
+   "tool_calls": 9,
+   "tool_errors": 2,
+   "edit_calls": 4,
+   "edit_ok": 4,
+   "submitted": true,
+   "patch_files": [],
+   "gold_files": [
+    "rich/table.py"
+   ],
+   "touched_gold": [],
+   "patch_chars": 0,
+   "removed_lines": 0,
+   "added_lines": 0,
+   "truncation": false,
+   "elapsed_s": 2334.0
+  },
+  {
+   "arm": "unchanged",
+   "task_id": "rich_3942",
+   "repo": "Textualize/rich",
+   "resolved": false,
+   "bucket": "right_file_wrong_fix",
+   "tool_calls": 5,
+   "tool_errors": 0,
+   "edit_calls": 1,
+   "edit_ok": 1,
+   "submitted": true,
+   "patch_files": [
+    "rich/default_styles.py"
+   ],
+   "gold_files": [
+    "rich/default_styles.py",
+    "rich/markdown.py"
+   ],
+   "touched_gold": [
+    "rich/default_styles.py"
+   ],
+   "patch_chars": 1140,
+   "removed_lines": 4,
+   "added_lines": 4,
+   "truncation": false,
+   "elapsed_s": 2676.7
+  },
+  {
+   "arm": "unchanged",
+   "task_id": "rich_4070",
+   "repo": "Textualize/rich",
+   "resolved": false,
+   "bucket": "right_file_wrong_fix",
+   "tool_calls": 27,
+   "tool_errors": 14,
+   "edit_calls": 16,
+   "edit_ok": 7,
+   "submitted": true,
+   "patch_files": [
+    "rich/logging.py"
+   ],
+   "gold_files": [
+    "rich/_emoji_replace.py",
+    "rich/console.py",
+    "rich/emoji.py",
+    "rich/logging.py",
+    "rich/protocol.py",
+    "rich/repr.py",
+    "rich/segment.py",
+    "rich/syntax.py",
+    "rich/theme.py"
+   ],
+   "touched_gold": [
+    "rich/logging.py"
+   ],
+   "patch_chars": 14227,
+   "removed_lines": 277,
+   "added_lines": 34,
+   "truncation": false,
+   "elapsed_s": 1044.5
+  },
+  {
+   "arm": "unchanged",
+   "task_id": "rich_4075",
+   "repo": "Textualize/rich",
+   "resolved": false,
+   "bucket": "edit_unsubmitted",
+   "tool_calls": 12,
+   "tool_errors": 2,
+   "edit_calls": 4,
+   "edit_ok": 2,
+   "submitted": true,
+   "patch_files": [],
+   "gold_files": [
+    "rich/console.py"
+   ],
+   "touched_gold": [],
+   "patch_chars": 0,
+   "removed_lines": 0,
+   "added_lines": 0,
+   "truncation": false,
+   "elapsed_s": 642.4
+  },
+  {
+   "arm": "unchanged",
+   "task_id": "rich_4077",
+   "repo": "Textualize/rich",
+   "resolved": false,
+   "bucket": "edit_blocked",
+   "tool_calls": 19,
+   "tool_errors": 4,
+   "edit_calls": 4,
+   "edit_ok": 0,
+   "submitted": true,
+   "patch_files": [],
+   "gold_files": [
+    "rich/file_proxy.py"
+   ],
+   "touched_gold": [],
+   "patch_chars": 0,
+   "removed_lines": 0,
+   "added_lines": 0,
+   "truncation": false,
+   "elapsed_s": 1392.9
+  }
+ ],
+ "comparison": {
+  "against": "research/weight_space_e2b/failure_taxonomy_e4b.json",
+  "arms": {
+   "first": "E2B",
+   "second": "current"
+  },
+  "shared_tasks": 23,
+  "first_resolved": 1,
+  "second_resolved": 1,
+  "bucket_table": {
+   "edit_blocked": {
+    "first": 2,
+    "second": 3
+   },
+   "wrong_file": {
+    "first": 7,
+    "second": 5
+   },
+   "right_file_wrong_fix": {
+    "first": 12,
+    "second": 12
+   },
+   "resolved": {
+    "first": 1,
+    "second": 1
+   },
+   "edit_unsubmitted": {
+    "first": 1,
+    "second": 2
+   }
+  }
+ }
+}

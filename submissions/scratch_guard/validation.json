@@ -1,0 +1,20 @@
+{
+  "compiled_agent": "swe_agent",
+  "models": [
+    "gemma-4-31b-it-qat-w4a16-ct"
+  ],
+  "compiler": "adk-submission 0.2.13",
+  "google_adk": "1.36.1",
+  "scope": "Official schema/compiler with placeholder host tools; no model inference or score measured",
+  "sha256": "b953ff827786ddea66b0ff6b133a97df23c651cb1fc154db2aa67f28ac8c0cc6",
+  "bytes": 3329,
+  "variant": "scratch_guard",
+  "source": "agents/scratch_guard",
+  "files": [
+    "agent.yaml",
+    "configs/sampling.yaml",
+    "eval_config.yaml",
+    "prompts/system.md"
+  ],
+  "public_score": null
+}

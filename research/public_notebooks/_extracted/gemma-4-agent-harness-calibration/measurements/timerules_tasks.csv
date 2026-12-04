@@ -1,0 +1,401 @@
+run,arm,task,outcome,duration_s
+v4b_31b_fix_t9ctl_r1,v4bctl,fastapi_12942,resolved,355.5
+v4b_31b_fix_t9ctl_r1,v4bctl,fastapi_14246,timeout,355.7
+v4b_31b_fix_t9ctl_r1,v4bctl,fastapi_14262,timeout,355.5
+v4b_31b_fix_t9ctl_r1,v4bctl,fastapi_14266,timeout,355.2
+v4b_31b_fix_t9ctl_r1,v4bctl,fastapi_14301,resolved,136.0
+v4b_31b_fix_t9ctl_r1,v4bctl,fastapi_14306,timeout,355.8
+v4b_31b_fix_t9ctl_r1,v4bctl,fastapi_14448,timeout,356.2
+v4b_31b_fix_t9ctl_r1,v4bctl,fastapi_14455,timeout,355.5
+v4b_31b_fix_t9ctl_r1,v4bctl,fastapi_14485,timeout,330.1
+v4b_31b_fix_t9ctl_r1,v4bctl,fastapi_14487,timeout,355.6
+v4b_31b_fix_t9ctl_r1,v4bctl,fastapi_14492,resolved,132.8
+v4b_31b_fix_t9ctl_r1,v4bctl,fastapi_14512,timeout,356.1
+v4b_31b_fix_t9ctl_r1,v4bctl,fastapi_14794,resolved,243.0
+v4b_31b_fix_t9ctl_r1,v4bctl,fastapi_15023,timeout,356.2
+v4b_31b_fix_t9ctl_r1,v4bctl,fastapi_15280,timeout,355.7
+v4b_31b_fix_t9ctl_r1,v4bctl,fastapi_15588,wrong fix,241.5
+v4b_31b_fix_t9ctl_r1,v4bctl,fastapi_15589,timeout,356.4
+v4b_31b_fix_t9ctl_r1,v4bctl,fastapi_15661,timeout,330.5
+v4b_31b_fix_t9ctl_r1,v4bctl,fastapi_5077,resolved,324.1
+v4b_31b_fix_t9ctl_r1,v4bctl,fastapi_9425,resolved,280.0
+v4b_31b_fix_t9ctl_r1,v4bctl,fastapi_9753,resolved,355.5
+v4b_31b_fix_t9ctl_r1,v4bctl,requests_6644,resolved,182.4
+v4b_31b_fix_t9ctl_r1,v4bctl,requests_7315,resolved,249.1
+v4b_31b_fix_t9ctl_r1,v4bctl,rich_2943,resolved,113.8
+v4b_31b_fix_t9ctl_r1,v4bctl,rich_3052,resolved,242.3
+v4b_31b_fix_t9ctl_r1,v4bctl,rich_3067,resolved,92.4
+v4b_31b_fix_t9ctl_r1,v4bctl,rich_3105,timeout,321.7
+v4b_31b_fix_t9ctl_r1,v4bctl,rich_3278,resolved,245.9
+v4b_31b_fix_t9ctl_r1,v4bctl,rich_3454,resolved,183.3
+v4b_31b_fix_t9ctl_r1,v4bctl,rich_3470,timeout,331.1
+v4b_31b_fix_t9ctl_r1,v4bctl,rich_3480,resolved,173.2
+v4b_31b_fix_t9ctl_r1,v4bctl,rich_3506,timeout,330.4
+v4b_31b_fix_t9ctl_r1,v4bctl,rich_3518,resolved,149.0
+v4b_31b_fix_t9ctl_r1,v4bctl,rich_3521,timeout,321.8
+v4b_31b_fix_t9ctl_r1,v4bctl,rich_3718,resolved,157.2
+v4b_31b_fix_t9ctl_r1,v4bctl,rich_3777,resolved,294.3
+v4b_31b_fix_t9ctl_r1,v4bctl,rich_3905,resolved,73.0
+v4b_31b_fix_t9ctl_r1,v4bctl,rich_3935,timeout,329.6
+v4b_31b_fix_t9ctl_r1,v4bctl,rich_4075,timeout,330.3
+v4b_31b_fix_t9ctl_r1,v4bctl,rich_4076,timeout,329.1
+v4b_31b_fix_t9ctl_r2,v4bctl,fastapi_12942,resolved,355.2
+v4b_31b_fix_t9ctl_r2,v4bctl,fastapi_14246,timeout,356.2
+v4b_31b_fix_t9ctl_r2,v4bctl,fastapi_14262,timeout,355.7
+v4b_31b_fix_t9ctl_r2,v4bctl,fastapi_14266,timeout,355.7
+v4b_31b_fix_t9ctl_r2,v4bctl,fastapi_14301,resolved,332.6
+v4b_31b_fix_t9ctl_r2,v4bctl,fastapi_14306,timeout,355.6
+v4b_31b_fix_t9ctl_r2,v4bctl,fastapi_14448,timeout,356.2
+v4b_31b_fix_t9ctl_r2,v4bctl,fastapi_14455,timeout,355.6
+v4b_31b_fix_t9ctl_r2,v4bctl,fastapi_14485,resolved,231.4
+v4b_31b_fix_t9ctl_r2,v4bctl,fastapi_14487,wrong fix,311.6
+v4b_31b_fix_t9ctl_r2,v4bctl,fastapi_14492,resolved,91.6
+v4b_31b_fix_t9ctl_r2,v4bctl,fastapi_14512,timeout,356.1
+v4b_31b_fix_t9ctl_r2,v4bctl,fastapi_14794,resolved,252.3
+v4b_31b_fix_t9ctl_r2,v4bctl,fastapi_15023,timeout,355.8
+v4b_31b_fix_t9ctl_r2,v4bctl,fastapi_15280,timeout,355.9
+v4b_31b_fix_t9ctl_r2,v4bctl,fastapi_15588,wrong fix,232.3
+v4b_31b_fix_t9ctl_r2,v4bctl,fastapi_15589,timeout,356.3
+v4b_31b_fix_t9ctl_r2,v4bctl,fastapi_15661,timeout,355.8
+v4b_31b_fix_t9ctl_r2,v4bctl,fastapi_5077,resolved,355.6
+v4b_31b_fix_t9ctl_r2,v4bctl,fastapi_9425,resolved,340.1
+v4b_31b_fix_t9ctl_r2,v4bctl,fastapi_9753,timeout,356.3
+v4b_31b_fix_t9ctl_r2,v4bctl,requests_6644,resolved,128.1
+v4b_31b_fix_t9ctl_r2,v4bctl,requests_7315,no patch,26.0
+v4b_31b_fix_t9ctl_r2,v4bctl,rich_2943,resolved,123.9
+v4b_31b_fix_t9ctl_r2,v4bctl,rich_3052,wrong fix,192.1
+v4b_31b_fix_t9ctl_r2,v4bctl,rich_3067,resolved,157.1
+v4b_31b_fix_t9ctl_r2,v4bctl,rich_3105,timeout,330.5
+v4b_31b_fix_t9ctl_r2,v4bctl,rich_3278,resolved,153.8
+v4b_31b_fix_t9ctl_r2,v4bctl,rich_3454,resolved,149.8
+v4b_31b_fix_t9ctl_r2,v4bctl,rich_3470,wrong fix,273.4
+v4b_31b_fix_t9ctl_r2,v4bctl,rich_3480,resolved,330.6
+v4b_31b_fix_t9ctl_r2,v4bctl,rich_3506,timeout,330.2
+v4b_31b_fix_t9ctl_r2,v4bctl,rich_3518,no patch,20.3
+v4b_31b_fix_t9ctl_r2,v4bctl,rich_3521,timeout,330.5
+v4b_31b_fix_t9ctl_r2,v4bctl,rich_3718,resolved,136.5
+v4b_31b_fix_t9ctl_r2,v4bctl,rich_3777,resolved,302.0
+v4b_31b_fix_t9ctl_r2,v4bctl,rich_3905,resolved,79.6
+v4b_31b_fix_t9ctl_r2,v4bctl,rich_3935,timeout,329.7
+v4b_31b_fix_t9ctl_r2,v4bctl,rich_4075,resolved,330.3
+v4b_31b_fix_t9ctl_r2,v4bctl,rich_4076,timeout,329.3
+v4b_31b_fix_t9ctl_r4,v4bctl,fastapi_12942,timeout,355.6
+v4b_31b_fix_t9ctl_r4,v4bctl,fastapi_14246,timeout,356.3
+v4b_31b_fix_t9ctl_r4,v4bctl,fastapi_14262,timeout,355.9
+v4b_31b_fix_t9ctl_r4,v4bctl,fastapi_14266,wrong fix,341.9
+v4b_31b_fix_t9ctl_r4,v4bctl,fastapi_14301,resolved,175.1
+v4b_31b_fix_t9ctl_r4,v4bctl,fastapi_14306,timeout,355.6
+v4b_31b_fix_t9ctl_r4,v4bctl,fastapi_14448,timeout,356.5
+v4b_31b_fix_t9ctl_r4,v4bctl,fastapi_14455,timeout,355.9
+v4b_31b_fix_t9ctl_r4,v4bctl,fastapi_14485,resolved,233.4
+v4b_31b_fix_t9ctl_r4,v4bctl,fastapi_14487,wrong fix,293.0
+v4b_31b_fix_t9ctl_r4,v4bctl,fastapi_14492,resolved,94.8
+v4b_31b_fix_t9ctl_r4,v4bctl,fastapi_14512,timeout,356.1
+v4b_31b_fix_t9ctl_r4,v4bctl,fastapi_14794,wrong fix,236.1
+v4b_31b_fix_t9ctl_r4,v4bctl,fastapi_15023,wrong fix,260.1
+v4b_31b_fix_t9ctl_r4,v4bctl,fastapi_15280,timeout,355.9
+v4b_31b_fix_t9ctl_r4,v4bctl,fastapi_15588,wrong fix,187.0
+v4b_31b_fix_t9ctl_r4,v4bctl,fastapi_15589,timeout,356.3
+v4b_31b_fix_t9ctl_r4,v4bctl,fastapi_15661,timeout,355.5
+v4b_31b_fix_t9ctl_r4,v4bctl,fastapi_5077,resolved,355.7
+v4b_31b_fix_t9ctl_r4,v4bctl,fastapi_9425,timeout,355.6
+v4b_31b_fix_t9ctl_r4,v4bctl,fastapi_9753,resolved,270.8
+v4b_31b_fix_t9ctl_r4,v4bctl,requests_6644,resolved,165.7
+v4b_31b_fix_t9ctl_r4,v4bctl,requests_7315,resolved,255.7
+v4b_31b_fix_t9ctl_r4,v4bctl,rich_2943,resolved,94.6
+v4b_31b_fix_t9ctl_r4,v4bctl,rich_3052,wrong fix,180.1
+v4b_31b_fix_t9ctl_r4,v4bctl,rich_3067,resolved,156.7
+v4b_31b_fix_t9ctl_r4,v4bctl,rich_3105,timeout,321.8
+v4b_31b_fix_t9ctl_r4,v4bctl,rich_3278,timeout,330.2
+v4b_31b_fix_t9ctl_r4,v4bctl,rich_3454,resolved,157.3
+v4b_31b_fix_t9ctl_r4,v4bctl,rich_3470,resolved,331.2
+v4b_31b_fix_t9ctl_r4,v4bctl,rich_3480,resolved,330.8
+v4b_31b_fix_t9ctl_r4,v4bctl,rich_3506,timeout,321.9
+v4b_31b_fix_t9ctl_r4,v4bctl,rich_3518,resolved,142.5
+v4b_31b_fix_t9ctl_r4,v4bctl,rich_3521,resolved,330.4
+v4b_31b_fix_t9ctl_r4,v4bctl,rich_3718,resolved,194.9
+v4b_31b_fix_t9ctl_r4,v4bctl,rich_3777,no patch,23.8
+v4b_31b_fix_t9ctl_r4,v4bctl,rich_3905,resolved,102.5
+v4b_31b_fix_t9ctl_r4,v4bctl,rich_3935,timeout,329.7
+v4b_31b_fix_t9ctl_r4,v4bctl,rich_4075,timeout,330.7
+v4b_31b_fix_t9ctl_r4,v4bctl,rich_4076,timeout,329.6
+v5ta_31b_fix_t9_r1,v5ta,fastapi_12942,resolved,355.1
+v5ta_31b_fix_t9_r1,v5ta,fastapi_14246,timeout,356.3
+v5ta_31b_fix_t9_r1,v5ta,fastapi_14262,wrong fix,292.9
+v5ta_31b_fix_t9_r1,v5ta,fastapi_14266,timeout,355.6
+v5ta_31b_fix_t9_r1,v5ta,fastapi_14301,resolved,355.3
+v5ta_31b_fix_t9_r1,v5ta,fastapi_14306,timeout,355.2
+v5ta_31b_fix_t9_r1,v5ta,fastapi_14448,timeout,357.0
+v5ta_31b_fix_t9_r1,v5ta,fastapi_14455,wrong fix,295.4
+v5ta_31b_fix_t9_r1,v5ta,fastapi_14485,wrong fix,340.7
+v5ta_31b_fix_t9_r1,v5ta,fastapi_14487,wrong fix,315.7
+v5ta_31b_fix_t9_r1,v5ta,fastapi_14492,resolved,50.5
+v5ta_31b_fix_t9_r1,v5ta,fastapi_14512,timeout,356.0
+v5ta_31b_fix_t9_r1,v5ta,fastapi_14794,resolved,95.3
+v5ta_31b_fix_t9_r1,v5ta,fastapi_15023,timeout,330.4
+v5ta_31b_fix_t9_r1,v5ta,fastapi_15280,timeout,355.7
+v5ta_31b_fix_t9_r1,v5ta,fastapi_15588,wrong fix,160.3
+v5ta_31b_fix_t9_r1,v5ta,fastapi_15589,no patch,268.4
+v5ta_31b_fix_t9_r1,v5ta,fastapi_15661,timeout,331.3
+v5ta_31b_fix_t9_r1,v5ta,fastapi_5077,resolved,203.8
+v5ta_31b_fix_t9_r1,v5ta,fastapi_9425,resolved,316.1
+v5ta_31b_fix_t9_r1,v5ta,fastapi_9753,wrong fix,250.6
+v5ta_31b_fix_t9_r1,v5ta,requests_6644,wrong fix,60.1
+v5ta_31b_fix_t9_r1,v5ta,requests_7315,resolved,155.5
+v5ta_31b_fix_t9_r1,v5ta,rich_2943,resolved,73.1
+v5ta_31b_fix_t9_r1,v5ta,rich_3052,wrong fix,168.4
+v5ta_31b_fix_t9_r1,v5ta,rich_3067,resolved,86.0
+v5ta_31b_fix_t9_r1,v5ta,rich_3105,timeout,321.7
+v5ta_31b_fix_t9_r1,v5ta,rich_3278,timeout,330.1
+v5ta_31b_fix_t9_r1,v5ta,rich_3454,resolved,241.9
+v5ta_31b_fix_t9_r1,v5ta,rich_3470,timeout,331.0
+v5ta_31b_fix_t9_r1,v5ta,rich_3480,wrong fix,289.7
+v5ta_31b_fix_t9_r1,v5ta,rich_3506,timeout,330.3
+v5ta_31b_fix_t9_r1,v5ta,rich_3518,no patch,22.9
+v5ta_31b_fix_t9_r1,v5ta,rich_3521,timeout,321.7
+v5ta_31b_fix_t9_r1,v5ta,rich_3718,resolved,140.8
+v5ta_31b_fix_t9_r1,v5ta,rich_3777,wrong fix,129.6
+v5ta_31b_fix_t9_r1,v5ta,rich_3905,resolved,59.3
+v5ta_31b_fix_t9_r1,v5ta,rich_3935,timeout,329.4
+v5ta_31b_fix_t9_r1,v5ta,rich_4075,wrong fix,328.8
+v5ta_31b_fix_t9_r1,v5ta,rich_4076,no patch,315.0
+v5ta_31b_fix_t9_r2,v5ta,fastapi_12942,wrong fix,343.0
+v5ta_31b_fix_t9_r2,v5ta,fastapi_14246,wrong fix,268.2
+v5ta_31b_fix_t9_r2,v5ta,fastapi_14262,timeout,355.6
+v5ta_31b_fix_t9_r2,v5ta,fastapi_14266,wrong fix,215.7
+v5ta_31b_fix_t9_r2,v5ta,fastapi_14301,resolved,137.7
+v5ta_31b_fix_t9_r2,v5ta,fastapi_14306,timeout,355.7
+v5ta_31b_fix_t9_r2,v5ta,fastapi_14448,timeout,356.3
+v5ta_31b_fix_t9_r2,v5ta,fastapi_14455,timeout,355.4
+v5ta_31b_fix_t9_r2,v5ta,fastapi_14485,no patch,163.6
+v5ta_31b_fix_t9_r2,v5ta,fastapi_14487,wrong fix,138.7
+v5ta_31b_fix_t9_r2,v5ta,fastapi_14492,resolved,57.5
+v5ta_31b_fix_t9_r2,v5ta,fastapi_14512,wrong fix,262.2
+v5ta_31b_fix_t9_r2,v5ta,fastapi_14794,resolved,123.7
+v5ta_31b_fix_t9_r2,v5ta,fastapi_15023,timeout,355.7
+v5ta_31b_fix_t9_r2,v5ta,fastapi_15280,timeout,355.6
+v5ta_31b_fix_t9_r2,v5ta,fastapi_15588,wrong fix,154.8
+v5ta_31b_fix_t9_r2,v5ta,fastapi_15589,timeout,356.1
+v5ta_31b_fix_t9_r2,v5ta,fastapi_15661,timeout,330.5
+v5ta_31b_fix_t9_r2,v5ta,fastapi_5077,no patch,33.7
+v5ta_31b_fix_t9_r2,v5ta,fastapi_9425,wrong fix,316.1
+v5ta_31b_fix_t9_r2,v5ta,fastapi_9753,resolved,219.6
+v5ta_31b_fix_t9_r2,v5ta,requests_6644,resolved,68.4
+v5ta_31b_fix_t9_r2,v5ta,requests_7315,resolved,190.8
+v5ta_31b_fix_t9_r2,v5ta,rich_2943,resolved,98.3
+v5ta_31b_fix_t9_r2,v5ta,rich_3052,wrong fix,177.6
+v5ta_31b_fix_t9_r2,v5ta,rich_3067,resolved,78.7
+v5ta_31b_fix_t9_r2,v5ta,rich_3105,timeout,321.7
+v5ta_31b_fix_t9_r2,v5ta,rich_3278,resolved,235.7
+v5ta_31b_fix_t9_r2,v5ta,rich_3454,timeout,329.9
+v5ta_31b_fix_t9_r2,v5ta,rich_3470,timeout,330.8
+v5ta_31b_fix_t9_r2,v5ta,rich_3480,wrong fix,182.1
+v5ta_31b_fix_t9_r2,v5ta,rich_3506,wrong fix,264.8
+v5ta_31b_fix_t9_r2,v5ta,rich_3518,no patch,20.6
+v5ta_31b_fix_t9_r2,v5ta,rich_3521,no patch,16.1
+v5ta_31b_fix_t9_r2,v5ta,rich_3718,wrong fix,302.6
+v5ta_31b_fix_t9_r2,v5ta,rich_3777,resolved,264.3
+v5ta_31b_fix_t9_r2,v5ta,rich_3905,resolved,65.3
+v5ta_31b_fix_t9_r2,v5ta,rich_3935,wrong fix,324.2
+v5ta_31b_fix_t9_r2,v5ta,rich_4075,no patch,326.0
+v5ta_31b_fix_t9_r2,v5ta,rich_4076,wrong fix,298.0
+v5ta_31b_fix_t9_r3,v5ta,fastapi_12942,wrong fix,266.1
+v5ta_31b_fix_t9_r3,v5ta,fastapi_14246,timeout,356.6
+v5ta_31b_fix_t9_r3,v5ta,fastapi_14262,timeout,356.0
+v5ta_31b_fix_t9_r3,v5ta,fastapi_14266,wrong fix,306.8
+v5ta_31b_fix_t9_r3,v5ta,fastapi_14301,resolved,143.6
+v5ta_31b_fix_t9_r3,v5ta,fastapi_14306,timeout,356.0
+v5ta_31b_fix_t9_r3,v5ta,fastapi_14448,timeout,357.3
+v5ta_31b_fix_t9_r3,v5ta,fastapi_14455,timeout,356.0
+v5ta_31b_fix_t9_r3,v5ta,fastapi_14485,resolved,220.4
+v5ta_31b_fix_t9_r3,v5ta,fastapi_14487,wrong fix,205.4
+v5ta_31b_fix_t9_r3,v5ta,fastapi_14492,resolved,74.5
+v5ta_31b_fix_t9_r3,v5ta,fastapi_14512,timeout,356.5
+v5ta_31b_fix_t9_r3,v5ta,fastapi_14794,resolved,130.4
+v5ta_31b_fix_t9_r3,v5ta,fastapi_15023,wrong fix,253.3
+v5ta_31b_fix_t9_r3,v5ta,fastapi_15280,timeout,356.0
+v5ta_31b_fix_t9_r3,v5ta,fastapi_15588,wrong fix,221.8
+v5ta_31b_fix_t9_r3,v5ta,fastapi_15589,resolved,250.5
+v5ta_31b_fix_t9_r3,v5ta,fastapi_15661,timeout,330.6
+v5ta_31b_fix_t9_r3,v5ta,fastapi_5077,wrong fix,207.1
+v5ta_31b_fix_t9_r3,v5ta,fastapi_9425,wrong fix,188.0
+v5ta_31b_fix_t9_r3,v5ta,fastapi_9753,wrong fix,220.7
+v5ta_31b_fix_t9_r3,v5ta,requests_6644,resolved,167.0
+v5ta_31b_fix_t9_r3,v5ta,requests_7315,resolved,271.0
+v5ta_31b_fix_t9_r3,v5ta,rich_2943,resolved,76.2
+v5ta_31b_fix_t9_r3,v5ta,rich_3052,wrong fix,232.2
+v5ta_31b_fix_t9_r3,v5ta,rich_3067,resolved,95.9
+v5ta_31b_fix_t9_r3,v5ta,rich_3105,timeout,321.9
+v5ta_31b_fix_t9_r3,v5ta,rich_3278,timeout,330.3
+v5ta_31b_fix_t9_r3,v5ta,rich_3454,resolved,59.9
+v5ta_31b_fix_t9_r3,v5ta,rich_3470,timeout,331.3
+v5ta_31b_fix_t9_r3,v5ta,rich_3480,timeout,331.4
+v5ta_31b_fix_t9_r3,v5ta,rich_3506,timeout,330.6
+v5ta_31b_fix_t9_r3,v5ta,rich_3518,resolved,143.9
+v5ta_31b_fix_t9_r3,v5ta,rich_3521,timeout,321.9
+v5ta_31b_fix_t9_r3,v5ta,rich_3718,timeout,329.8
+v5ta_31b_fix_t9_r3,v5ta,rich_3777,resolved,234.6
+v5ta_31b_fix_t9_r3,v5ta,rich_3905,resolved,55.0
+v5ta_31b_fix_t9_r3,v5ta,rich_3935,timeout,330.1
+v5ta_31b_fix_t9_r3,v5ta,rich_4075,wrong fix,163.4
+v5ta_31b_fix_t9_r3,v5ta,rich_4076,wrong fix,280.2
+v5tb_31b_fix_t9_r1,v5tb,fastapi_12942,wrong fix,99.0
+v5tb_31b_fix_t9_r1,v5tb,fastapi_14246,timeout,356.2
+v5tb_31b_fix_t9_r1,v5tb,fastapi_14262,timeout,355.8
+v5tb_31b_fix_t9_r1,v5tb,fastapi_14266,timeout,355.8
+v5tb_31b_fix_t9_r1,v5tb,fastapi_14301,resolved,355.8
+v5tb_31b_fix_t9_r1,v5tb,fastapi_14306,timeout,355.9
+v5tb_31b_fix_t9_r1,v5tb,fastapi_14448,timeout,357.0
+v5tb_31b_fix_t9_r1,v5tb,fastapi_14455,wrong fix,325.3
+v5tb_31b_fix_t9_r1,v5tb,fastapi_14485,wrong fix,295.5
+v5tb_31b_fix_t9_r1,v5tb,fastapi_14487,wrong fix,161.4
+v5tb_31b_fix_t9_r1,v5tb,fastapi_14492,resolved,50.3
+v5tb_31b_fix_t9_r1,v5tb,fastapi_14512,wrong fix,105.5
+v5tb_31b_fix_t9_r1,v5tb,fastapi_14794,resolved,163.6
+v5tb_31b_fix_t9_r1,v5tb,fastapi_15023,timeout,356.1
+v5tb_31b_fix_t9_r1,v5tb,fastapi_15280,timeout,355.9
+v5tb_31b_fix_t9_r1,v5tb,fastapi_15588,wrong fix,286.6
+v5tb_31b_fix_t9_r1,v5tb,fastapi_15589,resolved,356.4
+v5tb_31b_fix_t9_r1,v5tb,fastapi_15661,timeout,356.7
+v5tb_31b_fix_t9_r1,v5tb,fastapi_5077,timeout,355.7
+v5tb_31b_fix_t9_r1,v5tb,fastapi_9425,resolved,311.2
+v5tb_31b_fix_t9_r1,v5tb,fastapi_9753,resolved,328.7
+v5tb_31b_fix_t9_r1,v5tb,requests_6644,resolved,91.4
+v5tb_31b_fix_t9_r1,v5tb,requests_7315,resolved,143.1
+v5tb_31b_fix_t9_r1,v5tb,rich_2943,resolved,55.6
+v5tb_31b_fix_t9_r1,v5tb,rich_3052,timeout,330.1
+v5tb_31b_fix_t9_r1,v5tb,rich_3067,resolved,63.1
+v5tb_31b_fix_t9_r1,v5tb,rich_3105,timeout,321.7
+v5tb_31b_fix_t9_r1,v5tb,rich_3278,wrong fix,227.8
+v5tb_31b_fix_t9_r1,v5tb,rich_3454,resolved,118.0
+v5tb_31b_fix_t9_r1,v5tb,rich_3470,wrong fix,230.9
+v5tb_31b_fix_t9_r1,v5tb,rich_3480,wrong fix,206.5
+v5tb_31b_fix_t9_r1,v5tb,rich_3506,timeout,330.4
+v5tb_31b_fix_t9_r1,v5tb,rich_3518,resolved,251.9
+v5tb_31b_fix_t9_r1,v5tb,rich_3521,wrong fix,327.4
+v5tb_31b_fix_t9_r1,v5tb,rich_3718,resolved,87.2
+v5tb_31b_fix_t9_r1,v5tb,rich_3777,resolved,236.1
+v5tb_31b_fix_t9_r1,v5tb,rich_3905,resolved,69.2
+v5tb_31b_fix_t9_r1,v5tb,rich_3935,timeout,329.5
+v5tb_31b_fix_t9_r1,v5tb,rich_4075,wrong fix,178.4
+v5tb_31b_fix_t9_r1,v5tb,rich_4076,wrong fix,223.1
+v5tb_31b_fix_t9_r2,v5tb,fastapi_12942,timeout,355.5
+v5tb_31b_fix_t9_r2,v5tb,fastapi_14246,wrong fix,294.6
+v5tb_31b_fix_t9_r2,v5tb,fastapi_14262,wrong fix,293.9
+v5tb_31b_fix_t9_r2,v5tb,fastapi_14266,wrong fix,181.1
+v5tb_31b_fix_t9_r2,v5tb,fastapi_14301,resolved,134.2
+v5tb_31b_fix_t9_r2,v5tb,fastapi_14306,wrong fix,260.6
+v5tb_31b_fix_t9_r2,v5tb,fastapi_14448,wrong fix,278.1
+v5tb_31b_fix_t9_r2,v5tb,fastapi_14455,wrong fix,237.8
+v5tb_31b_fix_t9_r2,v5tb,fastapi_14485,wrong fix,214.5
+v5tb_31b_fix_t9_r2,v5tb,fastapi_14487,wrong fix,206.3
+v5tb_31b_fix_t9_r2,v5tb,fastapi_14492,resolved,50.5
+v5tb_31b_fix_t9_r2,v5tb,fastapi_14512,timeout,356.1
+v5tb_31b_fix_t9_r2,v5tb,fastapi_14794,resolved,124.7
+v5tb_31b_fix_t9_r2,v5tb,fastapi_15023,wrong fix,291.1
+v5tb_31b_fix_t9_r2,v5tb,fastapi_15280,timeout,356.1
+v5tb_31b_fix_t9_r2,v5tb,fastapi_15588,wrong fix,286.3
+v5tb_31b_fix_t9_r2,v5tb,fastapi_15589,timeout,356.5
+v5tb_31b_fix_t9_r2,v5tb,fastapi_15661,timeout,355.7
+v5tb_31b_fix_t9_r2,v5tb,fastapi_5077,wrong fix,290.4
+v5tb_31b_fix_t9_r2,v5tb,fastapi_9425,resolved,253.5
+v5tb_31b_fix_t9_r2,v5tb,fastapi_9753,resolved,208.6
+v5tb_31b_fix_t9_r2,v5tb,requests_6644,resolved,103.9
+v5tb_31b_fix_t9_r2,v5tb,requests_7315,resolved,143.6
+v5tb_31b_fix_t9_r2,v5tb,rich_2943,resolved,76.5
+v5tb_31b_fix_t9_r2,v5tb,rich_3052,wrong fix,70.5
+v5tb_31b_fix_t9_r2,v5tb,rich_3067,wrong fix,266.3
+v5tb_31b_fix_t9_r2,v5tb,rich_3105,timeout,321.7
+v5tb_31b_fix_t9_r2,v5tb,rich_3278,wrong fix,314.7
+v5tb_31b_fix_t9_r2,v5tb,rich_3454,resolved,89.0
+v5tb_31b_fix_t9_r2,v5tb,rich_3470,timeout,331.1
+v5tb_31b_fix_t9_r2,v5tb,rich_3480,wrong fix,174.2
+v5tb_31b_fix_t9_r2,v5tb,rich_3506,timeout,330.4
+v5tb_31b_fix_t9_r2,v5tb,rich_3518,resolved,97.5
+v5tb_31b_fix_t9_r2,v5tb,rich_3521,resolved,330.2
+v5tb_31b_fix_t9_r2,v5tb,rich_3718,wrong fix,258.1
+v5tb_31b_fix_t9_r2,v5tb,rich_3777,timeout,330.3
+v5tb_31b_fix_t9_r2,v5tb,rich_3905,resolved,56.0
+v5tb_31b_fix_t9_r2,v5tb,rich_3935,wrong fix,259.9
+v5tb_31b_fix_t9_r2,v5tb,rich_4075,wrong fix,266.5
+v5tb_31b_fix_t9_r2,v5tb,rich_4076,timeout,329.4
+v5tb_31b_fix_t9_r3,v5tb,fastapi_12942,timeout,355.6
+v5tb_31b_fix_t9_r3,v5tb,fastapi_14246,timeout,356.5
+v5tb_31b_fix_t9_r3,v5tb,fastapi_14262,wrong fix,294.5
+v5tb_31b_fix_t9_r3,v5tb,fastapi_14266,wrong fix,266.6
+v5tb_31b_fix_t9_r3,v5tb,fastapi_14301,wrong fix,266.6
+v5tb_31b_fix_t9_r3,v5tb,fastapi_14306,timeout,356.0
+v5tb_31b_fix_t9_r3,v5tb,fastapi_14448,wrong fix,247.1
+v5tb_31b_fix_t9_r3,v5tb,fastapi_14455,timeout,356.0
+v5tb_31b_fix_t9_r3,v5tb,fastapi_14485,resolved,210.4
+v5tb_31b_fix_t9_r3,v5tb,fastapi_14487,wrong fix,240.9
+v5tb_31b_fix_t9_r3,v5tb,fastapi_14492,resolved,83.2
+v5tb_31b_fix_t9_r3,v5tb,fastapi_14512,timeout,356.4
+v5tb_31b_fix_t9_r3,v5tb,fastapi_14794,resolved,92.3
+v5tb_31b_fix_t9_r3,v5tb,fastapi_15023,wrong fix,217.9
+v5tb_31b_fix_t9_r3,v5tb,fastapi_15280,timeout,356.4
+v5tb_31b_fix_t9_r3,v5tb,fastapi_15588,wrong fix,123.0
+v5tb_31b_fix_t9_r3,v5tb,fastapi_15589,timeout,356.3
+v5tb_31b_fix_t9_r3,v5tb,fastapi_15661,timeout,330.5
+v5tb_31b_fix_t9_r3,v5tb,fastapi_5077,resolved,167.8
+v5tb_31b_fix_t9_r3,v5tb,fastapi_9425,wrong fix,260.5
+v5tb_31b_fix_t9_r3,v5tb,fastapi_9753,wrong fix,174.2
+v5tb_31b_fix_t9_r3,v5tb,requests_6644,resolved,79.5
+v5tb_31b_fix_t9_r3,v5tb,requests_7315,resolved,128.2
+v5tb_31b_fix_t9_r3,v5tb,rich_2943,resolved,73.5
+v5tb_31b_fix_t9_r3,v5tb,rich_3052,wrong fix,187.4
+v5tb_31b_fix_t9_r3,v5tb,rich_3067,timeout,330.3
+v5tb_31b_fix_t9_r3,v5tb,rich_3105,wrong fix,170.7
+v5tb_31b_fix_t9_r3,v5tb,rich_3278,timeout,330.7
+v5tb_31b_fix_t9_r3,v5tb,rich_3454,resolved,59.1
+v5tb_31b_fix_t9_r3,v5tb,rich_3470,wrong fix,231.8
+v5tb_31b_fix_t9_r3,v5tb,rich_3480,wrong fix,160.4
+v5tb_31b_fix_t9_r3,v5tb,rich_3506,timeout,330.6
+v5tb_31b_fix_t9_r3,v5tb,rich_3518,resolved,206.3
+v5tb_31b_fix_t9_r3,v5tb,rich_3521,timeout,330.6
+v5tb_31b_fix_t9_r3,v5tb,rich_3718,wrong fix,223.9
+v5tb_31b_fix_t9_r3,v5tb,rich_3777,resolved,118.5
+v5tb_31b_fix_t9_r3,v5tb,rich_3905,resolved,71.6
+v5tb_31b_fix_t9_r3,v5tb,rich_3935,timeout,329.7
+v5tb_31b_fix_t9_r3,v5tb,rich_4075,wrong fix,151.6
+v5tb_31b_fix_t9_r3,v5tb,rich_4076,timeout,329.6
+v5tc_31b_fix_t9_r3,v5tc,fastapi_12942,timeout,330.1
+v5tc_31b_fix_t9_r3,v5tc,fastapi_14246,wrong fix,314.8
+v5tc_31b_fix_t9_r3,v5tc,fastapi_14262,timeout,355.6
+v5tc_31b_fix_t9_r3,v5tc,fastapi_14266,wrong fix,275.4
+v5tc_31b_fix_t9_r3,v5tc,fastapi_14301,resolved,116.5
+v5tc_31b_fix_t9_r3,v5tc,fastapi_14306,no patch,64.9
+v5tc_31b_fix_t9_r3,v5tc,fastapi_14448,wrong fix,254.6
+v5tc_31b_fix_t9_r3,v5tc,fastapi_14455,wrong fix,245.6
+v5tc_31b_fix_t9_r3,v5tc,fastapi_14485,wrong fix,173.7
+v5tc_31b_fix_t9_r3,v5tc,fastapi_14487,wrong fix,197.8
+v5tc_31b_fix_t9_r3,v5tc,fastapi_14492,resolved,82.4
+v5tc_31b_fix_t9_r3,v5tc,fastapi_14512,wrong fix,191.4
+v5tc_31b_fix_t9_r3,v5tc,fastapi_14794,resolved,208.1
+v5tc_31b_fix_t9_r3,v5tc,fastapi_15023,wrong fix,339.1
+v5tc_31b_fix_t9_r3,v5tc,fastapi_15280,wrong fix,311.1
+v5tc_31b_fix_t9_r3,v5tc,fastapi_15588,wrong fix,164.6
+v5tc_31b_fix_t9_r3,v5tc,fastapi_15589,wrong fix,257.7
+v5tc_31b_fix_t9_r3,v5tc,fastapi_15661,timeout,330.5
+v5tc_31b_fix_t9_r3,v5tc,fastapi_5077,no patch,30.6
+v5tc_31b_fix_t9_r3,v5tc,fastapi_9425,resolved,197.3
+v5tc_31b_fix_t9_r3,v5tc,fastapi_9753,wrong fix,202.7
+v5tc_31b_fix_t9_r3,v5tc,requests_6644,resolved,165.2
+v5tc_31b_fix_t9_r3,v5tc,requests_7315,resolved,171.5
+v5tc_31b_fix_t9_r3,v5tc,rich_2943,resolved,99.4
+v5tc_31b_fix_t9_r3,v5tc,rich_3052,timeout,330.1
+v5tc_31b_fix_t9_r3,v5tc,rich_3067,no patch,155.8
+v5tc_31b_fix_t9_r3,v5tc,rich_3105,timeout,321.7
+v5tc_31b_fix_t9_r3,v5tc,rich_3278,timeout,330.0
+v5tc_31b_fix_t9_r3,v5tc,rich_3454,resolved,73.4
+v5tc_31b_fix_t9_r3,v5tc,rich_3470,wrong fix,113.6
+v5tc_31b_fix_t9_r3,v5tc,rich_3480,wrong fix,215.4
+v5tc_31b_fix_t9_r3,v5tc,rich_3506,timeout,330.1
+v5tc_31b_fix_t9_r3,v5tc,rich_3518,resolved,82.0
+v5tc_31b_fix_t9_r3,v5tc,rich_3521,no patch,16.8
+v5tc_31b_fix_t9_r3,v5tc,rich_3718,resolved,131.3
+v5tc_31b_fix_t9_r3,v5tc,rich_3777,wrong fix,171.3
+v5tc_31b_fix_t9_r3,v5tc,rich_3905,resolved,82.4
+v5tc_31b_fix_t9_r3,v5tc,rich_3935,wrong fix,221.8
+v5tc_31b_fix_t9_r3,v5tc,rich_4075,wrong fix,138.6
+v5tc_31b_fix_t9_r3,v5tc,rich_4076,wrong fix,114.8

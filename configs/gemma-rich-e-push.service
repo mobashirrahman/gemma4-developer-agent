@@ -1,0 +1,16 @@
+[Unit]
+Description=Push Stage 2 rich-e kernel when a GPU slot is free
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/scratch/mdra00001/gemma4-devagent
+ExecStart=/scratch/mdra00001/gemma4-devagent/.venv/bin/python /scratch/mdra00001/gemma4-devagent/scripts/queue_kernel_push.py --notebook notebooks/opus_ws_rich-e --accelerator NvidiaL4 --timeout 43200 --min-gpu-hours 12 --interval-seconds 300 --max-wait-hours 24
+Restart=on-failure
+RestartSec=300
+StandardOutput=append:/scratch/mdra00001/gemma4-devagent/outputs/opus_ws/rich_e_push.log
+StandardError=append:/scratch/mdra00001/gemma4-devagent/outputs/opus_ws/rich_e_push.log
+
+[Install]
+WantedBy=default.target

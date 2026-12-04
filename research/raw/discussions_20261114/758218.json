@@ -1,0 +1,16 @@
+{
+  "topic": {
+    "id": 758218,
+    "title": "How many of the 129 tasks are solved by the agentless 0.22 scorer?",
+    "url": "/competitions/gemma-4-developer-agent/discussion/758218",
+    "postDate": "2026-11-11T22:56:20.780035400Z",
+    "authorName": "Murugesan Narayanaswamy",
+    "authorUrl": "https://www.kaggle.com/murugesann",
+    "votes": 3,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Thanks to <a href=\"/zbigniewkirchner\" target=\"_blank\">@zbigniewkirchner</a> for sharing the evaluation setup and local harness.</p>\n<p>To save the weekly 4× L4 GPU quota, I ran the full 129 local task benchmark using the unquantized Gemma model served via OpenRouter rather than the on-platform QAT version. While wall-clock inference speed isn't comparable to Kaggle L4 runs, the agent logic remains bounded by the tool budget, making the performance profile a strong proxy for local baseline testing.</p>\n<p>Run Summary:</p>\n<p>Dataset: 129 local tasks (zbigniewkirchner harness)</p>\n<p>Model: Gemma via OpenRouter (full precision / non-QAT)</p>\n<p>Score: 47 / 129 solved (~0.364 pass rate)</p>\n<p>Average Tool Calls: 21.0 per task (with a hard cap of 28 calls)</p>\n<p>Notebook Reference: </p>\n<p>Versions 7 &amp; 8 available here: <a href=\"https://www.kaggle.com/code/murugesann/gemma-4-developer-agent-agentless-task-run\" target=\"_blank\">https://www.kaggle.com/code/murugesann/gemma-4-developer-agent-agentless-task-run</a></p>\n<p>Has anyone benchmarked this exact 129-task local set with the Kaggle-native Gemma container? Curious to see if QAT degradation shows up noticeably on SWE-bench style reasoning.</p>"
+  },
+  "comments": [],
+  "next_page_token": ""
+}

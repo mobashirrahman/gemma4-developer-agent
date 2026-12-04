@@ -1,0 +1,89 @@
+{
+  "source": "outputs/e4b_weight_repair_quarter",
+  "comparison": {
+    "arms": {
+      "unchanged": {
+        "attempts": 21,
+        "resolved": 0,
+        "complete_resolution_rate": null,
+        "observed_resolution_rate": 0.0,
+        "missing": [
+          "fastapi_14873",
+          "rich_3521",
+          "rich_3782"
+        ],
+        "infrastructure_errors": []
+      },
+      "edited": {
+        "attempts": 21,
+        "resolved": 1,
+        "complete_resolution_rate": null,
+        "observed_resolution_rate": 0.047619047619047616,
+        "missing": [
+          "fastapi_14873",
+          "rich_3521",
+          "rich_3782"
+        ],
+        "infrastructure_errors": []
+      }
+    },
+    "fixed_panel_size": 24,
+    "paired_tasks": 21,
+    "wins": 1,
+    "losses": 0,
+    "difference": null,
+    "practice_target_exceeded": null,
+    "public_target_exceeded": null,
+    "scope": "Retrospective practice tasks excluded from training. This is not a Kaggle public score."
+  },
+  "failure_taxonomy": {
+    "edited": {
+      "n": 21,
+      "buckets": {
+        "right_file_wrong_fix": 14,
+        "wrong_file": 4,
+        "edit_unsubmitted": 2,
+        "resolved": 1
+      },
+      "resolved": 1,
+      "resolved_rate": 0.048,
+      "mean_tool_calls": 16.24,
+      "mean_tool_errors": 2.81,
+      "empty_patches": 2,
+      "touched_gold_file": 15,
+      "never_submitted": 1,
+      "truncations": 0
+    },
+    "unchanged": {
+      "n": 21,
+      "buckets": {
+        "right_file_wrong_fix": 13,
+        "wrong_file": 7,
+        "edit_unsubmitted": 1
+      },
+      "resolved": 0,
+      "resolved_rate": 0.0,
+      "mean_tool_calls": 14.29,
+      "mean_tool_errors": 2.43,
+      "empty_patches": 1,
+      "touched_gold_file": 13,
+      "never_submitted": 0,
+      "truncations": 0
+    }
+  },
+  "large_unbalanced_deletions": [],
+  "summary.json": {
+    "stage": "complete",
+    "seconds": 6044.602014512,
+    "arms": {
+      "unchanged": {
+        "n": 21,
+        "resolved": 0
+      },
+      "edited": {
+        "n": 21,
+        "resolved": 1
+      }
+    }
+  }
+}

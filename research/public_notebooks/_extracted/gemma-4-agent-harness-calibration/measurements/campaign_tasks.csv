@@ -1,0 +1,1561 @@
+run,task,outcome,resolved,duration_s,edit_calls,malformed,folded,split,loop,miss,ee,txt
+v3_12b_fix_c_r1,fastapi_12942,timeout,0,355.3,1,0,0,0,0,0,0,2
+v3_12b_fix_c_r1,fastapi_14246,timeout,0,330.0,0,0,0,0,0,0,0,0
+v3_12b_fix_c_r1,fastapi_14262,timeout,0,355.6,18,0,0,0,1,0,13,2
+v3_12b_fix_c_r1,fastapi_14266,wrong fix,0,351.2,4,0,0,0,0,0,0,3
+v3_12b_fix_c_r1,fastapi_14301,resolved,1,342.1,1,0,0,0,0,0,0,12
+v3_12b_fix_c_r1,fastapi_14306,timeout,0,355.4,12,0,0,0,0,0,4,0
+v3_12b_fix_c_r1,fastapi_14448,timeout,0,355.4,3,0,0,0,0,0,0,4
+v3_12b_fix_c_r1,fastapi_14455,timeout,0,355.5,5,0,0,0,0,0,1,2
+v3_12b_fix_c_r1,fastapi_14485,timeout,0,355.9,1,0,0,0,0,0,0,2
+v3_12b_fix_c_r1,fastapi_14487,no patch,0,257.6,0,0,0,0,1,0,0,4
+v3_12b_fix_c_r1,fastapi_14492,resolved,1,176.6,1,0,0,0,0,0,0,4
+v3_12b_fix_c_r1,fastapi_14512,no patch,0,304.4,0,0,0,0,0,0,0,8
+v3_12b_fix_c_r1,fastapi_14794,timeout,0,330.3,0,0,0,0,1,0,0,8
+v3_12b_fix_c_r1,fastapi_15023,tool budget,0,187.1,0,0,0,0,0,0,0,4
+v3_12b_fix_c_r1,fastapi_15280,no patch,0,182.2,0,0,0,0,0,0,0,6
+v3_12b_fix_c_r1,fastapi_15588,timeout,0,357.1,3,0,0,0,0,0,1,4
+v3_12b_fix_c_r1,fastapi_15589,resolved,1,356.5,1,0,0,0,0,0,0,2
+v3_12b_fix_c_r1,fastapi_15661,tool budget,0,283.9,0,0,0,0,0,0,0,4
+v3_12b_fix_c_r1,fastapi_5077,resolved,1,253.0,2,0,0,0,0,0,0,4
+v3_12b_fix_c_r1,fastapi_9425,timeout,0,355.4,1,0,0,0,0,0,0,2
+v3_12b_fix_c_r1,fastapi_9753,wrong fix,0,191.4,2,0,0,0,0,0,0,2
+v3_12b_fix_c_r1,requests_6644,resolved,1,329.4,1,0,0,0,0,0,0,4
+v3_12b_fix_c_r1,requests_7315,resolved,1,277.8,1,0,0,0,0,0,0,4
+v3_12b_fix_c_r1,rich_2943,resolved,1,99.4,1,0,0,0,0,0,0,6
+v3_12b_fix_c_r1,rich_3052,wrong fix,0,304.8,8,0,0,0,0,0,1,6
+v3_12b_fix_c_r1,rich_3067,timeout,0,321.9,3,0,0,0,0,0,3,9
+v3_12b_fix_c_r1,rich_3105,timeout,0,321.8,0,0,0,0,0,0,0,6
+v3_12b_fix_c_r1,rich_3278,timeout,0,321.7,0,0,0,0,1,0,0,2
+v3_12b_fix_c_r1,rich_3454,resolved,1,311.4,16,0,0,0,1,0,11,6
+v3_12b_fix_c_r1,rich_3470,wrong fix,0,322.7,1,0,0,0,0,0,0,3
+v3_12b_fix_c_r1,rich_3480,resolved,1,284.6,3,0,0,0,0,0,0,3
+v3_12b_fix_c_r1,rich_3506,tool budget,0,144.9,0,0,0,0,0,0,0,6
+v3_12b_fix_c_r1,rich_3518,resolved,1,285.1,1,0,0,0,0,0,0,4
+v3_12b_fix_c_r1,rich_3521,timeout,0,321.7,0,0,0,0,0,0,0,4
+v3_12b_fix_c_r1,rich_3718,timeout,0,329.2,1,0,0,0,0,0,0,2
+v3_12b_fix_c_r1,rich_3777,wrong fix,0,287.4,9,0,0,0,0,0,8,4
+v3_12b_fix_c_r1,rich_3905,resolved,1,207.3,1,0,0,0,0,0,0,4
+v3_12b_fix_c_r1,rich_3935,timeout,0,321.5,0,0,0,0,0,0,0,10
+v3_12b_fix_c_r1,rich_4075,timeout,0,321.5,0,0,0,0,0,0,0,4
+v3_12b_fix_c_r1,rich_4076,timeout,0,329.0,3,0,0,0,0,0,1,2
+v3_12b_fix_c_r2,fastapi_12942,timeout,0,330.1,0,0,0,0,1,0,0,4
+v3_12b_fix_c_r2,fastapi_14246,timeout,0,330.1,0,0,0,0,0,0,0,2
+v3_12b_fix_c_r2,fastapi_14262,timeout,0,354.9,14,0,0,0,0,0,5,2
+v3_12b_fix_c_r2,fastapi_14266,no patch,0,214.6,0,0,0,0,0,0,0,4
+v3_12b_fix_c_r2,fastapi_14301,resolved,1,339.3,2,0,0,0,0,0,0,6
+v3_12b_fix_c_r2,fastapi_14306,wrong fix,0,302.9,1,0,0,0,0,0,0,4
+v3_12b_fix_c_r2,fastapi_14448,timeout,0,356.7,1,0,0,0,0,0,0,4
+v3_12b_fix_c_r2,fastapi_14455,timeout,0,355.6,1,0,0,0,0,0,0,4
+v3_12b_fix_c_r2,fastapi_14485,timeout,0,330.1,0,0,0,0,0,0,0,4
+v3_12b_fix_c_r2,fastapi_14487,tool budget,0,230.0,0,0,0,0,0,0,0,4
+v3_12b_fix_c_r2,fastapi_14492,resolved,1,284.1,3,0,0,0,0,0,0,4
+v3_12b_fix_c_r2,fastapi_14512,timeout,0,330.2,0,0,0,0,0,0,0,6
+v3_12b_fix_c_r2,fastapi_14794,wrong fix,0,133.4,1,0,0,0,0,0,0,7
+v3_12b_fix_c_r2,fastapi_15023,no patch,0,338.6,0,0,0,0,0,0,0,6
+v3_12b_fix_c_r2,fastapi_15280,no patch,0,286.5,0,0,0,0,0,0,0,6
+v3_12b_fix_c_r2,fastapi_15588,timeout,0,356.8,3,0,0,0,0,0,1,4
+v3_12b_fix_c_r2,fastapi_15589,resolved,1,356.3,1,0,0,0,0,0,0,6
+v3_12b_fix_c_r2,fastapi_15661,tool budget,0,283.9,0,0,0,0,0,0,0,4
+v3_12b_fix_c_r2,fastapi_5077,resolved,1,355.3,3,0,0,0,0,0,0,2
+v3_12b_fix_c_r2,fastapi_9425,timeout,0,355.2,0,0,0,0,0,0,0,0
+v3_12b_fix_c_r2,fastapi_9753,wrong fix,0,234.6,3,0,0,0,0,0,0,4
+v3_12b_fix_c_r2,requests_6644,resolved,1,175.7,1,0,0,0,0,0,0,4
+v3_12b_fix_c_r2,requests_7315,resolved,1,201.8,3,0,0,0,0,0,1,5
+v3_12b_fix_c_r2,rich_2943,resolved,1,302.0,1,0,0,0,0,0,0,10
+v3_12b_fix_c_r2,rich_3052,timeout,0,329.8,15,5,4,1,0,5,4,4
+v3_12b_fix_c_r2,rich_3067,no patch,0,243.9,0,0,0,0,0,0,0,2
+v3_12b_fix_c_r2,rich_3105,timeout,0,321.7,0,0,0,0,1,0,0,8
+v3_12b_fix_c_r2,rich_3278,timeout,0,321.7,0,0,0,0,0,0,0,2
+v3_12b_fix_c_r2,rich_3454,resolved,1,330.0,9,0,0,0,0,0,7,0
+v3_12b_fix_c_r2,rich_3470,resolved,1,330.9,12,6,6,0,0,6,3,2
+v3_12b_fix_c_r2,rich_3480,timeout,0,321.7,0,0,0,0,0,0,0,8
+v3_12b_fix_c_r2,rich_3506,timeout,0,330.2,1,0,0,0,0,0,0,15
+v3_12b_fix_c_r2,rich_3518,resolved,1,146.5,1,0,0,0,0,0,0,5
+v3_12b_fix_c_r2,rich_3521,timeout,0,321.8,1,0,0,0,0,0,0,10
+v3_12b_fix_c_r2,rich_3718,timeout,0,321.4,0,0,0,0,0,0,0,2
+v3_12b_fix_c_r2,rich_3777,timeout,0,329.2,6,0,0,0,0,0,2,2
+v3_12b_fix_c_r2,rich_3905,resolved,1,148.2,2,0,0,0,0,0,1,5
+v3_12b_fix_c_r2,rich_3935,timeout,0,321.5,0,0,0,0,0,0,0,2
+v3_12b_fix_c_r2,rich_4075,wrong fix,0,271.6,4,0,0,0,0,0,1,8
+v3_12b_fix_c_r2,rich_4076,timeout,0,329.2,1,0,0,0,0,0,0,8
+v3_12b_fix_c_r3,fastapi_12942,resolved,1,255.3,2,0,0,0,0,0,0,4
+v3_12b_fix_c_r3,fastapi_14246,timeout,0,330.1,0,0,0,0,0,0,0,4
+v3_12b_fix_c_r3,fastapi_14262,timeout,0,355.8,6,0,0,0,0,0,4,0
+v3_12b_fix_c_r3,fastapi_14266,no patch,0,239.6,0,0,0,0,0,0,0,6
+v3_12b_fix_c_r3,fastapi_14301,resolved,1,329.8,3,0,0,0,0,0,0,8
+v3_12b_fix_c_r3,fastapi_14306,timeout,0,355.7,10,0,0,0,0,0,6,2
+v3_12b_fix_c_r3,fastapi_14448,timeout,0,357.3,1,0,0,0,1,0,0,2
+v3_12b_fix_c_r3,fastapi_14455,timeout,0,355.8,1,0,0,0,0,0,0,8
+v3_12b_fix_c_r3,fastapi_14485,timeout,0,355.8,14,0,0,0,0,0,9,2
+v3_12b_fix_c_r3,fastapi_14487,no patch,0,247.8,1,0,0,0,0,0,0,4
+v3_12b_fix_c_r3,fastapi_14492,resolved,1,149.4,1,0,0,0,0,0,0,3
+v3_12b_fix_c_r3,fastapi_14512,timeout,0,330.2,15,0,0,0,0,0,15,2
+v3_12b_fix_c_r3,fastapi_14794,resolved,1,355.9,4,0,0,0,0,0,3,6
+v3_12b_fix_c_r3,fastapi_15023,tool budget,0,193.2,0,0,0,0,0,0,0,4
+v3_12b_fix_c_r3,fastapi_15280,tool budget,0,217.8,0,0,0,0,0,0,0,5
+v3_12b_fix_c_r3,fastapi_15588,timeout,0,357.2,3,0,0,0,0,0,1,4
+v3_12b_fix_c_r3,fastapi_15589,timeout,0,330.6,0,0,0,0,0,0,0,8
+v3_12b_fix_c_r3,fastapi_15661,tool budget,0,283.7,0,0,0,0,0,0,0,4
+v3_12b_fix_c_r3,fastapi_5077,resolved,1,347.6,5,0,0,0,0,0,2,14
+v3_12b_fix_c_r3,fastapi_9425,resolved,1,201.7,2,0,0,0,0,0,1,4
+v3_12b_fix_c_r3,fastapi_9753,wrong fix,0,248.6,3,0,0,0,0,0,0,3
+v3_12b_fix_c_r3,requests_6644,resolved,1,149.0,2,0,0,0,0,0,0,4
+v3_12b_fix_c_r3,requests_7315,resolved,1,329.6,2,0,0,0,1,0,1,4
+v3_12b_fix_c_r3,rich_2943,resolved,1,330.0,2,0,0,0,0,0,1,10
+v3_12b_fix_c_r3,rich_3052,timeout,0,330.1,17,0,0,0,0,0,11,2
+v3_12b_fix_c_r3,rich_3067,resolved,1,139.3,2,0,0,0,0,0,0,8
+v3_12b_fix_c_r3,rich_3105,timeout,0,321.8,0,0,0,0,0,0,0,3
+v3_12b_fix_c_r3,rich_3278,timeout,0,330.1,2,0,0,0,0,0,0,8
+v3_12b_fix_c_r3,rich_3454,tool budget,0,160.2,1,0,0,0,1,0,0,11
+v3_12b_fix_c_r3,rich_3470,tool budget,0,254.8,1,0,0,0,0,0,0,4
+v3_12b_fix_c_r3,rich_3480,resolved,1,330.8,2,0,0,0,0,0,0,12
+v3_12b_fix_c_r3,rich_3506,timeout,0,321.9,0,0,0,0,1,0,0,17
+v3_12b_fix_c_r3,rich_3518,resolved,1,266.2,1,0,0,0,0,0,0,6
+v3_12b_fix_c_r3,rich_3521,timeout,0,321.9,0,0,0,0,0,0,0,9
+v3_12b_fix_c_r3,rich_3718,timeout,0,330.2,1,0,0,0,0,0,0,7
+v3_12b_fix_c_r3,rich_3777,timeout,0,330.3,4,0,0,0,0,0,1,2
+v3_12b_fix_c_r3,rich_3905,resolved,1,282.6,1,0,0,0,0,0,0,4
+v3_12b_fix_c_r3,rich_3935,timeout,0,330.0,2,0,0,0,0,0,0,2
+v3_12b_fix_c_r3,rich_4075,wrong fix,0,231.1,2,0,0,0,0,0,0,6
+v3_12b_fix_c_r3,rich_4076,timeout,0,321.5,0,0,0,0,0,0,0,6
+v3_12b_old_c_r1,fastapi_12942,tool budget,0,211.5,0,0,0,0,0,0,0,2
+v3_12b_old_c_r1,fastapi_14246,timeout,0,356.0,5,0,0,0,0,0,2,2
+v3_12b_old_c_r1,fastapi_14262,timeout,0,355.9,14,0,0,0,1,0,12,0
+v3_12b_old_c_r1,fastapi_14266,tool budget,0,251.5,0,0,0,0,0,0,0,4
+v3_12b_old_c_r1,fastapi_14301,timeout,0,356.0,1,0,0,0,0,0,0,2
+v3_12b_old_c_r1,fastapi_14306,tool budget,0,339.4,3,0,0,0,0,0,1,2
+v3_12b_old_c_r1,fastapi_14448,timeout,0,355.9,5,0,0,0,0,0,1,6
+v3_12b_old_c_r1,fastapi_14455,timeout,0,355.8,5,0,0,0,0,0,1,6
+v3_12b_old_c_r1,fastapi_14485,timeout,0,330.1,0,0,0,0,0,0,0,4
+v3_12b_old_c_r1,fastapi_14487,no patch,0,267.7,0,0,0,0,1,0,0,8
+v3_12b_old_c_r1,fastapi_14492,wrong fix,0,172.6,2,0,0,0,1,0,0,2
+v3_12b_old_c_r1,fastapi_14512,timeout,0,356.0,12,1,0,1,0,1,10,4
+v3_12b_old_c_r1,fastapi_14794,wrong fix,0,229.4,2,0,0,0,1,0,0,4
+v3_12b_old_c_r1,fastapi_15023,timeout,0,356.2,18,0,0,0,0,0,6,6
+v3_12b_old_c_r1,fastapi_15280,no patch,0,212.7,0,0,0,0,0,0,0,6
+v3_12b_old_c_r1,fastapi_15588,timeout,0,357.6,3,0,0,0,0,0,1,4
+v3_12b_old_c_r1,fastapi_15589,timeout,0,330.6,0,0,0,0,0,0,0,2
+v3_12b_old_c_r1,fastapi_15661,tool budget,0,284.3,0,0,0,0,0,0,0,4
+v3_12b_old_c_r1,fastapi_5077,timeout,0,356.0,2,0,0,0,0,0,0,4
+v3_12b_old_c_r1,fastapi_9425,no patch,0,307.3,0,0,0,0,0,0,0,4
+v3_12b_old_c_r1,fastapi_9753,wrong fix,0,217.9,2,0,0,0,0,0,1,7
+v3_12b_old_c_r1,requests_6644,wrong fix,0,273.3,1,0,0,0,0,0,0,4
+v3_12b_old_c_r1,requests_7315,resolved,1,276.4,5,0,0,0,0,0,2,8
+v3_12b_old_c_r1,rich_2943,resolved,1,139.3,1,0,0,0,0,0,0,3
+v3_12b_old_c_r1,rich_3052,resolved,1,277.4,15,0,0,0,0,0,8,4
+v3_12b_old_c_r1,rich_3067,resolved,1,299.4,0,0,0,0,0,0,0,10
+v3_12b_old_c_r1,rich_3105,timeout,0,321.8,0,0,0,0,0,0,0,9
+v3_12b_old_c_r1,rich_3278,tool budget,0,283.5,0,0,0,0,1,0,0,8
+v3_12b_old_c_r1,rich_3454,resolved,1,330.5,1,0,0,0,0,0,0,9
+v3_12b_old_c_r1,rich_3470,timeout,0,331.5,1,0,0,0,0,0,0,0
+v3_12b_old_c_r1,rich_3480,resolved,1,330.5,0,0,0,0,0,0,0,9
+v3_12b_old_c_r1,rich_3506,resolved,1,178.7,0,0,0,0,1,0,0,7
+v3_12b_old_c_r1,rich_3518,timeout,0,321.9,0,0,0,0,0,0,0,2
+v3_12b_old_c_r1,rich_3521,resolved,1,330.3,0,0,0,0,0,0,0,8
+v3_12b_old_c_r1,rich_3718,resolved,1,243.8,3,0,0,0,0,0,1,6
+v3_12b_old_c_r1,rich_3777,timeout,0,329.9,34,0,0,0,1,0,33,2
+v3_12b_old_c_r1,rich_3905,resolved,1,330.0,1,0,0,0,0,0,0,6
+v3_12b_old_c_r1,rich_3935,resolved,1,329.6,1,0,0,0,0,0,0,4
+v3_12b_old_c_r1,rich_4075,timeout,0,321.5,0,0,0,0,0,0,0,8
+v3_12b_old_c_r1,rich_4076,resolved,1,242.4,3,0,0,0,0,0,1,10
+v3_31b_fix_c_r1,fastapi_12942,timeout,0,330.1,4,4,0,4,0,3,0,0
+v3_31b_fix_c_r1,fastapi_14246,timeout,0,356.2,1,0,0,0,0,0,0,2
+v3_31b_fix_c_r1,fastapi_14262,timeout,0,355.8,6,3,0,3,0,3,1,0
+v3_31b_fix_c_r1,fastapi_14266,timeout,0,330.1,0,0,0,0,0,0,0,1
+v3_31b_fix_c_r1,fastapi_14301,resolved,1,120.2,3,0,0,0,0,1,0,1
+v3_31b_fix_c_r1,fastapi_14306,timeout,0,355.7,4,0,0,0,0,0,0,0
+v3_31b_fix_c_r1,fastapi_14448,timeout,0,356.3,2,0,0,0,0,0,0,0
+v3_31b_fix_c_r1,fastapi_14455,wrong fix,0,253.3,1,0,0,0,0,0,0,1
+v3_31b_fix_c_r1,fastapi_14485,wrong fix,0,261.5,1,0,0,0,0,0,0,1
+v3_31b_fix_c_r1,fastapi_14487,wrong fix,0,195.6,6,0,0,0,0,0,0,2
+v3_31b_fix_c_r1,fastapi_14492,resolved,1,88.7,1,0,0,0,0,0,0,2
+v3_31b_fix_c_r1,fastapi_14512,timeout,0,356.1,0,0,0,0,0,4,0,0
+v3_31b_fix_c_r1,fastapi_14794,resolved,1,110.2,1,0,0,0,0,0,0,2
+v3_31b_fix_c_r1,fastapi_15023,wrong fix,0,226.2,1,0,0,0,0,0,0,2
+v3_31b_fix_c_r1,fastapi_15280,timeout,0,330.5,0,0,0,0,0,0,0,2
+v3_31b_fix_c_r1,fastapi_15588,wrong fix,0,273.1,5,0,0,0,0,0,0,2
+v3_31b_fix_c_r1,fastapi_15589,resolved,1,239.6,2,1,0,1,0,1,0,0
+v3_31b_fix_c_r1,fastapi_15661,wrong fix,0,272.5,0,0,0,0,0,0,0,4
+v3_31b_fix_c_r1,fastapi_5077,resolved,1,240.6,2,0,0,0,0,0,0,2
+v3_31b_fix_c_r1,fastapi_9425,wrong fix,0,208.6,1,0,0,0,0,0,0,2
+v3_31b_fix_c_r1,fastapi_9753,wrong fix,0,321.4,2,0,0,0,0,0,0,0
+v3_31b_fix_c_r1,requests_6644,resolved,1,118.6,1,0,0,0,0,0,0,2
+v3_31b_fix_c_r1,requests_7315,resolved,1,83.7,1,0,0,0,0,0,0,2
+v3_31b_fix_c_r1,rich_2943,resolved,1,252.4,16,16,16,0,0,16,0,2
+v3_31b_fix_c_r1,rich_3052,wrong fix,0,112.6,3,0,0,0,0,0,0,2
+v3_31b_fix_c_r1,rich_3067,resolved,1,85.5,1,0,0,0,0,0,0,2
+v3_31b_fix_c_r1,rich_3105,timeout,0,321.8,0,0,0,0,0,0,0,2
+v3_31b_fix_c_r1,rich_3278,resolved,1,288.1,3,1,0,1,0,1,1,2
+v3_31b_fix_c_r1,rich_3454,resolved,1,330.1,19,17,0,17,1,17,0,0
+v3_31b_fix_c_r1,rich_3470,resolved,1,331.1,2,0,0,0,0,0,0,0
+v3_31b_fix_c_r1,rich_3480,resolved,1,190.8,2,0,0,0,0,0,0,2
+v3_31b_fix_c_r1,rich_3506,timeout,0,321.8,0,0,0,0,0,0,0,0
+v3_31b_fix_c_r1,rich_3518,resolved,1,137.2,6,5,0,5,1,5,0,2
+v3_31b_fix_c_r1,rich_3521,wrong fix,0,232.2,10,9,0,9,1,9,0,2
+v3_31b_fix_c_r1,rich_3718,resolved,1,83.9,6,0,0,0,0,0,0,2
+v3_31b_fix_c_r1,rich_3777,wrong fix,0,272.8,5,0,0,0,0,0,1,2
+v3_31b_fix_c_r1,rich_3905,resolved,1,74.7,1,0,0,0,0,0,0,2
+v3_31b_fix_c_r1,rich_3935,timeout,0,329.8,3,0,0,0,0,0,0,0
+v3_31b_fix_c_r1,rich_4075,resolved,1,310.8,16,14,0,14,1,14,1,0
+v3_31b_fix_c_r1,rich_4076,timeout,0,329.4,0,0,0,0,0,0,0,0
+v3_31b_fix_c_r2,fastapi_12942,resolved,1,202.5,1,0,0,0,0,0,0,1
+v3_31b_fix_c_r2,fastapi_14246,wrong fix,0,300.1,1,0,0,0,0,0,0,2
+v3_31b_fix_c_r2,fastapi_14262,timeout,0,355.8,16,10,0,10,1,10,0,0
+v3_31b_fix_c_r2,fastapi_14266,timeout,0,330.1,0,0,0,0,0,0,0,0
+v3_31b_fix_c_r2,fastapi_14301,resolved,1,145.0,3,0,0,0,0,0,0,2
+v3_31b_fix_c_r2,fastapi_14306,timeout,0,355.8,9,8,0,8,0,7,0,0
+v3_31b_fix_c_r2,fastapi_14448,wrong fix,0,349.1,1,0,0,0,0,0,0,1
+v3_31b_fix_c_r2,fastapi_14455,wrong fix,0,333.4,4,0,0,0,0,0,1,2
+v3_31b_fix_c_r2,fastapi_14485,resolved,1,355.7,3,0,0,0,0,0,0,0
+v3_31b_fix_c_r2,fastapi_14487,wrong fix,0,253.0,9,0,0,0,0,0,1,1
+v3_31b_fix_c_r2,fastapi_14492,resolved,1,79.3,1,0,0,0,0,0,0,2
+v3_31b_fix_c_r2,fastapi_14512,timeout,0,356.6,0,0,0,0,0,0,0,0
+v3_31b_fix_c_r2,fastapi_14794,wrong fix,0,324.6,2,0,0,0,0,0,0,2
+v3_31b_fix_c_r2,fastapi_15023,timeout,0,330.7,1,0,0,0,0,0,0,0
+v3_31b_fix_c_r2,fastapi_15280,timeout,0,330.5,0,0,0,0,0,0,0,2
+v3_31b_fix_c_r2,fastapi_15588,wrong fix,0,273.4,5,0,0,0,0,0,0,2
+v3_31b_fix_c_r2,fastapi_15589,resolved,1,239.7,2,1,0,1,0,1,0,0
+v3_31b_fix_c_r2,fastapi_15661,wrong fix,0,272.5,0,0,0,0,0,0,0,4
+v3_31b_fix_c_r2,fastapi_5077,resolved,1,189.8,3,0,0,0,0,0,0,1
+v3_31b_fix_c_r2,fastapi_9425,wrong fix,0,352.3,1,0,0,0,0,0,0,1
+v3_31b_fix_c_r2,fastapi_9753,resolved,1,325.4,60,58,58,0,1,58,0,0
+v3_31b_fix_c_r2,requests_6644,resolved,1,150.4,2,0,0,0,0,0,0,2
+v3_31b_fix_c_r2,requests_7315,resolved,1,58.6,1,0,0,0,0,0,0,2
+v3_31b_fix_c_r2,rich_2943,resolved,1,132.9,1,0,0,0,0,0,0,2
+v3_31b_fix_c_r2,rich_3052,wrong fix,0,134.2,5,0,0,0,0,0,0,2
+v3_31b_fix_c_r2,rich_3067,resolved,1,116.0,2,1,0,1,0,1,0,2
+v3_31b_fix_c_r2,rich_3105,wrong fix,0,241.8,2,0,0,0,0,0,0,1
+v3_31b_fix_c_r2,rich_3278,resolved,1,197.1,4,0,0,0,0,0,0,4
+v3_31b_fix_c_r2,rich_3454,resolved,1,167.0,5,2,0,2,0,2,0,2
+v3_31b_fix_c_r2,rich_3470,resolved,1,238.7,1,0,0,0,1,0,0,4
+v3_31b_fix_c_r2,rich_3480,resolved,1,206.1,4,0,0,0,0,0,0,2
+v3_31b_fix_c_r2,rich_3506,resolved,1,328.5,2,1,0,1,0,1,0,2
+v3_31b_fix_c_r2,rich_3518,resolved,1,89.3,1,0,0,0,0,0,0,2
+v3_31b_fix_c_r2,rich_3521,timeout,0,321.8,0,0,0,0,0,0,0,0
+v3_31b_fix_c_r2,rich_3718,resolved,1,214.8,19,17,4,13,1,17,0,1
+v3_31b_fix_c_r2,rich_3777,timeout,0,329.3,14,11,4,7,1,10,1,0
+v3_31b_fix_c_r2,rich_3905,resolved,1,67.4,1,0,0,0,0,0,0,2
+v3_31b_fix_c_r2,rich_3935,timeout,0,329.9,7,0,0,0,0,0,0,0
+v3_31b_fix_c_r2,rich_4075,timeout,0,330.7,4,0,0,0,0,0,1,0
+v3_31b_fix_c_r2,rich_4076,timeout,0,321.5,1,1,1,0,0,1,0,0
+v3_31b_fix_c_r3,fastapi_12942,resolved,1,210.7,1,0,0,0,0,0,0,2
+v3_31b_fix_c_r3,fastapi_14246,timeout,0,330.2,6,6,6,0,1,5,0,0
+v3_31b_fix_c_r3,fastapi_14262,wrong fix,0,228.9,5,0,0,0,0,0,0,3
+v3_31b_fix_c_r3,fastapi_14266,timeout,0,355.5,30,28,27,1,1,27,0,0
+v3_31b_fix_c_r3,fastapi_14301,resolved,1,176.5,16,16,16,0,1,16,0,2
+v3_31b_fix_c_r3,fastapi_14306,timeout,0,355.8,38,37,37,0,1,37,0,0
+v3_31b_fix_c_r3,fastapi_14448,timeout,0,356.4,1,0,0,0,0,0,0,0
+v3_31b_fix_c_r3,fastapi_14455,timeout,0,356.0,3,0,0,0,0,0,0,0
+v3_31b_fix_c_r3,fastapi_14485,resolved,1,355.9,4,0,0,0,0,0,1,0
+v3_31b_fix_c_r3,fastapi_14487,wrong fix,0,159.4,7,0,0,0,0,0,0,2
+v3_31b_fix_c_r3,fastapi_14492,resolved,1,85.8,1,0,0,0,0,0,0,2
+v3_31b_fix_c_r3,fastapi_14512,timeout,0,355.9,2,0,0,0,1,1,0,2
+v3_31b_fix_c_r3,fastapi_14794,resolved,1,104.6,1,0,0,0,0,0,0,2
+v3_31b_fix_c_r3,fastapi_15023,wrong fix,0,321.2,2,1,0,1,0,1,0,1
+v3_31b_fix_c_r3,fastapi_15280,timeout,0,330.5,0,0,0,0,0,0,0,2
+v3_31b_fix_c_r3,fastapi_15588,wrong fix,0,273.1,5,0,0,0,0,0,0,2
+v3_31b_fix_c_r3,fastapi_15589,resolved,1,239.4,2,1,0,1,0,1,0,0
+v3_31b_fix_c_r3,fastapi_15661,wrong fix,0,272.8,0,0,0,0,0,0,0,4
+v3_31b_fix_c_r3,fastapi_5077,resolved,1,178.2,2,0,0,0,0,1,0,2
+v3_31b_fix_c_r3,fastapi_9425,resolved,1,297.2,1,0,0,0,0,0,0,2
+v3_31b_fix_c_r3,fastapi_9753,resolved,1,230.5,2,0,0,0,0,0,0,2
+v3_31b_fix_c_r3,requests_6644,resolved,1,133.6,1,0,0,0,0,0,0,2
+v3_31b_fix_c_r3,requests_7315,resolved,1,46.4,1,0,0,0,0,0,0,2
+v3_31b_fix_c_r3,rich_2943,resolved,1,194.5,1,0,0,0,0,0,0,1
+v3_31b_fix_c_r3,rich_3052,timeout,0,330.2,5,0,0,0,0,0,0,0
+v3_31b_fix_c_r3,rich_3067,timeout,0,321.8,6,0,0,0,0,0,5,0
+v3_31b_fix_c_r3,rich_3105,no patch,0,279.8,0,0,0,0,0,0,0,0
+v3_31b_fix_c_r3,rich_3278,timeout,0,322.0,0,0,0,0,0,0,0,0
+v3_31b_fix_c_r3,rich_3454,resolved,1,75.4,3,0,0,0,0,0,0,2
+v3_31b_fix_c_r3,rich_3470,resolved,1,331.1,8,7,0,7,0,7,0,0
+v3_31b_fix_c_r3,rich_3480,resolved,1,189.9,2,0,0,0,0,0,0,2
+v3_31b_fix_c_r3,rich_3506,wrong fix,0,167.9,1,0,0,0,0,0,0,2
+v3_31b_fix_c_r3,rich_3518,resolved,1,109.6,1,0,0,0,0,0,0,2
+v3_31b_fix_c_r3,rich_3521,wrong fix,0,264.8,1,0,0,0,0,0,0,2
+v3_31b_fix_c_r3,rich_3718,resolved,1,136.3,7,5,2,3,0,6,0,2
+v3_31b_fix_c_r3,rich_3777,resolved,1,301.5,7,7,7,0,0,7,0,1
+v3_31b_fix_c_r3,rich_3905,resolved,1,112.5,3,0,0,0,0,0,0,2
+v3_31b_fix_c_r3,rich_3935,timeout,0,329.6,5,5,0,5,0,4,0,0
+v3_31b_fix_c_r3,rich_4075,resolved,1,228.6,5,3,0,3,0,3,1,2
+v3_31b_fix_c_r3,rich_4076,wrong fix,0,293.3,2,0,0,0,0,0,0,2
+v3_31b_old_c_r1,fastapi_12942,wrong fix,0,301.3,1,0,0,0,0,1,0,1
+v3_31b_old_c_r1,fastapi_14246,wrong fix,0,325.4,1,0,0,0,0,0,0,2
+v3_31b_old_c_r1,fastapi_14262,timeout,0,355.9,8,0,0,0,0,0,0,0
+v3_31b_old_c_r1,fastapi_14266,timeout,0,330.2,1,0,0,0,0,0,0,0
+v3_31b_old_c_r1,fastapi_14301,wrong fix,0,137.9,1,0,0,0,0,0,0,2
+v3_31b_old_c_r1,fastapi_14306,timeout,0,355.1,5,0,0,0,0,0,0,0
+v3_31b_old_c_r1,fastapi_14448,timeout,0,356.0,1,0,0,0,0,0,0,0
+v3_31b_old_c_r1,fastapi_14455,timeout,0,355.8,2,0,0,0,0,0,0,0
+v3_31b_old_c_r1,fastapi_14485,wrong fix,0,314.6,1,0,0,0,0,0,0,2
+v3_31b_old_c_r1,fastapi_14487,wrong fix,0,286.9,8,0,0,0,0,0,0,2
+v3_31b_old_c_r1,fastapi_14492,wrong fix,0,81.9,1,0,0,0,0,0,0,2
+v3_31b_old_c_r1,fastapi_14512,timeout,0,355.9,1,0,0,0,0,0,0,0
+v3_31b_old_c_r1,fastapi_14794,wrong fix,0,196.1,3,0,0,0,0,0,0,2
+v3_31b_old_c_r1,fastapi_15023,timeout,0,330.4,0,0,0,0,0,0,0,0
+v3_31b_old_c_r1,fastapi_15280,wrong fix,0,328.9,4,0,0,0,0,0,1,2
+v3_31b_old_c_r1,fastapi_15588,wrong fix,0,273.6,5,0,0,0,0,0,0,2
+v3_31b_old_c_r1,fastapi_15589,resolved,1,259.7,1,0,0,0,0,0,0,1
+v3_31b_old_c_r1,fastapi_15661,wrong fix,0,273.3,0,0,0,0,0,0,0,4
+v3_31b_old_c_r1,fastapi_5077,wrong fix,0,189.3,2,0,0,0,0,0,0,2
+v3_31b_old_c_r1,fastapi_9425,timeout,0,355.6,0,0,0,0,0,0,0,0
+v3_31b_old_c_r1,fastapi_9753,wrong fix,0,273.1,2,0,0,0,0,0,0,0
+v3_31b_old_c_r1,requests_6644,wrong fix,0,190.6,2,0,0,0,0,0,0,2
+v3_31b_old_c_r1,requests_7315,resolved,1,95.1,2,0,0,0,0,0,0,2
+v3_31b_old_c_r1,rich_2943,resolved,1,89.3,1,0,0,0,0,0,0,2
+v3_31b_old_c_r1,rich_3052,resolved,1,122.6,4,0,0,0,0,0,0,2
+v3_31b_old_c_r1,rich_3067,resolved,1,76.8,3,2,0,2,0,2,0,2
+v3_31b_old_c_r1,rich_3105,timeout,0,321.8,0,0,0,0,0,0,0,0
+v3_31b_old_c_r1,rich_3278,timeout,0,330.0,1,0,0,0,0,0,0,4
+v3_31b_old_c_r1,rich_3454,resolved,1,264.5,9,5,0,5,1,5,0,0
+v3_31b_old_c_r1,rich_3470,timeout,0,321.8,0,0,0,0,0,0,0,0
+v3_31b_old_c_r1,rich_3480,resolved,1,330.4,17,17,17,0,1,16,0,2
+v3_31b_old_c_r1,rich_3506,timeout,0,322.0,0,0,0,0,0,0,0,0
+v3_31b_old_c_r1,rich_3518,resolved,1,109.8,1,0,0,0,0,0,0,2
+v3_31b_old_c_r1,rich_3521,timeout,0,321.8,0,0,0,0,0,0,0,0
+v3_31b_old_c_r1,rich_3718,resolved,1,354.6,33,31,20,11,1,31,0,2
+v3_31b_old_c_r1,rich_3777,wrong fix,0,229.5,1,0,0,0,0,0,0,1
+v3_31b_old_c_r1,rich_3905,resolved,1,65.1,1,0,0,0,0,0,0,2
+v3_31b_old_c_r1,rich_3935,resolved,1,244.6,5,0,0,0,0,0,0,1
+v3_31b_old_c_r1,rich_4075,resolved,1,330.6,0,0,0,0,0,0,0,0
+v3_31b_old_c_r1,rich_4076,resolved,1,329.4,2,0,0,0,0,0,0,0
+v3ed_12b_fix_c_r1,fastapi_12942,no patch,0,271.1,1,0,0,0,0,0,0,3
+v3ed_12b_fix_c_r1,fastapi_14246,timeout,0,356.3,1,0,0,0,0,0,0,8
+v3ed_12b_fix_c_r1,fastapi_14262,timeout,0,355.8,6,0,0,0,0,0,0,9
+v3ed_12b_fix_c_r1,fastapi_14266,timeout,0,355.8,2,0,0,0,0,0,0,4
+v3ed_12b_fix_c_r1,fastapi_14301,resolved,1,168.0,1,0,0,0,0,0,0,9
+v3ed_12b_fix_c_r1,fastapi_14306,timeout,0,355.4,14,0,0,0,1,0,12,4
+v3ed_12b_fix_c_r1,fastapi_14448,timeout,0,356.8,2,0,0,0,0,0,0,5
+v3ed_12b_fix_c_r1,fastapi_14455,wrong fix,0,337.6,2,0,0,0,0,0,0,6
+v3ed_12b_fix_c_r1,fastapi_14485,tool budget,0,249.9,14,0,0,0,1,0,14,3
+v3ed_12b_fix_c_r1,fastapi_14487,wrong fix,0,313.9,2,0,0,0,0,0,0,9
+v3ed_12b_fix_c_r1,fastapi_14492,resolved,1,176.6,1,0,0,0,0,0,0,9
+v3ed_12b_fix_c_r1,fastapi_14512,wrong fix,0,302.9,3,0,0,0,0,0,2,3
+v3ed_12b_fix_c_r1,fastapi_14794,timeout,0,330.2,0,0,0,0,0,0,0,2
+v3ed_12b_fix_c_r1,fastapi_15023,timeout,0,355.6,1,0,0,0,0,0,0,11
+v3ed_12b_fix_c_r1,fastapi_15280,no patch,0,147.4,0,0,0,0,0,0,0,4
+v3ed_12b_fix_c_r1,fastapi_15588,no patch,0,320.8,6,0,0,0,1,0,6,6
+v3ed_12b_fix_c_r1,fastapi_15589,resolved,1,356.3,5,0,0,0,0,0,0,7
+v3ed_12b_fix_c_r1,fastapi_15661,tool budget,0,307.5,3,0,0,0,0,0,0,9
+v3ed_12b_fix_c_r1,fastapi_5077,timeout,0,330.2,0,0,0,0,0,0,0,4
+v3ed_12b_fix_c_r1,fastapi_9425,resolved,1,355.5,1,0,0,0,0,0,0,8
+v3ed_12b_fix_c_r1,fastapi_9753,wrong fix,0,209.9,2,0,0,0,0,0,0,8
+v3ed_12b_fix_c_r1,requests_6644,resolved,1,283.6,2,0,0,0,0,0,0,6
+v3ed_12b_fix_c_r1,requests_7315,resolved,1,286.9,2,0,0,0,0,0,0,7
+v3ed_12b_fix_c_r1,rich_2943,resolved,1,295.9,1,0,0,0,0,0,0,10
+v3ed_12b_fix_c_r1,rich_3052,wrong fix,0,181.6,7,0,0,0,0,0,0,16
+v3ed_12b_fix_c_r1,rich_3067,timeout,0,321.9,0,0,0,0,0,0,0,4
+v3ed_12b_fix_c_r1,rich_3105,timeout,0,330.5,0,0,0,0,0,0,0,4
+v3ed_12b_fix_c_r1,rich_3278,timeout,0,321.8,0,0,0,0,0,0,0,2
+v3ed_12b_fix_c_r1,rich_3454,resolved,1,212.0,36,0,0,0,1,0,35,6
+v3ed_12b_fix_c_r1,rich_3470,tool budget,0,319.6,1,0,0,0,0,0,0,7
+v3ed_12b_fix_c_r1,rich_3480,resolved,1,195.5,2,0,0,0,0,0,0,4
+v3ed_12b_fix_c_r1,rich_3506,timeout,0,321.8,0,0,0,0,0,0,0,15
+v3ed_12b_fix_c_r1,rich_3518,resolved,1,173.1,1,0,0,0,0,0,0,5
+v3ed_12b_fix_c_r1,rich_3521,timeout,0,321.6,0,0,0,0,1,0,0,5
+v3ed_12b_fix_c_r1,rich_3718,timeout,0,329.6,1,0,0,0,0,0,0,9
+v3ed_12b_fix_c_r1,rich_3777,timeout,0,329.4,10,0,0,0,1,0,5,7
+v3ed_12b_fix_c_r1,rich_3905,resolved,1,243.4,41,0,0,0,1,0,40,8
+v3ed_12b_fix_c_r1,rich_3935,resolved,1,329.8,1,0,0,0,1,0,0,3
+v3ed_12b_fix_c_r1,rich_4075,tool budget,0,237.8,0,0,0,0,0,0,0,2
+v3ed_12b_fix_c_r1,rich_4076,no patch,0,257.6,0,0,0,0,0,0,0,6
+v3ed_12b_fix_c_r2,fastapi_12942,tool budget,0,317.9,1,0,0,0,0,0,0,5
+v3ed_12b_fix_c_r2,fastapi_14246,no patch,0,266.1,1,0,0,0,0,0,0,3
+v3ed_12b_fix_c_r2,fastapi_14262,timeout,0,355.5,6,0,0,0,0,0,0,9
+v3ed_12b_fix_c_r2,fastapi_14266,tool budget,0,215.1,0,0,0,0,0,0,0,4
+v3ed_12b_fix_c_r2,fastapi_14301,resolved,1,355.7,1,0,0,0,0,0,0,5
+v3ed_12b_fix_c_r2,fastapi_14306,tool budget,0,266.1,2,0,0,0,0,0,0,6
+v3ed_12b_fix_c_r2,fastapi_14448,timeout,0,330.2,0,0,0,0,0,0,0,9
+v3ed_12b_fix_c_r2,fastapi_14455,timeout,0,355.6,2,0,0,0,0,0,0,6
+v3ed_12b_fix_c_r2,fastapi_14485,tool budget,0,353.2,10,0,0,0,1,0,9,6
+v3ed_12b_fix_c_r2,fastapi_14487,wrong fix,0,253.0,1,0,0,0,0,0,0,6
+v3ed_12b_fix_c_r2,fastapi_14492,wrong fix,0,230.6,21,0,0,0,1,0,8,20
+v3ed_12b_fix_c_r2,fastapi_14512,timeout,0,330.1,0,0,0,0,0,0,0,10
+v3ed_12b_fix_c_r2,fastapi_14794,resolved,1,355.6,1,0,0,0,0,0,0,3
+v3ed_12b_fix_c_r2,fastapi_15023,tool budget,0,300.9,1,0,0,0,0,0,0,7
+v3ed_12b_fix_c_r2,fastapi_15280,no patch,0,152.8,0,0,0,0,1,0,0,2
+v3ed_12b_fix_c_r2,fastapi_15588,no patch,0,320.8,6,0,0,0,1,0,6,6
+v3ed_12b_fix_c_r2,fastapi_15589,resolved,1,356.1,5,0,0,0,0,0,0,7
+v3ed_12b_fix_c_r2,fastapi_15661,tool budget,0,307.4,3,0,0,0,0,0,0,9
+v3ed_12b_fix_c_r2,fastapi_5077,resolved,1,355.7,2,0,0,0,0,0,0,7
+v3ed_12b_fix_c_r2,fastapi_9425,timeout,0,355.6,1,0,0,0,0,0,0,7
+v3ed_12b_fix_c_r2,fastapi_9753,timeout,0,356.1,2,0,0,0,0,0,0,6
+v3ed_12b_fix_c_r2,requests_6644,resolved,1,329.6,7,0,0,0,1,0,6,3
+v3ed_12b_fix_c_r2,requests_7315,resolved,1,183.4,2,0,0,0,0,0,0,12
+v3ed_12b_fix_c_r2,rich_2943,wrong fix,0,315.0,1,0,0,0,0,0,0,7
+v3ed_12b_fix_c_r2,rich_3052,timeout,0,330.4,42,0,0,0,1,0,37,10
+v3ed_12b_fix_c_r2,rich_3067,timeout,0,321.9,0,0,0,0,0,0,0,2
+v3ed_12b_fix_c_r2,rich_3105,timeout,0,321.9,0,0,0,0,0,0,0,3
+v3ed_12b_fix_c_r2,rich_3278,timeout,0,321.9,0,0,0,0,0,0,0,10
+v3ed_12b_fix_c_r2,rich_3454,timeout,0,321.9,29,0,0,0,1,0,28,2
+v3ed_12b_fix_c_r2,rich_3470,timeout,0,321.9,0,0,0,0,0,0,0,6
+v3ed_12b_fix_c_r2,rich_3480,timeout,0,322.0,0,0,0,0,0,0,0,4
+v3ed_12b_fix_c_r2,rich_3506,timeout,0,321.8,0,0,0,0,0,0,0,7
+v3ed_12b_fix_c_r2,rich_3518,resolved,1,242.4,1,0,0,0,0,0,0,9
+v3ed_12b_fix_c_r2,rich_3521,timeout,0,330.4,3,0,0,0,0,0,0,11
+v3ed_12b_fix_c_r2,rich_3718,timeout,0,329.6,1,0,0,0,0,0,0,4
+v3ed_12b_fix_c_r2,rich_3777,wrong fix,0,267.2,3,0,0,0,0,0,0,9
+v3ed_12b_fix_c_r2,rich_3905,wrong fix,0,136.2,2,0,0,0,1,0,0,7
+v3ed_12b_fix_c_r2,rich_3935,timeout,0,329.7,1,0,0,0,0,0,0,5
+v3ed_12b_fix_c_r2,rich_4075,timeout,0,321.5,0,0,0,0,0,0,0,8
+v3ed_12b_fix_c_r2,rich_4076,tool budget,0,229.6,18,0,0,0,1,0,16,7
+v3ed_12b_fix_c_r3,fastapi_12942,timeout,0,330.4,0,0,0,0,0,0,0,2
+v3ed_12b_fix_c_r3,fastapi_14246,timeout,0,330.1,0,0,0,0,0,0,0,0
+v3ed_12b_fix_c_r3,fastapi_14262,tool budget,0,255.9,1,0,0,0,0,0,0,1
+v3ed_12b_fix_c_r3,fastapi_14266,timeout,0,330.1,0,0,0,0,0,0,0,4
+v3ed_12b_fix_c_r3,fastapi_14301,resolved,1,311.8,1,0,0,0,0,0,0,8
+v3ed_12b_fix_c_r3,fastapi_14306,no patch,0,301.4,0,0,0,0,0,0,0,6
+v3ed_12b_fix_c_r3,fastapi_14448,timeout,0,357.1,1,0,0,0,0,0,0,3
+v3ed_12b_fix_c_r3,fastapi_14455,timeout,0,330.1,0,0,0,0,0,0,0,2
+v3ed_12b_fix_c_r3,fastapi_14485,wrong fix,0,254.5,1,0,0,0,0,0,0,7
+v3ed_12b_fix_c_r3,fastapi_14487,wrong fix,0,308.5,2,0,0,0,0,0,0,12
+v3ed_12b_fix_c_r3,fastapi_14492,resolved,1,146.8,1,0,0,0,0,0,0,6
+v3ed_12b_fix_c_r3,fastapi_14512,tool budget,0,305.0,0,0,0,0,0,0,0,6
+v3ed_12b_fix_c_r3,fastapi_14794,timeout,0,330.5,0,0,0,0,0,0,0,5
+v3ed_12b_fix_c_r3,fastapi_15023,tool budget,0,300.7,1,0,0,0,0,0,0,7
+v3ed_12b_fix_c_r3,fastapi_15280,no patch,0,152.7,0,0,0,0,1,0,0,2
+v3ed_12b_fix_c_r3,fastapi_15588,no patch,0,320.9,6,0,0,0,1,0,6,6
+v3ed_12b_fix_c_r3,fastapi_15589,resolved,1,356.5,5,0,0,0,0,0,0,7
+v3ed_12b_fix_c_r3,fastapi_15661,tool budget,0,308.0,3,0,0,0,0,0,0,9
+v3ed_12b_fix_c_r3,fastapi_5077,resolved,1,356.0,9,0,0,0,1,0,7,9
+v3ed_12b_fix_c_r3,fastapi_9425,no patch,0,333.9,0,0,0,0,0,0,0,6
+v3ed_12b_fix_c_r3,fastapi_9753,resolved,1,286.3,5,0,0,0,0,0,0,11
+v3ed_12b_fix_c_r3,requests_6644,resolved,1,155.4,2,0,0,0,0,0,0,8
+v3ed_12b_fix_c_r3,requests_7315,resolved,1,153.7,52,0,0,0,1,0,51,6
+v3ed_12b_fix_c_r3,rich_2943,resolved,1,330.1,6,0,0,0,0,0,5,8
+v3ed_12b_fix_c_r3,rich_3052,timeout,0,330.2,9,0,0,0,1,0,5,10
+v3ed_12b_fix_c_r3,rich_3067,resolved,1,298.9,1,0,0,0,0,0,0,3
+v3ed_12b_fix_c_r3,rich_3105,timeout,0,321.7,0,0,0,0,1,0,0,10
+v3ed_12b_fix_c_r3,rich_3278,timeout,0,321.9,22,0,0,0,1,0,22,2
+v3ed_12b_fix_c_r3,rich_3454,resolved,1,172.7,49,0,0,0,1,0,48,4
+v3ed_12b_fix_c_r3,rich_3470,no patch,0,253.1,0,0,0,0,0,0,0,8
+v3ed_12b_fix_c_r3,rich_3480,timeout,0,321.7,0,0,0,0,1,0,0,4
+v3ed_12b_fix_c_r3,rich_3506,timeout,0,321.9,0,0,0,0,0,0,0,11
+v3ed_12b_fix_c_r3,rich_3518,resolved,1,330.4,1,0,0,0,0,0,0,7
+v3ed_12b_fix_c_r3,rich_3521,timeout,0,321.9,0,0,0,0,0,0,0,14
+v3ed_12b_fix_c_r3,rich_3718,timeout,0,321.4,6,0,0,0,1,0,5,0
+v3ed_12b_fix_c_r3,rich_3777,timeout,0,328.9,4,0,0,0,1,0,1,12
+v3ed_12b_fix_c_r3,rich_3905,resolved,1,330.0,1,0,0,0,0,0,0,7
+v3ed_12b_fix_c_r3,rich_3935,timeout,0,329.9,4,0,0,0,0,0,0,8
+v3ed_12b_fix_c_r3,rich_4075,timeout,0,321.7,0,0,0,0,0,0,0,12
+v3ed_12b_fix_c_r3,rich_4076,timeout,0,329.7,1,0,0,0,0,0,0,5
+v3ed_31b_fix_c_r1,fastapi_12942,wrong fix,0,278.8,3,0,0,0,0,0,3,3
+v3ed_31b_fix_c_r1,fastapi_14246,timeout,0,330.1,0,0,0,0,0,0,0,2
+v3ed_31b_fix_c_r1,fastapi_14262,timeout,0,355.7,7,0,0,0,0,0,1,7
+v3ed_31b_fix_c_r1,fastapi_14266,timeout,0,330.1,0,0,0,0,0,0,0,0
+v3ed_31b_fix_c_r1,fastapi_14301,resolved,1,84.9,1,0,0,0,0,0,0,2
+v3ed_31b_fix_c_r1,fastapi_14306,timeout,0,355.6,3,0,0,0,0,0,0,3
+v3ed_31b_fix_c_r1,fastapi_14448,timeout,0,330.1,0,0,0,0,0,0,0,0
+v3ed_31b_fix_c_r1,fastapi_14455,timeout,0,355.7,2,0,0,0,0,0,0,3
+v3ed_31b_fix_c_r1,fastapi_14485,wrong fix,0,254.0,1,0,0,0,0,0,0,2
+v3ed_31b_fix_c_r1,fastapi_14487,timeout,0,355.7,3,0,0,0,0,0,0,5
+v3ed_31b_fix_c_r1,fastapi_14492,resolved,1,82.9,1,0,0,0,0,0,0,2
+v3ed_31b_fix_c_r1,fastapi_14512,timeout,0,330.1,0,0,0,0,0,1,0,0
+v3ed_31b_fix_c_r1,fastapi_14794,resolved,1,156.0,1,0,0,0,0,0,0,2
+v3ed_31b_fix_c_r1,fastapi_15023,wrong fix,0,333.9,2,0,0,0,0,0,0,2
+v3ed_31b_fix_c_r1,fastapi_15280,timeout,0,355.5,2,0,0,0,0,0,1,2
+v3ed_31b_fix_c_r1,fastapi_15588,wrong fix,0,159.3,2,0,0,0,0,0,0,3
+v3ed_31b_fix_c_r1,fastapi_15589,resolved,1,342.7,1,0,0,0,0,0,0,2
+v3ed_31b_fix_c_r1,fastapi_15661,timeout,0,330.7,0,0,0,0,0,0,0,0
+v3ed_31b_fix_c_r1,fastapi_5077,resolved,1,121.1,2,0,0,0,0,0,0,3
+v3ed_31b_fix_c_r1,fastapi_9425,resolved,1,210.7,3,0,0,0,0,0,0,4
+v3ed_31b_fix_c_r1,fastapi_9753,wrong fix,0,234.4,6,0,0,0,0,0,2,5
+v3ed_31b_fix_c_r1,requests_6644,resolved,1,268.6,2,0,0,0,0,0,0,3
+v3ed_31b_fix_c_r1,requests_7315,resolved,1,50.8,1,0,0,0,0,0,0,2
+v3ed_31b_fix_c_r1,rich_2943,resolved,1,81.8,1,0,0,0,0,0,0,2
+v3ed_31b_fix_c_r1,rich_3052,wrong fix,0,174.2,7,0,0,0,0,0,0,8
+v3ed_31b_fix_c_r1,rich_3067,resolved,1,91.3,1,0,0,0,0,0,0,2
+v3ed_31b_fix_c_r1,rich_3105,timeout,0,321.8,0,0,0,0,0,0,0,0
+v3ed_31b_fix_c_r1,rich_3278,wrong fix,0,165.8,1,0,0,0,0,0,0,2
+v3ed_31b_fix_c_r1,rich_3454,resolved,1,104.0,1,0,0,0,0,0,0,4
+v3ed_31b_fix_c_r1,rich_3470,timeout,0,321.9,0,0,0,0,0,0,0,0
+v3ed_31b_fix_c_r1,rich_3480,wrong fix,0,131.8,1,0,0,0,0,0,0,2
+v3ed_31b_fix_c_r1,rich_3506,timeout,0,321.9,0,0,0,0,0,0,0,0
+v3ed_31b_fix_c_r1,rich_3518,resolved,1,141.7,1,0,0,0,0,0,0,2
+v3ed_31b_fix_c_r1,rich_3521,no patch,0,317.6,3,0,0,0,0,0,0,5
+v3ed_31b_fix_c_r1,rich_3718,resolved,1,122.9,2,0,0,0,0,0,0,3
+v3ed_31b_fix_c_r1,rich_3777,resolved,1,247.6,1,0,0,0,0,0,0,2
+v3ed_31b_fix_c_r1,rich_3905,resolved,1,112.6,1,0,0,0,0,0,0,2
+v3ed_31b_fix_c_r1,rich_3935,timeout,0,329.6,4,0,0,0,0,0,1,4
+v3ed_31b_fix_c_r1,rich_4075,timeout,0,321.6,0,0,0,0,0,0,0,0
+v3ed_31b_fix_c_r1,rich_4076,wrong fix,0,194.3,1,0,0,0,0,0,0,2
+v3ed_31b_fix_c_r2,fastapi_12942,resolved,1,267.3,1,0,0,0,0,0,0,4
+v3ed_31b_fix_c_r2,fastapi_14246,timeout,0,356.5,1,0,0,0,0,0,0,1
+v3ed_31b_fix_c_r2,fastapi_14262,timeout,0,355.8,11,0,0,0,0,0,0,11
+v3ed_31b_fix_c_r2,fastapi_14266,wrong fix,0,335.7,1,0,0,0,0,0,0,1
+v3ed_31b_fix_c_r2,fastapi_14301,resolved,1,118.3,1,0,0,0,0,0,0,2
+v3ed_31b_fix_c_r2,fastapi_14306,timeout,0,355.7,1,0,0,0,0,0,0,3
+v3ed_31b_fix_c_r2,fastapi_14448,timeout,0,330.2,0,0,0,0,0,0,0,0
+v3ed_31b_fix_c_r2,fastapi_14455,timeout,0,330.3,3,0,0,0,0,0,0,5
+v3ed_31b_fix_c_r2,fastapi_14485,timeout,0,356.0,0,0,0,0,0,0,0,0
+v3ed_31b_fix_c_r2,fastapi_14487,wrong fix,0,255.8,7,0,0,0,0,0,0,8
+v3ed_31b_fix_c_r2,fastapi_14492,resolved,1,83.2,1,0,0,0,0,0,0,2
+v3ed_31b_fix_c_r2,fastapi_14512,timeout,0,356.1,0,0,0,0,0,0,0,0
+v3ed_31b_fix_c_r2,fastapi_14794,resolved,1,156.5,1,0,0,0,0,0,0,2
+v3ed_31b_fix_c_r2,fastapi_15023,wrong fix,0,334.1,2,0,0,0,0,0,0,2
+v3ed_31b_fix_c_r2,fastapi_15280,timeout,0,355.6,2,0,0,0,0,0,1,2
+v3ed_31b_fix_c_r2,fastapi_15588,wrong fix,0,159.6,2,0,0,0,0,0,0,3
+v3ed_31b_fix_c_r2,fastapi_15589,resolved,1,343.2,1,0,0,0,0,0,0,2
+v3ed_31b_fix_c_r2,fastapi_15661,timeout,0,330.7,0,0,0,0,0,0,0,0
+v3ed_31b_fix_c_r2,fastapi_5077,wrong fix,0,159.1,1,0,0,0,0,0,0,2
+v3ed_31b_fix_c_r2,fastapi_9425,resolved,1,186.5,1,0,0,0,0,0,0,2
+v3ed_31b_fix_c_r2,fastapi_9753,resolved,1,241.9,3,0,0,0,0,0,0,5
+v3ed_31b_fix_c_r2,requests_6644,resolved,1,74.7,1,0,0,0,0,0,0,2
+v3ed_31b_fix_c_r2,requests_7315,resolved,1,50.9,1,0,0,0,0,0,0,2
+v3ed_31b_fix_c_r2,rich_2943,resolved,1,90.0,1,0,0,0,0,0,0,2
+v3ed_31b_fix_c_r2,rich_3052,wrong fix,0,168.2,8,0,0,0,0,0,0,9
+v3ed_31b_fix_c_r2,rich_3067,resolved,1,77.9,1,0,0,0,0,0,0,2
+v3ed_31b_fix_c_r2,rich_3105,timeout,0,330.6,1,0,0,0,0,0,0,1
+v3ed_31b_fix_c_r2,rich_3278,timeout,0,321.7,0,0,0,0,0,0,0,0
+v3ed_31b_fix_c_r2,rich_3454,resolved,1,118.4,3,0,0,0,0,0,0,5
+v3ed_31b_fix_c_r2,rich_3470,resolved,1,331.3,1,0,0,0,0,0,0,1
+v3ed_31b_fix_c_r2,rich_3480,resolved,1,164.7,2,0,0,0,0,0,0,3
+v3ed_31b_fix_c_r2,rich_3506,timeout,0,321.9,0,0,0,0,0,0,0,0
+v3ed_31b_fix_c_r2,rich_3518,resolved,1,104.8,1,0,0,0,0,0,0,2
+v3ed_31b_fix_c_r2,rich_3521,resolved,1,320.2,1,0,0,0,0,0,0,2
+v3ed_31b_fix_c_r2,rich_3718,resolved,1,114.2,2,0,0,0,0,0,0,3
+v3ed_31b_fix_c_r2,rich_3777,resolved,1,179.2,1,0,0,0,0,0,0,1
+v3ed_31b_fix_c_r2,rich_3905,resolved,1,92.5,1,0,0,0,0,0,0,2
+v3ed_31b_fix_c_r2,rich_3935,timeout,0,329.6,3,0,0,0,0,0,0,4
+v3ed_31b_fix_c_r2,rich_4075,timeout,0,321.5,0,0,0,0,0,0,0,0
+v3ed_31b_fix_c_r2,rich_4076,wrong fix,0,194.4,1,0,0,0,0,0,0,2
+v3ed_31b_fix_c_r3,fastapi_12942,timeout,0,355.4,2,0,0,0,0,0,0,4
+v3ed_31b_fix_c_r3,fastapi_14246,wrong fix,0,272.2,1,0,0,0,0,0,0,2
+v3ed_31b_fix_c_r3,fastapi_14262,tool budget,0,349.4,11,0,0,0,1,0,9,3
+v3ed_31b_fix_c_r3,fastapi_14266,wrong fix,0,339.7,3,0,0,0,0,0,0,5
+v3ed_31b_fix_c_r3,fastapi_14301,resolved,1,87.7,1,0,0,0,0,0,0,2
+v3ed_31b_fix_c_r3,fastapi_14306,timeout,0,330.2,1,0,0,0,0,0,0,0
+v3ed_31b_fix_c_r3,fastapi_14448,timeout,0,330.1,0,0,0,0,0,0,0,0
+v3ed_31b_fix_c_r3,fastapi_14455,timeout,0,355.7,3,0,0,0,0,0,0,3
+v3ed_31b_fix_c_r3,fastapi_14485,resolved,1,321.0,4,0,0,0,0,0,3,3
+v3ed_31b_fix_c_r3,fastapi_14487,wrong fix,0,339.6,3,0,0,0,0,0,0,4
+v3ed_31b_fix_c_r3,fastapi_14492,resolved,1,83.1,1,0,0,0,0,0,0,2
+v3ed_31b_fix_c_r3,fastapi_14512,timeout,0,356.2,0,0,0,0,0,0,0,0
+v3ed_31b_fix_c_r3,fastapi_14794,resolved,1,156.2,1,0,0,0,0,0,0,2
+v3ed_31b_fix_c_r3,fastapi_15023,wrong fix,0,334.2,2,0,0,0,0,0,0,2
+v3ed_31b_fix_c_r3,fastapi_15280,timeout,0,355.6,2,0,0,0,0,0,1,2
+v3ed_31b_fix_c_r3,fastapi_15588,wrong fix,0,159.3,2,0,0,0,0,0,0,3
+v3ed_31b_fix_c_r3,fastapi_15589,resolved,1,343.1,1,0,0,0,0,0,0,2
+v3ed_31b_fix_c_r3,fastapi_15661,timeout,0,330.7,0,0,0,0,0,0,0,0
+v3ed_31b_fix_c_r3,fastapi_5077,resolved,1,196.2,5,0,0,0,0,0,4,3
+v3ed_31b_fix_c_r3,fastapi_9425,resolved,1,154.7,1,0,0,0,0,0,0,3
+v3ed_31b_fix_c_r3,fastapi_9753,wrong fix,0,290.2,3,0,0,0,0,0,1,4
+v3ed_31b_fix_c_r3,requests_6644,resolved,1,92.8,1,0,0,0,0,0,0,2
+v3ed_31b_fix_c_r3,requests_7315,resolved,1,51.0,1,0,0,0,0,0,0,2
+v3ed_31b_fix_c_r3,rich_2943,resolved,1,93.0,4,0,0,0,0,0,3,2
+v3ed_31b_fix_c_r3,rich_3052,wrong fix,0,161.4,6,0,0,0,0,0,0,7
+v3ed_31b_fix_c_r3,rich_3067,resolved,1,81.3,1,0,0,0,0,0,0,2
+v3ed_31b_fix_c_r3,rich_3105,timeout,0,321.9,0,0,0,0,0,0,0,0
+v3ed_31b_fix_c_r3,rich_3278,resolved,1,302.3,2,0,0,0,0,0,0,3
+v3ed_31b_fix_c_r3,rich_3454,resolved,1,314.0,2,0,0,0,0,0,0,3
+v3ed_31b_fix_c_r3,rich_3470,resolved,1,277.5,1,0,0,0,0,0,0,3
+v3ed_31b_fix_c_r3,rich_3480,resolved,1,281.2,2,0,0,0,0,0,0,5
+v3ed_31b_fix_c_r3,rich_3506,timeout,0,321.8,0,0,0,0,0,0,0,0
+v3ed_31b_fix_c_r3,rich_3518,resolved,1,102.0,1,0,0,0,0,0,0,2
+v3ed_31b_fix_c_r3,rich_3521,timeout,0,330.8,1,0,0,0,0,0,0,1
+v3ed_31b_fix_c_r3,rich_3718,resolved,1,130.8,2,0,0,0,0,0,0,3
+v3ed_31b_fix_c_r3,rich_3777,resolved,1,330.6,3,0,0,0,0,0,0,3
+v3ed_31b_fix_c_r3,rich_3905,resolved,1,81.8,1,0,0,0,0,0,0,2
+v3ed_31b_fix_c_r3,rich_3935,timeout,0,321.5,0,0,0,0,0,0,0,0
+v3ed_31b_fix_c_r3,rich_4075,timeout,0,321.5,0,0,0,0,0,0,0,0
+v3ed_31b_fix_c_r3,rich_4076,wrong fix,0,194.5,1,0,0,0,0,0,0,2
+v3kot_12b_fix_c_r1,fastapi_12942,tool budget,0,317.7,0,0,0,0,0,0,0,8
+v3kot_12b_fix_c_r1,fastapi_14246,timeout,0,355.3,2,0,0,0,0,0,1,8
+v3kot_12b_fix_c_r1,fastapi_14262,wrong fix,0,333.8,8,0,0,0,0,0,4,2
+v3kot_12b_fix_c_r1,fastapi_14266,timeout,0,330.1,0,0,0,0,0,0,0,4
+v3kot_12b_fix_c_r1,fastapi_14301,resolved,1,173.1,1,0,0,0,0,0,0,6
+v3kot_12b_fix_c_r1,fastapi_14306,wrong fix,0,335.8,8,0,0,0,0,0,1,10
+v3kot_12b_fix_c_r1,fastapi_14448,timeout,0,355.4,2,0,0,0,0,0,0,2
+v3kot_12b_fix_c_r1,fastapi_14455,timeout,0,355.4,1,0,0,0,1,0,0,6
+v3kot_12b_fix_c_r1,fastapi_14485,timeout,0,355.8,2,0,0,0,0,0,0,8
+v3kot_12b_fix_c_r1,fastapi_14487,tool budget,0,268.5,0,0,0,0,0,0,0,10
+v3kot_12b_fix_c_r1,fastapi_14492,resolved,1,132.4,2,0,0,0,0,0,0,10
+v3kot_12b_fix_c_r1,fastapi_14512,timeout,0,330.3,0,0,0,0,0,0,0,8
+v3kot_12b_fix_c_r1,fastapi_14794,resolved,1,355.6,2,0,0,0,0,0,1,2
+v3kot_12b_fix_c_r1,fastapi_15023,no patch,0,320.2,1,0,0,0,0,0,0,4
+v3kot_12b_fix_c_r1,fastapi_15280,tool budget,0,175.4,0,0,0,0,0,0,0,4
+v3kot_12b_fix_c_r1,fastapi_15588,wrong fix,0,152.1,3,0,0,0,0,0,1,6
+v3kot_12b_fix_c_r1,fastapi_15589,timeout,0,330.5,0,0,0,0,0,0,0,10
+v3kot_12b_fix_c_r1,fastapi_15661,timeout,0,355.9,0,0,0,0,0,0,0,5
+v3kot_12b_fix_c_r1,fastapi_5077,resolved,1,355.5,3,0,0,0,0,0,0,1
+v3kot_12b_fix_c_r1,fastapi_9425,resolved,1,240.9,1,0,0,0,0,0,0,4
+v3kot_12b_fix_c_r1,fastapi_9753,resolved,1,291.9,3,0,0,0,0,0,0,7
+v3kot_12b_fix_c_r1,requests_6644,resolved,1,329.6,1,0,0,0,0,0,0,2
+v3kot_12b_fix_c_r1,requests_7315,resolved,1,268.1,1,0,0,0,0,0,0,8
+v3kot_12b_fix_c_r1,rich_2943,resolved,1,255.4,1,0,0,0,0,0,0,4
+v3kot_12b_fix_c_r1,rich_3052,wrong fix,0,189.9,6,0,0,0,0,0,1,6
+v3kot_12b_fix_c_r1,rich_3067,no patch,0,265.5,1,0,0,0,0,0,0,5
+v3kot_12b_fix_c_r1,rich_3105,timeout,0,321.7,0,0,0,0,0,0,0,12
+v3kot_12b_fix_c_r1,rich_3278,timeout,0,321.7,0,0,0,0,0,0,0,4
+v3kot_12b_fix_c_r1,rich_3454,resolved,1,330.1,4,0,0,0,0,0,2,8
+v3kot_12b_fix_c_r1,rich_3470,timeout,0,321.7,0,0,0,0,0,0,0,10
+v3kot_12b_fix_c_r1,rich_3480,timeout,0,362.1,0,0,0,0,0,0,0,10
+v3kot_12b_fix_c_r1,rich_3506,timeout,0,321.7,0,0,0,0,0,0,0,5
+v3kot_12b_fix_c_r1,rich_3518,resolved,1,119.0,1,0,0,0,0,0,0,4
+v3kot_12b_fix_c_r1,rich_3521,timeout,0,330.0,1,0,0,0,1,0,0,2
+v3kot_12b_fix_c_r1,rich_3718,resolved,1,329.1,8,0,0,0,0,0,3,2
+v3kot_12b_fix_c_r1,rich_3777,wrong fix,0,310.9,6,0,0,0,0,0,3,4
+v3kot_12b_fix_c_r1,rich_3905,resolved,1,329.9,1,0,0,0,0,0,0,7
+v3kot_12b_fix_c_r1,rich_3935,timeout,0,329.6,3,0,0,0,0,0,1,6
+v3kot_12b_fix_c_r1,rich_4075,wrong fix,0,330.1,1,0,0,0,0,0,0,9
+v3kot_12b_fix_c_r1,rich_4076,no patch,0,232.5,0,0,0,0,0,0,0,6
+v3kot_31b_fix_c_r1,fastapi_12942,timeout,0,330.1,6,6,0,6,0,5,0,0
+v3kot_31b_fix_c_r1,fastapi_14246,timeout,0,330.2,0,0,0,0,0,0,0,0
+v3kot_31b_fix_c_r1,fastapi_14262,timeout,0,355.9,11,0,0,0,0,0,3,0
+v3kot_31b_fix_c_r1,fastapi_14266,timeout,0,356.0,0,0,0,0,0,0,0,0
+v3kot_31b_fix_c_r1,fastapi_14301,timeout,0,356.5,3,0,0,0,0,0,0,0
+v3kot_31b_fix_c_r1,fastapi_14306,timeout,0,355.6,5,0,0,0,0,0,1,0
+v3kot_31b_fix_c_r1,fastapi_14448,wrong fix,0,319.4,1,0,0,0,0,0,0,4
+v3kot_31b_fix_c_r1,fastapi_14455,timeout,0,356.0,2,0,0,0,0,0,0,0
+v3kot_31b_fix_c_r1,fastapi_14485,wrong fix,0,214.5,1,0,0,0,0,0,0,1
+v3kot_31b_fix_c_r1,fastapi_14487,wrong fix,0,191.4,8,0,0,0,0,0,0,2
+v3kot_31b_fix_c_r1,fastapi_14492,resolved,1,113.4,1,0,0,0,0,0,0,2
+v3kot_31b_fix_c_r1,fastapi_14512,timeout,0,356.1,5,0,0,0,0,0,0,3
+v3kot_31b_fix_c_r1,fastapi_14794,resolved,1,326.5,1,0,0,0,0,0,0,1
+v3kot_31b_fix_c_r1,fastapi_15023,wrong fix,0,187.4,1,0,0,0,0,0,0,2
+v3kot_31b_fix_c_r1,fastapi_15280,timeout,0,330.5,0,0,0,0,0,0,0,2
+v3kot_31b_fix_c_r1,fastapi_15588,wrong fix,0,176.5,8,0,0,0,0,0,4,2
+v3kot_31b_fix_c_r1,fastapi_15589,timeout,0,356.2,14,14,0,14,0,13,0,0
+v3kot_31b_fix_c_r1,fastapi_15661,wrong fix,0,311.4,0,0,0,0,0,0,0,1
+v3kot_31b_fix_c_r1,fastapi_5077,resolved,1,174.9,4,0,0,0,0,0,0,2
+v3kot_31b_fix_c_r1,fastapi_9425,resolved,1,178.8,1,0,0,0,0,0,0,2
+v3kot_31b_fix_c_r1,fastapi_9753,resolved,1,244.4,3,0,0,0,0,0,0,0
+v3kot_31b_fix_c_r1,requests_6644,resolved,1,84.2,1,0,0,0,0,0,0,2
+v3kot_31b_fix_c_r1,requests_7315,resolved,1,102.2,2,0,0,0,0,0,0,2
+v3kot_31b_fix_c_r1,rich_2943,resolved,1,79.2,1,0,0,0,0,0,0,2
+v3kot_31b_fix_c_r1,rich_3052,wrong fix,0,124.1,9,0,0,0,0,0,0,2
+v3kot_31b_fix_c_r1,rich_3067,resolved,1,117.3,2,0,0,0,0,0,0,2
+v3kot_31b_fix_c_r1,rich_3105,no patch,0,326.4,0,0,0,0,0,0,0,1
+v3kot_31b_fix_c_r1,rich_3278,resolved,1,200.5,1,0,0,0,0,0,0,3
+v3kot_31b_fix_c_r1,rich_3454,resolved,1,158.5,11,8,0,8,0,8,0,2
+v3kot_31b_fix_c_r1,rich_3470,timeout,0,331.2,0,0,0,0,0,0,0,0
+v3kot_31b_fix_c_r1,rich_3480,resolved,1,136.7,2,0,0,0,0,0,0,2
+v3kot_31b_fix_c_r1,rich_3506,timeout,0,321.8,0,0,0,0,0,0,0,0
+v3kot_31b_fix_c_r1,rich_3518,resolved,1,81.9,1,0,0,0,0,0,0,2
+v3kot_31b_fix_c_r1,rich_3521,timeout,0,330.4,2,0,0,0,0,0,0,0
+v3kot_31b_fix_c_r1,rich_3718,resolved,1,113.6,2,0,0,0,0,0,0,4
+v3kot_31b_fix_c_r1,rich_3777,resolved,1,330.4,3,0,0,0,0,0,0,0
+v3kot_31b_fix_c_r1,rich_3905,resolved,1,78.3,1,0,0,0,0,0,0,1
+v3kot_31b_fix_c_r1,rich_3935,timeout,0,329.5,2,0,0,0,0,0,0,0
+v3kot_31b_fix_c_r1,rich_4075,timeout,0,330.6,1,0,0,0,0,0,1,0
+v3kot_31b_fix_c_r1,rich_4076,wrong fix,0,254.5,5,4,0,4,1,4,0,2
+v3rn_31b_fix_c_r1,fastapi_12942,resolved,1,355.4,1,0,0,0,0,0,0,0
+v3rn_31b_fix_c_r1,fastapi_14246,timeout,0,356.2,1,0,0,0,0,0,0,0
+v3rn_31b_fix_c_r1,fastapi_14262,timeout,0,355.7,9,0,0,0,0,0,0,0
+v3rn_31b_fix_c_r1,fastapi_14266,timeout,0,330.1,0,0,0,0,0,0,0,0
+v3rn_31b_fix_c_r1,fastapi_14301,resolved,1,257.9,13,13,13,0,1,13,0,2
+v3rn_31b_fix_c_r1,fastapi_14306,timeout,0,355.1,16,0,0,0,0,0,4,2
+v3rn_31b_fix_c_r1,fastapi_14448,wrong fix,0,331.5,1,0,0,0,0,0,0,2
+v3rn_31b_fix_c_r1,fastapi_14455,wrong fix,0,268.1,1,0,0,0,0,0,0,3
+v3rn_31b_fix_c_r1,fastapi_14485,wrong fix,0,302.9,4,0,0,0,0,0,1,2
+v3rn_31b_fix_c_r1,fastapi_14487,wrong fix,0,328.4,3,0,0,0,0,0,0,3
+v3rn_31b_fix_c_r1,fastapi_14492,resolved,1,137.5,2,0,0,0,0,0,0,2
+v3rn_31b_fix_c_r1,fastapi_14512,timeout,0,356.1,0,0,0,0,0,0,0,0
+v3rn_31b_fix_c_r1,fastapi_14794,resolved,1,321.3,5,1,0,1,0,1,0,2
+v3rn_31b_fix_c_r1,fastapi_15023,wrong fix,0,252.5,2,0,0,0,0,0,0,1
+v3rn_31b_fix_c_r1,fastapi_15280,timeout,0,355.7,3,0,0,0,0,0,0,0
+v3rn_31b_fix_c_r1,fastapi_15588,wrong fix,0,101.0,2,0,0,0,0,0,0,2
+v3rn_31b_fix_c_r1,fastapi_15589,timeout,0,330.4,0,0,0,0,0,0,0,0
+v3rn_31b_fix_c_r1,fastapi_15661,wrong fix,0,352.2,0,0,0,0,1,0,0,0
+v3rn_31b_fix_c_r1,fastapi_5077,resolved,1,195.2,14,14,0,14,1,14,0,2
+v3rn_31b_fix_c_r1,fastapi_9425,resolved,1,210.0,1,0,0,0,0,0,0,2
+v3rn_31b_fix_c_r1,fastapi_9753,resolved,1,293.4,2,0,0,0,0,0,0,1
+v3rn_31b_fix_c_r1,requests_6644,resolved,1,106.0,1,0,0,0,0,0,0,2
+v3rn_31b_fix_c_r1,requests_7315,resolved,1,57.4,1,0,0,0,0,0,0,1
+v3rn_31b_fix_c_r1,rich_2943,resolved,1,122.9,1,0,0,0,0,0,0,2
+v3rn_31b_fix_c_r1,rich_3052,wrong fix,0,223.3,7,0,0,0,0,0,0,2
+v3rn_31b_fix_c_r1,rich_3067,resolved,1,68.9,1,0,0,0,0,0,0,2
+v3rn_31b_fix_c_r1,rich_3105,no patch,0,258.2,0,0,0,0,0,0,0,1
+v3rn_31b_fix_c_r1,rich_3278,wrong fix,0,246.0,19,17,0,17,1,17,1,1
+v3rn_31b_fix_c_r1,rich_3454,resolved,1,164.4,3,0,0,0,0,0,0,1
+v3rn_31b_fix_c_r1,rich_3470,wrong fix,0,310.4,2,0,0,0,0,0,0,2
+v3rn_31b_fix_c_r1,rich_3480,wrong fix,0,169.4,1,0,0,0,0,0,0,2
+v3rn_31b_fix_c_r1,rich_3506,timeout,0,321.8,0,0,0,0,0,0,0,0
+v3rn_31b_fix_c_r1,rich_3518,resolved,1,100.2,1,0,0,0,0,0,0,2
+v3rn_31b_fix_c_r1,rich_3521,timeout,0,321.7,0,0,0,0,0,0,0,0
+v3rn_31b_fix_c_r1,rich_3718,resolved,1,149.8,6,0,0,0,0,0,0,2
+v3rn_31b_fix_c_r1,rich_3777,timeout,0,329.2,2,0,0,0,0,0,0,0
+v3rn_31b_fix_c_r1,rich_3905,resolved,1,68.3,1,0,0,0,0,0,0,2
+v3rn_31b_fix_c_r1,rich_3935,timeout,0,329.6,7,0,0,0,0,0,0,0
+v3rn_31b_fix_c_r1,rich_4075,resolved,1,300.8,3,0,0,0,0,0,1,2
+v3rn_31b_fix_c_r1,rich_4076,timeout,0,329.6,1,0,0,0,0,0,0,0
+v3rn_31b_fix_c_r2,fastapi_12942,timeout,0,355.2,1,0,0,0,0,0,0,0
+v3rn_31b_fix_c_r2,fastapi_14246,timeout,0,356.1,1,0,0,0,0,0,0,0
+v3rn_31b_fix_c_r2,fastapi_14262,timeout,0,355.7,22,12,0,12,1,12,0,0
+v3rn_31b_fix_c_r2,fastapi_14266,timeout,0,330.1,0,0,0,0,0,0,0,2
+v3rn_31b_fix_c_r2,fastapi_14301,resolved,1,355.8,2,0,0,0,0,0,0,0
+v3rn_31b_fix_c_r2,fastapi_14306,timeout,0,355.5,4,0,0,0,0,0,0,0
+v3rn_31b_fix_c_r2,fastapi_14448,wrong fix,0,307.2,1,0,0,0,0,0,0,1
+v3rn_31b_fix_c_r2,fastapi_14455,wrong fix,0,310.2,3,0,0,0,0,0,1,2
+v3rn_31b_fix_c_r2,fastapi_14485,resolved,1,335.1,3,0,0,0,0,0,0,2
+v3rn_31b_fix_c_r2,fastapi_14487,wrong fix,0,254.2,9,0,0,0,0,0,0,0
+v3rn_31b_fix_c_r2,fastapi_14492,resolved,1,84.3,1,0,0,0,0,0,0,2
+v3rn_31b_fix_c_r2,fastapi_14512,timeout,0,330.1,0,0,0,0,0,1,0,1
+v3rn_31b_fix_c_r2,fastapi_14794,resolved,1,113.6,1,0,0,0,0,0,0,2
+v3rn_31b_fix_c_r2,fastapi_15023,timeout,0,355.9,4,0,0,0,0,0,1,0
+v3rn_31b_fix_c_r2,fastapi_15280,timeout,0,330.4,0,0,0,0,0,0,0,2
+v3rn_31b_fix_c_r2,fastapi_15588,wrong fix,0,209.1,2,0,0,0,0,0,0,1
+v3rn_31b_fix_c_r2,fastapi_15589,resolved,1,306.2,1,0,0,0,0,0,0,1
+v3rn_31b_fix_c_r2,fastapi_15661,wrong fix,0,338.1,0,0,0,0,1,0,0,1
+v3rn_31b_fix_c_r2,fastapi_5077,resolved,1,191.8,7,5,0,5,0,5,0,1
+v3rn_31b_fix_c_r2,fastapi_9425,resolved,1,171.2,1,0,0,0,0,0,0,2
+v3rn_31b_fix_c_r2,fastapi_9753,resolved,1,215.5,1,0,0,0,0,0,0,1
+v3rn_31b_fix_c_r2,requests_6644,resolved,1,241.3,2,0,0,0,0,0,0,1
+v3rn_31b_fix_c_r2,requests_7315,resolved,1,72.9,1,0,0,0,0,0,0,2
+v3rn_31b_fix_c_r2,rich_2943,resolved,1,94.1,1,0,0,0,0,0,0,2
+v3rn_31b_fix_c_r2,rich_3052,wrong fix,0,114.4,3,0,0,0,0,0,0,2
+v3rn_31b_fix_c_r2,rich_3067,resolved,1,85.5,1,0,0,0,0,0,0,2
+v3rn_31b_fix_c_r2,rich_3105,no patch,0,315.6,0,0,0,0,0,0,0,2
+v3rn_31b_fix_c_r2,rich_3278,resolved,1,237.6,2,0,0,0,0,0,1,0
+v3rn_31b_fix_c_r2,rich_3454,resolved,1,108.1,5,2,0,2,0,2,0,2
+v3rn_31b_fix_c_r2,rich_3470,resolved,1,331.2,1,0,0,0,0,0,0,0
+v3rn_31b_fix_c_r2,rich_3480,resolved,1,134.0,2,0,0,0,0,0,0,2
+v3rn_31b_fix_c_r2,rich_3506,timeout,0,321.9,0,0,0,0,0,0,0,0
+v3rn_31b_fix_c_r2,rich_3518,resolved,1,86.1,1,0,0,0,0,0,0,2
+v3rn_31b_fix_c_r2,rich_3521,timeout,0,321.8,0,0,0,0,0,0,0,0
+v3rn_31b_fix_c_r2,rich_3718,resolved,1,301.8,17,17,4,13,1,17,0,1
+v3rn_31b_fix_c_r2,rich_3777,resolved,1,330.3,7,0,0,0,0,0,0,0
+v3rn_31b_fix_c_r2,rich_3905,resolved,1,78.4,1,0,0,0,0,0,0,2
+v3rn_31b_fix_c_r2,rich_3935,timeout,0,328.8,9,9,0,9,1,8,0,1
+v3rn_31b_fix_c_r2,rich_4075,timeout,0,330.5,0,0,0,0,0,0,0,0
+v3rn_31b_fix_c_r2,rich_4076,timeout,0,329.1,1,0,0,0,0,0,0,0
+v3rn_31b_fix_c_r3,fastapi_12942,timeout,0,355.3,2,2,0,2,0,1,0,0
+v3rn_31b_fix_c_r3,fastapi_14246,timeout,0,356.1,0,0,0,0,0,0,0,0
+v3rn_31b_fix_c_r3,fastapi_14262,timeout,0,355.7,13,13,0,13,1,12,0,0
+v3rn_31b_fix_c_r3,fastapi_14266,resolved,1,355.6,3,0,0,0,0,0,0,0
+v3rn_31b_fix_c_r3,fastapi_14301,resolved,1,120.0,1,0,0,0,0,0,0,2
+v3rn_31b_fix_c_r3,fastapi_14306,timeout,0,355.8,1,0,0,0,0,0,0,0
+v3rn_31b_fix_c_r3,fastapi_14448,timeout,0,330.1,0,0,0,0,1,0,0,0
+v3rn_31b_fix_c_r3,fastapi_14455,wrong fix,0,287.1,1,0,0,0,0,0,0,2
+v3rn_31b_fix_c_r3,fastapi_14485,wrong fix,0,234.3,1,0,0,0,0,0,0,2
+v3rn_31b_fix_c_r3,fastapi_14487,wrong fix,0,329.8,9,0,0,0,0,0,1,1
+v3rn_31b_fix_c_r3,fastapi_14492,resolved,1,84.1,1,0,0,0,0,0,0,2
+v3rn_31b_fix_c_r3,fastapi_14512,timeout,0,356.2,0,0,0,0,0,0,0,2
+v3rn_31b_fix_c_r3,fastapi_14794,resolved,1,355.6,3,0,0,0,1,0,0,0
+v3rn_31b_fix_c_r3,fastapi_15023,timeout,0,355.4,9,0,0,0,0,0,1,0
+v3rn_31b_fix_c_r3,fastapi_15280,wrong fix,0,312.9,9,7,0,7,1,7,0,1
+v3rn_31b_fix_c_r3,fastapi_15588,wrong fix,0,148.7,5,0,0,0,0,0,2,2
+v3rn_31b_fix_c_r3,fastapi_15589,resolved,1,356.3,1,0,0,0,0,0,0,1
+v3rn_31b_fix_c_r3,fastapi_15661,wrong fix,0,322.8,0,0,0,0,0,0,0,2
+v3rn_31b_fix_c_r3,fastapi_5077,resolved,1,222.6,2,0,0,0,0,4,0,2
+v3rn_31b_fix_c_r3,fastapi_9425,resolved,1,286.2,4,3,0,3,0,3,0,2
+v3rn_31b_fix_c_r3,fastapi_9753,wrong fix,0,342.2,4,0,0,0,0,0,1,0
+v3rn_31b_fix_c_r3,requests_6644,resolved,1,136.3,1,0,0,0,0,0,0,2
+v3rn_31b_fix_c_r3,requests_7315,resolved,1,107.0,3,0,0,0,0,0,0,2
+v3rn_31b_fix_c_r3,rich_2943,resolved,1,100.2,1,0,0,0,0,0,0,2
+v3rn_31b_fix_c_r3,rich_3052,wrong fix,0,121.1,7,0,0,0,0,0,0,2
+v3rn_31b_fix_c_r3,rich_3067,resolved,1,106.1,2,1,0,1,0,1,0,2
+v3rn_31b_fix_c_r3,rich_3105,timeout,0,321.8,0,0,0,0,0,0,0,0
+v3rn_31b_fix_c_r3,rich_3278,wrong fix,0,217.1,21,20,0,20,1,20,0,0
+v3rn_31b_fix_c_r3,rich_3454,resolved,1,210.7,3,0,0,0,1,0,0,0
+v3rn_31b_fix_c_r3,rich_3470,wrong fix,0,315.1,2,0,0,0,0,0,0,2
+v3rn_31b_fix_c_r3,rich_3480,resolved,1,249.0,2,0,0,0,0,0,0,2
+v3rn_31b_fix_c_r3,rich_3506,timeout,0,321.8,1,0,0,0,0,0,0,0
+v3rn_31b_fix_c_r3,rich_3518,resolved,1,103.2,1,0,0,0,0,0,0,1
+v3rn_31b_fix_c_r3,rich_3521,timeout,0,321.8,0,0,0,0,0,0,0,0
+v3rn_31b_fix_c_r3,rich_3718,resolved,1,249.4,2,0,0,0,1,0,0,3
+v3rn_31b_fix_c_r3,rich_3777,resolved,1,264.4,2,0,0,0,0,0,0,1
+v3rn_31b_fix_c_r3,rich_3905,resolved,1,89.7,1,0,0,0,0,0,0,2
+v3rn_31b_fix_c_r3,rich_3935,wrong fix,0,314.1,6,0,0,0,0,0,0,2
+v3rn_31b_fix_c_r3,rich_4075,timeout,0,321.4,2,0,0,0,0,0,1,4
+v3rn_31b_fix_c_r3,rich_4076,timeout,0,329.3,1,0,0,0,0,0,0,0
+v4_12b_fix_c_r1,fastapi_12942,tool budget,0,252.5,0,0,0,0,0,0,0,2
+v4_12b_fix_c_r1,fastapi_14246,timeout,0,355.9,0,0,0,0,0,0,0,0
+v4_12b_fix_c_r1,fastapi_14262,timeout,0,355.6,8,0,0,0,0,0,2,2
+v4_12b_fix_c_r1,fastapi_14266,timeout,0,355.7,5,0,0,0,0,0,2,4
+v4_12b_fix_c_r1,fastapi_14301,wrong fix,0,327.4,2,0,0,0,0,0,0,4
+v4_12b_fix_c_r1,fastapi_14306,wrong fix,0,341.8,5,0,0,0,0,0,0,5
+v4_12b_fix_c_r1,fastapi_14448,timeout,0,330.1,0,0,0,0,0,0,0,2
+v4_12b_fix_c_r1,fastapi_14455,wrong fix,0,325.6,6,0,0,0,0,0,2,4
+v4_12b_fix_c_r1,fastapi_14485,wrong fix,0,350.7,3,0,0,0,0,0,0,6
+v4_12b_fix_c_r1,fastapi_14487,wrong fix,0,281.6,9,0,0,0,0,0,1,4
+v4_12b_fix_c_r1,fastapi_14492,resolved,1,150.7,1,0,0,0,0,0,0,1
+v4_12b_fix_c_r1,fastapi_14512,timeout,0,355.8,3,0,0,0,1,0,0,2
+v4_12b_fix_c_r1,fastapi_14794,timeout,0,356.0,1,0,0,0,0,0,0,4
+v4_12b_fix_c_r1,fastapi_15023,timeout,0,355.9,2,0,0,0,0,0,0,4
+v4_12b_fix_c_r1,fastapi_15280,timeout,0,330.4,0,0,0,0,0,0,0,4
+v4_12b_fix_c_r1,fastapi_15588,wrong fix,0,263.1,2,0,0,0,0,0,0,1
+v4_12b_fix_c_r1,fastapi_15589,tool budget,0,286.1,7,0,0,0,0,0,1,2
+v4_12b_fix_c_r1,fastapi_15661,wrong fix,0,291.3,0,0,0,0,0,0,0,1
+v4_12b_fix_c_r1,fastapi_5077,resolved,1,349.1,4,0,0,0,0,0,0,6
+v4_12b_fix_c_r1,fastapi_9425,wrong fix,0,331.8,1,0,0,0,1,0,1,4
+v4_12b_fix_c_r1,fastapi_9753,timeout,0,356.1,1,0,0,0,0,0,0,2
+v4_12b_fix_c_r1,requests_6644,resolved,1,315.5,1,0,0,0,0,0,0,2
+v4_12b_fix_c_r1,requests_7315,timeout,0,329.7,0,0,0,0,0,1,0,9
+v4_12b_fix_c_r1,rich_2943,resolved,1,144.8,1,0,0,0,0,0,0,2
+v4_12b_fix_c_r1,rich_3052,timeout,0,329.8,20,0,0,0,0,0,12,0
+v4_12b_fix_c_r1,rich_3067,tool budget,0,283.3,0,0,0,0,0,0,0,2
+v4_12b_fix_c_r1,rich_3105,timeout,0,321.8,0,0,0,0,1,0,0,10
+v4_12b_fix_c_r1,rich_3278,timeout,0,321.7,0,0,0,0,1,0,0,4
+v4_12b_fix_c_r1,rich_3454,resolved,1,330.1,2,0,0,0,0,0,0,0
+v4_12b_fix_c_r1,rich_3470,wrong fix,0,309.2,1,0,0,0,1,0,0,6
+v4_12b_fix_c_r1,rich_3480,timeout,0,321.8,0,0,0,0,0,0,0,0
+v4_12b_fix_c_r1,rich_3506,timeout,0,330.0,1,0,0,0,0,0,0,7
+v4_12b_fix_c_r1,rich_3518,resolved,1,111.5,2,0,0,0,0,0,0,4
+v4_12b_fix_c_r1,rich_3521,timeout,0,330.3,1,0,0,0,1,0,0,4
+v4_12b_fix_c_r1,rich_3718,resolved,1,329.5,2,0,0,0,0,0,0,4
+v4_12b_fix_c_r1,rich_3777,resolved,1,324.4,3,0,0,0,0,0,1,1
+v4_12b_fix_c_r1,rich_3905,resolved,1,264.9,1,0,0,0,0,0,0,4
+v4_12b_fix_c_r1,rich_3935,timeout,0,329.0,2,0,0,0,1,0,1,2
+v4_12b_fix_c_r1,rich_4075,timeout,0,330.3,0,0,0,0,0,0,0,0
+v4_12b_fix_c_r1,rich_4076,timeout,0,329.8,0,0,0,0,0,0,0,0
+v4_12b_fix_c_r2,fastapi_12942,tool budget,0,200.9,0,0,0,0,0,0,0,4
+v4_12b_fix_c_r2,fastapi_14246,timeout,0,355.7,3,0,0,0,0,0,1,3
+v4_12b_fix_c_r2,fastapi_14262,wrong fix,0,275.3,6,2,0,2,0,2,3,2
+v4_12b_fix_c_r2,fastapi_14266,tool budget,0,235.3,0,0,0,0,0,0,0,2
+v4_12b_fix_c_r2,fastapi_14301,resolved,1,184.6,1,0,0,0,0,0,0,2
+v4_12b_fix_c_r2,fastapi_14306,wrong fix,0,325.9,4,2,0,2,0,2,1,2
+v4_12b_fix_c_r2,fastapi_14448,timeout,0,330.2,0,0,0,0,0,0,0,5
+v4_12b_fix_c_r2,fastapi_14455,timeout,0,355.9,2,0,0,0,0,0,0,6
+v4_12b_fix_c_r2,fastapi_14485,timeout,0,355.6,0,0,0,0,0,0,0,0
+v4_12b_fix_c_r2,fastapi_14487,no patch,0,242.0,0,0,0,0,0,0,0,2
+v4_12b_fix_c_r2,fastapi_14492,resolved,1,224.5,3,0,0,0,0,0,1,2
+v4_12b_fix_c_r2,fastapi_14512,timeout,0,356.0,1,0,0,0,0,0,1,0
+v4_12b_fix_c_r2,fastapi_14794,resolved,1,355.5,2,0,0,0,0,0,0,7
+v4_12b_fix_c_r2,fastapi_15023,wrong fix,0,276.9,5,0,0,0,0,0,0,1
+v4_12b_fix_c_r2,fastapi_15280,tool budget,0,159.9,0,0,0,0,0,0,0,2
+v4_12b_fix_c_r2,fastapi_15588,timeout,0,356.9,17,0,0,0,0,0,15,4
+v4_12b_fix_c_r2,fastapi_15589,timeout,0,356.3,0,0,0,0,0,0,0,6
+v4_12b_fix_c_r2,fastapi_15661,wrong fix,0,316.7,0,0,0,0,0,0,0,3
+v4_12b_fix_c_r2,fastapi_5077,resolved,1,355.8,6,0,0,0,0,0,2,0
+v4_12b_fix_c_r2,fastapi_9425,timeout,0,330.0,0,0,0,0,0,0,0,5
+v4_12b_fix_c_r2,fastapi_9753,timeout,0,330.3,0,0,0,0,1,0,0,0
+v4_12b_fix_c_r2,requests_6644,timeout,0,321.2,0,0,0,0,0,0,0,5
+v4_12b_fix_c_r2,requests_7315,resolved,1,240.6,2,0,0,0,0,0,0,2
+v4_12b_fix_c_r2,rich_2943,resolved,1,330.1,2,0,0,0,0,0,0,2
+v4_12b_fix_c_r2,rich_3052,timeout,0,329.9,25,0,0,0,1,0,23,0
+v4_12b_fix_c_r2,rich_3067,timeout,0,330.0,0,0,0,0,1,0,0,0
+v4_12b_fix_c_r2,rich_3105,timeout,0,321.7,0,0,0,0,0,0,0,4
+v4_12b_fix_c_r2,rich_3278,no patch,0,294.0,0,0,0,0,0,0,0,7
+v4_12b_fix_c_r2,rich_3454,resolved,1,330.1,10,0,0,0,0,0,9,4
+v4_12b_fix_c_r2,rich_3470,wrong fix,0,324.1,2,0,0,0,0,0,0,10
+v4_12b_fix_c_r2,rich_3480,timeout,0,321.9,0,0,0,0,0,0,0,2
+v4_12b_fix_c_r2,rich_3506,timeout,0,321.9,0,0,0,0,0,0,0,6
+v4_12b_fix_c_r2,rich_3518,resolved,1,143.2,1,0,0,0,0,0,0,2
+v4_12b_fix_c_r2,rich_3521,timeout,0,330.3,0,0,0,0,0,0,0,8
+v4_12b_fix_c_r2,rich_3718,timeout,0,329.5,3,0,0,0,0,0,1,2
+v4_12b_fix_c_r2,rich_3777,resolved,1,232.5,1,0,0,0,0,0,0,4
+v4_12b_fix_c_r2,rich_3905,resolved,1,56.7,1,0,0,0,0,0,0,2
+v4_12b_fix_c_r2,rich_3935,timeout,0,329.5,3,0,0,0,1,0,0,2
+v4_12b_fix_c_r2,rich_4075,timeout,0,330.3,0,0,0,0,0,0,0,4
+v4_12b_fix_c_r2,rich_4076,wrong fix,0,312.2,0,0,0,0,1,0,0,6
+v4_12b_fix_c_r3,fastapi_12942,tool budget,0,350.4,0,0,0,0,0,0,0,6
+v4_12b_fix_c_r3,fastapi_14246,no patch,0,310.7,0,0,0,0,0,0,0,2
+v4_12b_fix_c_r3,fastapi_14262,timeout,0,355.8,6,0,0,0,0,0,2,2
+v4_12b_fix_c_r3,fastapi_14266,tool budget,0,239.9,0,0,0,0,0,0,0,4
+v4_12b_fix_c_r3,fastapi_14301,timeout,0,355.9,1,0,0,0,0,0,1,2
+v4_12b_fix_c_r3,fastapi_14306,tool budget,0,318.0,10,0,0,0,0,0,5,2
+v4_12b_fix_c_r3,fastapi_14448,timeout,0,357.4,3,0,0,0,0,0,1,2
+v4_12b_fix_c_r3,fastapi_14455,timeout,0,355.9,1,0,0,0,0,0,1,4
+v4_12b_fix_c_r3,fastapi_14485,wrong fix,0,321.9,1,0,0,0,0,0,0,4
+v4_12b_fix_c_r3,fastapi_14487,timeout,0,330.2,0,0,0,0,0,0,0,2
+v4_12b_fix_c_r3,fastapi_14492,resolved,1,104.3,1,0,0,0,0,0,0,2
+v4_12b_fix_c_r3,fastapi_14512,wrong fix,0,345.0,2,0,0,0,0,0,1,8
+v4_12b_fix_c_r3,fastapi_14794,resolved,1,355.8,4,0,0,0,0,0,1,0
+v4_12b_fix_c_r3,fastapi_15023,wrong fix,0,312.6,6,0,0,0,0,0,4,2
+v4_12b_fix_c_r3,fastapi_15280,tool budget,0,212.1,0,0,0,0,0,0,0,2
+v4_12b_fix_c_r3,fastapi_15588,wrong fix,0,293.3,7,0,0,0,0,0,2,3
+v4_12b_fix_c_r3,fastapi_15589,wrong fix,0,300.9,1,0,0,0,0,0,0,6
+v4_12b_fix_c_r3,fastapi_15661,timeout,0,356.1,0,0,0,0,0,0,0,2
+v4_12b_fix_c_r3,fastapi_5077,timeout,0,356.0,0,0,0,0,0,0,0,6
+v4_12b_fix_c_r3,fastapi_9425,wrong fix,0,331.3,0,0,0,0,1,0,0,4
+v4_12b_fix_c_r3,fastapi_9753,resolved,1,355.7,1,0,0,0,0,0,0,0
+v4_12b_fix_c_r3,requests_6644,resolved,1,329.2,2,0,0,0,0,0,1,4
+v4_12b_fix_c_r3,requests_7315,timeout,0,329.9,2,0,0,0,0,0,0,5
+v4_12b_fix_c_r3,rich_2943,resolved,1,133.7,1,0,0,0,0,0,0,2
+v4_12b_fix_c_r3,rich_3052,wrong fix,0,315.0,32,0,0,0,0,0,25,2
+v4_12b_fix_c_r3,rich_3067,no patch,0,260.5,0,0,0,0,0,0,0,4
+v4_12b_fix_c_r3,rich_3105,timeout,0,321.9,0,0,0,0,0,0,0,4
+v4_12b_fix_c_r3,rich_3278,timeout,0,330.3,0,0,0,0,0,0,0,8
+v4_12b_fix_c_r3,rich_3454,resolved,1,330.0,21,0,0,0,0,0,18,7
+v4_12b_fix_c_r3,rich_3470,tool budget,0,292.8,2,0,0,0,0,0,1,2
+v4_12b_fix_c_r3,rich_3480,timeout,0,362.0,1,0,0,0,0,0,1,5
+v4_12b_fix_c_r3,rich_3506,timeout,0,321.8,0,0,0,0,0,2,0,4
+v4_12b_fix_c_r3,rich_3518,resolved,1,69.4,1,0,0,0,0,0,0,2
+v4_12b_fix_c_r3,rich_3521,timeout,0,321.7,0,0,0,0,0,0,0,4
+v4_12b_fix_c_r3,rich_3718,resolved,1,329.4,3,0,0,0,0,0,0,6
+v4_12b_fix_c_r3,rich_3777,timeout,0,321.5,27,0,0,0,1,0,26,2
+v4_12b_fix_c_r3,rich_3905,resolved,1,210.6,3,0,0,0,0,0,1,4
+v4_12b_fix_c_r3,rich_3935,timeout,0,329.5,1,0,0,0,0,0,0,2
+v4_12b_fix_c_r3,rich_4075,wrong fix,0,257.2,1,0,0,0,0,0,0,8
+v4_12b_fix_c_r3,rich_4076,timeout,0,329.8,1,0,0,0,0,0,0,4
+v4_12b_old_c_r1,fastapi_12942,wrong fix,0,273.0,0,0,0,0,0,0,0,2
+v4_12b_old_c_r1,fastapi_14246,timeout,0,330.1,0,0,0,0,0,0,0,3
+v4_12b_old_c_r1,fastapi_14262,wrong fix,0,271.2,2,0,0,0,0,0,1,1
+v4_12b_old_c_r1,fastapi_14266,wrong fix,0,346.2,6,0,0,0,0,0,3,2
+v4_12b_old_c_r1,fastapi_14301,wrong fix,0,304.4,1,0,0,0,0,0,0,7
+v4_12b_old_c_r1,fastapi_14306,wrong fix,0,321.4,7,0,0,0,0,0,3,6
+v4_12b_old_c_r1,fastapi_14448,timeout,0,355.9,3,0,0,0,0,0,0,3
+v4_12b_old_c_r1,fastapi_14455,timeout,0,355.9,5,0,0,0,0,0,0,0
+v4_12b_old_c_r1,fastapi_14485,wrong fix,0,254.5,1,0,0,0,0,0,0,4
+v4_12b_old_c_r1,fastapi_14487,timeout,0,330.1,0,0,0,0,0,0,0,2
+v4_12b_old_c_r1,fastapi_14492,timeout,0,355.7,3,0,0,0,1,0,1,2
+v4_12b_old_c_r1,fastapi_14512,timeout,0,356.1,14,0,0,0,0,0,9,0
+v4_12b_old_c_r1,fastapi_14794,tool budget,0,303.4,2,0,0,0,0,0,1,2
+v4_12b_old_c_r1,fastapi_15023,timeout,0,356.2,0,0,0,0,0,0,0,4
+v4_12b_old_c_r1,fastapi_15280,no patch,0,226.1,0,0,0,0,0,0,0,2
+v4_12b_old_c_r1,fastapi_15588,timeout,0,357.1,17,0,0,0,0,0,15,4
+v4_12b_old_c_r1,fastapi_15589,tool budget,0,352.5,0,0,0,0,0,0,0,6
+v4_12b_old_c_r1,fastapi_15661,wrong fix,0,316.9,0,0,0,0,0,0,0,3
+v4_12b_old_c_r1,fastapi_5077,timeout,0,355.8,0,0,0,0,0,0,0,2
+v4_12b_old_c_r1,fastapi_9425,tool budget,0,327.6,1,0,0,0,0,0,0,2
+v4_12b_old_c_r1,fastapi_9753,wrong fix,0,282.8,0,0,0,0,0,0,0,4
+v4_12b_old_c_r1,requests_6644,tool budget,0,333.7,2,0,0,0,0,0,0,2
+v4_12b_old_c_r1,requests_7315,resolved,1,329.7,1,0,0,0,1,0,0,3
+v4_12b_old_c_r1,rich_2943,resolved,1,263.3,1,0,0,0,0,0,0,4
+v4_12b_old_c_r1,rich_3052,resolved,1,329.9,5,0,0,0,0,0,0,0
+v4_12b_old_c_r1,rich_3067,resolved,1,330.1,0,0,0,0,1,0,0,0
+v4_12b_old_c_r1,rich_3105,timeout,0,321.8,0,0,0,0,1,0,0,14
+v4_12b_old_c_r1,rich_3278,timeout,0,321.8,0,0,0,0,0,0,0,0
+v4_12b_old_c_r1,rich_3454,resolved,1,116.5,2,0,0,0,0,0,0,2
+v4_12b_old_c_r1,rich_3470,timeout,0,331.2,0,0,0,0,0,0,0,14
+v4_12b_old_c_r1,rich_3480,timeout,0,325.8,0,0,0,0,0,0,0,10
+v4_12b_old_c_r1,rich_3506,resolved,1,210.0,1,0,0,0,1,0,0,4
+v4_12b_old_c_r1,rich_3518,resolved,1,109.3,1,0,0,0,0,0,0,2
+v4_12b_old_c_r1,rich_3521,resolved,1,292.6,1,0,0,0,1,0,0,11
+v4_12b_old_c_r1,rich_3718,resolved,1,348.3,4,0,0,0,0,0,0,2
+v4_12b_old_c_r1,rich_3777,timeout,0,355.2,3,0,0,0,0,0,2,8
+v4_12b_old_c_r1,rich_3905,resolved,1,252.5,1,0,0,0,0,0,0,2
+v4_12b_old_c_r1,rich_3935,resolved,1,329.5,0,0,0,0,0,0,0,4
+v4_12b_old_c_r1,rich_4075,timeout,0,321.6,0,0,0,0,0,0,0,2
+v4_12b_old_c_r1,rich_4076,resolved,1,300.3,4,0,0,0,0,0,0,4
+v4_31b_fix_c_r1,fastapi_12942,resolved,1,326.2,1,0,0,0,0,0,0,2
+v4_31b_fix_c_r1,fastapi_14246,timeout,0,356.1,9,7,5,2,0,6,0,2
+v4_31b_fix_c_r1,fastapi_14262,no patch,0,329.3,1,0,0,0,0,0,0,2
+v4_31b_fix_c_r1,fastapi_14266,timeout,0,355.4,0,0,0,0,0,0,0,0
+v4_31b_fix_c_r1,fastapi_14301,resolved,1,139.2,1,0,0,0,0,0,0,2
+v4_31b_fix_c_r1,fastapi_14306,timeout,0,355.8,7,5,0,5,0,4,0,0
+v4_31b_fix_c_r1,fastapi_14448,timeout,0,357.1,9,0,0,0,0,0,0,0
+v4_31b_fix_c_r1,fastapi_14455,timeout,0,355.7,9,0,0,0,0,0,3,0
+v4_31b_fix_c_r1,fastapi_14485,wrong fix,0,107.3,0,0,0,0,0,0,0,5
+v4_31b_fix_c_r1,fastapi_14487,wrong fix,0,333.9,1,1,1,0,0,1,0,5
+v4_31b_fix_c_r1,fastapi_14492,resolved,1,89.8,1,0,0,0,0,0,0,2
+v4_31b_fix_c_r1,fastapi_14512,timeout,0,356.1,0,0,0,0,0,0,0,2
+v4_31b_fix_c_r1,fastapi_14794,resolved,1,164.0,1,0,0,0,0,0,0,2
+v4_31b_fix_c_r1,fastapi_15023,wrong fix,0,200.5,3,0,0,0,0,0,0,2
+v4_31b_fix_c_r1,fastapi_15280,timeout,0,355.8,1,0,0,0,0,0,0,2
+v4_31b_fix_c_r1,fastapi_15588,wrong fix,0,263.6,8,0,0,0,0,0,5,1
+v4_31b_fix_c_r1,fastapi_15589,timeout,0,330.5,0,0,0,0,0,0,0,1
+v4_31b_fix_c_r1,fastapi_15661,wrong fix,0,254.4,0,0,0,0,0,0,0,2
+v4_31b_fix_c_r1,fastapi_5077,timeout,0,355.6,0,0,0,0,0,1,0,0
+v4_31b_fix_c_r1,fastapi_9425,timeout,0,355.3,0,0,0,0,0,0,0,0
+v4_31b_fix_c_r1,fastapi_9753,resolved,1,238.0,1,0,0,0,0,0,0,2
+v4_31b_fix_c_r1,requests_6644,resolved,1,141.4,1,0,0,0,0,0,0,2
+v4_31b_fix_c_r1,requests_7315,resolved,1,231.4,4,3,0,3,0,3,0,2
+v4_31b_fix_c_r1,rich_2943,resolved,1,117.1,1,0,0,0,0,0,0,2
+v4_31b_fix_c_r1,rich_3052,wrong fix,0,152.8,5,0,0,0,0,0,0,2
+v4_31b_fix_c_r1,rich_3067,resolved,1,100.9,1,0,0,0,0,0,0,2
+v4_31b_fix_c_r1,rich_3105,wrong fix,0,295.5,1,0,0,0,0,0,0,1
+v4_31b_fix_c_r1,rich_3278,timeout,0,330.2,20,20,0,20,1,20,0,2
+v4_31b_fix_c_r1,rich_3454,resolved,1,191.4,5,3,0,3,0,3,0,2
+v4_31b_fix_c_r1,rich_3470,timeout,0,331.2,3,0,0,0,0,0,0,0
+v4_31b_fix_c_r1,rich_3480,wrong fix,0,203.2,1,0,0,0,0,0,0,2
+v4_31b_fix_c_r1,rich_3506,timeout,0,321.9,0,0,0,0,0,0,0,0
+v4_31b_fix_c_r1,rich_3518,resolved,1,138.1,5,3,0,3,0,3,0,2
+v4_31b_fix_c_r1,rich_3521,timeout,0,321.8,0,0,0,0,0,0,0,0
+v4_31b_fix_c_r1,rich_3718,resolved,1,145.0,8,6,0,6,1,6,0,2
+v4_31b_fix_c_r1,rich_3777,resolved,1,213.7,1,0,0,0,0,0,0,2
+v4_31b_fix_c_r1,rich_3905,resolved,1,103.4,1,0,0,0,0,0,0,2
+v4_31b_fix_c_r1,rich_3935,timeout,0,329.5,4,4,4,0,0,4,0,0
+v4_31b_fix_c_r1,rich_4075,resolved,1,310.8,8,7,0,7,1,7,0,4
+v4_31b_fix_c_r1,rich_4076,timeout,0,329.4,0,0,0,0,0,0,0,0
+v4_31b_fix_c_r2,fastapi_12942,resolved,1,355.9,2,0,0,0,0,0,0,0
+v4_31b_fix_c_r2,fastapi_14246,timeout,0,330.1,1,0,0,0,0,0,0,0
+v4_31b_fix_c_r2,fastapi_14262,timeout,0,355.8,11,3,0,3,0,3,0,0
+v4_31b_fix_c_r2,fastapi_14266,timeout,0,356.1,4,0,0,0,0,0,0,2
+v4_31b_fix_c_r2,fastapi_14301,resolved,1,356.0,2,0,0,0,0,0,0,0
+v4_31b_fix_c_r2,fastapi_14306,timeout,0,355.8,10,0,0,0,0,0,1,0
+v4_31b_fix_c_r2,fastapi_14448,wrong fix,0,288.8,1,0,0,0,0,1,0,2
+v4_31b_fix_c_r2,fastapi_14455,wrong fix,0,294.7,3,0,0,0,0,0,0,2
+v4_31b_fix_c_r2,fastapi_14485,resolved,1,265.0,3,0,0,0,0,0,1,1
+v4_31b_fix_c_r2,fastapi_14487,wrong fix,0,309.2,9,0,0,0,0,0,0,2
+v4_31b_fix_c_r2,fastapi_14492,resolved,1,151.4,3,0,0,0,0,0,0,2
+v4_31b_fix_c_r2,fastapi_14512,timeout,0,356.4,0,0,0,0,0,0,0,0
+v4_31b_fix_c_r2,fastapi_14794,resolved,1,179.4,2,0,0,0,0,0,0,2
+v4_31b_fix_c_r2,fastapi_15023,timeout,0,356.1,1,0,0,0,0,0,0,0
+v4_31b_fix_c_r2,fastapi_15280,timeout,0,356.3,2,0,0,0,0,0,1,0
+v4_31b_fix_c_r2,fastapi_15588,wrong fix,0,263.6,8,0,0,0,0,0,5,1
+v4_31b_fix_c_r2,fastapi_15589,timeout,0,330.4,0,0,0,0,0,0,0,1
+v4_31b_fix_c_r2,fastapi_15661,wrong fix,0,250.5,0,0,0,0,0,0,0,2
+v4_31b_fix_c_r2,fastapi_5077,timeout,0,356.2,1,0,0,0,0,0,0,0
+v4_31b_fix_c_r2,fastapi_9425,timeout,0,355.5,0,0,0,0,0,0,0,0
+v4_31b_fix_c_r2,fastapi_9753,resolved,1,235.9,3,0,0,0,0,0,0,2
+v4_31b_fix_c_r2,requests_6644,resolved,1,145.6,1,0,0,0,0,0,0,2
+v4_31b_fix_c_r2,requests_7315,resolved,1,134.2,5,0,0,0,0,0,1,2
+v4_31b_fix_c_r2,rich_2943,resolved,1,138.3,2,0,0,0,0,0,1,2
+v4_31b_fix_c_r2,rich_3052,wrong fix,0,166.3,9,0,0,0,0,0,0,2
+v4_31b_fix_c_r2,rich_3067,resolved,1,284.1,20,19,0,19,1,19,0,2
+v4_31b_fix_c_r2,rich_3105,timeout,0,321.8,0,0,0,0,0,0,0,0
+v4_31b_fix_c_r2,rich_3278,timeout,0,330.3,5,4,0,4,0,4,0,0
+v4_31b_fix_c_r2,rich_3454,resolved,1,169.0,8,6,0,6,0,6,0,2
+v4_31b_fix_c_r2,rich_3470,wrong fix,0,149.0,0,0,0,0,1,0,0,5
+v4_31b_fix_c_r2,rich_3480,timeout,0,362.3,3,0,0,0,0,0,0,0
+v4_31b_fix_c_r2,rich_3506,timeout,0,330.2,0,0,0,0,0,0,0,1
+v4_31b_fix_c_r2,rich_3518,resolved,1,114.8,1,0,0,0,0,0,0,2
+v4_31b_fix_c_r2,rich_3521,resolved,1,330.4,1,0,0,0,0,1,0,0
+v4_31b_fix_c_r2,rich_3718,resolved,1,105.5,2,0,0,0,0,0,0,2
+v4_31b_fix_c_r2,rich_3777,resolved,1,257.8,1,0,0,0,0,0,0,2
+v4_31b_fix_c_r2,rich_3905,resolved,1,121.7,1,0,0,0,0,0,0,2
+v4_31b_fix_c_r2,rich_3935,timeout,0,329.6,3,0,0,0,0,0,0,2
+v4_31b_fix_c_r2,rich_4075,timeout,0,331.5,4,0,0,0,0,0,0,0
+v4_31b_fix_c_r2,rich_4076,timeout,0,329.4,5,0,0,0,0,0,0,0
+v4_31b_fix_c_r3,fastapi_12942,timeout,0,330.1,0,0,0,0,0,0,0,0
+v4_31b_fix_c_r3,fastapi_14246,timeout,0,356.4,1,0,0,0,0,0,0,2
+v4_31b_fix_c_r3,fastapi_14262,timeout,0,355.7,8,2,0,2,0,2,0,0
+v4_31b_fix_c_r3,fastapi_14266,wrong fix,0,332.0,0,0,0,0,0,0,0,2
+v4_31b_fix_c_r3,fastapi_14301,resolved,1,151.3,1,0,0,0,0,0,0,2
+v4_31b_fix_c_r3,fastapi_14306,timeout,0,355.7,5,0,0,0,0,0,0,0
+v4_31b_fix_c_r3,fastapi_14448,timeout,0,330.2,0,0,0,0,0,0,0,0
+v4_31b_fix_c_r3,fastapi_14455,timeout,0,356.0,4,0,0,0,0,0,0,0
+v4_31b_fix_c_r3,fastapi_14485,resolved,1,283.7,3,1,0,1,0,1,0,2
+v4_31b_fix_c_r3,fastapi_14487,timeout,0,355.8,6,0,0,0,0,0,0,0
+v4_31b_fix_c_r3,fastapi_14492,resolved,1,73.0,1,0,0,0,0,0,0,1
+v4_31b_fix_c_r3,fastapi_14512,timeout,0,355.8,2,0,0,0,0,0,0,0
+v4_31b_fix_c_r3,fastapi_14794,resolved,1,185.7,3,0,0,0,0,0,0,2
+v4_31b_fix_c_r3,fastapi_15023,timeout,0,356.8,2,0,0,0,0,0,0,0
+v4_31b_fix_c_r3,fastapi_15280,timeout,0,355.9,5,0,0,0,0,0,0,0
+v4_31b_fix_c_r3,fastapi_15588,wrong fix,0,221.1,8,0,0,0,0,0,5,2
+v4_31b_fix_c_r3,fastapi_15589,timeout,0,356.4,2,0,0,0,0,0,0,0
+v4_31b_fix_c_r3,fastapi_15661,wrong fix,0,250.8,0,0,0,0,0,0,0,2
+v4_31b_fix_c_r3,fastapi_5077,resolved,1,259.5,2,0,0,0,0,0,0,2
+v4_31b_fix_c_r3,fastapi_9425,resolved,1,332.8,1,0,0,0,0,0,0,2
+v4_31b_fix_c_r3,fastapi_9753,resolved,1,355.9,5,0,0,0,0,0,1,0
+v4_31b_fix_c_r3,requests_6644,resolved,1,184.5,1,0,0,0,0,0,0,2
+v4_31b_fix_c_r3,requests_7315,resolved,1,210.8,4,0,0,0,0,0,1,2
+v4_31b_fix_c_r3,rich_2943,resolved,1,103.1,1,0,0,0,0,0,0,1
+v4_31b_fix_c_r3,rich_3052,wrong fix,0,156.3,3,0,0,0,0,0,0,2
+v4_31b_fix_c_r3,rich_3067,resolved,1,128.7,4,3,0,3,0,3,0,2
+v4_31b_fix_c_r3,rich_3105,timeout,0,330.5,2,0,0,0,0,0,0,0
+v4_31b_fix_c_r3,rich_3278,resolved,1,330.1,6,3,0,3,0,3,1,0
+v4_31b_fix_c_r3,rich_3454,resolved,1,163.6,5,2,0,2,0,2,0,2
+v4_31b_fix_c_r3,rich_3470,wrong fix,0,257.6,2,0,0,0,0,0,0,1
+v4_31b_fix_c_r3,rich_3480,wrong fix,0,217.8,1,0,0,0,0,0,0,2
+v4_31b_fix_c_r3,rich_3506,timeout,0,321.9,0,0,0,0,0,0,0,0
+v4_31b_fix_c_r3,rich_3518,resolved,1,140.7,1,0,0,0,0,0,0,2
+v4_31b_fix_c_r3,rich_3521,timeout,0,321.8,0,0,0,0,0,0,0,2
+v4_31b_fix_c_r3,rich_3718,resolved,1,253.4,10,6,0,6,1,6,0,2
+v4_31b_fix_c_r3,rich_3777,wrong fix,0,286.7,7,0,0,0,0,0,1,1
+v4_31b_fix_c_r3,rich_3905,resolved,1,109.5,1,0,0,0,0,0,0,2
+v4_31b_fix_c_r3,rich_3935,timeout,0,329.8,2,0,0,0,0,0,0,0
+v4_31b_fix_c_r3,rich_4075,timeout,0,330.5,0,0,0,0,0,0,0,0
+v4_31b_fix_c_r3,rich_4076,wrong fix,0,325.3,2,0,0,0,0,0,0,2
+v4_31b_old_c_r1,fastapi_12942,timeout,0,355.7,13,11,11,0,0,11,0,0
+v4_31b_old_c_r1,fastapi_14246,timeout,0,355.8,0,0,0,0,0,0,0,0
+v4_31b_old_c_r1,fastapi_14262,timeout,0,355.8,4,0,0,0,0,0,1,2
+v4_31b_old_c_r1,fastapi_14266,timeout,0,330.2,1,0,0,0,0,0,0,0
+v4_31b_old_c_r1,fastapi_14301,timeout,0,356.1,0,0,0,0,0,0,0,0
+v4_31b_old_c_r1,fastapi_14306,wrong fix,0,339.4,10,0,0,0,0,0,1,1
+v4_31b_old_c_r1,fastapi_14448,timeout,0,356.1,1,0,0,0,0,0,0,0
+v4_31b_old_c_r1,fastapi_14455,timeout,0,356.0,7,0,0,0,0,0,1,0
+v4_31b_old_c_r1,fastapi_14485,timeout,0,355.8,1,0,0,0,0,0,0,0
+v4_31b_old_c_r1,fastapi_14487,timeout,0,356.2,6,0,0,0,0,0,0,0
+v4_31b_old_c_r1,fastapi_14492,wrong fix,0,126.7,1,0,0,0,0,0,0,2
+v4_31b_old_c_r1,fastapi_14512,timeout,0,356.0,0,0,0,0,0,0,0,0
+v4_31b_old_c_r1,fastapi_14794,timeout,0,356.5,21,0,0,0,1,0,21,2
+v4_31b_old_c_r1,fastapi_15023,wrong fix,0,267.1,0,0,0,0,0,0,0,2
+v4_31b_old_c_r1,fastapi_15280,timeout,0,355.9,4,0,0,0,0,0,1,0
+v4_31b_old_c_r1,fastapi_15588,wrong fix,0,251.2,13,0,0,0,0,0,10,2
+v4_31b_old_c_r1,fastapi_15589,timeout,0,356.4,2,0,0,0,0,0,0,0
+v4_31b_old_c_r1,fastapi_15661,wrong fix,0,251.3,0,0,0,0,0,0,0,2
+v4_31b_old_c_r1,fastapi_5077,timeout,0,355.6,3,0,0,0,0,0,0,1
+v4_31b_old_c_r1,fastapi_9425,wrong fix,0,298.1,1,0,0,0,0,0,0,2
+v4_31b_old_c_r1,fastapi_9753,wrong fix,0,294.8,2,0,0,0,0,0,0,2
+v4_31b_old_c_r1,requests_6644,wrong fix,0,249.0,1,0,0,0,0,0,0,2
+v4_31b_old_c_r1,requests_7315,resolved,1,329.8,11,9,0,9,1,9,0,0
+v4_31b_old_c_r1,rich_2943,resolved,1,103.3,1,0,0,0,0,0,0,2
+v4_31b_old_c_r1,rich_3052,resolved,1,197.0,9,0,0,0,0,0,0,1
+v4_31b_old_c_r1,rich_3067,resolved,1,126.6,3,2,0,2,0,2,0,2
+v4_31b_old_c_r1,rich_3105,timeout,0,321.8,0,0,0,0,0,0,0,0
+v4_31b_old_c_r1,rich_3278,timeout,0,321.8,0,0,0,0,0,0,0,0
+v4_31b_old_c_r1,rich_3454,resolved,1,152.6,3,0,0,0,0,0,0,1
+v4_31b_old_c_r1,rich_3470,timeout,0,331.1,3,0,0,0,0,0,0,0
+v4_31b_old_c_r1,rich_3480,resolved,1,330.4,53,53,53,0,1,52,0,0
+v4_31b_old_c_r1,rich_3506,resolved,1,330.5,0,0,0,0,0,0,0,0
+v4_31b_old_c_r1,rich_3518,resolved,1,96.4,1,0,0,0,0,0,0,2
+v4_31b_old_c_r1,rich_3521,timeout,0,321.8,0,0,0,0,0,0,0,0
+v4_31b_old_c_r1,rich_3718,resolved,1,146.4,2,0,0,0,0,0,0,4
+v4_31b_old_c_r1,rich_3777,timeout,0,355.4,2,0,0,0,1,11,1,0
+v4_31b_old_c_r1,rich_3905,resolved,1,80.5,1,0,0,0,0,0,0,2
+v4_31b_old_c_r1,rich_3935,resolved,1,124.4,3,0,0,0,0,0,0,3
+v4_31b_old_c_r1,rich_4075,resolved,1,330.5,6,0,0,0,0,0,3,0
+v4_31b_old_c_r1,rich_4076,resolved,1,288.4,5,0,0,0,0,0,0,2
+v4b_12b_fix_c_r1,fastapi_12942,timeout,0,330.0,0,0,0,0,0,0,0,0
+v4b_12b_fix_c_r1,fastapi_14246,timeout,0,330.1,0,0,0,0,0,0,0,3
+v4b_12b_fix_c_r1,fastapi_14262,timeout,0,355.4,9,0,0,0,0,0,6,0
+v4b_12b_fix_c_r1,fastapi_14266,tool budget,0,313.7,0,0,0,0,0,0,0,2
+v4b_12b_fix_c_r1,fastapi_14301,timeout,0,355.9,0,0,0,0,0,0,0,0
+v4b_12b_fix_c_r1,fastapi_14306,timeout,0,355.3,9,0,0,0,0,0,7,0
+v4b_12b_fix_c_r1,fastapi_14448,timeout,0,357.1,1,0,0,0,0,0,0,2
+v4b_12b_fix_c_r1,fastapi_14455,timeout,0,356.7,1,0,0,0,0,0,0,4
+v4b_12b_fix_c_r1,fastapi_14485,timeout,0,355.8,0,0,0,0,0,0,0,0
+v4b_12b_fix_c_r1,fastapi_14487,timeout,0,355.6,2,0,0,0,0,0,0,0
+v4b_12b_fix_c_r1,fastapi_14492,resolved,1,160.9,2,0,0,0,0,0,0,2
+v4b_12b_fix_c_r1,fastapi_14512,timeout,0,330.3,0,0,0,0,0,0,0,2
+v4b_12b_fix_c_r1,fastapi_14794,resolved,1,146.7,1,0,0,0,0,0,0,2
+v4b_12b_fix_c_r1,fastapi_15023,tool budget,0,315.9,0,0,0,0,0,0,0,2
+v4b_12b_fix_c_r1,fastapi_15280,no patch,0,239.0,0,0,0,0,0,0,0,4
+v4b_12b_fix_c_r1,fastapi_15588,wrong fix,0,201.2,2,0,0,0,0,0,0,1
+v4b_12b_fix_c_r1,fastapi_15589,timeout,0,356.2,0,0,0,0,0,0,0,0
+v4b_12b_fix_c_r1,fastapi_15661,timeout,0,330.6,0,0,0,0,0,0,0,0
+v4b_12b_fix_c_r1,fastapi_5077,timeout,0,355.5,0,0,0,0,0,0,0,0
+v4b_12b_fix_c_r1,fastapi_9425,timeout,0,355.6,0,0,0,0,0,0,0,0
+v4b_12b_fix_c_r1,fastapi_9753,timeout,0,356.5,0,0,0,0,0,0,0,0
+v4b_12b_fix_c_r1,requests_6644,resolved,1,329.5,1,0,0,0,0,0,0,0
+v4b_12b_fix_c_r1,requests_7315,timeout,0,321.3,0,0,0,0,0,0,0,5
+v4b_12b_fix_c_r1,rich_2943,resolved,1,252.6,1,0,0,0,0,0,0,2
+v4b_12b_fix_c_r1,rich_3052,timeout,0,329.9,18,0,0,0,0,0,11,0
+v4b_12b_fix_c_r1,rich_3067,wrong fix,0,267.2,0,0,0,0,0,0,0,2
+v4b_12b_fix_c_r1,rich_3105,timeout,0,321.9,0,0,0,0,0,0,0,4
+v4b_12b_fix_c_r1,rich_3278,timeout,0,321.7,0,0,0,0,0,0,0,4
+v4b_12b_fix_c_r1,rich_3454,resolved,1,205.9,7,0,0,0,0,0,4,4
+v4b_12b_fix_c_r1,rich_3470,timeout,0,331.1,0,0,0,0,0,0,0,0
+v4b_12b_fix_c_r1,rich_3480,timeout,0,362.2,0,0,0,0,0,0,0,0
+v4b_12b_fix_c_r1,rich_3506,timeout,0,321.8,0,0,0,0,1,0,0,0
+v4b_12b_fix_c_r1,rich_3518,resolved,1,179.1,1,0,0,0,0,0,0,4
+v4b_12b_fix_c_r1,rich_3521,timeout,0,330.2,0,0,0,0,0,0,0,2
+v4b_12b_fix_c_r1,rich_3718,resolved,1,221.8,2,0,0,0,0,0,0,2
+v4b_12b_fix_c_r1,rich_3777,resolved,1,219.9,1,0,0,0,0,0,0,1
+v4b_12b_fix_c_r1,rich_3905,resolved,1,112.0,2,0,0,0,0,0,0,2
+v4b_12b_fix_c_r1,rich_3935,timeout,0,329.3,4,0,0,0,0,0,1,0
+v4b_12b_fix_c_r1,rich_4075,timeout,0,330.4,7,0,0,0,0,0,1,0
+v4b_12b_fix_c_r1,rich_4076,timeout,0,329.8,1,0,0,0,0,0,0,0
+v4b_12b_fix_c_r2,fastapi_12942,timeout,0,330.1,0,0,0,0,0,0,0,0
+v4b_12b_fix_c_r2,fastapi_14246,timeout,0,355.6,1,0,0,0,0,0,0,2
+v4b_12b_fix_c_r2,fastapi_14262,timeout,0,355.8,5,0,0,0,0,0,0,0
+v4b_12b_fix_c_r2,fastapi_14266,tool budget,0,248.8,0,0,0,0,0,0,0,6
+v4b_12b_fix_c_r2,fastapi_14301,resolved,1,355.8,1,0,0,0,0,0,0,2
+v4b_12b_fix_c_r2,fastapi_14306,timeout,0,355.8,0,0,0,0,0,0,0,0
+v4b_12b_fix_c_r2,fastapi_14448,timeout,0,330.2,0,0,0,0,0,0,0,2
+v4b_12b_fix_c_r2,fastapi_14455,timeout,0,356.0,1,0,0,0,0,0,0,8
+v4b_12b_fix_c_r2,fastapi_14485,timeout,0,356.1,1,0,0,0,0,0,0,0
+v4b_12b_fix_c_r2,fastapi_14487,timeout,0,330.2,0,0,0,0,0,0,0,0
+v4b_12b_fix_c_r2,fastapi_14492,resolved,1,355.6,2,0,0,0,0,0,0,2
+v4b_12b_fix_c_r2,fastapi_14512,timeout,0,356.5,1,1,1,0,0,0,0,0
+v4b_12b_fix_c_r2,fastapi_14794,resolved,1,356.0,4,0,0,0,0,0,1,2
+v4b_12b_fix_c_r2,fastapi_15023,timeout,0,356.1,9,0,0,0,0,0,2,0
+v4b_12b_fix_c_r2,fastapi_15280,tool budget,0,198.3,0,0,0,0,0,0,0,2
+v4b_12b_fix_c_r2,fastapi_15588,wrong fix,0,234.0,2,0,0,0,0,0,0,2
+v4b_12b_fix_c_r2,fastapi_15589,timeout,0,356.3,2,0,0,0,0,0,1,0
+v4b_12b_fix_c_r2,fastapi_15661,timeout,0,330.7,0,0,0,0,0,0,0,0
+v4b_12b_fix_c_r2,fastapi_5077,timeout,0,355.9,0,0,0,0,0,0,0,0
+v4b_12b_fix_c_r2,fastapi_9425,timeout,0,355.5,1,0,0,0,0,0,0,2
+v4b_12b_fix_c_r2,fastapi_9753,timeout,0,356.5,0,0,0,0,0,0,0,0
+v4b_12b_fix_c_r2,requests_6644,resolved,1,329.6,3,0,0,0,0,0,1,0
+v4b_12b_fix_c_r2,requests_7315,resolved,1,180.8,4,0,0,0,0,0,1,2
+v4b_12b_fix_c_r2,rich_2943,resolved,1,330.2,1,0,0,0,0,0,0,2
+v4b_12b_fix_c_r2,rich_3052,resolved,1,330.2,11,0,0,0,0,0,3,0
+v4b_12b_fix_c_r2,rich_3067,tool budget,0,282.8,1,0,0,0,0,0,0,2
+v4b_12b_fix_c_r2,rich_3105,timeout,0,321.8,0,0,0,0,0,0,0,4
+v4b_12b_fix_c_r2,rich_3278,resolved,1,330.2,5,1,0,1,0,1,3,2
+v4b_12b_fix_c_r2,rich_3454,resolved,1,330.6,1,0,0,0,0,0,0,0
+v4b_12b_fix_c_r2,rich_3470,timeout,0,331.3,0,0,0,0,0,0,0,0
+v4b_12b_fix_c_r2,rich_3480,resolved,1,330.7,3,0,0,0,0,0,1,0
+v4b_12b_fix_c_r2,rich_3506,timeout,0,330.6,3,0,0,0,0,0,0,0
+v4b_12b_fix_c_r2,rich_3518,resolved,1,64.9,1,0,0,0,0,0,0,2
+v4b_12b_fix_c_r2,rich_3521,timeout,0,330.5,1,0,0,0,0,0,0,0
+v4b_12b_fix_c_r2,rich_3718,resolved,1,329.5,4,0,0,0,0,0,2,0
+v4b_12b_fix_c_r2,rich_3777,timeout,0,330.5,3,0,0,0,0,0,1,2
+v4b_12b_fix_c_r2,rich_3905,resolved,1,128.8,4,0,0,0,0,0,1,2
+v4b_12b_fix_c_r2,rich_3935,wrong fix,0,277.7,1,0,0,0,0,0,0,2
+v4b_12b_fix_c_r2,rich_4075,timeout,0,330.3,2,0,0,0,0,0,0,0
+v4b_12b_fix_c_r2,rich_4076,timeout,0,329.4,1,0,0,0,0,0,0,0
+v4b_12b_fix_c_r3,fastapi_12942,tool budget,0,295.9,0,0,0,0,0,0,0,2
+v4b_12b_fix_c_r3,fastapi_14246,timeout,0,356.1,0,0,0,0,0,0,0,2
+v4b_12b_fix_c_r3,fastapi_14262,timeout,0,355.7,9,1,0,1,0,1,3,0
+v4b_12b_fix_c_r3,fastapi_14266,timeout,0,355.4,0,0,0,0,0,0,0,0
+v4b_12b_fix_c_r3,fastapi_14301,resolved,1,355.6,4,0,0,0,0,0,0,2
+v4b_12b_fix_c_r3,fastapi_14306,timeout,0,355.4,8,0,0,0,0,0,0,0
+v4b_12b_fix_c_r3,fastapi_14448,timeout,0,356.3,3,0,0,0,0,0,1,0
+v4b_12b_fix_c_r3,fastapi_14455,timeout,0,355.5,1,0,0,0,0,0,0,4
+v4b_12b_fix_c_r3,fastapi_14485,timeout,0,355.8,0,0,0,0,0,0,0,0
+v4b_12b_fix_c_r3,fastapi_14487,timeout,0,330.1,0,0,0,0,0,0,0,0
+v4b_12b_fix_c_r3,fastapi_14492,resolved,1,310.3,2,0,0,0,0,0,0,2
+v4b_12b_fix_c_r3,fastapi_14512,tool budget,0,333.7,0,0,0,0,0,0,0,4
+v4b_12b_fix_c_r3,fastapi_14794,resolved,1,355.6,1,0,0,0,0,0,0,0
+v4b_12b_fix_c_r3,fastapi_15023,wrong fix,0,261.6,1,0,0,0,0,0,0,1
+v4b_12b_fix_c_r3,fastapi_15280,tool budget,0,178.5,0,0,0,0,0,0,0,6
+v4b_12b_fix_c_r3,fastapi_15588,timeout,0,356.9,5,0,0,0,0,0,2,2
+v4b_12b_fix_c_r3,fastapi_15589,timeout,0,356.3,3,0,0,0,0,0,2,0
+v4b_12b_fix_c_r3,fastapi_15661,timeout,0,330.6,0,0,0,0,0,0,0,0
+v4b_12b_fix_c_r3,fastapi_5077,resolved,1,355.4,6,0,0,0,0,0,1,0
+v4b_12b_fix_c_r3,fastapi_9425,timeout,0,355.2,1,0,0,0,0,0,0,0
+v4b_12b_fix_c_r3,fastapi_9753,timeout,0,330.1,0,0,0,0,0,0,0,0
+v4b_12b_fix_c_r3,requests_6644,resolved,1,329.4,1,0,0,0,0,0,0,2
+v4b_12b_fix_c_r3,requests_7315,resolved,1,329.4,1,0,0,0,0,0,0,0
+v4b_12b_fix_c_r3,rich_2943,timeout,0,321.8,1,0,0,0,0,0,0,0
+v4b_12b_fix_c_r3,rich_3052,timeout,0,330.1,12,0,0,0,0,0,5,0
+v4b_12b_fix_c_r3,rich_3067,timeout,0,330.0,1,0,0,0,0,0,0,0
+v4b_12b_fix_c_r3,rich_3105,timeout,0,330.2,0,0,0,0,0,0,0,0
+v4b_12b_fix_c_r3,rich_3278,timeout,0,330.1,0,0,0,0,0,0,0,0
+v4b_12b_fix_c_r3,rich_3454,resolved,1,329.9,2,0,0,0,0,1,0,1
+v4b_12b_fix_c_r3,rich_3470,timeout,0,321.7,0,0,0,0,0,0,0,2
+v4b_12b_fix_c_r3,rich_3480,timeout,0,362.2,0,0,0,0,0,0,0,1
+v4b_12b_fix_c_r3,rich_3506,timeout,0,321.8,0,0,0,0,0,0,0,2
+v4b_12b_fix_c_r3,rich_3518,resolved,1,105.9,1,0,0,0,0,0,0,2
+v4b_12b_fix_c_r3,rich_3521,timeout,0,321.7,0,0,0,0,0,0,0,0
+v4b_12b_fix_c_r3,rich_3718,timeout,0,321.5,0,0,0,0,0,0,0,0
+v4b_12b_fix_c_r3,rich_3777,timeout,0,321.6,7,0,0,0,0,0,7,2
+v4b_12b_fix_c_r3,rich_3905,resolved,1,71.0,1,0,0,0,0,0,0,2
+v4b_12b_fix_c_r3,rich_3935,timeout,0,329.9,3,0,0,0,0,0,0,0
+v4b_12b_fix_c_r3,rich_4075,timeout,0,331.4,1,0,0,0,0,0,0,0
+v4b_12b_fix_c_r3,rich_4076,timeout,0,329.6,1,0,0,0,0,0,0,2
+v4b_31b_fix_c_r1,fastapi_12942,resolved,1,340.4,2,0,0,0,0,1,0,2
+v4b_31b_fix_c_r1,fastapi_14246,timeout,0,356.3,2,0,0,0,0,0,0,0
+v4b_31b_fix_c_r1,fastapi_14262,timeout,0,355.6,6,1,0,1,0,1,0,0
+v4b_31b_fix_c_r1,fastapi_14266,timeout,0,330.1,0,0,0,0,0,0,0,0
+v4b_31b_fix_c_r1,fastapi_14301,resolved,1,117.0,1,0,0,0,0,0,0,1
+v4b_31b_fix_c_r1,fastapi_14306,timeout,0,355.7,1,0,0,0,0,0,0,0
+v4b_31b_fix_c_r1,fastapi_14448,timeout,0,357.2,0,0,0,0,0,1,0,0
+v4b_31b_fix_c_r1,fastapi_14455,timeout,0,356.0,6,0,0,0,0,0,0,0
+v4b_31b_fix_c_r1,fastapi_14485,resolved,1,256.4,3,1,0,1,0,1,1,2
+v4b_31b_fix_c_r1,fastapi_14487,timeout,0,355.6,6,0,0,0,0,0,0,0
+v4b_31b_fix_c_r1,fastapi_14492,resolved,1,83.7,1,0,0,0,0,0,0,2
+v4b_31b_fix_c_r1,fastapi_14512,timeout,0,356.4,0,0,0,0,0,0,0,1
+v4b_31b_fix_c_r1,fastapi_14794,resolved,1,296.9,1,0,0,0,0,0,0,2
+v4b_31b_fix_c_r1,fastapi_15023,timeout,0,356.3,3,0,0,0,0,0,0,0
+v4b_31b_fix_c_r1,fastapi_15280,timeout,0,356.4,0,0,0,0,0,0,0,0
+v4b_31b_fix_c_r1,fastapi_15588,wrong fix,0,293.6,14,0,0,0,0,0,12,2
+v4b_31b_fix_c_r1,fastapi_15589,timeout,0,356.5,0,0,0,0,0,0,0,0
+v4b_31b_fix_c_r1,fastapi_15661,wrong fix,0,281.8,5,0,0,0,0,0,0,2
+v4b_31b_fix_c_r1,fastapi_5077,resolved,1,329.8,3,1,0,1,0,2,0,1
+v4b_31b_fix_c_r1,fastapi_9425,resolved,1,355.5,2,0,0,0,0,0,1,0
+v4b_31b_fix_c_r1,fastapi_9753,resolved,1,338.8,5,0,0,0,0,0,0,2
+v4b_31b_fix_c_r1,requests_6644,resolved,1,301.7,1,0,0,0,0,0,0,2
+v4b_31b_fix_c_r1,requests_7315,resolved,1,243.6,4,0,0,0,0,0,0,1
+v4b_31b_fix_c_r1,rich_2943,resolved,1,123.8,1,0,0,0,0,0,0,2
+v4b_31b_fix_c_r1,rich_3052,wrong fix,0,207.4,8,0,0,0,0,0,0,2
+v4b_31b_fix_c_r1,rich_3067,resolved,1,163.7,1,0,0,0,0,0,0,1
+v4b_31b_fix_c_r1,rich_3105,timeout,0,330.5,0,0,0,0,0,0,0,0
+v4b_31b_fix_c_r1,rich_3278,resolved,1,290.9,4,0,0,0,0,0,0,2
+v4b_31b_fix_c_r1,rich_3454,resolved,1,107.5,3,0,0,0,0,0,0,2
+v4b_31b_fix_c_r1,rich_3470,timeout,0,331.3,2,2,0,2,0,2,0,0
+v4b_31b_fix_c_r1,rich_3480,wrong fix,0,178.4,1,0,0,0,0,0,0,2
+v4b_31b_fix_c_r1,rich_3506,wrong fix,0,245.3,1,0,0,0,0,0,0,2
+v4b_31b_fix_c_r1,rich_3518,resolved,1,153.4,1,0,0,0,0,0,0,2
+v4b_31b_fix_c_r1,rich_3521,timeout,0,321.8,0,0,0,0,0,0,0,0
+v4b_31b_fix_c_r1,rich_3718,resolved,1,171.2,2,0,0,0,0,0,0,2
+v4b_31b_fix_c_r1,rich_3777,resolved,1,196.3,1,0,0,0,0,0,0,2
+v4b_31b_fix_c_r1,rich_3905,resolved,1,88.8,2,0,0,0,0,0,0,2
+v4b_31b_fix_c_r1,rich_3935,timeout,0,329.8,3,0,0,0,0,0,0,12
+v4b_31b_fix_c_r1,rich_4075,timeout,0,330.4,34,34,0,34,1,34,0,0
+v4b_31b_fix_c_r1,rich_4076,timeout,0,329.4,1,0,0,0,0,0,0,0
+v4b_31b_fix_c_r2,fastapi_12942,resolved,1,356.0,5,0,0,0,0,0,0,0
+v4b_31b_fix_c_r2,fastapi_14246,timeout,0,356.5,2,0,0,0,0,0,0,0
+v4b_31b_fix_c_r2,fastapi_14262,timeout,0,355.8,14,10,0,10,1,10,1,0
+v4b_31b_fix_c_r2,fastapi_14266,timeout,0,355.8,1,0,0,0,0,0,0,0
+v4b_31b_fix_c_r2,fastapi_14301,resolved,1,134.2,1,0,0,0,0,0,0,2
+v4b_31b_fix_c_r2,fastapi_14306,timeout,0,355.9,9,0,0,0,0,0,1,0
+v4b_31b_fix_c_r2,fastapi_14448,timeout,0,357.1,1,0,0,0,0,0,0,0
+v4b_31b_fix_c_r2,fastapi_14455,timeout,0,355.7,6,0,0,0,0,0,1,0
+v4b_31b_fix_c_r2,fastapi_14485,resolved,1,300.5,2,0,0,0,0,0,1,1
+v4b_31b_fix_c_r2,fastapi_14487,timeout,0,356.1,7,0,0,0,0,0,0,0
+v4b_31b_fix_c_r2,fastapi_14492,resolved,1,85.6,1,0,0,0,0,0,0,2
+v4b_31b_fix_c_r2,fastapi_14512,timeout,0,356.4,1,0,0,0,0,1,0,2
+v4b_31b_fix_c_r2,fastapi_14794,resolved,1,355.9,3,0,0,0,0,0,0,0
+v4b_31b_fix_c_r2,fastapi_15023,timeout,0,356.3,0,0,0,0,1,10,0,0
+v4b_31b_fix_c_r2,fastapi_15280,timeout,0,356.3,0,0,0,0,0,0,0,0
+v4b_31b_fix_c_r2,fastapi_15588,timeout,0,357.1,13,0,0,0,0,0,9,0
+v4b_31b_fix_c_r2,fastapi_15589,timeout,0,356.9,0,0,0,0,0,0,0,2
+v4b_31b_fix_c_r2,fastapi_15661,wrong fix,0,278.6,5,0,0,0,0,0,0,1
+v4b_31b_fix_c_r2,fastapi_5077,timeout,0,356.3,21,20,15,5,1,20,0,0
+v4b_31b_fix_c_r2,fastapi_9425,resolved,1,355.3,2,0,0,0,0,0,0,0
+v4b_31b_fix_c_r2,fastapi_9753,resolved,1,240.6,4,0,0,0,0,0,0,1
+v4b_31b_fix_c_r2,requests_6644,resolved,1,239.9,1,0,0,0,1,10,0,2
+v4b_31b_fix_c_r2,requests_7315,resolved,1,107.7,1,0,0,0,0,0,0,2
+v4b_31b_fix_c_r2,rich_2943,resolved,1,132.8,1,0,0,0,0,0,0,2
+v4b_31b_fix_c_r2,rich_3052,wrong fix,0,277.1,6,0,0,0,0,0,1,2
+v4b_31b_fix_c_r2,rich_3067,resolved,1,229.7,1,0,0,0,0,0,0,2
+v4b_31b_fix_c_r2,rich_3105,timeout,0,330.4,0,0,0,0,0,0,0,0
+v4b_31b_fix_c_r2,rich_3278,timeout,0,330.5,0,0,0,0,0,0,0,0
+v4b_31b_fix_c_r2,rich_3454,resolved,1,212.3,10,7,0,7,0,7,0,2
+v4b_31b_fix_c_r2,rich_3470,timeout,0,331.2,2,0,0,0,0,0,0,0
+v4b_31b_fix_c_r2,rich_3480,wrong fix,0,177.3,1,0,0,0,0,0,0,2
+v4b_31b_fix_c_r2,rich_3506,timeout,0,330.5,0,0,0,0,0,0,0,0
+v4b_31b_fix_c_r2,rich_3518,resolved,1,130.4,3,2,0,2,0,2,0,2
+v4b_31b_fix_c_r2,rich_3521,timeout,0,330.5,0,0,0,0,0,1,0,0
+v4b_31b_fix_c_r2,rich_3718,resolved,1,185.1,2,0,0,0,0,0,0,2
+v4b_31b_fix_c_r2,rich_3777,timeout,0,329.4,24,21,16,5,1,20,1,0
+v4b_31b_fix_c_r2,rich_3905,resolved,1,98.6,1,0,0,0,0,0,0,2
+v4b_31b_fix_c_r2,rich_3935,wrong fix,0,182.2,3,0,0,0,0,0,1,3
+v4b_31b_fix_c_r2,rich_4075,resolved,1,330.6,33,29,0,29,1,29,2,1
+v4b_31b_fix_c_r2,rich_4076,timeout,0,329.6,5,2,0,2,0,2,0,0
+v4b_31b_fix_c_r3,fastapi_12942,resolved,1,287.4,2,0,0,0,0,0,0,2
+v4b_31b_fix_c_r3,fastapi_14246,timeout,0,356.4,0,0,0,0,0,0,0,0
+v4b_31b_fix_c_r3,fastapi_14262,timeout,0,355.7,8,0,0,0,0,0,0,0
+v4b_31b_fix_c_r3,fastapi_14266,timeout,0,355.8,4,0,0,0,0,0,0,0
+v4b_31b_fix_c_r3,fastapi_14301,resolved,1,139.6,1,0,0,0,0,0,0,2
+v4b_31b_fix_c_r3,fastapi_14306,timeout,0,355.8,4,0,0,0,0,0,1,0
+v4b_31b_fix_c_r3,fastapi_14448,timeout,0,357.1,2,0,0,0,1,0,0,2
+v4b_31b_fix_c_r3,fastapi_14455,wrong fix,0,284.3,6,0,0,0,0,0,1,1
+v4b_31b_fix_c_r3,fastapi_14485,resolved,1,219.5,2,0,0,0,0,0,1,1
+v4b_31b_fix_c_r3,fastapi_14487,wrong fix,0,328.4,8,0,0,0,0,0,0,2
+v4b_31b_fix_c_r3,fastapi_14492,resolved,1,148.4,2,0,0,0,0,0,0,2
+v4b_31b_fix_c_r3,fastapi_14512,timeout,0,356.1,0,0,0,0,0,0,0,0
+v4b_31b_fix_c_r3,fastapi_14794,resolved,1,207.3,1,0,0,0,0,0,0,2
+v4b_31b_fix_c_r3,fastapi_15023,timeout,0,356.7,3,1,0,1,0,1,0,0
+v4b_31b_fix_c_r3,fastapi_15280,timeout,0,355.6,2,0,0,0,0,0,0,0
+v4b_31b_fix_c_r3,fastapi_15588,timeout,0,357.2,13,0,0,0,0,0,9,0
+v4b_31b_fix_c_r3,fastapi_15589,resolved,1,356.3,4,0,0,0,0,1,0,0
+v4b_31b_fix_c_r3,fastapi_15661,wrong fix,0,278.5,5,0,0,0,0,0,0,1
+v4b_31b_fix_c_r3,fastapi_5077,timeout,0,355.7,0,0,0,0,0,0,0,0
+v4b_31b_fix_c_r3,fastapi_9425,resolved,1,292.2,1,0,0,0,0,0,0,2
+v4b_31b_fix_c_r3,fastapi_9753,resolved,1,231.6,2,0,0,0,0,0,0,2
+v4b_31b_fix_c_r3,requests_6644,resolved,1,201.4,1,0,0,0,0,0,0,2
+v4b_31b_fix_c_r3,requests_7315,wrong fix,0,51.9,0,0,0,0,0,0,0,5
+v4b_31b_fix_c_r3,rich_2943,resolved,1,182.4,16,16,16,0,1,16,0,2
+v4b_31b_fix_c_r3,rich_3052,wrong fix,0,202.6,9,0,0,0,0,0,0,1
+v4b_31b_fix_c_r3,rich_3067,resolved,1,174.3,1,0,0,0,0,0,0,2
+v4b_31b_fix_c_r3,rich_3105,timeout,0,321.8,1,0,0,0,0,0,0,0
+v4b_31b_fix_c_r3,rich_3278,timeout,0,330.4,20,16,0,16,1,16,0,0
+v4b_31b_fix_c_r3,rich_3454,resolved,1,241.1,10,1,0,1,0,1,2,2
+v4b_31b_fix_c_r3,rich_3470,resolved,1,316.8,18,17,0,17,1,17,0,5
+v4b_31b_fix_c_r3,rich_3480,wrong fix,0,245.6,1,0,0,0,0,0,0,2
+v4b_31b_fix_c_r3,rich_3506,resolved,1,266.2,1,0,0,0,0,0,0,4
+v4b_31b_fix_c_r3,rich_3518,resolved,1,107.2,1,0,0,0,0,0,0,2
+v4b_31b_fix_c_r3,rich_3521,timeout,0,321.9,0,0,0,0,0,0,0,2
+v4b_31b_fix_c_r3,rich_3718,resolved,1,156.0,3,0,0,0,0,0,0,2
+v4b_31b_fix_c_r3,rich_3777,timeout,0,330.4,0,0,0,0,0,0,0,0
+v4b_31b_fix_c_r3,rich_3905,resolved,1,86.6,1,0,0,0,0,0,0,2
+v4b_31b_fix_c_r3,rich_3935,timeout,0,329.9,0,0,0,0,0,0,0,0
+v4b_31b_fix_c_r3,rich_4075,resolved,1,332.4,16,14,0,14,1,14,1,0
+v4b_31b_fix_c_r3,rich_4076,timeout,0,329.6,1,0,0,0,0,0,0,0
+v5_31b_fix_c_r1,fastapi_12942,timeout,0,330.1,0,0,0,0,0,0,0,0
+v5_31b_fix_c_r1,fastapi_14246,timeout,0,330.1,0,0,0,0,0,0,0,0
+v5_31b_fix_c_r1,fastapi_14262,timeout,0,355.7,18,0,0,0,0,0,8,12
+v5_31b_fix_c_r1,fastapi_14266,timeout,0,330.1,0,0,0,0,0,0,0,0
+v5_31b_fix_c_r1,fastapi_14301,resolved,1,166.7,1,0,0,0,0,0,0,2
+v5_31b_fix_c_r1,fastapi_14306,timeout,0,355.6,9,0,0,0,0,0,0,9
+v5_31b_fix_c_r1,fastapi_14448,timeout,0,330.1,0,0,0,0,0,0,0,0
+v5_31b_fix_c_r1,fastapi_14455,timeout,0,355.8,2,0,0,0,0,0,0,1
+v5_31b_fix_c_r1,fastapi_14485,timeout,0,330.1,2,0,0,0,0,0,2,1
+v5_31b_fix_c_r1,fastapi_14487,wrong fix,0,293.4,2,0,0,0,0,0,0,3
+v5_31b_fix_c_r1,fastapi_14492,resolved,1,125.2,2,0,0,0,0,0,0,4
+v5_31b_fix_c_r1,fastapi_14512,timeout,0,330.3,0,0,0,0,0,0,0,0
+v5_31b_fix_c_r1,fastapi_14794,timeout,0,330.1,0,0,0,0,0,0,0,0
+v5_31b_fix_c_r1,fastapi_15023,timeout,0,356.5,1,0,0,0,0,0,0,1
+v5_31b_fix_c_r1,fastapi_15280,timeout,0,330.5,1,0,0,0,0,0,0,0
+v5_31b_fix_c_r1,fastapi_15588,resolved,1,354.2,6,0,0,0,0,0,3,6
+v5_31b_fix_c_r1,fastapi_15589,timeout,0,330.5,0,0,0,0,0,0,0,0
+v5_31b_fix_c_r1,fastapi_15661,wrong fix,0,320.5,2,0,0,0,0,0,0,3
+v5_31b_fix_c_r1,fastapi_5077,resolved,1,262.0,2,0,0,0,0,0,0,4
+v5_31b_fix_c_r1,fastapi_9425,resolved,1,198.9,1,0,0,0,0,0,0,3
+v5_31b_fix_c_r1,fastapi_9753,resolved,1,355.6,2,0,0,0,0,0,0,2
+v5_31b_fix_c_r1,requests_6644,resolved,1,190.8,1,0,0,0,0,0,0,2
+v5_31b_fix_c_r1,requests_7315,resolved,1,221.3,2,0,0,0,0,0,0,4
+v5_31b_fix_c_r1,rich_2943,resolved,1,176.0,1,0,0,0,0,0,0,3
+v5_31b_fix_c_r1,rich_3052,wrong fix,0,173.4,7,0,0,0,0,0,0,8
+v5_31b_fix_c_r1,rich_3067,resolved,1,111.0,1,0,0,0,0,0,0,2
+v5_31b_fix_c_r1,rich_3105,timeout,0,321.7,0,0,0,0,0,0,0,0
+v5_31b_fix_c_r1,rich_3278,resolved,1,258.9,2,0,0,0,0,0,0,3
+v5_31b_fix_c_r1,rich_3454,resolved,1,169.3,3,0,0,0,0,0,0,5
+v5_31b_fix_c_r1,rich_3470,timeout,0,321.8,0,0,0,0,0,0,0,0
+v5_31b_fix_c_r1,rich_3480,resolved,1,325.3,2,0,0,0,0,0,0,3
+v5_31b_fix_c_r1,rich_3506,timeout,0,321.7,0,0,0,0,0,0,0,0
+v5_31b_fix_c_r1,rich_3518,resolved,1,127.4,1,0,0,0,0,0,0,3
+v5_31b_fix_c_r1,rich_3521,resolved,1,293.4,1,0,0,0,0,0,0,3
+v5_31b_fix_c_r1,rich_3718,resolved,1,95.1,2,0,0,0,0,0,0,4
+v5_31b_fix_c_r1,rich_3777,resolved,1,224.6,2,0,0,0,0,0,0,4
+v5_31b_fix_c_r1,rich_3905,resolved,1,86.8,1,0,0,0,0,0,0,3
+v5_31b_fix_c_r1,rich_3935,timeout,0,329.6,1,0,0,0,0,0,0,1
+v5_31b_fix_c_r1,rich_4075,timeout,0,321.6,0,0,0,0,0,0,0,0
+v5_31b_fix_c_r1,rich_4076,timeout,0,321.4,0,0,0,0,0,0,0,0
+v5_31b_fix_c_r2,fastapi_12942,timeout,0,330.1,0,0,0,0,0,0,0,0
+v5_31b_fix_c_r2,fastapi_14246,timeout,0,330.2,0,0,0,0,0,0,0,0
+v5_31b_fix_c_r2,fastapi_14262,timeout,0,355.9,7,0,0,0,0,0,0,7
+v5_31b_fix_c_r2,fastapi_14266,timeout,0,330.1,0,0,0,0,0,0,0,0
+v5_31b_fix_c_r2,fastapi_14301,timeout,0,330.1,0,0,0,0,0,0,0,0
+v5_31b_fix_c_r2,fastapi_14306,timeout,0,355.7,7,0,0,0,0,0,0,6
+v5_31b_fix_c_r2,fastapi_14448,timeout,0,356.9,1,0,0,0,0,0,0,1
+v5_31b_fix_c_r2,fastapi_14455,timeout,0,355.6,1,0,0,0,0,0,0,1
+v5_31b_fix_c_r2,fastapi_14485,timeout,0,330.0,0,0,0,0,0,0,0,0
+v5_31b_fix_c_r2,fastapi_14487,timeout,0,355.6,2,0,0,0,0,0,0,2
+v5_31b_fix_c_r2,fastapi_14492,resolved,1,143.3,2,0,0,0,0,0,0,4
+v5_31b_fix_c_r2,fastapi_14512,timeout,0,330.4,0,0,0,0,0,0,0,0
+v5_31b_fix_c_r2,fastapi_14794,resolved,1,355.9,1,0,0,0,0,0,0,1
+v5_31b_fix_c_r2,fastapi_15023,timeout,0,356.1,3,0,0,0,0,0,0,3
+v5_31b_fix_c_r2,fastapi_15280,timeout,0,330.6,0,0,0,0,0,0,0,0
+v5_31b_fix_c_r2,fastapi_15588,resolved,1,353.8,6,0,0,0,0,0,3,6
+v5_31b_fix_c_r2,fastapi_15589,timeout,0,330.5,0,0,0,0,0,0,0,0
+v5_31b_fix_c_r2,fastapi_15661,wrong fix,0,318.6,2,0,0,0,0,0,0,3
+v5_31b_fix_c_r2,fastapi_5077,resolved,1,355.8,2,0,0,0,0,0,0,2
+v5_31b_fix_c_r2,fastapi_9425,timeout,0,330.4,0,0,0,0,0,0,0,0
+v5_31b_fix_c_r2,fastapi_9753,timeout,0,330.1,0,0,0,0,0,0,0,0
+v5_31b_fix_c_r2,requests_6644,resolved,1,155.9,1,0,0,0,0,0,0,3
+v5_31b_fix_c_r2,requests_7315,resolved,1,187.8,1,0,0,0,0,0,0,3
+v5_31b_fix_c_r2,rich_2943,resolved,1,96.0,1,0,0,0,0,0,0,3
+v5_31b_fix_c_r2,rich_3052,wrong fix,0,179.1,8,0,0,0,0,0,0,10
+v5_31b_fix_c_r2,rich_3067,resolved,1,65.7,1,0,0,0,0,0,0,3
+v5_31b_fix_c_r2,rich_3105,timeout,0,321.8,0,0,0,0,0,0,0,0
+v5_31b_fix_c_r2,rich_3278,timeout,0,330.2,1,0,0,0,0,0,0,1
+v5_31b_fix_c_r2,rich_3454,resolved,1,151.9,3,0,0,0,0,0,0,5
+v5_31b_fix_c_r2,rich_3470,timeout,0,321.8,0,0,0,0,0,0,0,0
+v5_31b_fix_c_r2,rich_3480,resolved,1,241.1,2,0,0,0,0,0,0,3
+v5_31b_fix_c_r2,rich_3506,timeout,0,321.8,0,0,0,0,0,0,0,0
+v5_31b_fix_c_r2,rich_3518,resolved,1,99.0,1,0,0,0,0,0,0,3
+v5_31b_fix_c_r2,rich_3521,resolved,1,236.1,1,0,0,0,0,0,0,4
+v5_31b_fix_c_r2,rich_3718,resolved,1,90.8,2,0,0,0,0,0,0,4
+v5_31b_fix_c_r2,rich_3777,resolved,1,330.5,2,0,0,0,0,0,0,2
+v5_31b_fix_c_r2,rich_3905,resolved,1,96.8,1,0,0,0,0,0,0,3
+v5_31b_fix_c_r2,rich_3935,timeout,0,321.4,0,0,0,0,0,0,0,0
+v5_31b_fix_c_r2,rich_4075,timeout,0,321.6,3,0,0,0,0,0,3,1
+v5_31b_fix_c_r2,rich_4076,timeout,0,321.5,0,0,0,0,0,0,0,0
+v5_31b_fix_c_r3,fastapi_12942,wrong fix,0,349.3,0,0,0,0,0,0,0,5
+v5_31b_fix_c_r3,fastapi_14246,timeout,0,356.6,1,0,0,0,0,0,0,1
+v5_31b_fix_c_r3,fastapi_14262,timeout,0,356.0,8,0,0,0,0,0,0,8
+v5_31b_fix_c_r3,fastapi_14266,timeout,0,330.1,0,0,0,0,0,0,0,0
+v5_31b_fix_c_r3,fastapi_14301,resolved,1,326.6,1,0,0,0,0,0,0,2
+v5_31b_fix_c_r3,fastapi_14306,timeout,0,355.9,7,0,0,0,0,0,2,5
+v5_31b_fix_c_r3,fastapi_14448,timeout,0,330.3,0,0,0,0,0,0,0,0
+v5_31b_fix_c_r3,fastapi_14455,timeout,0,356.2,2,0,0,0,0,0,0,2
+v5_31b_fix_c_r3,fastapi_14485,timeout,0,356.1,1,0,0,0,0,0,0,1
+v5_31b_fix_c_r3,fastapi_14487,wrong fix,0,286.5,2,0,0,0,0,0,0,3
+v5_31b_fix_c_r3,fastapi_14492,resolved,1,132.5,1,0,0,0,0,0,0,3
+v5_31b_fix_c_r3,fastapi_14512,timeout,0,330.2,0,0,0,0,0,0,0,0
+v5_31b_fix_c_r3,fastapi_14794,timeout,0,356.2,1,0,0,0,0,0,0,1
+v5_31b_fix_c_r3,fastapi_15023,timeout,0,330.5,0,0,0,0,0,0,0,0
+v5_31b_fix_c_r3,fastapi_15280,timeout,0,330.5,1,0,0,0,0,0,0,0
+v5_31b_fix_c_r3,fastapi_15588,resolved,1,347.8,6,0,0,0,0,0,3,7
+v5_31b_fix_c_r3,fastapi_15589,timeout,0,356.7,0,0,0,0,0,1,0,0
+v5_31b_fix_c_r3,fastapi_15661,wrong fix,0,318.5,2,0,0,0,0,0,0,3
+v5_31b_fix_c_r3,fastapi_5077,timeout,0,356.1,1,0,0,0,0,0,0,1
+v5_31b_fix_c_r3,fastapi_9425,timeout,0,330.1,0,0,0,0,0,0,0,0
+v5_31b_fix_c_r3,fastapi_9753,resolved,1,355.9,2,0,0,0,0,0,0,2
+v5_31b_fix_c_r3,requests_6644,resolved,1,144.6,1,0,0,0,0,0,0,3
+v5_31b_fix_c_r3,requests_7315,resolved,1,150.2,4,0,0,0,0,0,0,6
+v5_31b_fix_c_r3,rich_2943,resolved,1,76.9,1,0,0,0,0,0,0,3
+v5_31b_fix_c_r3,rich_3052,timeout,0,330.5,5,0,0,0,0,0,0,5
+v5_31b_fix_c_r3,rich_3067,resolved,1,104.1,1,0,0,0,0,0,0,3
+v5_31b_fix_c_r3,rich_3105,timeout,0,321.8,0,0,0,0,0,0,0,0
+v5_31b_fix_c_r3,rich_3278,timeout,0,330.2,1,0,0,0,0,0,0,1
+v5_31b_fix_c_r3,rich_3454,resolved,1,128.0,3,0,0,0,0,0,0,5
+v5_31b_fix_c_r3,rich_3470,timeout,0,331.7,2,0,0,0,0,0,0,2
+v5_31b_fix_c_r3,rich_3480,resolved,1,233.0,2,0,0,0,0,0,0,4
+v5_31b_fix_c_r3,rich_3506,timeout,0,321.8,0,0,0,0,0,0,0,0
+v5_31b_fix_c_r3,rich_3518,resolved,1,90.5,1,0,0,0,0,0,0,3
+v5_31b_fix_c_r3,rich_3521,resolved,1,246.6,1,0,0,0,0,0,0,3
+v5_31b_fix_c_r3,rich_3718,resolved,1,115.0,2,0,0,0,0,0,0,4
+v5_31b_fix_c_r3,rich_3777,resolved,1,255.8,1,0,0,0,0,0,0,3
+v5_31b_fix_c_r3,rich_3905,resolved,1,85.0,1,0,0,0,0,0,0,3
+v5_31b_fix_c_r3,rich_3935,wrong fix,0,322.2,2,0,0,0,0,0,0,3
+v5_31b_fix_c_r3,rich_4075,timeout,0,321.6,0,0,0,0,0,0,0,2
+v5_31b_fix_c_r3,rich_4076,timeout,0,321.5,0,0,0,0,0,0,0,0
+v5s_31b_fix_c_r1,fastapi_12942,no patch,0,103.5,0,0,0,0,0,0,0,5
+v5s_31b_fix_c_r1,fastapi_14246,timeout,0,330.2,0,0,0,0,0,0,0,0
+v5s_31b_fix_c_r1,fastapi_14262,timeout,0,355.5,0,0,0,0,0,0,3,0
+v5s_31b_fix_c_r1,fastapi_14266,timeout,0,330.0,0,0,0,0,0,0,0,0
+v5s_31b_fix_c_r1,fastapi_14301,timeout,0,330.2,0,0,0,0,0,0,0,0
+v5s_31b_fix_c_r1,fastapi_14306,timeout,0,355.3,0,0,0,0,0,0,1,0
+v5s_31b_fix_c_r1,fastapi_14448,timeout,0,355.5,0,0,0,0,0,0,1,0
+v5s_31b_fix_c_r1,fastapi_14455,timeout,0,330.1,0,0,0,0,0,0,0,0
+v5s_31b_fix_c_r1,fastapi_14485,resolved,1,355.4,0,0,0,0,0,0,1,0
+v5s_31b_fix_c_r1,fastapi_14487,timeout,0,355.5,0,0,0,0,0,0,0,0
+v5s_31b_fix_c_r1,fastapi_14492,resolved,1,89.4,0,0,0,0,0,0,0,2
+v5s_31b_fix_c_r1,fastapi_14512,timeout,0,330.2,0,0,0,0,0,0,0,0
+v5s_31b_fix_c_r1,fastapi_14794,resolved,1,344.1,0,0,0,0,0,0,0,1
+v5s_31b_fix_c_r1,fastapi_15023,wrong fix,0,257.7,0,0,0,0,0,0,0,2
+v5s_31b_fix_c_r1,fastapi_15280,wrong fix,0,297.8,0,0,0,0,0,0,0,1
+v5s_31b_fix_c_r1,fastapi_15588,resolved,1,327.2,0,0,0,0,0,0,0,2
+v5s_31b_fix_c_r1,fastapi_15589,timeout,0,356.4,0,0,0,0,0,0,0,0
+v5s_31b_fix_c_r1,fastapi_15661,timeout,0,330.4,0,0,0,0,0,4,0,0
+v5s_31b_fix_c_r1,fastapi_5077,timeout,0,330.2,0,0,0,0,0,0,0,0
+v5s_31b_fix_c_r1,fastapi_9425,resolved,1,355.4,0,0,0,0,0,0,0,0
+v5s_31b_fix_c_r1,fastapi_9753,timeout,0,330.1,0,0,0,0,0,0,0,0
+v5s_31b_fix_c_r1,requests_6644,resolved,1,148.9,0,0,0,0,0,0,0,2
+v5s_31b_fix_c_r1,requests_7315,resolved,1,233.5,0,0,0,0,0,0,0,2
+v5s_31b_fix_c_r1,rich_2943,resolved,1,94.7,0,0,0,0,0,0,0,2
+v5s_31b_fix_c_r1,rich_3052,wrong fix,0,231.3,0,0,0,0,0,0,0,2
+v5s_31b_fix_c_r1,rich_3067,resolved,1,237.2,0,0,0,0,0,0,0,1
+v5s_31b_fix_c_r1,rich_3105,wrong fix,0,228.5,0,0,0,0,0,0,0,1
+v5s_31b_fix_c_r1,rich_3278,timeout,0,321.7,0,0,0,0,0,0,6,0
+v5s_31b_fix_c_r1,rich_3454,resolved,1,142.4,0,0,0,0,0,0,2,2
+v5s_31b_fix_c_r1,rich_3470,timeout,0,332.0,0,0,0,0,0,0,1,0
+v5s_31b_fix_c_r1,rich_3480,wrong fix,0,290.9,0,0,0,0,0,0,0,5
+v5s_31b_fix_c_r1,rich_3506,timeout,0,330.4,0,0,0,0,0,0,0,0
+v5s_31b_fix_c_r1,rich_3518,resolved,1,92.3,0,0,0,0,0,0,0,2
+v5s_31b_fix_c_r1,rich_3521,resolved,1,195.2,0,0,0,0,0,0,0,1
+v5s_31b_fix_c_r1,rich_3718,wrong fix,0,85.8,0,0,0,0,0,0,0,1
+v5s_31b_fix_c_r1,rich_3777,timeout,0,321.4,0,0,0,0,0,0,0,0
+v5s_31b_fix_c_r1,rich_3905,resolved,1,62.9,0,0,0,0,0,0,0,2
+v5s_31b_fix_c_r1,rich_3935,timeout,0,329.7,0,0,0,0,0,0,0,0
+v5s_31b_fix_c_r1,rich_4075,timeout,0,321.4,0,0,0,0,0,0,0,0
+v5s_31b_fix_c_r1,rich_4076,timeout,0,329.6,0,0,0,0,0,0,0,0
+v5s_31b_fix_c_r2,fastapi_12942,timeout,0,330.1,0,0,0,0,0,0,0,0
+v5s_31b_fix_c_r2,fastapi_14246,timeout,0,330.1,0,0,0,0,0,0,0,0
+v5s_31b_fix_c_r2,fastapi_14262,timeout,0,355.6,0,0,0,0,0,0,1,0
+v5s_31b_fix_c_r2,fastapi_14266,timeout,0,330.1,0,0,0,0,0,0,0,0
+v5s_31b_fix_c_r2,fastapi_14301,resolved,1,355.7,0,0,0,0,0,0,0,0
+v5s_31b_fix_c_r2,fastapi_14306,timeout,0,354.6,0,0,0,0,0,0,0,0
+v5s_31b_fix_c_r2,fastapi_14448,timeout,0,330.0,0,0,0,0,0,0,0,0
+v5s_31b_fix_c_r2,fastapi_14455,timeout,0,355.9,0,0,0,0,0,0,0,0
+v5s_31b_fix_c_r2,fastapi_14485,timeout,0,355.8,0,0,0,0,0,0,0,0
+v5s_31b_fix_c_r2,fastapi_14487,wrong fix,0,352.7,0,0,0,0,0,0,0,1
+v5s_31b_fix_c_r2,fastapi_14492,resolved,1,175.5,0,0,0,0,0,0,0,2
+v5s_31b_fix_c_r2,fastapi_14512,timeout,0,355.8,0,0,0,0,0,0,0,0
+v5s_31b_fix_c_r2,fastapi_14794,resolved,1,266.3,0,0,0,0,0,0,0,2
+v5s_31b_fix_c_r2,fastapi_15023,timeout,0,355.9,0,0,0,0,0,0,0,0
+v5s_31b_fix_c_r2,fastapi_15280,timeout,0,330.3,0,0,0,0,0,0,0,2
+v5s_31b_fix_c_r2,fastapi_15588,resolved,1,355.8,0,0,0,0,0,0,1,2
+v5s_31b_fix_c_r2,fastapi_15589,timeout,0,356.2,0,0,0,0,0,0,0,0
+v5s_31b_fix_c_r2,fastapi_15661,timeout,0,330.4,0,0,0,0,0,4,0,0
+v5s_31b_fix_c_r2,fastapi_5077,resolved,1,281.7,0,0,0,0,0,0,0,2
+v5s_31b_fix_c_r2,fastapi_9425,timeout,0,330.1,0,0,0,0,0,0,0,0
+v5s_31b_fix_c_r2,fastapi_9753,timeout,0,330.1,0,0,0,0,0,0,0,0
+v5s_31b_fix_c_r2,requests_6644,resolved,1,227.1,0,0,0,0,0,0,0,4
+v5s_31b_fix_c_r2,requests_7315,resolved,1,113.8,0,0,0,0,0,0,0,2
+v5s_31b_fix_c_r2,rich_2943,resolved,1,78.5,0,0,0,0,0,0,0,2
+v5s_31b_fix_c_r2,rich_3052,timeout,0,329.9,0,0,0,0,0,0,0,0
+v5s_31b_fix_c_r2,rich_3067,timeout,0,321.7,0,0,0,0,0,0,0,1
+v5s_31b_fix_c_r2,rich_3105,timeout,0,330.2,0,0,0,0,0,0,0,0
+v5s_31b_fix_c_r2,rich_3278,timeout,0,321.7,0,0,0,0,0,0,0,0
+v5s_31b_fix_c_r2,rich_3454,resolved,1,59.1,0,0,0,0,0,0,0,2
+v5s_31b_fix_c_r2,rich_3470,timeout,0,321.7,0,0,0,0,0,0,0,0
+v5s_31b_fix_c_r2,rich_3480,resolved,1,327.1,0,0,0,0,0,0,0,1
+v5s_31b_fix_c_r2,rich_3506,timeout,0,321.7,0,0,0,0,0,0,0,0
+v5s_31b_fix_c_r2,rich_3518,resolved,1,98.7,0,0,0,0,0,0,0,2
+v5s_31b_fix_c_r2,rich_3521,resolved,1,269.9,0,0,0,0,0,0,0,1
+v5s_31b_fix_c_r2,rich_3718,resolved,1,178.2,0,0,0,0,0,0,0,2
+v5s_31b_fix_c_r2,rich_3777,resolved,1,184.9,0,0,0,0,0,0,0,1
+v5s_31b_fix_c_r2,rich_3905,resolved,1,108.4,0,0,0,0,0,0,0,2
+v5s_31b_fix_c_r2,rich_3935,timeout,0,321.4,0,0,0,0,0,0,0,0
+v5s_31b_fix_c_r2,rich_4075,timeout,0,321.5,0,0,0,0,0,0,0,1
+v5s_31b_fix_c_r2,rich_4076,timeout,0,321.5,0,0,0,0,0,0,0,0
+v5s_31b_fix_c_r3,fastapi_12942,timeout,0,330.1,0,0,0,0,0,0,0,0
+v5s_31b_fix_c_r3,fastapi_14246,timeout,0,356.0,0,0,0,0,0,0,0,0
+v5s_31b_fix_c_r3,fastapi_14262,timeout,0,355.6,0,0,0,0,0,0,5,0
+v5s_31b_fix_c_r3,fastapi_14266,timeout,0,330.0,0,0,0,0,0,0,0,0
+v5s_31b_fix_c_r3,fastapi_14301,resolved,1,355.7,0,0,0,0,0,0,0,0
+v5s_31b_fix_c_r3,fastapi_14306,timeout,0,355.5,0,0,0,0,0,0,0,0
+v5s_31b_fix_c_r3,fastapi_14448,timeout,0,330.0,0,0,0,0,0,0,0,0
+v5s_31b_fix_c_r3,fastapi_14455,timeout,0,355.5,0,0,0,0,0,0,0,0
+v5s_31b_fix_c_r3,fastapi_14485,timeout,0,330.2,0,0,0,0,0,0,0,0
+v5s_31b_fix_c_r3,fastapi_14487,wrong fix,0,349.6,0,0,0,0,0,0,1,2
+v5s_31b_fix_c_r3,fastapi_14492,resolved,1,99.0,0,0,0,0,0,0,0,1
+v5s_31b_fix_c_r3,fastapi_14512,timeout,0,330.2,0,0,0,0,0,0,0,0
+v5s_31b_fix_c_r3,fastapi_14794,timeout,0,355.8,0,0,0,0,0,0,0,0
+v5s_31b_fix_c_r3,fastapi_15023,timeout,0,356.1,0,0,0,0,0,0,0,0
+v5s_31b_fix_c_r3,fastapi_15280,timeout,0,330.6,0,0,0,0,0,0,0,0
+v5s_31b_fix_c_r3,fastapi_15588,timeout,0,357.1,0,0,0,0,0,0,1,0
+v5s_31b_fix_c_r3,fastapi_15589,timeout,0,330.4,0,0,0,0,0,0,0,0
+v5s_31b_fix_c_r3,fastapi_15661,timeout,0,330.6,0,0,0,0,0,4,0,0
+v5s_31b_fix_c_r3,fastapi_5077,resolved,1,268.4,0,0,0,0,0,0,0,1
+v5s_31b_fix_c_r3,fastapi_9425,timeout,0,330.0,0,0,0,0,0,0,0,0
+v5s_31b_fix_c_r3,fastapi_9753,timeout,0,330.1,0,0,0,0,0,0,0,0
+v5s_31b_fix_c_r3,requests_6644,resolved,1,131.8,0,0,0,0,0,0,0,2
+v5s_31b_fix_c_r3,requests_7315,resolved,1,221.9,0,0,0,0,0,0,0,2
+v5s_31b_fix_c_r3,rich_2943,resolved,1,91.2,0,0,0,0,0,0,0,2
+v5s_31b_fix_c_r3,rich_3052,resolved,1,329.8,0,0,0,0,0,0,3,0
+v5s_31b_fix_c_r3,rich_3067,resolved,1,153.3,0,0,0,0,0,0,0,2
+v5s_31b_fix_c_r3,rich_3105,wrong fix,0,249.8,0,0,0,0,0,0,0,1
+v5s_31b_fix_c_r3,rich_3278,timeout,0,321.7,0,0,0,0,0,0,7,0
+v5s_31b_fix_c_r3,rich_3454,resolved,1,205.6,0,0,0,0,0,0,2,2
+v5s_31b_fix_c_r3,rich_3470,timeout,0,331.1,0,0,0,0,0,0,0,0
+v5s_31b_fix_c_r3,rich_3480,wrong fix,0,162.7,0,0,0,0,0,0,0,2
+v5s_31b_fix_c_r3,rich_3506,wrong fix,0,267.6,0,0,0,0,0,0,0,1
+v5s_31b_fix_c_r3,rich_3518,resolved,1,92.2,0,0,0,0,0,0,0,2
+v5s_31b_fix_c_r3,rich_3521,timeout,0,321.8,0,0,0,0,0,0,0,0
+v5s_31b_fix_c_r3,rich_3718,resolved,1,116.7,0,0,0,0,0,0,0,2
+v5s_31b_fix_c_r3,rich_3777,resolved,1,258.3,0,0,0,0,0,0,0,2
+v5s_31b_fix_c_r3,rich_3905,resolved,1,94.4,0,0,0,0,0,0,0,2
+v5s_31b_fix_c_r3,rich_3935,timeout,0,321.4,0,0,0,0,0,0,0,0
+v5s_31b_fix_c_r3,rich_4075,resolved,1,330.4,0,0,0,0,0,0,1,0
+v5s_31b_fix_c_r3,rich_4076,wrong fix,0,327.0,0,0,0,0,0,0,0,2

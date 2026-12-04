@@ -1,0 +1,32 @@
+{
+  "topic": {
+    "id": 752312,
+    "title": "Upvote if you have no success with LoRA so far, downvote otherwise",
+    "url": "/competitions/gemma-4-developer-agent/discussion/752312",
+    "postDate": "2026-10-24T11:33:31.731728700Z",
+    "authorName": "Zotar",
+    "authorUrl": "https://www.kaggle.com/chunhinma",
+    "votes": -4,
+    "commentCount": 2,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>An anonymous survey</p>"
+  },
+  "comments": [
+    {
+      "id": 3544174,
+      "authorName": "Murugesan Narayanaswamy",
+      "postDate": "2026-10-24T23:24:01.480Z",
+      "content": "<p>What about those who don't have resources to train?! At double the hour billing rate for L4x4 GPU, the 30 hours per week is not sufficient even for running test inference!</p>",
+      "replies": [
+        {
+          "id": 3544212,
+          "authorName": "Christian Czura",
+          "postDate": "2026-10-25T01:29:41.350Z",
+          "content": "<p>Try to get access to free GPU usage. Modal gives you 30$ per month for free.\nIf you register for the first time with google compute platform, they even give you 300$ of free usage.</p>"
+        }
+      ]
+    }
+  ],
+  "next_page_token": ""
+}

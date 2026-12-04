@@ -1,0 +1,7 @@
+{
+  "module": "model.language_model.layers.0.mlp.down_proj",
+  "official_unpack_bit_exact": true,
+  "max_abs_error": 0.0,
+  "model_execution": false,
+  "source": "official compressed_tensors pack_quantized/helpers.py from pinned competition wheel"
+}

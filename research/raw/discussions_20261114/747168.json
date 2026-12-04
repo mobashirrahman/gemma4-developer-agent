@@ -1,0 +1,39 @@
+{
+  "topic": {
+    "id": 747168,
+    "title": "Stronger models barely beat Gemma 4 31B in this harness — teacher comparison on 124 public tasks",
+    "url": "/competitions/gemma-4-developer-agent/discussion/747168",
+    "postDate": "2026-10-08T08:34:09.033610200Z",
+    "authorName": "Ruijie Zhu",
+    "authorUrl": "https://www.kaggle.com/ruijiezhu9527",
+    "votes": 14,
+    "commentCount": 3,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Hi all — sharing an experiment in case it saves someone time/money.</p>\n<p><strong>Question:</strong> is our score limited by the model, or by the harness setup? If a much stronger\ncoding model (one that gets ~80% on SWE-bench Verified) runs through <em>exactly the same</em> agent\nconfig, how much better does it do?</p>\n<p><strong>Setup</strong> (identical for all models)</p>\n<ul>\n<li>Same submission YAML (sample prompt, <code>get_code_subgraph</code> removed), same harness (swegemma 0.2.7,\n2026-09-30 build), events compaction enabled as in the official notebook, 32k context.</li>\n<li>Budget: 25 min / 50 tool calls per task, one task per process.</li>\n<li>124 of the 129 public tasks. We fixed local test environments so that, for every one of these\n124, the gold patch passes and an empty patch fails (5 tasks could not be made scorable locally).</li>\n<li>Gemma: <code>gemma-4-31b-it-qat-w4a16-ct</code> on vLLM 0.19.1, 2 independent passes.</li>\n<li>Teachers via OpenRouter, routed through the same harness: DeepSeek V4 Pro, Qwen3.6-27B, 1 pass each.</li>\n</ul>\n<p><strong>Results</strong></p>\n<table>\n<thead>\n<tr>\n<th>model</th>\n<th>resolved</th>\n<th>median minutes/task</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Gemma 4 31B, pass 1</td>\n<td>54/124</td>\n<td>5.2</td>\n</tr>\n<tr>\n<td>Gemma 4 31B, pass 2</td>\n<td>53/123</td>\n<td>5.2</td>\n</tr>\n<tr>\n<td>DeepSeek V4 Pro</td>\n<td>58/124</td>\n<td>3.5</td>\n</tr>\n<tr>\n<td>Qwen3.6-27B</td>\n<td>59/123</td>\n<td>3.9</td>\n</tr>\n</tbody>\n</table>\n<ul>\n<li>The teachers are only +4–5 tasks ahead. For scale: between Gemma's two identical passes, 19 of\n123 tasks (15%) flipped between solved and failed.</li>\n<li>Of the 60 tasks Gemma failed in <em>both</em> passes, the two teachers combined solve only 10;\n<strong>48 are solved by nobody</strong>. The teachers also fail 11–12 tasks that Gemma solved at least once.</li>\n<li>Union of all 4 runs: 73/123.</li>\n</ul>\n<p><strong>Takeaways (our interpretation)</strong></p>\n<ol>\n<li>In this harness, the ceiling seems to come from the setup (32k context + compaction, call\nbudget, sparse task descriptions — many are just \"Fixes #NNNN\"), not from raw model strength.\nDistilling a stronger teacher can't add much \"new capability\" here; the extra solves are few.</li>\n<li>The teachers are noticeably <em>faster</em> (3.5–3.9 vs 5.2 min median). With ~5.5 min/task available\nin the 12 h official run, speed may matter more than extra capability.</li>\n<li>Single runs are very noisy — be careful comparing prompt variants on small task batches.</li>\n</ol>\n<p><strong>Two harness gotchas we hit along the way</strong></p>\n<ul>\n<li><code>run_command</code> is a synchronous tool, so it blocks the event loop. If you run several tasks\nconcurrently in <em>one</em> eval process, one slow command (e.g. an agent's script hitting the 300 s\ntimeout) freezes every task in that process, while their time budgets keep ticking. Run one task\nper process if you care about timing.</li>\n<li>Gemma 4 <code>edit_file</code> calls whose <code>old_string</code> contains a <code>\"\"\"</code> docstring sometimes get mangled by\nvLLM's gemma4 tool-call parser (argument keys like <code>&lt;|\"|&gt;,filepath</code>), so ADK rejects them with\n\"mandatory input parameters are not present\". The model then tends to retry the identical call\nmany times (27× in one trace). Rejected calls don't count toward the tool-call cap, but they do\ncost time.</li>\n</ul>\n<p>Happy to answer questions. Numbers are from a single pass per teacher, so treat ±5 tasks as noise.</p>"
+  },
+  "comments": [
+    {
+      "id": 3535788,
+      "authorName": "Varun Gandhi",
+      "postDate": "2026-10-09T08:07:35.433Z",
+      "content": "<p>How did you go about fixing local test environments for the 124?</p>",
+      "votes": 1
+    },
+    {
+      "id": 3535086,
+      "authorName": "Ayush Thakur",
+      "postDate": "2026-10-08T09:45:28.610Z",
+      "content": "<p>Thanks for sharing this. I had some results which I was thinking to compile and write up a discussion post but this is solid. </p>\n<p>All I wanna add is that this is true. The model capability is restrained by the harness and compute capacity. I ran a similar setup with gpt4.1, gpt5, etc. They all kinda came around the same ballpark.</p>",
+      "votes": 1
+    },
+    {
+      "id": 3535073,
+      "authorName": "Whisper Last",
+      "postDate": "2026-10-08T09:24:45.423Z",
+      "content": "<p>Blur queries, less than 32k context and limited time make the competition difficult than actually in use, maybe that's why teachers seem like this</p>",
+      "votes": 1
+    }
+  ],
+  "next_page_token": ""
+}

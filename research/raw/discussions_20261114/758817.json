@@ -1,0 +1,38 @@
+{
+  "topic": {
+    "id": 758817,
+    "title": "Open toolkit for measuring noise in your agent runs",
+    "url": "/competitions/gemma-4-developer-agent/discussion/758817",
+    "postDate": "2026-11-12T21:44:35.182910500Z",
+    "authorName": "Radek Maciaszek",
+    "authorUrl": "https://www.kaggle.com/rathko",
+    "votes": 3,
+    "commentCount": 3,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>I think many people here have the same problem. A lot of \"wins\" are just luck.</p>\n<p>I've open-sourced the tools I use to help understand the scores and what is happening in each run, under Apache-2.0. </p>\n<p>Repo: <a href=\"https://github.com/rathko/kaggle-glassbox\" target=\"_blank\">https://github.com/rathko/kaggle-glassbox</a>\nLive demo: <a href=\"https://rathko.github.io/kaggle-glassbox/\" target=\"_blank\">https://rathko.github.io/kaggle-glassbox/</a></p>\n<p>They work with any agent that talks to an OpenAI-compatible server:</p>\n<ul>\n<li>capture every model call, and replay or fork a task from any step</li>\n<li>a dashboard for steps, timing and version-by-version comparison</li>\n<li>noise tools: how far two runs drift by chance, and how many runs a decision needs</li>\n</ul>\n<p>Thanks to <a href=\"/Metrix187\" target=\"_blank\">@Metrix187</a> for the calibrated grader, <a href=\"/dp-pcs\" target=\"_blank\">@dp-pcs</a> for the tool-call reliability study, <a href=\"/fjcarmona78\" target=\"_blank\">@fjcarmona78</a> for the noise study, and <a href=\"/verracodeguacas\" target=\"_blank\">@verracodeguacas</a> for the Budget-Fit notebook I built on. </p>\n<p>Cheers</p>"
+  },
+  "comments": [
+    {
+      "id": 3554649,
+      "authorName": "Ayush Thakur",
+      "postDate": "2026-11-13T11:03:40.380Z",
+      "content": "<p>I didn't properly read this but can you correct me if my inference from this writeup is correct?</p>\n<p>You built a trajectory observation tool to compare between the same task's trajectories and compare the divergence + fork from a step and rollout from there. This forking was based on the knowledge you (+an agent) gained from the divergence. The result is a superior system prompt which is helping with reliable pass rate to some %.</p>",
+      "replies": [
+        {
+          "id": 3554798,
+          "authorName": "Radek Maciaszek",
+          "postDate": "2026-11-13T19:02:57.737Z",
+          "content": "<p>Indeed, the writeup doesn't claim a better prompt. What it describes is how I get to one. </p>\n<p>Forks let me test ideas fast. I replay a recorded run up to the chosen step and try a change from there, so I can check hundreds of variants on a small set of tasks. </p>\n<p>Only once something looks promising do I run the proper full test. </p>\n<p>Tools and data are here: <a href=\"https://github.com/rathko/kaggle-glassbox\" target=\"_blank\">https://github.com/rathko/kaggle-glassbox</a></p>"
+        }
+      ]
+    },
+    {
+      "id": 3554590,
+      "authorName": "Radek Maciaszek",
+      "postDate": "2026-11-13T07:09:55.490Z",
+      "content": "<p>Related Kaggle write-up: <a href=\"https://www.kaggle.com/competitions/gemma-4-developer-agent-paper/writeups/new-writeup-1794498900936\" target=\"_blank\">https://www.kaggle.com/competitions/gemma-4-developer-agent-paper/writeups/new-writeup-1794498900936</a></p>"
+    }
+  ],
+  "next_page_token": ""
+}

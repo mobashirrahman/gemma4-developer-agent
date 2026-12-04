@@ -1,0 +1,400 @@
+{
+  "panel": [
+    "requests_6644",
+    "rich_3518",
+    "fastapi_14487",
+    "requests_7315",
+    "fastapi_9555",
+    "fastapi_14372",
+    "httpx_3672",
+    "requests_7427",
+    "rich_3278",
+    "fastapi_5077",
+    "rich_2943",
+    "rich_3782"
+  ],
+  "controls": [
+    {
+      "instance_id": "requests_6644",
+      "recipe_key": "requests_bf21a9e8",
+      "recipe": {
+        "repo": "requests",
+        "python": "3.13",
+        "pins": {},
+        "_robustness_instance_id": "requests_6644"
+      },
+      "gold_exits": [
+        0,
+        0
+      ],
+      "empty_exits": [
+        1,
+        1
+      ],
+      "f2p": [
+        "tests.test_adapters::test_request_url_trims_leading_path_separators"
+      ],
+      "gold_tail": ".                                                                        [100%]\n=============================== warnings summary ===============================\nsrc/requests/__init__.py:109\n  /scratch/mdra00001/tmp/gemma4_teacher_work/v2/requests_6644.g0/src/requests/__init__.py:109: RequestsDependencyWarning: urllib3 (2.7.0) or chardet (7.7.0)/charset_normalizer (3.5.1) doesn't match a supported version!\n    warnings.warn(\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n1 passed, 1 warning in 0.01s\n[2026-11-11 21:14:53,248] WARNING in core: flasgger is not installed; serving the static landing page at / and skipping the Swagger UI and /spec.json.\n",
+      "empty_tail": "quests_6644.e0/src/requests/__init__.py:109: RequestsDependencyWarning: urllib3 (2.7.0) or chardet (7.7.0)/charset_normalizer (3.5.1) doesn't match a supported version!\n    warnings.warn(\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ============================\nFAILED tests/test_adapters.py::test_request_url_trims_leading_path_separators\n1 failed, 1 warning in 0.03s\n[2026-11-11 21:14:54,343] WARNING in core: flasgger is not installed; serving the static landing page at / and skipping the Swagger UI and /spec.json.\n",
+      "cause": null,
+      "valid": true,
+      "empty_hang": false
+    },
+    {
+      "instance_id": "rich_3518",
+      "recipe_key": "rich_bf21a9e8",
+      "recipe": {
+        "repo": "rich",
+        "python": "3.13",
+        "pins": {},
+        "_robustness_instance_id": "rich_3518"
+      },
+      "gold_exits": [
+        0,
+        0
+      ],
+      "empty_exits": [
+        1,
+        1
+      ],
+      "f2p": [
+        "test_table::test_columns_highlight_added_by_add_row"
+      ],
+      "gold_tail": "....................                                                     [100%]\n=============================== warnings summary ===============================\n../../../../gemma4-devagent/data/task_envs/robustness_rich_pygments_2.18.0/venv/lib/python3.13/site-packages/_pytest/config/__init__.py:1464\n  /scratch/mdra00001/gemma4-devagent/data/task_envs/robustness_rich_pygments_2.18.0/venv/lib/python3.13/site-packages/_pytest/config/__init__.py:1464: PytestConfigWarning: Unknown config option: timeout\n  \n    self._warn_or_fail_if_strict(f\"Unknown config option: {key}\\n\")\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n20 passed, 1 warning in 0.17s\n",
+      "empty_tail": "3.13/site-packages/_pytest/config/__init__.py:1464\n  /scratch/mdra00001/gemma4-devagent/data/task_envs/robustness_rich_pygments_2.18.0/venv/lib/python3.13/site-packages/_pytest/config/__init__.py:1464: PytestConfigWarning: Unknown config option: timeout\n  \n    self._warn_or_fail_if_strict(f\"Unknown config option: {key}\\n\")\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ============================\nFAILED tests/test_table.py::test_columns_highlight_added_by_add_row - Asserti...\n1 failed, 19 passed, 1 warning in 0.19s\n",
+      "cause": null,
+      "valid": true,
+      "empty_hang": false
+    },
+    {
+      "instance_id": "fastapi_14487",
+      "recipe_key": "fastapi_1f4252a7",
+      "recipe": {
+        "repo": "fastapi",
+        "python": "3.13",
+        "pins": {
+          "starlette": "0.50.0",
+          "pydantic": "2.13.4"
+        },
+        "starlette_spec": "<0.51.0,>=0.40.0",
+        "pydantic_spec": "!=1.8,!=1.8.1,!=2.0.0,!=2.0.1,!=2.1.0,<3.0.0,>=1.7.4",
+        "_robustness_instance_id": "fastapi_14487"
+      },
+      "gold_exits": [
+        0,
+        0
+      ],
+      "empty_exits": [
+        1,
+        1
+      ],
+      "f2p": [
+        "tests.test_tutorial.test_handling_errors.test_tutorial004::test_get_validation_error"
+      ],
+      "gold_tail": "....                                                                     [100%]\n4 passed in 0.67s\n",
+      "empty_tail": "T /items/{item_id}'\nE        +  where '1 validation error:\\n  {\\'type\\': \\'int_parsing\\', \\'loc\\': (\\'path\\', \\'item_id\\'), \\'msg\\': \\'Input should be a val...her_work/v2/fastapi_14487.e0/docs_src/handling_errors/tutorial004.py\", line 19, in read_item\\n    GET /items/{item_id}' = <Response [400 Bad Request]>.text\n\ntests/test_tutorial/test_handling_errors/test_tutorial004.py:11: AssertionError\n=========================== short test summary info ============================\nFAILED tests/test_tutorial/test_handling_errors/test_tutorial004.py::test_get_validation_error\n1 failed, 3 passed in 0.68s\n",
+      "cause": null,
+      "valid": true,
+      "empty_hang": false
+    },
+    {
+      "instance_id": "requests_7315",
+      "recipe_key": "requests_bf21a9e8",
+      "recipe": {
+        "repo": "requests",
+        "python": "3.13",
+        "pins": {},
+        "_robustness_instance_id": "requests_7315"
+      },
+      "gold_exits": [
+        0,
+        0
+      ],
+      "empty_exits": [
+        1,
+        1
+      ],
+      "f2p": [
+        "tests.test_adapters::test_request_url_handles_leading_path_separators"
+      ],
+      "gold_tail": ".                                                                        [100%]\n1 passed in 0.01s\n[2026-11-11 21:14:53,273] WARNING in core: flasgger is not installed; serving the static landing page at / and skipping the Swagger UI and /spec.json.\n",
+      "empty_tail": "ests.Request(method=\"GET\", url=\"http://127.0.0.1:10000//v:h\").prepare()\n>       assert \"//v:h\" == a.request_url(p, {})\nE       AssertionError: assert '//v:h' == '/v:h'\nE         \nE         - /v:h\nE         + //v:h\nE         ? +\n\ntests/test_adapters.py:8: AssertionError\n=========================== short test summary info ============================\nFAILED tests/test_adapters.py::test_request_url_handles_leading_path_separators\n1 failed in 0.03s\n[2026-11-11 21:14:54,385] WARNING in core: flasgger is not installed; serving the static landing page at / and skipping the Swagger UI and /spec.json.\n",
+      "cause": null,
+      "valid": true,
+      "empty_hang": false
+    },
+    {
+      "instance_id": "fastapi_9555",
+      "recipe_key": "fastapi_1f4252a7",
+      "recipe": {
+        "repo": "fastapi",
+        "python": "3.13",
+        "pins": {
+          "starlette": "0.50.0",
+          "pydantic": "2.13.4"
+        },
+        "starlette_spec": "<0.51.0,>=0.40.0",
+        "pydantic_spec": "!=1.8,!=1.8.1,!=2.0.0,!=2.0.1,!=2.1.0,<3.0.0,>=1.7.4",
+        "_robustness_instance_id": "fastapi_9555"
+      },
+      "gold_exits": [
+        0,
+        0
+      ],
+      "empty_exits": [
+        1,
+        1
+      ],
+      "f2p": [
+        "tests.test_dependency_wrapped::test_class_dependency[/async-wrapped-dependency]",
+        "tests.test_dependency_wrapped::test_class_dependency[/async-wrapped-gen-dependency]",
+        "tests.test_dependency_wrapped::test_class_dependency[/wrapped-gen-dependency]"
+      ],
+      "gold_tail": "....                                                                     [100%]\n4 passed in 0.66s\n",
+      "empty_tail": "       raise ValueError(errors) from e\nE               ValueError: [TypeError(\"'async_generator' object is not iterable\"), TypeError('vars() argument must have __dict__ attribute')]\n\nfastapi/encoders.py:345: ValueError\n=========================== short test summary info ============================\nFAILED tests/test_dependency_wrapped.py::test_class_dependency[/wrapped-gen-dependency]\nFAILED tests/test_dependency_wrapped.py::test_class_dependency[/async-wrapped-dependency]\nFAILED tests/test_dependency_wrapped.py::test_class_dependency[/async-wrapped-gen-dependency]\n3 failed, 1 passed in 1.03s\n",
+      "cause": null,
+      "valid": true,
+      "empty_hang": false
+    },
+    {
+      "instance_id": "fastapi_14372",
+      "recipe_key": "fastapi_1f4252a7",
+      "recipe": {
+        "repo": "fastapi",
+        "python": "3.13",
+        "pins": {
+          "starlette": "0.50.0",
+          "pydantic": "2.13.4"
+        },
+        "starlette_spec": "<0.51.0,>=0.40.0",
+        "pydantic_spec": "!=1.8,!=1.8.1,!=2.0.0,!=2.0.1,!=2.1.0,<3.0.0,>=1.7.4",
+        "_robustness_instance_id": "fastapi_14372"
+      },
+      "gold_exits": [
+        0,
+        0
+      ],
+      "empty_exits": [
+        1,
+        1
+      ],
+      "f2p": [
+        "tests.test_depends_hashable::test_depends_hashable"
+      ],
+      "gold_tail": ".                                                                        [100%]\n1 passed in 0.46s\n",
+      "empty_tail": "def test_depends_hashable():\n        dep()  # just for coverage\n        d1 = Depends(dep)\n        d2 = Depends(dep)\n        d3 = Depends(dep, scope=\"function\")\n        d4 = Depends(dep, scope=\"function\")\n    \n        s1 = Security(dep)\n        s2 = Security(dep)\n    \n>       assert hash(d1) == hash(d2)\n               ^^^^^^^^\nE       TypeError: unhashable type: 'Depends'\n\ntests/test_depends_hashable.py:22: TypeError\n=========================== short test summary info ============================\nFAILED tests/test_depends_hashable.py::test_depends_hashable - TypeError: unh...\n1 failed in 0.51s\n",
+      "cause": null,
+      "valid": true,
+      "empty_hang": false
+    },
+    {
+      "instance_id": "httpx_3672",
+      "recipe_key": "httpx_bf21a9e8",
+      "recipe": {
+        "repo": "httpx",
+        "python": "3.13",
+        "pins": {},
+        "_robustness_instance_id": "httpx_3672"
+      },
+      "gold_exits": [
+        0,
+        0
+      ],
+      "empty_exits": [
+        1,
+        1
+      ],
+      "f2p": [
+        "tests.test_parsers::test_client_connection_close",
+        "tests.test_parsers::test_parser",
+        "tests.test_parsers::test_parser_repr",
+        "tests.test_parsers::test_parser_server",
+        "tests.test_parsers::test_server_connection_close"
+      ],
+      "gold_tail": "........................                                                 [100%]\n24 passed in 0.08s\n",
+      "empty_tail": "TPParser' object has no attribute 'reset'\n\ntests/test_parsers.py:594: AttributeError\n=========================== short test summary info ============================\nFAILED tests/test_parsers.py::test_parser - AttributeError: 'HTTPParser' obje...\nFAILED tests/test_parsers.py::test_parser_server - AttributeError: 'HTTPParse...\nFAILED tests/test_parsers.py::test_parser_repr - AttributeError: 'HTTPParser'...\nFAILED tests/test_parsers.py::test_client_connection_close - AttributeError: ...\nFAILED tests/test_parsers.py::test_server_connection_close - AttributeError: ...\n5 failed, 19 passed in 0.12s\n",
+      "cause": null,
+      "valid": true,
+      "empty_hang": false
+    },
+    {
+      "instance_id": "requests_7427",
+      "recipe_key": "requests_bf21a9e8",
+      "recipe": {
+        "repo": "requests",
+        "python": "3.13",
+        "pins": {},
+        "_robustness_instance_id": "requests_7427"
+      },
+      "gold_exits": [
+        0,
+        0
+      ],
+      "empty_exits": [
+        1,
+        1
+      ],
+      "f2p": [
+        "tests.test_utils.TestExtractZippedPaths::test_unzipped_paths_unchanged[/scratch/mdra00001/tmp/gemma4_teacher_work/v2/requests_7427.g0/tests/test_utils.py]",
+        "tests.test_utils::test_should_bypass_proxies_no_proxy_domain_boundary[http://prelocalhost/-False]"
+      ],
+      "gold_tail": "..s..................................................................... [ 31%]\n........................................................................ [ 62%]\n....................................................................ssss [ 94%]\nsssssss.....s                                                            [100%]\n216 passed, 13 skipped in 0.52s\n[2026-11-11 21:15:01,081] WARNING in core: flasgger is not installed; serving the static landing page at / and skipping the Swagger UI and /spec.json.\n",
+      "empty_tail": "AssertionError: assert True == False\nE        +  where True = should_bypass_proxies('http://prelocalhost/', no_proxy='localhost, anotherdomain.com, newdomain.com:1234, .d.o.t')\n\ntests/test_utils.py:867: AssertionError\n=========================== short test summary info ============================\nFAILED tests/test_utils.py::test_should_bypass_proxies_no_proxy_domain_boundary[http://prelocalhost/-False]\n1 failed, 215 passed, 13 skipped in 0.56s\n[2026-11-11 21:15:02,702] WARNING in core: flasgger is not installed; serving the static landing page at / and skipping the Swagger UI and /spec.json.\n",
+      "cause": null,
+      "valid": true,
+      "empty_hang": false
+    },
+    {
+      "instance_id": "rich_3278",
+      "recipe_key": "rich_bf21a9e8",
+      "recipe": {
+        "repo": "rich",
+        "python": "3.13",
+        "pins": {},
+        "_robustness_instance_id": "rich_3278"
+      },
+      "gold_exits": [
+        0,
+        0
+      ],
+      "empty_exits": [
+        1,
+        1
+      ],
+      "f2p": [
+        "test_ansi::test_strip_private_escape_sequences[0]",
+        "test_ansi::test_strip_private_escape_sequences[1]",
+        "test_ansi::test_strip_private_escape_sequences[2]",
+        "test_ansi::test_strip_private_escape_sequences[3]",
+        "test_ansi::test_strip_private_escape_sequences[4]",
+        "test_ansi::test_strip_private_escape_sequences[5]",
+        "test_ansi::test_strip_private_escape_sequences[6]",
+        "test_ansi::test_strip_private_escape_sequences[7]",
+        "test_ansi::test_strip_private_escape_sequences[8]",
+        "test_ansi::test_strip_private_escape_sequences[9]",
+        "test_ansi::test_strip_private_escape_sequences[:]",
+        "test_ansi::test_strip_private_escape_sequences[;]",
+        "test_ansi::test_strip_private_escape_sequences[<]",
+        "test_ansi::test_strip_private_escape_sequences[=]",
+        "test_ansi::test_strip_private_escape_sequences[>]",
+        "test_ansi::test_strip_private_escape_sequences[?]"
+      ],
+      "gold_tail": ".......................                                                  [100%]\n=============================== warnings summary ===============================\n../../../../gemma4-devagent/data/task_envs/robustness_rich_pygments_2.16.1/venv/lib/python3.13/site-packages/_pytest/config/__init__.py:1464\n  /scratch/mdra00001/gemma4-devagent/data/task_envs/robustness_rich_pygments_2.16.1/venv/lib/python3.13/site-packages/_pytest/config/__init__.py:1464: PytestConfigWarning: Unknown config option: timeout\n  \n    self._warn_or_fail_if_strict(f\"Unknown config option: {key}\\n\")\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n23 passed, 1 warning in 0.14s\n",
+      "empty_tail": "tests/test_ansi.py::test_strip_private_escape_sequences[9] - Assertion...\nFAILED tests/test_ansi.py::test_strip_private_escape_sequences[:] - Assertion...\nFAILED tests/test_ansi.py::test_strip_private_escape_sequences[;] - Assertion...\nFAILED tests/test_ansi.py::test_strip_private_escape_sequences[<] - Assertion...\nFAILED tests/test_ansi.py::test_strip_private_escape_sequences[=] - Assertion...\nFAILED tests/test_ansi.py::test_strip_private_escape_sequences[>] - Assertion...\nFAILED tests/test_ansi.py::test_strip_private_escape_sequences[?] - Assertion...\n16 failed, 7 passed, 1 warning in 0.17s\n",
+      "cause": null,
+      "valid": true,
+      "empty_hang": false
+    },
+    {
+      "instance_id": "fastapi_5077",
+      "recipe_key": "fastapi_1f4252a7",
+      "recipe": {
+        "repo": "fastapi",
+        "python": "3.13",
+        "pins": {
+          "starlette": "0.50.0",
+          "pydantic": "2.13.4"
+        },
+        "starlette_spec": "<0.51.0,>=0.40.0",
+        "pydantic_spec": "!=1.8,!=1.8.1,!=2.0.0,!=2.0.1,!=2.1.0,<3.0.0,>=1.7.4",
+        "_robustness_instance_id": "fastapi_5077"
+      },
+      "gold_exits": [
+        0,
+        0
+      ],
+      "empty_exits": [
+        1,
+        1
+      ],
+      "f2p": [
+        "tests.test_wrapped_method_forward_reference::test_wrapped_method_type_inference"
+      ],
+      "gold_tail": ".                                                                        [100%]\n1 passed in 0.66s\n",
+      "empty_tail": "ut': None}]} == {'x': 1}\nE         \nE         Left contains 1 more item:\nE         {'detail': [{'input': None,\nE                      'loc': ['query', 'input'],\nE                      'msg': 'Field required',\nE                      'type': 'missing'}]}\nE         Right contains 1 more item:\nE         {'x': 1}\nE         Use -v to get more diff\n\ntests/test_wrapped_method_forward_reference.py:31: AssertionError\n=========================== short test summary info ============================\nFAILED tests/test_wrapped_method_forward_reference.py::test_wrapped_method_type_inference\n1 failed in 0.67s\n",
+      "cause": null,
+      "valid": true,
+      "empty_hang": false
+    },
+    {
+      "instance_id": "rich_2943",
+      "recipe_key": "rich_bf21a9e8",
+      "recipe": {
+        "repo": "rich",
+        "python": "3.13",
+        "pins": {},
+        "_robustness_instance_id": "rich_2943"
+      },
+      "gold_exits": [
+        0,
+        0
+      ],
+      "empty_exits": [
+        1,
+        1
+      ],
+      "f2p": [
+        "test_style::test_clear_meta_and_links_clears_hash"
+      ],
+      "gold_tail": "...........................                                              [100%]\n=============================== warnings summary ===============================\n../../../../gemma4-devagent/data/task_envs/robustness_rich_pygments_2.16.1/venv/lib/python3.13/site-packages/_pytest/config/__init__.py:1464\n  /scratch/mdra00001/gemma4-devagent/data/task_envs/robustness_rich_pygments_2.16.1/venv/lib/python3.13/site-packages/_pytest/config/__init__.py:1464: PytestConfigWarning: Unknown config option: timeout\n  \n    self._warn_or_fail_if_strict(f\"Unknown config option: {key}\\n\")\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n27 passed, 1 warning in 0.07s\n",
+      "empty_tail": "3.13/site-packages/_pytest/config/__init__.py:1464\n  /scratch/mdra00001/gemma4-devagent/data/task_envs/robustness_rich_pygments_2.16.1/venv/lib/python3.13/site-packages/_pytest/config/__init__.py:1464: PytestConfigWarning: Unknown config option: timeout\n  \n    self._warn_or_fail_if_strict(f\"Unknown config option: {key}\\n\")\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ============================\nFAILED tests/test_style.py::test_clear_meta_and_links_clears_hash - Assertion...\n1 failed, 26 passed, 1 warning in 0.08s\n",
+      "cause": null,
+      "valid": true,
+      "empty_hang": false
+    },
+    {
+      "instance_id": "rich_3782",
+      "recipe_key": "rich_bf21a9e8",
+      "recipe": {
+        "repo": "rich",
+        "python": "3.13",
+        "pins": {},
+        "_robustness_instance_id": "rich_3782"
+      },
+      "gold_exits": [
+        0,
+        0
+      ],
+      "empty_exits": [
+        1,
+        1
+      ],
+      "f2p": [
+        "test_syntax::test_padding_plus_wrap"
+      ],
+      "gold_tail": ".........................                                                [100%]\n=============================== warnings summary ===============================\n../../../../gemma4-devagent/data/task_envs/robustness_rich_pygments_2.19.1/venv/lib/python3.13/site-packages/_pytest/config/__init__.py:1464\n  /scratch/mdra00001/gemma4-devagent/data/task_envs/robustness_rich_pygments_2.19.1/venv/lib/python3.13/site-packages/_pytest/config/__init__.py:1464: PytestConfigWarning: Unknown config option: timeout\n  \n    self._warn_or_fail_if_strict(f\"Unknown config option: {key}\\n\")\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n25 passed, 1 warning in 0.61s\n",
+      "empty_tail": "3.13/site-packages/_pytest/config/__init__.py:1464\n  /scratch/mdra00001/gemma4-devagent/data/task_envs/robustness_rich_pygments_2.19.1/venv/lib/python3.13/site-packages/_pytest/config/__init__.py:1464: PytestConfigWarning: Unknown config option: timeout\n  \n    self._warn_or_fail_if_strict(f\"Unknown config option: {key}\\n\")\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ============================\nFAILED tests/test_syntax.py::test_padding_plus_wrap - assert \"   'Hello, W......\n1 failed, 24 passed, 1 warning in 0.63s\n",
+      "cause": null,
+      "valid": true,
+      "empty_hang": false
+    }
+  ],
+  "environment_repairs": {
+    "rich_3518": {
+      "base_commit": "5ba9cb56e68dcdf2db50c214d8f1412c8a50761b",
+      "source": "poetry.lock",
+      "pygments": "2.18.0",
+      "requirements": "colorama==0.4.6\niniconfig==2.3.0\nmarkdown-it-py==4.2.0\nmdurl==0.1.2\npackaging==26.3\npip==26.2.2\npluggy==1.6.0\npygments==2.18.0\npytest==9.1.1\ntyping-extensions==4.16.0\n"
+    },
+    "rich_3278": {
+      "base_commit": "4c5d305bb902ce97011666ada19e48d0b27b49e1",
+      "source": "poetry.lock",
+      "pygments": "2.16.1",
+      "requirements": "colorama==0.4.6\niniconfig==2.3.0\nmarkdown-it-py==4.2.0\nmdurl==0.1.2\npackaging==26.3\npip==26.2.2\npluggy==1.6.0\npygments==2.16.1\npytest==9.1.1\ntyping-extensions==4.16.0\n"
+    },
+    "rich_2943": {
+      "base_commit": "610fd75c433c3dfcd9c296e8b91363979127b9fa",
+      "source": "poetry.lock",
+      "pygments": "2.16.1",
+      "requirements": "colorama==0.4.6\niniconfig==2.3.0\nmarkdown-it-py==4.2.0\nmdurl==0.1.2\npackaging==26.3\npip==26.2.2\npluggy==1.6.0\npygments==2.16.1\npytest==9.1.1\ntyping-extensions==4.16.0\n"
+    },
+    "rich_3782": {
+      "base_commit": "3b70db5a2997de191f7db3e422dbe4da35ca1c95",
+      "source": "poetry.lock",
+      "pygments": "2.19.1",
+      "requirements": "colorama==0.4.6\niniconfig==2.3.0\nmarkdown-it-py==4.2.0\nmdurl==0.1.2\npackaging==26.3\npip==26.2.2\npluggy==1.6.0\npygments==2.19.1\npytest==9.1.1\ntyping-extensions==4.16.0\n"
+    }
+  },
+  "valid": true,
+  "scope": "CPU development controls, not GPU inference or leaderboard scoring"
+}

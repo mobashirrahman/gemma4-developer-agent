@@ -1,0 +1,15 @@
+{
+  "topic": {
+    "id": 745151,
+    "title": "Failed patches and retry behavior",
+    "url": "/competitions/gemma-4-developer-agent/discussion/745151",
+    "postDate": "2026-10-02T14:34:55.674180200Z",
+    "authorName": "tammamalasha",
+    "authorUrl": "https://www.kaggle.com/tammamalasha",
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>When an agent applies a patch and the validation/test fails, does the agent receive the actual test output, including the failing assertion, traceback, expected/actual values, and relevant error messages?\nIf so, is this output exactly the same information that is available during official evaluation?</p>"
+  },
+  "comments": [],
+  "next_page_token": ""
+}

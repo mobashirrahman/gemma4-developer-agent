@@ -1,0 +1,20 @@
+{
+  "compiled_agent": "swe_agent",
+  "models": [
+    "gemma-4-31b-it-qat-w4a16-ct"
+  ],
+  "compiler": "adk-submission 0.2.13",
+  "google_adk": "1.36.1",
+  "scope": "Official schema/compiler with placeholder host tools; no model inference or score measured",
+  "sha256": "1cf5374f7d581ee7d94a72ec3043a8ba394e370888473312fd8b84c3358cf120",
+  "bytes": 3355,
+  "variant": "submit_guard",
+  "source": "agents/submit_guard",
+  "files": [
+    "agent.yaml",
+    "configs/sampling.yaml",
+    "eval_config.yaml",
+    "prompts/system.md"
+  ],
+  "public_score": null
+}

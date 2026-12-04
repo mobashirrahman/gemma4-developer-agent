@@ -1,0 +1,18 @@
+{
+  "compiled_agent": "swe_agent",
+  "models": [
+    "gemma-4-e2b-it-qat-w4a16-ct"
+  ],
+  "compiler": "adk-submission 0.2.13",
+  "google_adk": "1.36.1",
+  "scope": "Official schema/compiler with placeholder host tools; no model inference or score measured",
+  "bridge": {
+    "extra_body": {
+      "chat_template_kwargs": {
+        "enable_thinking": true
+      },
+      "thinking_token_budget": 4096
+    }
+  },
+  "bridge_scope": "Real bridge function on a stub model; local research environment lacks LiteLLM. Full wire check remains in Kaggle notebook."
+}

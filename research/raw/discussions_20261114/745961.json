@@ -1,0 +1,23 @@
+{
+  "topic": {
+    "id": 745961,
+    "title": "Clarification request: external LLMs as training-data teachers",
+    "url": "/competitions/gemma-4-developer-agent/discussion/745961",
+    "postDate": "2026-10-05T14:19:04.518998300Z",
+    "authorName": "Michael O'Flaherty",
+    "authorUrl": "https://www.kaggle.com/michaeloflaherty",
+    "commentCount": 1,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Are competitors permitted to use commercially available proprietary LLMs such as OpenAI Codex/GPT or Anthropic Claude during development to generate or label supervised fine-tuning/distillation data for LoRA adapters applied to the required Gemma 4 model? The scored submission itself would contain and run only gemma-4-31b-it-qat-w4a16-ct agents/subagents and competition-permitted adapters; no external LLM or API would be called during inference. If permitted, are there disclosure, accessibility/reasonableness, or redistribution requirements for the generated training data?</p>"
+  },
+  "comments": [
+    {
+      "id": 3533142,
+      "authorName": "TwangyGarlic449",
+      "postDate": "2026-10-05T15:33:58.987Z",
+      "content": "<p><a href=\"https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/742807#3530102\" target=\"_blank\">https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/742807#3530102</a></p>\n<p>This should answer it</p>"
+    }
+  ],
+  "next_page_token": ""
+}

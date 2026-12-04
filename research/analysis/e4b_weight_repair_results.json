@@ -1,0 +1,130 @@
+{
+  "source": "outputs/e4b_weight_repair_v3",
+  "training": {
+    "completed_windows": 156,
+    "steps": 39,
+    "trainable_parameters": 17440768,
+    "modules": 258,
+    "validation_before": [
+      1.6962690353393555,
+      1.2533543109893799,
+      1.879873514175415,
+      2.361424446105957,
+      2.1858789920806885,
+      1.9950191974639893
+    ],
+    "validation_after": [
+      1.316651701927185,
+      0.959628164768219,
+      1.5763988494873047,
+      1.6966148614883423,
+      1.7585886716842651,
+      1.4415647983551025
+    ],
+    "validation_mean_before": 1.8953032493591309,
+    "validation_mean_after": 1.4582411746184032,
+    "peak_gpu_gib": 18.819918155670166,
+    "seconds": 2628.162419853,
+    "args": {
+      "model": "/kaggle/input/models/google/gemma-4/other/gemma-4-e4b-it-qat-w4a16-ct/2",
+      "data": "/kaggle/working/training.jsonl",
+      "out": "/kaggle/working/training",
+      "max_windows": 160,
+      "minutes": 40.0,
+      "rank": 8,
+      "lr": 0.0001,
+      "seed": 20261105
+    },
+    "data_sha256": "753659da8e8acd508c3f53676eb86ff1e383549f9deac765ed89da3d1d8f5718",
+    "torch": "2.10.0+cu128",
+    "transformers": "5.13.1",
+    "scope": "Supervised training and task-disjoint NLL; SWE resolution must be measured separately."
+  },
+  "comparison": {
+    "arms": {
+      "unchanged": {
+        "attempts": 23,
+        "resolved": 1,
+        "complete_resolution_rate": 0.043478260869565216,
+        "observed_resolution_rate": 0.043478260869565216,
+        "missing": [],
+        "infrastructure_errors": []
+      },
+      "edited": {
+        "attempts": 23,
+        "resolved": 0,
+        "complete_resolution_rate": 0.0,
+        "observed_resolution_rate": 0.0,
+        "missing": [],
+        "infrastructure_errors": []
+      }
+    },
+    "fixed_panel_size": 23,
+    "paired_tasks": 23,
+    "wins": 0,
+    "losses": 1,
+    "difference": -0.043478260869565216,
+    "practice_target_exceeded": false,
+    "public_target_exceeded": null,
+    "scope": "Retrospective practice tasks excluded from training. This is not a Kaggle public score."
+  },
+  "failure_taxonomy": {
+    "edited": {
+      "n": 23,
+      "buckets": {
+        "no_edit_attempt": 14,
+        "edit_blocked": 6,
+        "wrong_file": 2,
+        "right_file_wrong_fix": 1
+      },
+      "resolved": 0,
+      "resolved_rate": 0.0,
+      "mean_tool_calls": 59.87,
+      "mean_tool_errors": 37.3,
+      "empty_patches": 20,
+      "touched_gold_file": 1,
+      "never_submitted": 12,
+      "truncations": 0
+    },
+    "unchanged": {
+      "n": 23,
+      "buckets": {
+        "right_file_wrong_fix": 14,
+        "wrong_file": 6,
+        "edit_blocked": 1,
+        "edit_unsubmitted": 1,
+        "resolved": 1
+      },
+      "resolved": 1,
+      "resolved_rate": 0.043,
+      "mean_tool_calls": 14.35,
+      "mean_tool_errors": 2.09,
+      "empty_patches": 2,
+      "touched_gold_file": 15,
+      "never_submitted": 1,
+      "truncations": 1
+    }
+  },
+  "large_unbalanced_deletions": [
+    {
+      "arm": "unchanged",
+      "task_id": "rich_3521",
+      "removed_lines": 741,
+      "added_lines": 14
+    }
+  ],
+  "summary.json": {
+    "stage": "complete",
+    "seconds": 8591.482061543,
+    "arms": {
+      "unchanged": {
+        "n": 23,
+        "resolved": 1
+      },
+      "edited": {
+        "n": 23,
+        "resolved": 0
+      }
+    }
+  }
+}

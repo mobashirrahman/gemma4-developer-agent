@@ -1,0 +1,24 @@
+{
+  "topic": {
+    "id": 753613,
+    "title": "This Competition stinks",
+    "url": "/competitions/gemma-4-developer-agent/discussion/753613",
+    "postDate": "2026-10-28T18:58:37.297904800Z",
+    "authorName": "Jwill617bos",
+    "authorUrl": "https://www.kaggle.com/jwill617bos",
+    "votes": -2,
+    "commentCount": 1,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>There are too many bugs in this to care anymore. What is the point?</p>"
+  },
+  "comments": [
+    {
+      "id": 3546599,
+      "authorName": "92.Hash",
+      "postDate": "2026-10-29T11:46:49.290Z",
+      "content": "<p>to solve the bugs.</p>"
+    }
+  ],
+  "next_page_token": ""
+}

@@ -1,0 +1,46 @@
+{
+  "topic": {
+    "id": 757588,
+    "title": "I reran a public 0.24 bundle unchanged and got 0.17 (data and short paper)",
+    "url": "/competitions/gemma-4-developer-agent/discussion/757588",
+    "postDate": "2026-11-10T04:14:30.982530700Z",
+    "authorName": "Harshit Kumar",
+    "authorUrl": "https://www.kaggle.com/harshitsama",
+    "votes": 6,
+    "commentCount": 4,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Sharing a small measurement, in case it helps with planning your daily submission.</p>\n<p><strong>What we did.</strong> We re-submitted public bundles unchanged, with credit. honghanhhh's Budget-Fit v6 prompt-only (public claim 0.24) scored 0.17 for us. emmanuelmirekumensah's budget-v2 (the author gave no score) scored 0.15. kevlarzanderchi's 0.22 Mega Ensemble is still in the queue.</p>\n<p><strong>What this does and does not show.</strong> One run is not a verdict. With 58 tasks one task is 0.017, and the run-to-run sd is somewhere between about 1.5 and 3 tasks, so a 4-task gap is possible from noise alone. My guess is that published scores are the best of several tries, so expect a reproduction 1 to 4 tasks lower. That is a hypothesis; I have not tested it with repeated runs.</p>\n<p><strong>Leaderboard shape on 2026-11-10</strong> (5,250 teams): top 0.29 (1 team), 0.24 (11), 0.22 (74), 0.20 (416), 0.17 (964), 0.15 (764). The median is 0.15.</p>\n<p><strong>Resources.</strong> Anonymised leaderboard snapshots (rank, score, submission count) for this and three other competitions: <a href=\"https://www.kaggle.com/datasets/harshitsama/kaggle-public-leaderboards-2026-11-02\" target=\"_blank\">https://www.kaggle.com/datasets/harshitsama/kaggle-public-leaderboards-2026-11-02</a> . Noise-simulation notebook: <a href=\"https://www.kaggle.com/code/harshitsama/gemma-4-agent-is-0-24-vs-0-22-real-noise-check\" target=\"_blank\">https://www.kaggle.com/code/harshitsama/gemma-4-agent-is-0-24-vs-0-22-real-noise-check</a> . I also wrote this up as a short paper-track writeup.</p>\n<p>If you reran a public bundle, I would like to know your score versus the claim (even n=1 helps).</p>"
+  },
+  "comments": [
+    {
+      "id": 3554013,
+      "authorName": "Unknown",
+      "postDate": "2026-11-12T14:18:30.217Z",
+      "content": "<p>Yes, variance is about 4-5 tasks in max(1 / ( 120 / 2 )) = 0.017 per task in LB) in my experience.</p>\n<p>I only modified skills, and my LB is 0.13--0.20.</p>\n<p>By the way, my best shot and worst is the same notebook hahaha(does this mean I didnt make any improvement🤡).</p>",
+      "replies": [
+        {
+          "id": 3554314,
+          "authorName": "Darsh Dhawan",
+          "postDate": "2026-11-12T20:52:17.833Z",
+          "content": "<p>I was also thinking to reupload again and again for the sake of achieving a \"statistical exception\", even if the std-deviation is around 1.5 task, i'd get into top 500, but I dont execute that approach, cuz then the fall in the final leaderboards could be catastrophic 😭💀</p>",
+          "replies": [
+            {
+              "id": 3554326,
+              "authorName": "Unknown",
+              "postDate": "2026-11-12T21:11:11.877Z",
+              "content": "<p>Haha, I just began to learn LLM fine-tunning related, and this is my first competition. Just want to learn something useful.🤖</p>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3552827,
+      "authorName": "Allan Kipruto",
+      "postDate": "2026-11-10T11:42:33.657Z",
+      "content": "<p>Same Issue. i re-runned resolved=True tasks, and some were appearing resolved=False</p>"
+    }
+  ],
+  "next_page_token": ""
+}

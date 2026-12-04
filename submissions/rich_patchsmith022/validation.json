@@ -1,0 +1,17 @@
+{
+  "compiled_agent": "patchsmith",
+  "models": [
+    "gemma-4-31b-it-qat-w4a16-ct"
+  ],
+  "compiler": "adk-submission 0.2.13",
+  "google_adk": "1.36.1",
+  "scope": "Official schema/compiler with placeholder host tools; no model inference or score measured",
+  "sha256": "369bcce2e0013799a21270ca5ab368bdb621d8ec9cf0a27cc7d4a8e6cfe1a34a",
+  "bytes": 8721,
+  "source": "denpugovkin/gemma-4-repair-lab-compare-before-you-submit",
+  "variant": "rich_patchsmith022",
+  "public_score_evidence": "Exact exp021 parent scored 0.22 public per its author; all six file hashes match the published notebook.",
+  "source_ref": "denpugovkin/gemma-4-repair-lab-compare-before-you-submit",
+  "source_note": "Exact exp021 parent (8k output) scored 0.22 public per author; the 16k candidate is packaged separately as rich_patchsmith16k.",
+  "credits": "Patchsmith runtime by hanifnoerrofiq; exact 0.22 archive and exp023 candidate published by denpugovkin; Apache-2.0."
+}

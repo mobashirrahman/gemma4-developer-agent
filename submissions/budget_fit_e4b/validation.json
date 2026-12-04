@@ -1,0 +1,20 @@
+{
+ "compiled_agent": "swe_agent",
+ "models": [
+  "gemma-4-e4b-it-qat-w4a16-ct"
+ ],
+ "compiler": "adk-submission 0.2.13",
+ "google_adk": "1.36.1",
+ "scope": "Official schema/compiler with placeholder host tools; no model inference or score measured",
+ "variant": "budget_fit_e4b",
+ "model": "gemma-4-e4b-it-qat-w4a16-ct",
+ "prompt_version": 2,
+ "prompt_sha256": "f88f6d6c7c0d7f105de791e4a89f8c12ac4231d430f9c957e979885762f79321",
+ "config_sha256": "233c7db125afddb4cd49649d09459dd519b55e3dfc639f5bc47c59f66cb5b661",
+ "sha256": "5d518e1b30f6ecd267c484e4e6dd6b5536b03d53efef0fe63ef0513b4e29e0d9",
+ "bytes": 3635,
+ "weight_edit": false,
+ "public_score": null,
+ "status": "compiled, unscored E4B baseline with prompt v2; not a measured improvement",
+ "evidence": "prompt v2 removes the truncation hazard seen in research/weight_space_e2b/failure_taxonomy_e4b.json; resolution was unchanged at 1/24 on the internal panel"
+}

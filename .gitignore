@@ -12,3 +12,5 @@ unsloth_compiled_cache/
 .opencode/
 .ipynb_checkpoints/
 *.egg-info/
+.claude/
+.commandcode/

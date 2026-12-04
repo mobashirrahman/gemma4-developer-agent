@@ -1,0 +1,21 @@
+{
+  "recorded_at_utc": "2026-11-05T09:51:52.257347+00:00",
+  "trigger": "Full-strength SFT improves separate validation NLL but has no successes in the first 11 completed practice pairs; repeated budget exhaustion.",
+  "candidate": {
+    "type": "LoRA strength ablation",
+    "scale": 0.25,
+    "operation": "B *= 0.25; A, rank, alpha and frozen base unchanged"
+  },
+  "controls": [
+    "Reference and empty patch tests repeated before inference",
+    "Official base and zero next-token/text probes",
+    "Task-disjoint HF exported full adapter reproduces training NLL within 0.03",
+    "HF vs official vLLM base/full/quarter next-token distributions on 18 task-disjoint prefixes",
+    "Two actual task-level base/zero comparisons at temperature zero",
+    "Paired unchanged vs quarter task runs with identical prompt and budgets"
+  ],
+  "maximum_job_seconds": 7500,
+  "public_submission_authorized_by_workflow": false,
+  "source_kernel": "mdmobashirrahman/gemma-4-e4b-weight-repair/3",
+  "status": "prepared; requires completion/download of source adapter"
+}

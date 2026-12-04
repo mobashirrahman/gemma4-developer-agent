@@ -1,0 +1,25 @@
+{
+  "topic": {
+    "id": 756438,
+    "title": "How you guys considering time allocations",
+    "url": "/competitions/gemma-4-developer-agent/discussion/756438",
+    "postDate": "2026-11-06T09:14:24.472826800Z",
+    "authorName": "Prathmesh Adsod",
+    "authorUrl": "https://www.kaggle.com/prathmeshadsod",
+    "votes": 4,
+    "commentCount": 1,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>how you guys are doing time allocations for tasks which needs allocations. Like its better to solve 60 tasks completely and 60 not to attempt instead of 120 tasks partially. How you guys are managing this because in current harness it doesnt seems supported properly. </p>"
+  },
+  "comments": [
+    {
+      "id": 3551190,
+      "authorName": "Adam Johnson",
+      "postDate": "2026-11-06T18:33:50.927Z",
+      "content": "<p>58 tasks public/private so the 129. There is a bit of a high noise wall .20 also scored .18 .17 .17 .17 .13</p>",
+      "votes": 1
+    }
+  ],
+  "next_page_token": ""
+}

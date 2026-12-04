@@ -1,0 +1,64 @@
+{
+  "topic": {
+    "id": 757626,
+    "title": "Probing the public/private split to reallocate time",
+    "url": "/competitions/gemma-4-developer-agent/discussion/757626",
+    "postDate": "2026-11-10T06:23:04.571890Z",
+    "authorName": "xz",
+    "authorUrl": "https://www.kaggle.com/xiaoz259",
+    "votes": 4,
+    "commentCount": 6,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>The overview says the roughly 120 test tasks split evenly between public and private. The run has a 12-hour total, about 6 minutes per task.</p>\n<p>A submission can change its behaviour on chosen tasks and watch the public score. Over enough submissions, that reveals which tasks are private. A run could then skip the public half with empty patches and give each private task about 12 minutes instead of 6. That’s a large private-score gain, and with the recent jump in participants, bots or multiple accounts could make the probing cheap.</p>\n<p>Thanks. I’d rather raise this now than find out after the deadline. <a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a> <a href=\"/elanlearns\" target=\"_blank\">@elanlearns</a></p>"
+  },
+  "comments": [
+    {
+      "id": 3552731,
+      "authorName": "Yurnero",
+      "postDate": "2026-11-10T06:38:04.440Z",
+      "content": "<p>Well right now </p>\n<p>1 team solved  17 public tasks correctly</p>\n<p>11 teams solved 14 public tasks correctly</p>\n<p>74 teams solved 13 public tasks correctly</p>\n<p>So at worst one could have an advantage for 17*6 minutes and on average &lt;12*6 minutes !in theory!.</p>\n<p>Practicaly, we also have some kind of a variance in that competition, so getting a 0 on a problem (assuming during the submission we attempted to solve only that problem) doesnt guarantee it was in the private split — we could have just solved a public task incorrectly, meaning that we need 2-3 subs just to test reliably a single task resulting in 240+ submissions and we have 70 submission overall. It's impossible to do with a single account</p>\n<p>I dont think thats an issue. Anyway all the bots/multi-acc holders will be banned mostly</p>\n<p>btw I also track the LB and havent seen \"jumps\". Could you clarify? For example, in the Deep Past Challenge competition I tracked <a href=\"https://www.kaggle.com/competitions/deep-past-initiative-machine-translation/discussion/679336\" target=\"_blank\">this</a> and that was clearly a bot attack for some reason (i think to simply add legitimacy to these accounts and abuse GPUs)</p>",
+      "votes": 6,
+      "replies": [
+        {
+          "id": 3552736,
+          "authorName": "Yurnero",
+          "postDate": "2026-11-10T06:51:20.717Z",
+          "content": "<p>I think the real problem right now is to fix a variance somehow — shakeup in that competition will be huge</p>",
+          "votes": 2,
+          "replies": [
+            {
+              "id": 3552816,
+              "authorName": "Ankith Savio",
+              "postDate": "2026-11-10T11:10:03.057Z",
+              "content": "<p>shakeup is unavoidable in LLM comps except for the top few </p>"
+            }
+          ]
+        },
+        {
+          "id": 3552902,
+          "authorName": "xz",
+          "postDate": "2026-11-10T15:24:32.383Z",
+          "content": "<p>By jumps I meant the number of participants.</p>",
+          "replies": [
+            {
+              "id": 3552926,
+              "authorName": "Yurnero",
+              "postDate": "2026-11-10T16:25:34.637Z",
+              "content": "<p>its fine. nowdays competition always have that many participants (due to heavy agents usage I suppose)</p>\n<p>name that llm already have more participants comparing to this competition and it was launched a month later</p>",
+              "votes": 2
+            }
+          ]
+        },
+        {
+          "id": 3552929,
+          "authorName": "xz",
+          "postDate": "2026-11-10T16:28:15.090Z",
+          "content": "<p>Regarding variance, it is quite possible for bots to be in the prize pool. I have not look into the evaluation in detail but if I understand correctly the context limit is 30k+ and the automatic summarization/compaction is at 14k. This is not even ultilizing the model's native capability properly.</p>",
+          "votes": 3
+        }
+      ]
+    }
+  ],
+  "next_page_token": ""
+}

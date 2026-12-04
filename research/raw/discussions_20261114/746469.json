@@ -1,0 +1,23 @@
+{
+  "topic": {
+    "id": 746469,
+    "title": "What timeout per task does not give the notebook timeout issue? 8 min, 6min or 5 min",
+    "url": "/competitions/gemma-4-developer-agent/discussion/746469",
+    "postDate": "2026-10-07T07:27:55.942459400Z",
+    "authorName": "RISHAV KUMAR",
+    "authorUrl": "https://www.kaggle.com/atomstack001",
+    "commentCount": 1,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>10 minutes was definately a timeout beucase of 120 test tasks.</p>"
+  },
+  "comments": [
+    {
+      "id": 3534180,
+      "authorName": "Sukhendu Sain",
+      "postDate": "2026-10-07T14:34:19.493Z",
+      "content": "<p>Around 5 mins 30 secs is the average distributed time per task (~120)</p>"
+    }
+  ],
+  "next_page_token": ""
+}

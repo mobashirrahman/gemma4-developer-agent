@@ -1,0 +1,30 @@
+{
+  "topic": {
+    "id": 755318,
+    "title": "Why has my notebook been submitting for more than a day. ",
+    "url": "/competitions/gemma-4-developer-agent/discussion/755318",
+    "postDate": "2026-11-03T08:01:12.780613300Z",
+    "authorName": "TheFusionCube",
+    "authorUrl": "https://www.kaggle.com/thefusioncube",
+    "votes": -1,
+    "commentCount": 2,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>I can literally submit a completely new entry and my old one still won't be finished. </p>"
+  },
+  "comments": [
+    {
+      "id": 3549368,
+      "authorName": "Nir Aberman",
+      "postDate": "2026-11-03T12:48:58.697Z",
+      "content": "<p>every submission of mine for the past 2 weeks have been for 18-28h until a score</p>"
+    },
+    {
+      "id": 3549308,
+      "authorName": "Prathamesh7x",
+      "postDate": "2026-11-03T10:56:11.180Z",
+      "content": "<p>Hey even I'm going through a similar problem. It's been like 25 hours since submission and it's still going on.</p>"
+    }
+  ],
+  "next_page_token": ""
+}

@@ -1,0 +1,10 @@
+model_size,budget,sample,reasoning_tokens,content_tokens,completion_tokens,finish
+12b,none,0,1434,897,2336,stop
+12b,none,1,4093,0,4096,length
+12b,none,2,1627,883,2515,stop
+12b,64,0,62,864,931,stop
+12b,64,1,62,847,914,stop
+12b,64,2,62,870,937,stop
+12b,512,0,510,752,1267,stop
+12b,512,1,510,878,1393,stop
+12b,512,2,510,796,1311,stop

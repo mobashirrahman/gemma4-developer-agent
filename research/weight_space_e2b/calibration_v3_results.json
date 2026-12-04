@@ -1,0 +1,331 @@
+{
+  "collected_at": "2026-11-05T04:36:02.468486+00:00",
+  "raw_path": "/scratch/mdra00001/gemma4-devagent/outputs/weight_space_e2b/calibration_v3/weight_space_e2b",
+  "stage_summary": {
+    "stage": "complete",
+    "seconds": 1181.741420897,
+    "inference_runs": 3,
+    "corrective_candidates_evaluated": 0,
+    "note": "Calibration/transport only. Candidate and held-out comparisons are separate gated stages."
+  },
+  "failure": null,
+  "fixed_task_mask": [
+    "rich_2725",
+    "rich_3278"
+  ],
+  "baseline": {
+    "attempted": 2,
+    "resolved": 0,
+    "infrastructure_errors": 0,
+    "resolution_rate": 0.0,
+    "scope": "Retrospective calibration panel, not held-out SWE resolution"
+  },
+  "primary_comparison": {
+    "comparison": "unchanged E2B versus edited E2B",
+    "complete": false,
+    "fixed_tasks": 2,
+    "pairs": [],
+    "missing_pairs": [
+      [
+        "rich_2725",
+        3407
+      ],
+      [
+        "rich_3278",
+        3407
+      ]
+    ],
+    "infrastructure_pairs": [],
+    "paired_wins": 0,
+    "paired_losses": 0,
+    "unchanged_resolution": null,
+    "edited_resolution": null,
+    "absolute_difference_pp": null,
+    "descriptive_complete_pairs": 0,
+    "exact_sign_p_unclustered_descriptive": null,
+    "repositories": [],
+    "repository_mean_difference_95pct_hoeffding_pp": null,
+    "uncertainty_note": "Repository bound assumes independent sampled repositories; retrospective selection limits generalization. Few repositories give an uninformative interval."
+  },
+  "records": [
+    {
+      "kind": "controls",
+      "arm": "gold",
+      "task_id": "rich_2725",
+      "repo": "Textualize/rich",
+      "recorded_at": "2026-11-05T04:18:34.807970+00:00",
+      "session_elapsed_seconds": 173.612703,
+      "resolved": true,
+      "test_exit_code": 0,
+      "duration_seconds": 4.169958564000012,
+      "tool_calls": 0,
+      "total_llm_calls": 0,
+      "error": null,
+      "trace_json_path": null,
+      "patch_chars": 1009
+    },
+    {
+      "kind": "controls",
+      "arm": "empty",
+      "task_id": "rich_2725",
+      "repo": "Textualize/rich",
+      "recorded_at": "2026-11-05T04:18:37.265626+00:00",
+      "session_elapsed_seconds": 176.0703611,
+      "resolved": false,
+      "test_exit_code": 1,
+      "duration_seconds": 2.4302499820000776,
+      "tool_calls": 0,
+      "total_llm_calls": 0,
+      "error": null,
+      "trace_json_path": null,
+      "patch_chars": 0
+    },
+    {
+      "kind": "controls",
+      "arm": "gold",
+      "task_id": "rich_3278",
+      "repo": "Textualize/rich",
+      "recorded_at": "2026-11-05T04:18:41.722729+00:00",
+      "session_elapsed_seconds": 180.52746064199994,
+      "resolved": true,
+      "test_exit_code": 0,
+      "duration_seconds": 4.429857111999922,
+      "tool_calls": 0,
+      "total_llm_calls": 0,
+      "error": null,
+      "trace_json_path": null,
+      "patch_chars": 176
+    },
+    {
+      "kind": "controls",
+      "arm": "empty",
+      "task_id": "rich_3278",
+      "repo": "Textualize/rich",
+      "recorded_at": "2026-11-05T04:18:44.133637+00:00",
+      "session_elapsed_seconds": 182.93837207299998,
+      "resolved": false,
+      "test_exit_code": 1,
+      "duration_seconds": 2.382506078000006,
+      "tool_calls": 0,
+      "total_llm_calls": 0,
+      "error": null,
+      "trace_json_path": null,
+      "patch_chars": 0
+    },
+    {
+      "kind": "inference",
+      "arm": "unchanged",
+      "task_id": "rich_2725",
+      "repo": "Textualize/rich",
+      "recorded_at": "2026-11-05T04:24:44.584481+00:00",
+      "session_elapsed_seconds": 543.3892153639999,
+      "resolved": false,
+      "test_exit_code": 1,
+      "duration_seconds": 38.47405996000009,
+      "tool_calls": 6,
+      "total_llm_calls": 8,
+      "error": null,
+      "trace_json_path": null,
+      "patch_chars": 611,
+      "phase1_seconds_including_task_setup": 35.96225835700011,
+      "seed": 3407,
+      "infrastructure_error": false,
+      "metrics": {
+        "tool_calls": 7,
+        "consecutive_duplicate_calls": 1,
+        "tool_status_counts": {
+          "ok": 7
+        },
+        "longest_failed_edit_streak": 0,
+        "first_acknowledged_edit_call": 5,
+        "first_acknowledged_edit_seconds": 25.64295721054077,
+        "first_successful_source_edit_seconds": null,
+        "duplicate_text_8gram_fraction": 0.050535987748851485,
+        "reasoning_token_exhaustion": null,
+        "observed_generation_limit_notifications": 0,
+        "reasoning_tokens": null,
+        "prompt_tokens": 71315,
+        "completion_tokens": 3239
+      }
+    },
+    {
+      "kind": "inference",
+      "arm": "unchanged",
+      "task_id": "rich_3278",
+      "repo": "Textualize/rich",
+      "recorded_at": "2026-11-05T04:25:35.306108+00:00",
+      "session_elapsed_seconds": 594.1108429839999,
+      "resolved": false,
+      "test_exit_code": 1,
+      "duration_seconds": 50.68893950300003,
+      "tool_calls": 6,
+      "total_llm_calls": 8,
+      "error": null,
+      "trace_json_path": null,
+      "patch_chars": 5744,
+      "phase1_seconds_including_task_setup": 47.74269432599999,
+      "seed": 3407,
+      "infrastructure_error": false,
+      "metrics": {
+        "tool_calls": 7,
+        "consecutive_duplicate_calls": 0,
+        "tool_status_counts": {
+          "ok": 4,
+          "error": 3
+        },
+        "longest_failed_edit_streak": 2,
+        "first_acknowledged_edit_call": 5,
+        "first_acknowledged_edit_seconds": 30.97513246536255,
+        "first_successful_source_edit_seconds": null,
+        "duplicate_text_8gram_fraction": 0.04182754182754178,
+        "reasoning_token_exhaustion": null,
+        "observed_generation_limit_notifications": 0,
+        "reasoning_tokens": null,
+        "prompt_tokens": 75232,
+        "completion_tokens": 4400
+      }
+    },
+    {
+      "kind": "inference",
+      "arm": "zero",
+      "task_id": "rich_2725",
+      "repo": "Textualize/rich",
+      "recorded_at": "2026-11-05T04:35:17.001890+00:00",
+      "session_elapsed_seconds": 1175.806623081,
+      "resolved": false,
+      "test_exit_code": 1,
+      "duration_seconds": 299.68277227199997,
+      "tool_calls": 12,
+      "total_llm_calls": 18,
+      "error": null,
+      "trace_json_path": null,
+      "patch_chars": 5446,
+      "phase1_seconds_including_task_setup": 298.00511238599984,
+      "seed": 3407,
+      "infrastructure_error": false,
+      "metrics": {
+        "tool_calls": 16,
+        "consecutive_duplicate_calls": 1,
+        "tool_status_counts": {
+          "ok": 10,
+          "missing_argument": 3,
+          "error": 3
+        },
+        "longest_failed_edit_streak": 1,
+        "first_acknowledged_edit_call": 11,
+        "first_acknowledged_edit_seconds": 260.1247978210449,
+        "first_successful_source_edit_seconds": null,
+        "duplicate_text_8gram_fraction": 0.750150823063001,
+        "reasoning_token_exhaustion": null,
+        "observed_generation_limit_notifications": 1,
+        "reasoning_tokens": null,
+        "prompt_tokens": 209947,
+        "completion_tokens": 23585
+      }
+    }
+  ],
+  "official_effective_module_operation_verified": false,
+  "adapter_probes": {
+    "zero_vs_base": [
+      {
+        "tokens_identical": true,
+        "first_top20_common": 20,
+        "first_top20_max_abs_logprob_difference": 0.0,
+        "first_top20_sets_identical": true
+      },
+      {
+        "tokens_identical": true,
+        "first_top20_common": 20,
+        "first_top20_max_abs_logprob_difference": 0.0,
+        "first_top20_sets_identical": true
+      },
+      {
+        "tokens_identical": true,
+        "first_top20_common": 20,
+        "first_top20_max_abs_logprob_difference": 0.0,
+        "first_top20_sets_identical": true
+      }
+    ],
+    "transport_vs_base": [
+      {
+        "tokens_identical": true,
+        "first_top20_common": 18,
+        "first_top20_max_abs_logprob_difference": 0.2497258186340332,
+        "first_top20_sets_identical": false
+      },
+      {
+        "tokens_identical": true,
+        "first_top20_common": 19,
+        "first_top20_max_abs_logprob_difference": 0.12500858306884766,
+        "first_top20_sets_identical": false
+      },
+      {
+        "tokens_identical": true,
+        "first_top20_common": 20,
+        "first_top20_max_abs_logprob_difference": 0.12521839141845703,
+        "first_top20_sets_identical": true
+      }
+    ],
+    "base_after_switching": [
+      {
+        "tokens_identical": true,
+        "first_top20_common": 20,
+        "first_top20_max_abs_logprob_difference": 0.0,
+        "first_top20_sets_identical": true
+      },
+      {
+        "tokens_identical": true,
+        "first_top20_common": 20,
+        "first_top20_max_abs_logprob_difference": 0.0,
+        "first_top20_sets_identical": true
+      },
+      {
+        "tokens_identical": true,
+        "first_top20_common": 20,
+        "first_top20_max_abs_logprob_difference": 0.0,
+        "first_top20_sets_identical": true
+      }
+    ],
+    "zero_after_switching": [
+      {
+        "tokens_identical": true,
+        "first_top20_common": 20,
+        "first_top20_max_abs_logprob_difference": 0.0,
+        "first_top20_sets_identical": true
+      },
+      {
+        "tokens_identical": true,
+        "first_top20_common": 20,
+        "first_top20_max_abs_logprob_difference": 0.0,
+        "first_top20_sets_identical": true
+      },
+      {
+        "tokens_identical": true,
+        "first_top20_common": 20,
+        "first_top20_max_abs_logprob_difference": 0.0,
+        "first_top20_sets_identical": true
+      }
+    ],
+    "base_without_vs_with_lora": [
+      {
+        "tokens_identical": true,
+        "first_top20_common": 18,
+        "first_top20_max_abs_logprob_difference": 0.18643951416015625,
+        "first_top20_sets_identical": false
+      },
+      {
+        "tokens_identical": true,
+        "first_top20_common": 19,
+        "first_top20_max_abs_logprob_difference": 0.12502384185791016,
+        "first_top20_sets_identical": false
+      },
+      {
+        "tokens_identical": true,
+        "first_top20_common": 20,
+        "first_top20_max_abs_logprob_difference": 0.1246938705444336,
+        "first_top20_sets_identical": true
+      }
+    ],
+    "scope": "Synthetic transport only; full effective-operation audit still required for a candidate"
+  }
+}

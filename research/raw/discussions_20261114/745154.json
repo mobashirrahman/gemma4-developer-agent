@@ -1,0 +1,15 @@
+{
+  "topic": {
+    "id": 745154,
+    "title": "Adapters / LoRA",
+    "url": "/competitions/gemma-4-developer-agent/discussion/745154",
+    "postDate": "2026-10-02T14:36:21.055483300Z",
+    "authorName": "tammamalasha",
+    "authorUrl": "https://www.kaggle.com/tammamalasha",
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Are adapters placed in the adapters/ directory definitely loaded and applied to the Gemma 4 checkpoint during official evaluation?\nIf yes, are there any restrictions on adapter architecture, rank, size, or training method?</p>"
+  },
+  "comments": [],
+  "next_page_token": ""
+}

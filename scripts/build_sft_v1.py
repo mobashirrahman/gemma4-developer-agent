@@ -6,9 +6,11 @@ Output: data/sft/v1/{train.jsonl, manifest.json}. One JSONL row per <=8K-token w
   messages        the window's messages (reasoning_content / tool_calls as rendered)
 Training re-tokenises `text` with the 31B tokenizer using offset mappings, so no token ids are baked in here.
 
-Mask policy: model turns only; tool responses masked; the model-turn header and the `<|channel>thought\n` opener of
-continuation units (supplied by the generation prompt at serving time) masked; the `<|tool_response>` opener token after
-a tool call is trained (it is the stop token the model must emit). Units whose tool call was rejected/malformed are masked.
+Mask policy: model turns only; tool responses and the model-turn header masked.
+The model must generate `<|channel>thought\n` after tool responses, so this
+continuation opener is supervised. The `<|tool_response>` opener after a tool
+call is trained (it is the stop token the model must emit). Rejected/malformed
+assistant units remain masked.
 """
 import argparse
 import collections
@@ -62,11 +64,11 @@ def train_spans(text, messages, masked_units):
     """Character spans with loss. `masked_units`: set of assistant-message indices (into `messages`) to mask."""
     assistants = [i for i, m in enumerate(messages) if m['role'] == 'assistant']
     # expected response-block count for each tool-calling assistant message
-    spans, a_ptr, first_in_turn = [], 0, True
+    spans, a_ptr = [], 0
     for turn in MODEL_TURN.finditer(text):
         body0, body1 = turn.start(1), turn.end(1)
         turn_end = turn.end()
-        pos, first_in_turn = body0, True
+        pos = body0
         body = text[body0:body1]
         blocks = [(body0 + m.start(), body0 + m.end()) for m in TOOL_RESPONSE.finditer(body)]
         # consume assistant messages of this turn in order
@@ -96,13 +98,10 @@ def train_spans(text, messages, masked_units):
                 next_pos = turn_end
             if idx not in masked_units:
                 s = seg_start
-                if text.startswith(THOUGHT_OPEN, s) and not first_in_turn:
-                    s += len(THOUGHT_OPEN)  # supplied by generation prompt after a tool response
                 if s < seg_end:
                     spans.append([s, seg_end])
                 if keep_opener:
                     spans.append(list(keep_opener))
-            first_in_turn = False
             pos = next_pos
             if not msg.get('tool_calls') or pos >= body1:
                 break

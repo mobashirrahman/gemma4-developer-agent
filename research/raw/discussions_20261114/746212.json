@@ -1,0 +1,15 @@
+{
+  "topic": {
+    "id": 746212,
+    "title": "Clarification on wheelhouse v28 dependency conflicts",
+    "url": "/competitions/gemma-4-developer-agent/discussion/746212",
+    "postDate": "2026-10-06T13:06:28.193901200Z",
+    "authorName": "Itan Ruiz",
+    "authorUrl": "https://www.kaggle.com/itanruiz",
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Hi Kaggle team, Hi <a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a> . Could you please clarify how the current Gemma 4 Developer Agent Wheelhouse v28 is intended to be installed in the scoring environment?</p>\n<p>Specifically:</p>\n<p>Is it installed as a delta over the Kaggle base environment, rather than as a standalone environment?</p>\n<p>Are its wheels installed with dependency resolution disabled (for example, --no-deps)?</p>\n<p>Are packages such as FastAPI and Starlette expected to come from the base environment?</p>\n<p>Is the current public wheelhouse sufficient to reproduce the serving environment, or are additional base-image dependencies/pins applied during scoring?</p>\n<p>I want to make sure local validation follows the intended scoring setup without introducing arbitrary dependency changes.</p>\n<p>Thanks!</p>"
+  },
+  "comments": [],
+  "next_page_token": ""
+}

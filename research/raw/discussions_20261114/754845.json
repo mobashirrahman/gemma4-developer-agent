@@ -1,0 +1,24 @@
+{
+  "topic": {
+    "id": 754845,
+    "title": "Submission pending for 29+ hours",
+    "url": "/competitions/gemma-4-developer-agent/discussion/754845",
+    "postDate": "2026-11-02T01:13:13.730749800Z",
+    "authorName": "Akanksha Pathak",
+    "authorUrl": "https://www.kaggle.com/akanksha2804",
+    "votes": 1,
+    "commentCount": 1,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Hi,</p>\n<p>My submission from ref 57849011 has been Pending for about 29 hours, with no score or error. My config should finish in about 10–11 hours. Earlier submissions were scored within 12–14 hours.</p>\n<p>Is the scoring queue delayed, or could something be wrong with this submission? Since only one submission can be pending at a time, it’s blocking my next one.</p>\n<p>Thanks!</p>"
+  },
+  "comments": [
+    {
+      "id": 3548749,
+      "authorName": "Akanksha Pathak",
+      "postDate": "2026-11-02T18:20:03.720Z",
+      "content": "<p>It got submitted in the end. But, do we have an expected time in which these submissions are supposed to get graded?</p>"
+    }
+  ],
+  "next_page_token": ""
+}

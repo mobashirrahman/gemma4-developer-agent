@@ -1,0 +1,45 @@
+{
+  "topic": {
+    "id": 749200,
+    "title": "Constantly facing \"Notebook threw Exception\"",
+    "url": "/competitions/gemma-4-developer-agent/discussion/749200",
+    "postDate": "2026-10-14T09:26:37.271512500Z",
+    "authorName": "Muhammad Ayan",
+    "authorUrl": "https://www.kaggle.com/nerdayan",
+    "votes": 1,
+    "commentCount": 4,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p><a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a> <a href=\"/kagglestaff\" target=\"_blank\">@kagglestaff</a> <a href=\"/elanlearns\" target=\"_blank\">@elanlearns</a> <a href=\"/herbison\" target=\"_blank\">@herbison</a> II am repeatedly encountering a 'Notebook Threw Exception' error, despite the fact that I have not submitted any notebooks. My submission consists entirely of a submission.zip file containing only configuration files, prompts, and skills, none of which should trigger an execution error. Additionally, I re-ran a previously successful and scored notebook, and it is now throwing an exception as well. I have been unable to progress for almost the past five days due to this issue. I would appreciate your assistance in resolving this. </p>\n<p><img src=\"https://www.googleapis.com/download/storage/v1/b/kaggle-forum-message-attachments/o/inbox%2F37104463%2F0642af7a7a2dd0f83226da5b0945ed27%2FScreenshot%202026-10-14%20135335.png?generation=1791968805573771&amp;alt=media\" alt=\"\"></p>"
+  },
+  "comments": [
+    {
+      "id": 3538603,
+      "authorName": "Ryan Holbrook",
+      "postDate": "2026-10-14T15:05:41.637Z",
+      "content": "<p>Hi <a href=\"/nerdayan\" target=\"_blank\">@nerdayan</a>,</p>\n<p>It looks like your submission is failing because the zip contains a Python bytecode cache file (<code>.pyc</code>), which are not files accepted by the scorer.</p>\n<p>I apologize for the confusing error message. We'll work on improving these. The \"Notebook threw Exception\" error you're seeing is from the scoring script, which runs in a Kaggle notebook. It was the scoring script that threw the exception when it encountered the <code>.pyc</code> file.</p>",
+      "votes": 1,
+      "replies": [
+        {
+          "id": 3538606,
+          "authorName": "Muhammad Ayan",
+          "postDate": "2026-10-14T15:09:04.560Z",
+          "content": "<p>Thanks!!! really appreciate your clarification. </p>"
+        }
+      ]
+    },
+    {
+      "id": 3538490,
+      "authorName": "Ahmad Hassan",
+      "postDate": "2026-10-14T10:30:33.113Z",
+      "content": "<p>I am also facing the same situation.</p>"
+    },
+    {
+      "id": 3538476,
+      "authorName": "degen",
+      "postDate": "2026-10-14T09:50:13.303Z",
+      "content": "<p>Hi, I got the same issue here sadly :( \n<img src=\"https://www.googleapis.com/download/storage/v1/b/kaggle-forum-message-attachments/o/inbox%2F17180946%2F11b705377c748d3c2163cc3d74b19266%2FScreenshot%202026-10-14%20at%2011.48.58.png?generation=1791971384640609&amp;alt=media\" alt=\"\"> </p>"
+    }
+  ],
+  "next_page_token": ""
+}

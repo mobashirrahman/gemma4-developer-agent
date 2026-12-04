@@ -1,0 +1,25 @@
+{
+  "topic": {
+    "id": 756622,
+    "title": "How to get started with the solution development of this hackathon problem",
+    "url": "/competitions/gemma-4-developer-agent/discussion/756622",
+    "postDate": "2026-11-06T22:20:40.315212Z",
+    "authorName": "Soumyadip_007",
+    "authorUrl": "https://www.kaggle.com/soumyadip007",
+    "votes": 1,
+    "commentCount": 1,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>So far I have gone through the basic theory and problem statement of the hackathon and the notebooks present in the Code section of this hackathon . I unable to figure out what to do with the codes and data that has been provided to us in the competition. I want some direction and advice on how to get started and play with the data provided for getting better understanding of what is going on . Please someone give me sone advice and direction on what to do , how to run the dockerfile for this competition. </p>"
+  },
+  "comments": [
+    {
+      "id": 3551314,
+      "authorName": "Murugesan Narayanaswamy",
+      "postDate": "2026-11-07T02:34:48.840Z",
+      "content": "<p>This is the simplest kaggle competition ever if you go by what is required for submission: you just need to submit at the minimum 4 files consisting of agent yaml, prompt md and configuration yamls!! If your solution involves LoRA training, you need to submit your trained LoRA adapter.</p>\n<p>Take the best public scoring notebook and look at the output submission.zip and create a notebook that can modify these files and submit after going through the best voted public notebooks</p>\n<p>If you believe that gemma 4 has got all intelligence to fix github issues when assisted with agent framework orchestration, skills and instructions (like me!) and that no LoRA training is required, then you have to go beyond a single system.md and use agents. However, the max  public score as of today is from simple sysetm.md - i.e. from just four md files!</p>\n<p>As of now, it is not possible to use sequential agents - unless otherwise you find a solution to manage the compaction problem and context window length issues. To my knowledge, there is no public notebook that uses these agents with score that competes with singe prompt. You can however also use agent_tools as given in starter notebook.</p>\n<p>The submission notebook MUST solve ALL of the around 120 tasks in 12 hours. If it takes more than 12 hours, then you score zero. This has significantly altered the nature of this competition challenge. Competition hosts intially were willing to score whatever completed intstead of binary scoring either 0 or all tasks. However, due to issues in handling private datasets, this option was ruled out. Hence, the challenge is NOT JUST building complex agent frameworks but MANAGING time. The average tiime per task is around 6 mins max to prevent notebook timeout. However, there are significant tasks that require more than 8 minutes. This is why simple system.md scores over agent orchestration defeating some important objectives of this competition. If you can manage to create a agent framework that can take max time cap of 8 minutes, then you can compete with plain system.md</p>\n<p>Another serious challenge is inherent weakness intool usage by gemma (may be LoRA can solve this, am not sure). The edit_file tool malfunctions which you need to resolve.  Similarly, there are several issues that lead to exhausting time cap per task (surprisingly, this does not manifest in single system.md! 😀). These issues have to be isolated and resolved. I think the reason some notebooks score differently when re-submitted ( a 0.22 scored notebook might score 0.13 if resubmitted as per some kagglers) is not because LLM's intrinsic non-detereministic nature but whether these tool issues manifest or not in that run - if you have not solved those issues, then you need to depend on luck!😀 (But I have also seen many non-tool issue cases where the agent simply spends time thinking, re-executing commands etc., all of which are difficult to isolate and solve)</p>\n<p>My efforts to use 2-3 agents were not successful. Nor the efforts to skip the tasks.</p>\n<p>This competition would have offered more scope for insights and solutions for small models like gemma 4 if the time management is not such a major issue, this is my opinion and conclusion</p>\n<p>(Note: The tasks dataset has some isues - not all tasks pass even golden patch - only 114 of  129 are valid - the issue is elaborately analyzed and insights are available in public notebooks)</p>",
+      "votes": 1
+    }
+  ],
+  "next_page_token": ""
+}

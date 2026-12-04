@@ -1,0 +1,16 @@
+{
+  "topic": {
+    "id": 744589,
+    "title": "is the harness compatible with TPU build ?",
+    "url": "/competitions/gemma-4-developer-agent/discussion/744589",
+    "postDate": "2026-09-30T12:25:27.615568600Z",
+    "authorName": "Yashashwani Dixit",
+    "authorUrl": "https://www.kaggle.com/yashashwanidixit",
+    "votes": 1,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>since the free tier 2*t4 GPUs are not good memory and architecture wise , I was thinking to use TPUs to run the harness , does the harness support tpu jax ?</p>"
+  },
+  "comments": [],
+  "next_page_token": ""
+}

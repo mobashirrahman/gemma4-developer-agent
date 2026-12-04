@@ -1,0 +1,73 @@
+{
+  "topic": {
+    "id": 743007,
+    "title": "Welcome to the Gemma 4 Developer Agent Competition",
+    "url": "/competitions/gemma-4-developer-agent/discussion/743007",
+    "postDate": "2026-09-24T15:59:36.202976300Z",
+    "authorName": "Elan Markowitz",
+    "authorUrl": "https://www.kaggle.com/elanlearns",
+    "votes": 10,
+    "commentCount": 9,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Hello Kagglers,</p>\n<p>Today’s most capable software engineering agents rely on massive, closed-source models running in the cloud, leaving advanced autonomous development tools out of reach for many developers.</p>\n<p>With Gemma 4, we want to change that.</p>\n<p>Our challenge to you is to push the boundaries of open-source models and post-train Gemma 4 into an autonomous coding agent capable of navigating real-world repositories and reliably resolving software engineering tasks on consumer-grade hardware. To help you get started, we’ve provided a <a href=\"https://www.kaggle.com/competitions/gemma-4-developer-agent/data?select=sample_submission\" target=\"_blank\">starter submission</a>, <a href=\"https://www.kaggle.com/competitions/gemma-4-developer-agent/data?select=tasks.jsonl\" target=\"_blank\">development tasks</a>, and a corresponding dataset of structured <a href=\"https://www.kaggle.com/competitions/gemma-4-developer-agent/data?select=graphs\" target=\"_blank\">code graphs</a> with <a href=\"https://www.kaggle.com/competitions/gemma-4-developer-agent/data?select=embeddings\" target=\"_blank\">pre-computed embeddings</a> for repository-level retrieval.</p>\n<p>Whether you explore parameter-efficient fine-tuning, novel reinforcement learning approaches, or graph-based code reasoning, we want to see how far you can take local, open models. </p>\n<p>We can't wait to see the agents you build and the solutions you invent!</p>\n<p>Google Research and The Gemma Team</p>"
+  },
+  "comments": [
+    {
+      "id": 3529562,
+      "authorName": "RISHAV KUMAR",
+      "postDate": "2026-09-28T14:08:15.187Z",
+      "content": "<p>L4 ×4 session is queued for very long time. </p>",
+      "votes": 1,
+      "replies": [
+        {
+          "id": 3533516,
+          "authorName": "Francis Joseph",
+          "postDate": "2026-10-06T09:32:55.437Z",
+          "content": "<p>yea dude like its painfully slow</p>"
+        }
+      ]
+    },
+    {
+      "id": 3533648,
+      "authorName": "Aryan Gupta",
+      "postDate": "2026-10-06T14:58:18.043Z",
+      "content": "<p>Excited to participate in this challenge! We've been experimenting with an AST-based semantic skeletonization pipeline to overcome the 32k context bottleneck on massive SWE-bench repositories\n(compressing structural token footprints by ~95% while preserving full class hierarchies and function\nsignatures).\nCombining this with a 3-agent hierarchical triad (Scout, Synthesizer, Sandbox Verifier) running across 4x NVIDIA L4 GPUs via vLLM has shown great promise for surgical unified diff patches. Looking forward to\nlearning from the community's approaches! Best of luck to everyone.</p>"
+    },
+    {
+      "id": 3532984,
+      "authorName": "Ragesh Thangaraj",
+      "postDate": "2026-10-05T08:01:38.097Z",
+      "content": "<p>here i have a doubt that can we make agents work in parallel to solve tasks so we can increase time for solving each task and eval_config.yaml has no concurrency key so we can implement it as we what or you will decide it </p>"
+    },
+    {
+      "id": 3528874,
+      "authorName": "Satyam Vishwakarma",
+      "postDate": "2026-09-26T18:37:56.727Z",
+      "content": "<p>Good skills </p>"
+    },
+    {
+      "id": 3528756,
+      "authorName": "sheko",
+      "postDate": "2026-09-26T12:18:26.770Z",
+      "content": "<p>it's the best choice for deepmind to let developers to show their skills</p>"
+    },
+    {
+      "id": 3527784,
+      "authorName": "Surajgod",
+      "postDate": "2026-09-24T18:02:39.927Z",
+      "content": "<p>Or post train model with api and that can be implemented for better accuracy   </p>"
+    },
+    {
+      "id": 3527783,
+      "authorName": "Surajgod",
+      "postDate": "2026-09-24T18:01:53.037Z",
+      "content": "<p>Train gama offline?</p>"
+    },
+    {
+      "id": 3529290,
+      "postDate": "2026-09-27T21:01:10.700Z"
+    }
+  ],
+  "next_page_token": ""
+}

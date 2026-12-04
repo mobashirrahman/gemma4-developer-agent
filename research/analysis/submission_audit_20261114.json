@@ -1,0 +1,198 @@
+[
+  {
+    "variant": "rich_patchsmith022",
+    "sha256": "369bcce2e0013799a21270ca5ab368bdb621d8ec9cf0a27cc7d4a8e6cfe1a34a",
+    "bytes": 8721,
+    "files": [
+      "LICENSE.txt",
+      "NOTICE.txt",
+      "agent.yaml",
+      "configs/sampling.yaml",
+      "eval_config.yaml",
+      "prompts/system.md"
+    ],
+    "models": [
+      "gemma-4-31b-it-qat-w4a16-ct"
+    ],
+    "tools": [
+      "edit_file",
+      "get_status",
+      "read_file",
+      "run_command",
+      "submit_patch",
+      "write_file"
+    ],
+    "eval_config": "evaluation:\n  timeout_seconds: 60\n  max_tool_calls: 28\n  max_time_minutes: 8\n  max_turns: 80",
+    "max_output_tokens": "8192",
+    "prompt_chars": 4892,
+    "compile": [
+      "patchsmith",
+      [
+        "gemma-4-31b-it-qat-w4a16-ct"
+      ]
+    ]
+  },
+  {
+    "variant": "rich_patchsmith16k",
+    "sha256": "927e4104f04dcc212421df590a3190bb1675e536f1543192850c970f916ebb31",
+    "bytes": 8723,
+    "files": [
+      "LICENSE.txt",
+      "NOTICE.txt",
+      "agent.yaml",
+      "configs/sampling.yaml",
+      "eval_config.yaml",
+      "prompts/system.md"
+    ],
+    "models": [
+      "gemma-4-31b-it-qat-w4a16-ct"
+    ],
+    "tools": [
+      "edit_file",
+      "get_status",
+      "read_file",
+      "run_command",
+      "submit_patch",
+      "write_file"
+    ],
+    "eval_config": "evaluation:\n  timeout_seconds: 60\n  max_tool_calls: 28\n  max_time_minutes: 8\n  max_turns: 80",
+    "max_output_tokens": "16384",
+    "prompt_chars": 4892,
+    "compile": [
+      "patchsmith",
+      [
+        "gemma-4-31b-it-qat-w4a16-ct"
+      ]
+    ]
+  },
+  {
+    "variant": "rich_patchsmith60_6min",
+    "sha256": "eb1d10b46f98cad13d3392c9ced544ab69bcd372d4cd8909b9948310f432f0ef",
+    "bytes": 3108,
+    "files": [
+      "agent.yaml",
+      "configs/sampling.yaml",
+      "eval_config.yaml",
+      "prompts/system.md"
+    ],
+    "models": [
+      "gemma-4-31b-it-qat-w4a16-ct"
+    ],
+    "tools": [
+      "edit_file",
+      "get_status",
+      "read_file",
+      "run_command",
+      "submit_patch",
+      "write_file"
+    ],
+    "eval_config": "evaluation:\n  timeout_seconds: 60\n  max_tool_calls: 28\n  max_time_minutes: 6\n  max_turns: 80",
+    "max_output_tokens": "8192",
+    "prompt_chars": 4892,
+    "compile": [
+      "patchsmith",
+      [
+        "gemma-4-31b-it-qat-w4a16-ct"
+      ]
+    ]
+  },
+  {
+    "variant": "rich_patchsmith60_7min",
+    "sha256": "80e4be25a76e0fd59ef0c609a909b4c6c47fbef710a2e226aeb4eca514d08342",
+    "bytes": 3108,
+    "files": [
+      "agent.yaml",
+      "configs/sampling.yaml",
+      "eval_config.yaml",
+      "prompts/system.md"
+    ],
+    "models": [
+      "gemma-4-31b-it-qat-w4a16-ct"
+    ],
+    "tools": [
+      "edit_file",
+      "get_status",
+      "read_file",
+      "run_command",
+      "submit_patch",
+      "write_file"
+    ],
+    "eval_config": "evaluation:\n  timeout_seconds: 60\n  max_tool_calls: 28\n  max_time_minutes: 7\n  max_turns: 80",
+    "max_output_tokens": "8192",
+    "prompt_chars": 4892,
+    "compile": [
+      "patchsmith",
+      [
+        "gemma-4-31b-it-qat-w4a16-ct"
+      ]
+    ]
+  },
+  {
+    "variant": "rich_search_agent",
+    "sha256": "e03bd47739be3c8b9e648c3347664aa441dd89aa2b1e3a27733f0725c7c870b1",
+    "bytes": 4382,
+    "files": [
+      "agent.yaml",
+      "configs/sampling.yaml",
+      "eval_config.yaml",
+      "prompts/search_agent.md",
+      "prompts/system.md",
+      "sub_agents/search_agent.yaml"
+    ],
+    "models": [
+      "gemma-4-31b-it-qat-w4a16-ct"
+    ],
+    "tools": [
+      "agent_tool",
+      "edit_file",
+      "get_status",
+      "read_file",
+      "run_command",
+      "submit_patch",
+      "write_file"
+    ],
+    "eval_config": "evaluation:\n  timeout_seconds: 60\n  max_tool_calls: 28\n  max_time_minutes: 8\n  max_turns: 80",
+    "max_output_tokens": "8192",
+    "prompt_chars": 5306,
+    "compile": [
+      "patchsmith",
+      [
+        "gemma-4-31b-it-qat-w4a16-ct"
+      ]
+    ]
+  },
+  {
+    "variant": "rich_headroom16k",
+    "sha256": "0d8768509029b6de7a395f466077d58e868a9cafb4b19882a6bde0f26f62d8cf",
+    "bytes": 3033,
+    "files": [
+      "agent.yaml",
+      "configs/sampling.yaml",
+      "eval_config.yaml",
+      "prompts/system.md"
+    ],
+    "models": [
+      "gemma-4-31b-it-qat-w4a16-ct"
+    ],
+    "tools": [
+      "edit_file",
+      "get_code_neighbors",
+      "get_code_subgraph",
+      "get_status",
+      "read_file",
+      "run_command",
+      "search_similar_code",
+      "submit_patch",
+      "write_file"
+    ],
+    "eval_config": "evaluation:\n  timeout_seconds: 240\n  max_tool_calls: 28\n  max_time_minutes: 8\n  max_turns: 80",
+    "max_output_tokens": "16384",
+    "prompt_chars": 4677,
+    "compile": [
+      "swe_agent",
+      [
+        "gemma-4-31b-it-qat-w4a16-ct"
+      ]
+    ]
+  }
+]

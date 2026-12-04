@@ -1,0 +1,20 @@
+model,arm_x,arm_y,contrast,pairs_with_order_in_both,excluded_no_order,both_old_first,both_new_first,x_old_y_new,x_new_y_old,sign_test_p_two_sided
+falcon10b,A,B,"declared order vs stock Jinja2, single turn (primary)",98,2,97,0,1,0,1
+falcon10b,A,G,"declared order vs sorted declaration, order-only text, single turn",98,2,98,0,0,0,1
+falcon10b,A,A2,same text twice (noise),97,3,97,0,0,0,1
+falcon10b,E,D,"history, nothing sorted vs declaration sorted",97,3,97,0,0,0,1
+falcon10b,E,C,"history, nothing sorted vs past call sorted",97,3,0,0,97,0,1.26e-29
+falcon10b,E,F,"history, nothing sorted vs both sorted",97,3,0,0,97,0,1.26e-29
+falcon10b,C,D,"history, past call sorted vs declaration sorted",97,3,0,0,0,97,1.26e-29
+hermes8b,A,B,"declared order vs stock Jinja2, single turn (primary)",91,9,91,0,0,0,1
+hermes8b,A,A2,same text twice (noise),91,9,91,0,0,0,1
+hermes8b,E,D,"history, nothing sorted vs declaration sorted",95,5,95,0,0,0,1
+hermes8b,E,C,"history, nothing sorted vs past call sorted",94,6,5,0,89,0,3.23e-27
+hermes8b,E,F,"history, nothing sorted vs both sorted",93,7,3,0,90,0,1.62e-27
+hermes8b,C,D,"history, past call sorted vs declaration sorted",94,6,5,0,0,89,3.23e-27
+qwen7b,A,B,"declared order vs stock Jinja2, single turn (primary)",100,0,0,0,100,0,1.58e-30
+qwen7b,A,A2,same text twice (noise),100,0,100,0,0,0,1
+qwen7b,E,D,"history, nothing sorted vs declaration sorted",90,10,90,0,0,0,1
+qwen7b,E,C,"history, nothing sorted vs past call sorted",77,23,0,0,77,0,1.32e-23
+qwen7b,E,F,"history, nothing sorted vs both sorted",87,13,0,0,87,0,1.29e-26
+qwen7b,C,D,"history, past call sorted vs declaration sorted",77,23,0,0,0,77,1.32e-23

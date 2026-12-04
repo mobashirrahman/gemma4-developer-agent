@@ -1,0 +1,47 @@
+{
+  "topic": {
+    "id": 743353,
+    "title": "Not able to download data",
+    "url": "/competitions/gemma-4-developer-agent/discussion/743353",
+    "postDate": "2026-09-25T18:09:46.200681200Z",
+    "authorName": "Ayush Thakur",
+    "authorUrl": "https://www.kaggle.com/ayuraj",
+    "votes": 1,
+    "commentCount": 4,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Running <code>kaggle competitions download -c gemma-4-developer-agent</code> gives me <code>404 Client Error: Not Found for url: https://api.kaggle.com/v1/competitions.CompetitionApiService/DownloadDataFiles</code>. The same is true when I used </p>\n<pre><code>import kagglehub; path = kagglehub.competition_download('gemma-4-developer-agent')\n</code></pre>\n<p>Is this known?</p>"
+  },
+  "comments": [
+    {
+      "id": 3528271,
+      "authorName": "Ryan Holbrook",
+      "postDate": "2026-09-25T18:25:56.137Z",
+      "content": "<p>Broken from the Data page, too. I will try re-uploading the dataset. Thanks for the heads up.</p>",
+      "replies": [
+        {
+          "id": 3528272,
+          "authorName": "Penguin",
+          "postDate": "2026-09-25T18:28:24.183Z",
+          "content": "<p>Hi Ryan, is it possible to get RTX PRO 6000 gpus instead of L4x4?</p>",
+          "replies": [
+            {
+              "id": 3528277,
+              "authorName": "Ryan Holbrook",
+              "postDate": "2026-09-25T18:34:51.520Z",
+              "content": "<p>That's unlikely, unfortunately.</p>"
+            }
+          ]
+        },
+        {
+          "id": 3537884,
+          "authorName": "icfoer",
+          "postDate": "2026-10-13T08:28:35.323Z",
+          "content": "<p>Still broken</p>",
+          "votes": 1
+        }
+      ]
+    }
+  ],
+  "next_page_token": ""
+}

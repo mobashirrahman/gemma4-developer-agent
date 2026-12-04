@@ -1,0 +1,16 @@
+[Unit]
+Description=Gemma 4 automatic submission queue
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/scratch/mdra00001/gemma4-devagent
+ExecStart=/scratch/mdra00001/gemma4-devagent/.venv/bin/python /scratch/mdra00001/gemma4-devagent/scripts/submission_queue.py --daemon --poll-seconds 300
+Restart=always
+RestartSec=60
+StandardOutput=append:/scratch/mdra00001/gemma4-devagent/outputs/submission_queue/daemon.log
+StandardError=append:/scratch/mdra00001/gemma4-devagent/outputs/submission_queue/daemon.log
+
+[Install]
+WantedBy=default.target

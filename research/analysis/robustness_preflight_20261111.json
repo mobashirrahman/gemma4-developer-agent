@@ -1,0 +1,12 @@
+{
+  "checks": {
+    "notebook_schema_and_all_code_ast": "pass",
+    "agent_compile_baseline_localization_uncapped": "pass",
+    "real_harness_uncapped_calls_and_turns_none": "pass",
+    "real_harness_uncapped_time_six_minutes": "pass",
+    "ranker_parity_on_12_snapshots": "pass",
+    "per_task_pygments_pins_match_controls": "pass"
+  },
+  "inference_runs": 0,
+  "limits": "GPU notebook full environment and end-to-end execution remain unverified; all12 controls gate model startup."
+}

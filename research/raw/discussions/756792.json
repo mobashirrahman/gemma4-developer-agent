@@ -1,0 +1,38 @@
+{
+  "topic": {
+    "id": 756792,
+    "title": "Are hand-constructed LoRA adapters acceptable (weight edit from activation analysis, not gradient descent)?",
+    "url": "/competitions/gemma-4-developer-agent/discussion/756792",
+    "postDate": "2026-11-07T16:17:29.205435900Z",
+    "authorName": "Refresh2k",
+    "authorUrl": "https://www.kaggle.com/refresh2k",
+    "votes": 4,
+    "commentCount": 3,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Are hand-constructed LoRA adapters acceptable — e.g., an adapter that expresses a targeted weight edit derived from activation analysis, rather than one produced by gradient-descent fine-tuning? The adapter would be a standard PEFT LoRA adapter in the sanctioned format.</p>"
+  },
+  "comments": [
+    {
+      "id": 3552653,
+      "authorName": "John K",
+      "postDate": "2026-11-10T03:01:21.147Z",
+      "content": "<p>I would not burn a scored run on it until a host says yes in the thread. If the file is a normal PEFT LoRA in the sanctioned format and it loads in the allowed runtime, it is probably fine on engineering grounds, but a hand-edited adapter from activations is exactly the kind of edge case that is cheaper to clear in writing than to argue about after the fact.</p>",
+      "votes": -3
+    },
+    {
+      "id": 3551876,
+      "authorName": "Jean-Claude Paquin",
+      "postDate": "2026-11-08T14:20:21.287Z",
+      "content": "<p>As long as it loads, why would it matter? Would likely be a strong contender for the paper track</p>",
+      "votes": 1
+    },
+    {
+      "id": 3552300,
+      "authorName": "amn",
+      "postDate": "2026-11-09T14:45:40.207Z",
+      "content": "<p>weight-space programming?</p>"
+    }
+  ],
+  "next_page_token": ""
+}

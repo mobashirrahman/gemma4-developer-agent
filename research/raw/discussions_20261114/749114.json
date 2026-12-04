@@ -1,0 +1,16 @@
+{
+  "topic": {
+    "id": 749114,
+    "title": "Question on the public Docker grading path: wheel selection for older base commits",
+    "url": "/competitions/gemma-4-developer-agent/discussion/749114",
+    "postDate": "2026-10-14T00:55:57.440602300Z",
+    "authorName": "Sylvite",
+    "authorUrl": "https://www.kaggle.com/sylvite",
+    "votes": 1,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Rebuilding the public setup (Dockerfile.public + wheels/ + swegemma’s Docker path) and grading a public fastapi task’s gold patch, the wheel injection picks the newest starlette in wheels/ (1.6.0). At the task’s base commit, FastAPI() then fails with Router.<strong>init</strong>() got an unexpected keyword argument 'on_startup'. Does the scorer pin per-task dependency versions (or use prebuilt per-task images), or is the newest-version selection what the scorer actually uses? Asking mainly to understand how well local grading matches the scorer.  <a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a> </p>"
+  },
+  "comments": [],
+  "next_page_token": ""
+}

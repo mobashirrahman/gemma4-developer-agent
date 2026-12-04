@@ -1,0 +1,23 @@
+{
+  "topic": {
+    "id": 746219,
+    "title": "Max sampling/eval configs folks have been able to use",
+    "url": "/competitions/gemma-4-developer-agent/discussion/746219",
+    "postDate": "2026-10-06T13:42:29.778739800Z",
+    "authorName": "Ayush Thakur",
+    "authorUrl": "https://www.kaggle.com/ayuraj",
+    "commentCount": 1,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Over the last few days I have tried unsuccessful submissions -- they all timed out. I am wondering what configs were able to make successful submissions?</p>\n<p>For instance my last unsuccessful submission was using:</p>\n<pre><code>evaluation:\n  timeout_seconds: 300\n  max_tool_calls: 50\n  max_time_minutes: 60\n  max_turns: 80\n</code></pre>\n<pre><code>temperature: 0.2\ntop_p: 0.95\nmax_output_tokens: 8192\nthinking_config:\n  thinking_budget: 4096\n  include_thoughts: true\n</code></pre>"
+  },
+  "comments": [
+    {
+      "id": 3533639,
+      "authorName": "RISHAV KUMAR",
+      "postDate": "2026-10-06T14:43:45.200Z",
+      "content": "<p>max_time_minutes: 60\n60 minutes per task is too much try 5-10 others are fine</p>"
+    }
+  ],
+  "next_page_token": ""
+}

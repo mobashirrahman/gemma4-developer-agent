@@ -1,0 +1,49 @@
+{
+  "topic": {
+    "id": 753973,
+    "title": "[BUG REPORT] tool parser can loop forever on an array tool argument, freezing the inference server for the rest of the run",
+    "url": "/competitions/gemma-4-developer-agent/discussion/753973",
+    "postDate": "2026-10-29T23:20:44.660663900Z",
+    "authorName": "haji bolot",
+    "authorUrl": "https://www.kaggle.com/daiado",
+    "votes": 9,
+    "commentCount": 5,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p><strong>Environment</strong>: the competition wheelhouse's vllm 0.19.1 (vllm/tool_parsers/gemma4_tool_parser.py), served with --tool-call-parser gemma4 and the default non-streaming chat path. The client is adk_submission's LiteLlm, with no explicit timeout.</p>\n<p><strong>Trigger</strong>: the model emits a tool call where an ARRAY argument holds an element that is not wrapped in Gemma's &lt;|\"|&gt; string delimiter, and that element contains ]. For example args:[\"Fix list[str] handling\"] (JSON-style quotes instead of &lt;|\"|&gt;).</p>\n<p><strong>Root cause:</strong> in <code>_parse_gemma4_array</code> (lines 271–278, the \"bare value\" branch), the scan stops at the first <code>]</code> inside the element. On the next pass, <code>i</code> still points at that <code>]</code>. The branch consumes nothing, appends an empty item, and the <code>while i &lt; n</code> loop never advances. This runs synchronously on the API server's event loop, so every later request also stalls. The server then ignores <code>SIGTERM</code>.</p>\n<p><strong>Minimal repro (no GPU; the functions copied from the wheel, run with a step limit)</strong>: </p>\n<pre><code>from vllm.tool_parsers.gemma4_tool_parser import _parse_gemma4_args\n_parse_gemma4_args('args:[&lt;|\"|&gt;Fix list[str] handling&lt;|\"|&gt;]')  # returns {'args': ['Fix list[str] handling']}\n_parse_gemma4_args('args:[\"Fix list[str] handling\"]')          # never returns\n</code></pre>\n<p><strong>Impact in a scoring run</strong>:</p>\n<ul>\n<li>Every later task's first LLM request hangs until the per-task agent clock (max_time_minutes) cancels it.</li>\n<li>The client's 600 s read timeout is longer than typical per-task clocks, so retries never fire.</li>\n<li>So every remaining task scores 0, and the run can exceed its total time limit.</li>\n<li>We saw one occurrence in a validation run: 3 consecutive tasks with 0 LLM calls and 480 s each, after a task whose issue text contained Json[list[str]].</li>\n</ul>"
+  },
+  "comments": [
+    {
+      "id": 3551862,
+      "authorName": "Mikhil Shetty",
+      "postDate": "2026-11-08T13:35:51.110Z",
+      "content": "<p>any update on this ? this is impacting our work</p>"
+    },
+    {
+      "id": 3550415,
+      "authorName": "MarchFederico",
+      "postDate": "2026-11-05T08:21:01.133Z",
+      "content": "<p><a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a> Adding evidence from real runs to this report, and a request for a decision.</p>\n<p><strong>Same parser:</strong> our local <code>gemma4_tool_parser.py</code> from vLLM 0.19.1 has the SHA-256 posted in 745138 (<code>682b2152…</code>).</p>\n<p><strong>Real runs:</strong> we had two server freezes during local evaluation with the competition's vLLM version, in roughly 830 tasks with agents that use <code>run_skill_script</code>. One API process reached 26.7 GB before it was OOM-killed. The in-flight output wasn't captured, so we can't prove these exact inputs caused them, but the symptoms match this report.</p>\n<p><strong>Reproduced in a subprocess with a timeout (never returns):</strong></p>\n<pre><code>args:[\"Optional[int]\"]\nargs:[\"run\",\"x = a[0]\"]\nx:[a&lt;|\"|&gt;]\nargs:[[&lt;|\"|&gt;Optional[&lt;|\"|&gt;]]\nargs:[[&lt;|\"|&gt;x]&lt;|\"|&gt;,&lt;|\"|&gt;y&lt;|\"|&gt;]]\n</code></pre>\n<p><strong>Why it matters:</strong> the parser runs inside the API server, so as this thread describes, one such call can stall every later task in a scoring run. A valid agent could lose much of its score to a single malformed call, for reasons unrelated to how well it solves tasks.</p>\n<p><strong>The fix is small:</strong> vLLM fixed the loop upstream in <a href=\"https://github.com/vllm-project/vllm/pull/41991\" target=\"_blank\">#41991</a>, merged 8 May, by stopping when the parser makes no progress. We tried a similar guard locally, along with skipping strings in the nested-array scan, and all of the strings above returned normally.</p>\n<p><strong>Our request:</strong> could the hosts say whether the scorer will get this guard, or whether it stays as it is? Either answer helps, because teams need to know if they should remove array-argument tools before the deadline.</p>",
+      "votes": 2
+    },
+    {
+      "id": 3552034,
+      "authorName": "shtirmann",
+      "postDate": "2026-11-09T01:17:28.957Z",
+      "content": "<p>facing same issues</p>"
+    },
+    {
+      "id": 3550466,
+      "authorName": "cc",
+      "postDate": "2026-11-05T11:19:57.463Z",
+      "content": "<p>I've encountered this issue twice.</p>"
+    },
+    {
+      "id": 3546916,
+      "authorName": "haji bolot",
+      "postDate": "2026-10-29T23:31:13.237Z",
+      "content": "<p><a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a> can you take a look at this when you have time? thanks!</p>"
+    }
+  ],
+  "next_page_token": ""
+}

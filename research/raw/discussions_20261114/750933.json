@@ -1,0 +1,16 @@
+{
+  "topic": {
+    "id": 750933,
+    "title": "Day 1 of doing this competition on 4090 ",
+    "url": "/competitions/gemma-4-developer-agent/discussion/750933",
+    "postDate": "2026-10-20T07:04:28.582168100Z",
+    "authorName": "Egor Tkachenko",
+    "authorUrl": "https://www.kaggle.com/egortkachenko",
+    "votes": -1,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>I write some things on twitter. So I have to post it here too because of private sharing. Sorry. </p>\n<p>spent today on SFT, broader evals, and trace analysis. the agent is making more edits, but we haven’t measured a gain in solved tasks. </p>\n<p>some patches touch the wrong code; others only address part of the requirement. </p>\n<p>next: \ntest whether providing the relevant code helps, so we can separate search failures from repair failures before spending more GPU hours.</p>\n<p><a href=\"https://x.com/mistyotter_ai?s=11&amp;t=xCz7au8ZFmpaLtriqpSBkQ\" target=\"_blank\">https://x.com/mistyotter_ai?s=11&amp;t=xCz7au8ZFmpaLtriqpSBkQ</a></p>"
+  },
+  "comments": [],
+  "next_page_token": ""
+}

@@ -1,0 +1,30 @@
+{
+ "compiled_agent": "swe_agent",
+ "models": [
+  "gemma-4-e4b-it-qat-w4a16-ct"
+ ],
+ "compiler": "adk-submission 0.2.13",
+ "google_adk": "1.36.1",
+ "scope": "Official schema/compiler with placeholder host tools; no model inference or score measured",
+ "adapters": {
+  "all": {
+   "rank": 16,
+   "bytes": 69839888,
+   "format": "safetensors"
+  }
+ },
+ "bundle": "agents/e4b_testloop_shell_lora_all",
+ "adapter_source": "outputs/e4b/lora/t1/all",
+ "files": [
+  "adapters/all/adapter_config.json",
+  "adapters/all/adapter_model.safetensors",
+  "agent.yaml",
+  "configs/sampling.yaml",
+  "eval_config.yaml",
+  "prompts/system.md"
+ ],
+ "sha256": "bac25bfdd7d30174d0a8035d59620218d48b3908294c2124c5c890dd452f0a7b",
+ "bytes": 54924732,
+ "unpacked_bytes": 69845184,
+ "max_time_minutes": 5
+}

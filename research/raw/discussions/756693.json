@@ -1,0 +1,16 @@
+{
+  "topic": {
+    "id": 756693,
+    "title": "Team merger: which score does the merged Team carry?",
+    "url": "/competitions/gemma-4-developer-agent/discussion/756693",
+    "postDate": "2026-11-07T06:53:07.933069Z",
+    "authorName": "tianchan11",
+    "authorUrl": "https://www.kaggle.com/tianchan11",
+    "votes": -2,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Quick rules question before the Team Merger Deadline (2026-11-25).</p>\n<p>Section 5 of the competition rules says team mergers are allowed and that the combined Team must have a total submission count within the allowed maximum. But it does not say what the merged Team's leaderboard entry will be.</p>\n<p>Could someone from Kaggle confirm:</p>\n<ol>\n<li>After two Teams merge, does the merged Team carry the <strong>best</strong> score among the two Teams' submissions, or the most recent one, or something else?</li>\n<li>Does the merged Team's daily submission allowance reset to the standard per-day limit on the day the merge completes?</li>\n<li>If the two Teams are on different score bands on the leaderboard, is the merged entry placed using the better of the two?</li>\n</ol>\n<p>I'm a solo participant and would like to know this before making an irreversible merge. Thanks a lot.</p>"
+  },
+  "comments": [],
+  "next_page_token": ""
+}

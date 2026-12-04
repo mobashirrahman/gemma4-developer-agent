@@ -1,0 +1,23 @@
+{
+  "topic": {
+    "id": 746502,
+    "title": "How far did you get with prompts and config alone, before fine-tuning?",
+    "url": "/competitions/gemma-4-developer-agent/discussion/746502",
+    "postDate": "2026-10-07T10:43:50.217035300Z",
+    "authorName": "Syed Taha",
+    "authorUrl": "https://www.kaggle.com/syedtahaluvsai",
+    "commentCount": 1,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Curious where people think the ceiling is without post-training. With prompt and budget changes only (no adapters), we've been stuck at about 0.12 on the public LB across several variants.</p>\n<p>For those who've tried both:</p>\n<ul>\n<li>What was your best score from prompt/config only (no LoRA)?</li>\n<li>Did fine-tuning give a clear jump over that, and roughly how much?</li>\n<li>Or did you find that budget and pace (tool-call limits, time caps, forcing early edits) mattered more than anything else?</li>\n</ul>\n<p>Even rough numbers would help others decide when it's worth moving to post-training. Thanks!</p>"
+  },
+  "comments": [
+    {
+      "id": 3534662,
+      "authorName": "shanecandoit",
+      "postDate": "2026-10-07T21:51:52.550Z",
+      "content": "<p>I found some good details here: <a href=\"https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/746250\" target=\"_blank\">https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/746250</a>\nI found also that you have to tell it how to use some tools. Saying \"dont X\" will often make X more likely to happen, quotes and newlines for example.</p>"
+    }
+  ],
+  "next_page_token": ""
+}

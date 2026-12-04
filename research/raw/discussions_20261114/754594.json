@@ -1,0 +1,16 @@
+{
+  "topic": {
+    "id": 754594,
+    "title": "Clarification: Are model adaptation methods other than LoRA allowed?",
+    "url": "/competitions/gemma-4-developer-agent/discussion/754594",
+    "postDate": "2026-10-31T17:18:14.274571600Z",
+    "authorName": "yu11yu",
+    "authorUrl": "https://www.kaggle.com/yu11yu",
+    "votes": 1,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Could the organizers clarify whether submissions support any of the following?</p>\n<ol>\n<li>Full fine-tuned checkpoints of an allowed Gemma 4 model.</li>\n<li>Checkpoints with LoRA weights merged into the base model.</li>\n<li>Other PEFT methods, such as DoRA, IA³, or prefix tuning.</li>\n</ol>\n<p>Or must all weight adaptations be submitted exclusively as PEFT LoRA adapters applied to the organizer-provided base model?</p>\n<p>The submission tree mentions “LoRA adapters or model weights,” while the detailed instructions describe only LoRA adapters. Please clarify both competition eligibility and scoring-harness support.</p>"
+  },
+  "comments": [],
+  "next_page_token": ""
+}

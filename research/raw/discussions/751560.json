@@ -1,0 +1,16 @@
+{
+  "topic": {
+    "id": 751560,
+    "title": "Request: let skill scripts reach the code-graph data",
+    "url": "/competitions/gemma-4-developer-agent/discussion/751560",
+    "postDate": "2026-10-22T01:16:43.894279200Z",
+    "authorName": "Alan Chen",
+    "authorUrl": "https://www.kaggle.com/pondspiffy",
+    "votes": 1,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Hi <a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a> and team,</p>\n<p>Custom tools go in skill scripts (#743573), but those run in the air-gapped sandbox, while <code>search_similar_code</code>, <code>get_code_neighbors</code> and <code>get_code_subgraph</code> run on the host against <code>graphs/</code> and <code>embeddings/</code>, which the sandbox doesn't get (HARNESS_README §4, §6.3). The model can call the graph tools; nothing it writes can.</p>\n<p>Letting code compose tools is now a standard feature of production agent harnesses, and it would answer a good share of the tool-feature requests on this forum: edge direction, filters, output size, name resolution (#744577, #745731) all become things a participant writes for themselves.</p>\n<p>Could either of these be supported?</p>\n<ol>\n<li>Mount the task's graph <code>.json</code> and embedding <code>.npz</code> read-only in the sandbox, at a documented path or env var. Data only, no host code reachable.</li>\n<li>Let skill scripts call the declared graph tools, budget-gated like the model's calls.</li>\n</ol>\n<p>The graph can be rebuilt from the workspace; the embeddings can't (#748801).</p>\n<p>Thanks!</p>"
+  },
+  "comments": [],
+  "next_page_token": ""
+}

@@ -1,0 +1,15 @@
+{
+  "topic": {
+    "id": 747118,
+    "title": "local agent",
+    "url": "/competitions/gemma-4-developer-agent/discussion/747118",
+    "postDate": "2026-10-08T06:27:01.491288500Z",
+    "authorName": "THEODOROS ISLAMIDIS",
+    "authorUrl": "https://www.kaggle.com/tislamidis",
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Hi everyone again, i would like to know if anyone has figured out a way to build the agent locally, with a smaller model of course. I feel like the hours we get on kaggle are not enough even though i have colab pro.</p>"
+  },
+  "comments": [],
+  "next_page_token": ""
+}

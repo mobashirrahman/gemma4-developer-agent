@@ -1,0 +1,16 @@
+{
+  "topic": {
+    "id": 752671,
+    "title": "Check your agent config locally before you submit",
+    "url": "/competitions/gemma-4-developer-agent/discussion/752671",
+    "postDate": "2026-10-25T20:53:07.504638100Z",
+    "authorName": "Zbigniew Kirchner",
+    "authorUrl": "https://www.kaggle.com/zbigniewkirchner",
+    "votes": 4,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>With one submission per day and noise of about ±2 tasks, it is hard to tell whether a config change helps. My notebook runs two versions of an agent on the same public tasks, with the same model, harness and budgets as a submission. It grades the patches in a scorer-like sandbox (gold patches pass on 127 of 129 tasks) and shows the results task by task.</p>\n<p><strong>Example:</strong> in Budget-Fit (verracodeguacas, Apache 2.0) I set <code>thinking_budget</code> to 0 and compared both versions twice on 12 tasks:</p>\n<table>\n<thead>\n<tr>\n<th></th>\n<th>thinking on</th>\n<th>thinking off</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>run 1</td>\n<td>3/12, 309 s</td>\n<td>3/12, 93 s</td>\n</tr>\n<tr>\n<td>run 2</td>\n<td>3/12, 276 s</td>\n<td>4/12, 104 s</td>\n</tr>\n</tbody>\n</table>\n<p>Without thinking the agent is ~3 times faster, but there is no visible difference in the score. On all 129 tasks thinking wins 48 to 23 (Ayush Thakur's run), but on 12 tasks that is less than the noise. The notebook shows the effect on time right away; for the score, it is worth trusting only large differences.</p>\n<p><strong>Usage:</strong> GPU L4 ×4, bundle A and bundle B with your change, run all. 12 tasks for two agents take about 1.5 to 2 hours.</p>\n<p>Notebook: <a href=\"https://www.kaggle.com/code/zbigniewkirchner/gemma-4-agent-run-your-agent-locally\" target=\"_blank\">https://www.kaggle.com/code/zbigniewkirchner/gemma-4-agent-run-your-agent-locally</a></p>"
+  },
+  "comments": [],
+  "next_page_token": ""
+}

@@ -1,0 +1,21 @@
+{
+  "id": "dheerajpiduru/gemma-4-e4b-what-moved-the-score-and-what-didn-t",
+  "id_no": 144267253,
+  "title": "Gemma 4 E4B: what moved the score and what didn't",
+  "code_file": "gemma-4-e4b-what-moved-the-score-and-what-didn-t.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "keywords": [],
+  "dataset_sources": [],
+  "kernel_sources": [],
+  "competition_sources": [
+    "gemma-4-developer-agent"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:0717e81990be591f8c5f98f033d29ab23e9ffde057e5b3a6bd4371f93969e962",
+  "machine_shape": "None"
+}

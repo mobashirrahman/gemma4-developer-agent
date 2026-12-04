@@ -1,43 +1,105 @@
-# Gemma 4 Developer Agent workspace
+# Gemma 4 Developer Agent — Kaggle 2026 archive
 
-The first leaderboard submission is **57085975**, submitted October 11, 2026. It is the exact, credited Budget-Fit single-agent archive; its SHA-256 matches the independently published reference. It is scored: **public 0.18**, matching the independently reported result for this archive. On the 15 October leaderboard refresh two teams led at 0.24 with a large 0.18 field; our row was around 213th of 400+ listed teams. Two prompt-only probes followed: **57220391** (public SuperAgent protocol) scored **0.10**, and **57253584** (optimized prompt v2) scored **0.15**; neither beat the baseline.
+This is the complete workspace from our entry in Kaggle's
+[Gemma 4 Developer Agent](https://www.kaggle.com/competitions/gemma-4-developer-agent)
+competition (October–December 2026).
 
-- [Private CPU packaging notebook](https://www.kaggle.com/code/mdmobashirrahman/gemma-4-budget-fit-baseline)
-- [Latest status update, 15 October](docs/status_update_20261015.md)
-- [Forum scan and next-move assessment, 20 October](docs/discussion_scan_20261020.md)
-- [Competition analysis and experiment recommendations](docs/competition_analysis.md)
-- [Hardware and training assessment](docs/hardware.md)
-- [Development and evaluation instructions](docs/runbook.md)
-- [Recommended first submission](submissions/budget_fit/submission.zip)
-- [Compiler validation and archive identity](submissions/budget_fit/validation.json)
+**The task:** build an offline coding agent, using Google ADK and a quantized
+Gemma 4 model, that fixes real GitHub issues in FastAPI, httpx, rich and requests.
+Hidden tests check each fix. The score is the fraction of tasks fully resolved.
 
-## Ready to use
+## Final result
 
-```bash
-source .venv/bin/activate
-python scripts/check_status.py
-python scripts/analyze_data.py
-python scripts/build_submission.py
-```
+| | Score | Rank |
+|---|---:|---:|
+| Public leaderboard | **0.20** | 318 / 7,238 |
+| Private leaderboard (final) | **0.15** | 1,638 / 7,238 |
+| Winner (private) | 0.34 | 1 |
 
-`data/competition/` holds the complete public competition download: tasks, all snapshots, graphs, embeddings, dependency wheels, Docker/sandbox files and the sample submission. `data/wheelhouse/` contains the current official harness wheelhouse. [File verification](research/raw/data_verification.json) records completeness against Kaggle's API manifest; [wheel checksums](research/raw/wheelhouse_sha256.json) identify the downloaded harness build.
+The score that counted came from an exact reproduction of the public
+**Budget-Fit** agent (Gemma 4 31B, prompt and tool configuration only, no
+training). None of our modifications beat it on the leaderboard by more than
+the noise.
 
-`research/` contains all ten competition pages, 205 archived forum threads, three 100-notebook API listings, 18 downloaded notebook artifacts including training examples, model metadata and leaderboard snapshots. The data directory and credentials are excluded from Git.
+## Key findings
 
-Submission directories include:
+1. **The leaderboard is noisy.** We submitted the same archive three times and
+   got public scores of 0.18, 0.20 and 0.15, and private scores of 0.13, 0.15
+   and 0.15. Any difference below about 0.05 is not meaningful.
+2. **Prompt changes did not help.** We tried more than ten prompt and tool
+   variants (submit guards, repro discipline, time caps, community prompts).
+   They scored 0.10–0.17 public and 0.12–0.18 private, all within noise of the
+   baseline.
+3. **Training did not help at the scale we could afford.**
+   - 31B distillation pilot (DeepSeek teacher, 4.3M tokens): 1/4 tasks
+     resolved, the same as the base model.
+   - E2B weight edit: a gradient-free rank-1 LoRA that fixes a JSON
+     escaped-quote copying bug. It removed the bug (0% → 100% correct quotes),
+     but E2B still resolved 0/24 tasks either way.
+   - E4B LoRA (r16, trained on teacher trajectories): 30/300 vs 25/300 locally
+     (p = 0.33). It scored *lower* on the leaderboard (0.03 vs 0.06).
+4. **Local wins did not carry over to the leaderboard.** Our local E4B
+   panel solved 8–17% of tasks; the live leaderboard gave 3–6%.
+5. **The small model is far weaker.** The best E4B entry scored 0.06 public,
+   tied with about 490 teams on the small-model board, where the top score was
+   0.12.
 
-| Directory | Purpose | Score evidence |
-|---|---|---|
-| `agents/budget_fit/` | Exact reproduced public reference | Scored: submission 57085975 is 0.18 public (15 October) |
-| `agents/development/` | Shorter cap, localization and edit-recovery experiment | Unscored; compile-validated only |
-| `agents/edit_recovery/` | Matched baseline budgets with a focused edit protocol | Screen complete: tied 2/2 on the two valid tasks; faster on both; not promoted |
-| `agents/candidate_shortlist/` | CPU-tested file ranker and source import guidance | Compiled; model behavior unmeasured |
+## All submissions
 
-The separate `.venv-train/` environment and `configs/e2b_pilot.yaml` prepare a memory-constrained E2B experiment. No model fine-tuning or reinforcement learning has been run. Check [hardware.md](docs/hardware.md) before selecting a model or interpreting a memory minimum.
+| Date | Submission | Model | Public | Private |
+|---|---|---|---:|---:|
+| 10-11 | Budget-Fit baseline, exact public archive | 31B | 0.18 | 0.13 |
+| 10-15 | SuperAgent community prompt | 31B | 0.10 | 0.15 |
+| 10-16 | Optimized prompt v2 | 31B | 0.15 | 0.17 |
+| 10-20 | Baseline resubmit (noise check) | 31B | **0.20** | **0.15** ← final |
+| 10-21 | Shortlist sub-agent + skill script | 31B | — | — |
+| 11-05 | Submit guard | 31B | 0.15 | 0.12 |
+| 11-06 | v5: repro discipline, 12-min cap | 31B | — | — |
+| 11-07 | Budget-aware prompt + 3 guards | 31B | 0.15 | 0.12 |
+| 11-08 | Budget-aware prompt only (control) | 31B | 0.12 | 0.12 |
+| 11-11 | Robustness: no time deadlines | 31B | 0.15 | 0.13 |
+| 11-12 | Robustness: 300 s command timeout | 31B | 0.17 | 0.17 |
+| 11-13 | Baseline resubmit (noise check) | 31B | 0.15 | 0.15 |
+| 11-14 | Patchsmith 0.22 archive, exact copy | 31B | 0.17 | 0.13 |
+| 11-15 | Patchsmith, same archive re-run | 31B | 0.15 | 0.18 |
+| 11-23 | Patchsmith, 7-min cap | 31B | 0.13 | 0.12 |
+| 11-27 | Budget-Fit on E4B | E4B | 0.06 | 0.05 |
+| 11-28 | E4B + test loop + shell edits | E4B | 0.05 | 0.03 |
+| 11-29 | E4B + test loop + LoRA | E4B | 0.03 | 0.01 |
+| 12-02 | E4B + test loop | E4B | 0.06 | 0.05 |
 
-The October 11 organizer announcement permits 31B, 12B, E4B and E2B quantized variants. The downloaded overview and HARNESS_README still state 31B only; [the newer announcement](https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/748287) supersedes that restriction. One submission must still use one base variant throughout. Hosted 12B scoring currently fails for several teams (discussion 749259, 15 October), so 12B remains an experiment until that is fixed.
-## Research sprint
+"—" means the submission failed to score. Full descriptions and IDs:
+[`research/raw/final_submissions_20261204.csv`](research/raw/final_submissions_20261204.csv).
 
-The [12 October research report](docs/research_sprint_20261012.md) records the public-notebook review, our completed localization experiment, training-data audit, active Kaggle experiments, and quota plan through the 17 October reset. The [15 October status update](docs/status_update_20261015.md) records the scored submission, the completed paired screen and the new community findings. Run `make experiments-status` to collect completed experiment artifacts and paired results.
+## Repository layout
 
-Our CPU controls recovered four invalid `src/`-layout tasks by making tests import repository source, giving nine valid cases among ten screened tasks. The independent lexical benchmark reaches 68.8% top-five file recall on 128 eligible tasks; the 15 October ablations raise the deployed helper to 72.7% top-five and 85.9% top-ten. These are environment and retrieval results, not leaderboard scores.
+| Path | Contents |
+|---|---|
+| `agents/` | ADK agent source for every variant (prompts, tools, `agent.yaml`) |
+| `submissions/` | Built `submission.zip` archives, with SHA-256 checks and credits |
+| `scripts/` | Build, evaluation, submission-queue, teacher and SFT pipelines |
+| `notebooks/` | Kaggle and Colab notebooks for paired evals, LoRA training and weight edits |
+| `teacher/`, `benchmarks/`, `experiments/` | Teacher-trajectory generation, retrieval benchmarks, experiment configs |
+| `docs/` | Plans, run logs and reports (start with the list below) |
+| `research/` | Leaderboard snapshots, forum and public-notebook archive, analyses |
+
+Not included because of size or licensing: competition data, model weights,
+training outputs and virtual environments (`data/`, `models/`, `outputs/`,
+`.venv*`).
+
+### Reports worth reading
+
+- [Competition analysis](docs/competition_analysis.md): the rules, the task mix and the harness
+- [Rich-panel prompt results](docs/rich_panel_results.md)
+- [Distillation results](docs/distillation_results_20261105.md)
+- [E2B weight-edit report](docs/opus_weight_space_report.md) and [audit](docs/weight_space_e2b_report.md)
+- [E4B small-model log](docs/e4b_small_model_log.md)
+- [Deep analysis of top public notebooks](docs/top_notebooks_deep_analysis_20261114.md)
+- [Full workspace notes](docs/workspace_notes.md): the original running README
+
+## Credits
+
+Several of our submissions reproduce or build on public work. Budget-Fit is by
+verracodeguacas, Patchsmith by hanifnoerrofiq (0.22 variant from denpugovkin's
+Repair Lab), and the SuperAgent prompt by matterhorn3838. Each submission's `CREDITS.md` gives the
+exact source.

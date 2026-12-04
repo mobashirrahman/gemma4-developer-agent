@@ -1,0 +1,16 @@
+{
+  "topic": {
+    "id": 748227,
+    "title": "[10.0 Gold Resource] Gemma 4 TFD-Agentic Trajectories & SWE-bench Evaluation Suite",
+    "url": "/competitions/gemma-4-developer-agent/discussion/748227",
+    "postDate": "2026-10-11T06:51:31.115Z",
+    "authorName": "Raja Rajak",
+    "authorUrl": "https://www.kaggle.com/rajrajak99",
+    "votes": 1,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Hello Gemma Developers!</p>\n<p>Evaluating autonomous coding agents requires structured multi-turn action traces. We have published a dedicated benchmark dataset to assist teams developing and fine-tuning developer agents with Gemma 4:</p>\n<h3>🌟 Resource Highlights:</h3>\n<ul>\n<li><strong>Dataset:</strong> <a href=\"https://www.kaggle.com/datasets/rajrajak99/gemma-4-tfd-agentic-trajectories\" target=\"_blank\">Gemma 4 TFD Agentic Trajectories &amp; Benchmark</a></li>\n<li><strong>Usability Rating:</strong> 10.0 / 10.0 (Gold Tier Standard)</li>\n<li><strong>Contents:</strong> Multi-turn bug localization, test-feedback reproduction runs, and file graph navigation steps.</li>\n<li><strong>Companion Agent:</strong> <a href=\"https://www.kaggle.com/code/rajrajak99/tfd-agent-autonomous-swe-bench-resolution-with-ge\" target=\"_blank\">TFD-Agent SWE-bench Resolution Kernel</a></li>\n</ul>\n<p>Designed specifically for offline trajectory analysis and agentic alignment. Check out the dataset, download for your validation pipelines, and leave an upvote if it helps your experiments!</p>"
+  },
+  "comments": [],
+  "next_page_token": ""
+}

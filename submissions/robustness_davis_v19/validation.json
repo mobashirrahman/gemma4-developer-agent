@@ -1,0 +1,23 @@
+{
+  "compiled_agent": "swe_agent",
+  "models": [
+    "gemma-4-31b-it-qat-w4a16-ct"
+  ],
+  "compiler": "adk-submission 0.2.13",
+  "google_adk": "1.36.1",
+  "scope": "Official schema/compiler with placeholder host tools; no model inference or score measured",
+  "sha256": "f864c66b8d8e8d772c9e11712ddf1e806a8d7db5048fb8bdfcca6980a7704cdf",
+  "bytes": 2741,
+  "variant": "robustness_davis_v19",
+  "source": "agents/robustness_davis_v19",
+  "files": [
+    "agent.yaml",
+    "configs/sampling.yaml",
+    "eval_config.yaml",
+    "prompts/system.md"
+  ],
+  "public_score": null,
+  "inference_tested": false,
+  "experiment": "robustness_20261111",
+  "note": "Existing Davis v19 arm, six tools, 300s command timeout, 28 calls/8min."
+}

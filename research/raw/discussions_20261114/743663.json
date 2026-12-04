@@ -1,0 +1,33 @@
+{
+  "topic": {
+    "id": 743663,
+    "title": "How much of the submission runtime is excluded as patch validation?",
+    "url": "/competitions/gemma-4-developer-agent/discussion/743663",
+    "postDate": "2026-09-26T10:43:31.500948800Z",
+    "authorName": "Łukasz Wodniakowski",
+    "authorUrl": "https://www.kaggle.com/lwolwo",
+    "votes": 2,
+    "commentCount": 2,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>I understand that the runtime shown for a Kaggle submission is the total wall-clock time, while the 12-hour agent limit includes sandbox setup but excludes patch validation.<br>\nIs there any estimate of how much time patch validation typically takes across the full test set? I’m trying to understand roughly how much of the total submission runtime does not count toward the 12-hour limit, so I can estimate what total wall-clock runtime is still safe.</p>"
+  },
+  "comments": [
+    {
+      "id": 3528731,
+      "authorName": "Ryan Holbrook",
+      "postDate": "2026-09-26T11:24:41.307Z",
+      "content": "<p>IIRC, patch validation takes around two hours if a patch is submitted for every task. If no patch is submitted for a task, then validation is skipped and that task just scores 0. A \"no patch\" submission only takes about ten minutes.</p>",
+      "votes": 1,
+      "replies": [
+        {
+          "id": 3528734,
+          "authorName": "Łukasz Wodniakowski",
+          "postDate": "2026-09-26T11:29:27.233Z",
+          "content": "<p>Thanks, that’s very helpful!</p>"
+        }
+      ]
+    }
+  ],
+  "next_page_token": ""
+}

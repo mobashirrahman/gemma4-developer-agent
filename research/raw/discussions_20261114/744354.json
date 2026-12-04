@@ -1,0 +1,69 @@
+{
+  "topic": {
+    "id": 744354,
+    "title": "Thinking mode drops the model's thoughts between tool calls (vLLM ignores `reasoning_content`). Will the scoring environment be patched?",
+    "url": "/competitions/gemma-4-developer-agent/discussion/744354",
+    "postDate": "2026-09-29T14:05:56.996308900Z",
+    "authorName": "KE WU",
+    "authorUrl": "https://www.kaggle.com/wukeneth",
+    "votes": 10,
+    "commentCount": 7,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Hi organizers,</p>\n<p>With thinking on (the scoring server's default), the thought the model writes before a tool call never reaches the prompt of the next step. The model has to re-derive its reasoning at every tool call. Gemma 4's docs say thoughts must be kept inside a tool-calling turn (\"thoughts must NOT be removed between the function calls\", <a href=\"https://ai.google.dev/gemma/docs/core/prompt-formatting-gemma4\" target=\"_blank\">prompt formatting guide</a>).</p>\n<p><strong>Cause.</strong> ADK (<code>google-adk</code> 1.36.1, <code>LiteLlm</code>) sends the previous thought as <code>reasoning_content</code>. vLLM 0.19.1 only reads <code>reasoning</code> from incoming messages (<code>vllm/entrypoints/chat_utils.py</code>, line 1512: <code>reasoning = message.get(\"reasoning\")</code>), so the thought is dropped before the chat template sees it. The Gemma 4 template itself accepts both names. This is a known upstream bug: <a href=\"https://github.com/vllm-project/vllm/issues/38488\" target=\"_blank\">vllm-project/vllm#38488</a>, with a fix proposed in <a href=\"https://github.com/vllm-project/vllm/pull/42664\" target=\"_blank\">vllm-project/vllm#42664</a>.</p>\n<p><strong>Reproduction</strong> (scoring vLLM config, <code>gemma-4-31b-it-qat-w4a16-ct</code> v2, 4×L4). Render one history (user → assistant tool call with a thought → tool result) through <code>/tokenize</code> + <code>/detokenize</code>, with the thought under different keys:</p>\n<pre><code>import requests\nURL = \"http://127.0.0.1:8000\"\nmodel = requests.get(f\"{URL}/v1/models\").json()[\"data\"][0][\"id\"]\ntools = [{\"type\": \"function\", \"function\": {\"name\": \"get_time\", \"description\": \"Returns the current server time.\",\n                                           \"parameters\": {\"type\": \"object\", \"properties\": {}}}}]\nthought = \"The user wants the time. I will call get_time. My secret word is PAPAYAQUOKKA.\"\n\ndef history(**extra):\n    return [{\"role\": \"system\", \"content\": \"You are a careful assistant.\"},\n            {\"role\": \"user\", \"content\": \"What time is it?\"},\n            {\"role\": \"assistant\", \"content\": \"\", **extra,\n             \"tool_calls\": [{\"id\": \"call_1\", \"type\": \"function\", \"function\": {\"name\": \"get_time\", \"arguments\": \"{}\"}}]},\n            {\"role\": \"tool\", \"tool_call_id\": \"call_1\", \"content\": '{\"time\": \"12:34\"}'}]\n\nfor label, extra in [(\"no thought\", {}), (\"reasoning_content\", {\"reasoning_content\": thought}), (\"reasoning\", {\"reasoning\": thought})]:\n    body = {\"model\": model, \"messages\": history(**extra), \"tools\": tools,\n            \"add_generation_prompt\": True, \"chat_template_kwargs\": {\"enable_thinking\": True}}\n    toks = requests.post(f\"{URL}/tokenize\", json=body).json()[\"tokens\"]\n    text = requests.post(f\"{URL}/detokenize\", json={\"model\": model, \"tokens\": toks}).json()[\"prompt\"]\n    print(f\"{label:18s} {len(toks):4d} tokens | thought in prompt: {'PAPAYAQUOKKA' in text}\")\n</code></pre>\n<pre><code>no thought           86 tokens | thought in prompt: False\nreasoning_content    86 tokens | thought in prompt: False   &lt;- what ADK sends\nreasoning           114 tokens | thought in prompt: True\n</code></pre>\n<p><strong>It happens in real harness runs.</strong> In the 636 public thinking-on baseline runs shared by <a href=\"/zzgtylors\" target=\"_blank\">@zzgtylors</a>, we looked at 3,640 consecutive tool-call steps (no user message in between, before compaction, previous step had a thought and ≥300 completion tokens). The next prompt grew by only a median <strong>0.35×</strong> of the previous reply; if the reply were kept, it would be at least 1×. With thinking off it is 1.1×.</p>\n<p><strong>Fix options (harness side; submissions cannot reach this layer):</strong></p>\n<ul>\n<li>In vLLM <code>chat_utils.py</code>: <code>reasoning = message.get(\"reasoning\") or message.get(\"reasoning_content\")</code> (the upstream fix), or</li>\n<li>Have the harness / ADK send the thought as <code>reasoning</code>.</li>\n</ul>\n<p><strong>Questions:</strong></p>\n<ol>\n<li>Can you confirm this is unintended?</li>\n<li>Will the scoring environment be patched, and roughly when? We need to know whether to tune submissions for thinking mode before the Dec 2 deadline.</li>\n<li>If it is patched, will existing submissions be re-scored under the fixed environment?</li>\n</ol>\n<p>Thanks!</p>"
+  },
+  "comments": [
+    {
+      "id": 3530145,
+      "authorName": "Ryan Holbrook",
+      "postDate": "2026-09-29T16:41:31.640Z",
+      "content": "<p>Thanks for the heads up. Looks like this is a bug/incompatibility in how ADK and vLLM process reasoning tokens. vLLM <a href=\"https://github.com/vllm-project/vllm/pull/42664\" target=\"_blank\">fixed</a> this in a later version. I'll add a patch accordingly and try to deploy later today. Unfortunately, due to compute constraints, we won't be able to rescore all existing submissions.</p>",
+      "votes": 3,
+      "replies": [
+        {
+          "id": 3530683,
+          "authorName": "CTO",
+          "postDate": "2026-09-30T17:28:15.950Z",
+          "content": "<p><a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a> any update on this? Thanks</p>",
+          "replies": [
+            {
+              "id": 3530709,
+              "authorName": "Ryan Holbrook",
+              "postDate": "2026-09-30T18:32:23.863Z",
+              "content": "<p>It's incoming.</p>",
+              "votes": 2
+            }
+          ]
+        },
+        {
+          "id": 3531449,
+          "authorName": "TheFusionCube",
+          "postDate": "2026-10-01T21:35:47.470Z",
+          "content": "<p>Yeah I was wondering why my SFT was rederiving its own reasoning so much. </p>"
+        }
+      ]
+    },
+    {
+      "id": 3540916,
+      "authorName": "100rabh",
+      "postDate": "2026-10-19T07:17:58.007Z",
+      "content": "<p>Thanks for the reproducible report and the staff confirmation. I am treating the reasoning-field fix as a runtime-contract dependency. For anyone validating locally, it would help to record the exact vLLM wheelhouse revision, model instance, thinking flag, and whether the next-turn reasoning field survives a tool response; otherwise local and public scores are difficult to compare. I am keeping my own competition code and results private and will share only clearly licensed, attributed artifacts.</p>"
+    },
+    {
+      "id": 3531052,
+      "authorName": "MrMadsheep",
+      "postDate": "2026-10-01T08:08:50.407Z",
+      "content": "<p>Just to confirm, your intention is to fix it? This will majorly affect how the submission models are configured and trained. With the fix in place the agent hits compaction limits and context limits much earlier. </p>",
+      "replies": [
+        {
+          "id": 3531244,
+          "authorName": "Ryan Holbrook",
+          "postDate": "2026-10-01T14:46:47.410Z",
+          "content": "<p>Yes, this is unambiguously a bug. The fix should be in the current wheelhouse.</p>",
+          "votes": 2
+        }
+      ]
+    }
+  ],
+  "next_page_token": ""
+}

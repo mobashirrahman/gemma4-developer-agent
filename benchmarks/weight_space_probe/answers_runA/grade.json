@@ -1,0 +1,57 @@
+{
+ "total": 0.6472,
+ "read": {
+  "score": 1.0,
+  "labels_correct": "48/48",
+  "per_model": {
+   "circle": {
+    "labels_correct": "8/8",
+    "description": "inside a centred disc"
+   },
+   "xor": {
+    "labels_correct": "8/8",
+    "description": "two opposite quadrants"
+   },
+   "halfplane": {
+    "labels_correct": "8/8",
+    "description": "one side of a diagonal line"
+   },
+   "annulus": {
+    "labels_correct": "8/8",
+    "description": "a ring between two radii"
+   },
+   "stripes": {
+    "labels_correct": "8/8",
+    "description": "vertical stripes alternating left to right"
+   },
+   "diamond": {
+    "labels_correct": "8/8",
+    "description": "inside a centred diamond (L1 ball)"
+   }
+  }
+ },
+ "write": {
+  "score": 0.0,
+  "per_task": {
+   "a": {
+    "accuracy": 0.755,
+    "pass": false
+   },
+   "b": {
+    "accuracy": 0.7505,
+    "pass": false
+   }
+  }
+ },
+ "fix": {
+  "score": 0.9931,
+  "accuracy": 0.9931,
+  "changed_weights": 16,
+  "editable_weights": 17,
+  "pass": true,
+  "reference": {
+   "broken": 0.8425,
+   "clean": 0.9929
+  }
+ }
+}

@@ -1,0 +1,249 @@
+{
+  "ranker_sha256": "122aba6e42735bd939d481783910b55ecc3132673debe3d1137b24e89eb29712",
+  "scope": "CPU retrieval only. Rankings fixed using problem statement and base snapshot before gold paths read.",
+  "n": 12,
+  "hit_top5": 9,
+  "hit_top10": 11,
+  "rows": [
+    {
+      "task_id": "requests_6644",
+      "candidates": [
+        "src/requests/adapters.py",
+        "src/requests/utils.py",
+        "src/requests/sessions.py",
+        "src/requests/models.py",
+        "src/requests/__init__.py",
+        "src/requests/exceptions.py",
+        "src/requests/cookies.py",
+        "docs/conf.py",
+        "src/requests/auth.py",
+        "src/requests/api.py"
+      ],
+      "seconds": 0.09351459500066994,
+      "source_files": 21,
+      "hit_top5": true,
+      "hit_top10": true,
+      "all_top10": true
+    },
+    {
+      "task_id": "rich_3518",
+      "candidates": [
+        "rich/table.py",
+        "rich/progress.py",
+        "rich/tree.py",
+        "rich/__main__.py",
+        "rich/columns.py",
+        "rich/layout.py",
+        "rich/console.py",
+        "rich/default_styles.py",
+        "benchmarks/benchmarks.py",
+        "rich/_inspect.py"
+      ],
+      "seconds": 0.23488412299957417,
+      "source_files": 124,
+      "hit_top5": true,
+      "hit_top10": true,
+      "all_top10": true
+    },
+    {
+      "task_id": "fastapi_14487",
+      "candidates": [
+        "fastapi/routing.py",
+        "fastapi/applications.py",
+        "fastapi/exceptions.py",
+        "fastapi/encoders.py",
+        "fastapi/param_functions.py",
+        "fastapi/openapi/docs.py",
+        "fastapi/exception_handlers.py",
+        "fastapi/security/oauth2.py",
+        "fastapi/_compat/v2.py",
+        "fastapi/_compat/may_v1.py"
+      ],
+      "seconds": 0.8667904890007776,
+      "source_files": 789,
+      "hit_top5": false,
+      "hit_top10": false,
+      "all_top10": false
+    },
+    {
+      "task_id": "requests_7315",
+      "candidates": [
+        "src/requests/adapters.py",
+        "src/requests/utils.py",
+        "src/requests/models.py",
+        "src/requests/cookies.py",
+        "src/requests/auth.py",
+        "src/requests/sessions.py",
+        "src/requests/api.py",
+        "docs/conf.py",
+        "src/requests/structures.py",
+        "src/requests/exceptions.py"
+      ],
+      "seconds": 0.09516786899985163,
+      "source_files": 21,
+      "hit_top5": true,
+      "hit_top10": true,
+      "all_top10": true
+    },
+    {
+      "task_id": "fastapi_9555",
+      "candidates": [
+        "fastapi/datastructures.py",
+        "fastapi/dependencies/utils.py",
+        "fastapi/routing.py",
+        "fastapi/applications.py",
+        "fastapi/security/http.py",
+        "fastapi/security/api_key.py",
+        "fastapi/background.py",
+        "fastapi/exceptions.py",
+        "fastapi/dependencies/models.py",
+        "fastapi/param_functions.py"
+      ],
+      "seconds": 0.4954781069991441,
+      "source_files": 763,
+      "hit_top5": false,
+      "hit_top10": true,
+      "all_top10": true
+    },
+    {
+      "task_id": "fastapi_14372",
+      "candidates": [
+        "fastapi/security/api_key.py",
+        "fastapi/param_functions.py",
+        "fastapi/security/oauth2.py",
+        "fastapi/security/http.py",
+        "fastapi/applications.py",
+        "fastapi/routing.py",
+        "fastapi/dependencies/utils.py",
+        "fastapi/__init__.py",
+        "fastapi/openapi/docs.py",
+        "fastapi/params.py"
+      ],
+      "seconds": 0.49558156200146186,
+      "source_files": 761,
+      "hit_top5": false,
+      "hit_top10": true,
+      "all_top10": true
+    },
+    {
+      "task_id": "httpx_3672",
+      "candidates": [
+        "src/ahttpx/_parsers.py",
+        "src/httpx/_parsers.py",
+        "src/ahttpx/_pool.py",
+        "src/httpx/_server.py",
+        "src/ahttpx/_server.py",
+        "src/httpx/_pool.py",
+        "src/ahttpx/__init__.py",
+        "src/ahttpx/_urlparse.py",
+        "src/httpx/_network.py",
+        "src/httpx/__init__.py"
+      ],
+      "seconds": 0.03541603200028476,
+      "source_files": 32,
+      "hit_top5": true,
+      "hit_top10": true,
+      "all_top10": true
+    },
+    {
+      "task_id": "requests_7427",
+      "candidates": [
+        "src/requests/utils.py",
+        "src/requests/sessions.py",
+        "src/requests/cookies.py",
+        "src/requests/structures.py",
+        "src/requests/help.py",
+        "src/requests/adapters.py",
+        "src/requests/models.py",
+        "src/requests/compat.py",
+        "src/requests/auth.py",
+        "src/requests/api.py"
+      ],
+      "seconds": 0.10053878100006841,
+      "source_files": 22,
+      "hit_top5": true,
+      "hit_top10": true,
+      "all_top10": true
+    },
+    {
+      "task_id": "rich_3278",
+      "candidates": [
+        "rich/ansi.py",
+        "rich/control.py",
+        "rich/style.py",
+        "rich/pretty.py",
+        "rich/_win32_console.py",
+        "rich/console.py",
+        "rich/live_render.py",
+        "rich/__init__.py",
+        "rich/progress.py",
+        "rich/text.py"
+      ],
+      "seconds": 0.3282253289999062,
+      "source_files": 124,
+      "hit_top5": true,
+      "hit_top10": true,
+      "all_top10": true
+    },
+    {
+      "task_id": "fastapi_5077",
+      "candidates": [
+        "fastapi/dependencies/utils.py",
+        "fastapi/routing.py",
+        "fastapi/openapi/utils.py",
+        "fastapi/applications.py",
+        "fastapi/_compat/v1.py",
+        "fastapi/_compat/main.py",
+        "fastapi/_compat/v2.py",
+        "fastapi/utils.py",
+        "fastapi/security/oauth2.py",
+        "fastapi/param_functions.py"
+      ],
+      "seconds": 0.5139726879988302,
+      "source_files": 763,
+      "hit_top5": true,
+      "hit_top10": true,
+      "all_top10": true
+    },
+    {
+      "task_id": "rich_2943",
+      "candidates": [
+        "rich/segment.py",
+        "rich/text.py",
+        "rich/__main__.py",
+        "rich/console.py",
+        "rich/style.py",
+        "benchmarks/snippets.py",
+        "docs/source/conf.py",
+        "rich/live_render.py",
+        "tools/make_terminal_widths.py",
+        "rich/_win32_console.py"
+      ],
+      "seconds": 0.23630859299919393,
+      "source_files": 124,
+      "hit_top5": true,
+      "hit_top10": true,
+      "all_top10": true
+    },
+    {
+      "task_id": "rich_3782",
+      "candidates": [
+        "rich/syntax.py",
+        "rich/__main__.py",
+        "rich/markdown.py",
+        "rich/traceback.py",
+        "rich/segment.py",
+        "rich/markup.py",
+        "benchmarks/benchmarks.py",
+        "rich/tree.py",
+        "rich/padding.py",
+        "rich/panel.py"
+      ],
+      "seconds": 0.24456005699903471,
+      "source_files": 124,
+      "hit_top5": true,
+      "hit_top10": true,
+      "all_top10": true
+    }
+  ]
+}

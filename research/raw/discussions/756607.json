@@ -1,0 +1,33 @@
+{
+  "topic": {
+    "id": 756607,
+    "title": "Team up: root cause of the edit_file old_string loss (+1-line fix) and a 286-task eval set — our GPU died, looking to merge before 11/25",
+    "url": "/competitions/gemma-4-developer-agent/discussion/756607",
+    "postDate": "2026-11-06T21:12:24.548514300Z",
+    "authorName": "Kai",
+    "authorUrl": "https://www.kaggle.com/hank0123",
+    "votes": -1,
+    "commentCount": 2,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Our GPU box died mid-competition, so we can't validate further changes, but we have too much done to stop here. Looking to merge (1–2 people) before the 11/25 deadline.</p>\n<p><strong>What we bring</strong></p>\n<ul>\n<li>The root cause of the edit_file failures the Paper Track reports as \"~28% old_string loss, cause unknown.\" It is a single, measurable mechanism: affected calls fail 93%, unaffected calls 11%. A one-line prompt fix cut affected calls from 4.5% to 1.2% and removed the 60+ call retry loops. Note: this is a verified mechanism in our logs, but its effect on the hidden-set score is not confirmed (our run with the fix scored lower on the public LB), so we present it as a measurable finding, not a guaranteed gain.</li>\n<li>A 286-task local eval set (competition dev + two external sets) with 44 A/B runs, plus the noise and selection math for choosing final submissions.</li>\n<li>32 public submissions across versions (public 0.17–0.18) and a clear list of what did not transfer to the hidden set.</li>\n</ul>\n<p><strong>What we're looking for</strong></p>\n<ul>\n<li>A team with about 14 or fewer submissions, or up to about 25 if you stop submitting now. The merge rule caps our combined count: we have 32 and are not submitting while we look. Either GPU access to validate changes before 12/2, or a steady public score.</li>\n</ul>\n<p><strong>How to contact</strong>\nReply here with your current number of submissions, your submission scores, model/approach, and GPU setup. Please talk here before sending a merge request. Full details are shared after merging, per Kaggle's rules on private sharing.</p>\n<p>Update: To be precise, the version that dropped on the public LB had this fix plus one other prompt line, so the fix alone is untested on the hidden set. We'll share the full details publicly after the competition ends. Our scored submissions go back to mid-October (useful for tie-breaks on the private LB), and we've paused at 32 submissions, so teams with up to 32 can still merge if they pause until the merge date.</p>"
+  },
+  "comments": [
+    {
+      "id": 3551701,
+      "authorName": "Adam Johnson",
+      "postDate": "2026-11-08T04:11:13.013Z",
+      "content": "<p>Colab is fairly cheap 9.99 a month. What GPU were you using?</p>",
+      "votes": 1,
+      "replies": [
+        {
+          "id": 3551906,
+          "authorName": "Kai",
+          "postDate": "2026-11-08T16:02:30.567Z",
+          "content": "<p>Sorry for the late reply, and thanks for the advice!\nWe were using an RTX A6000 (48 GB).\nGiven the time remaining, we've stopped our local evaluations and are now looking for a team to merge with.</p>"
+        }
+      ]
+    }
+  ],
+  "next_page_token": ""
+}

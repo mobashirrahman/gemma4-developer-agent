@@ -1,0 +1,114 @@
+{
+  "experiment": "d50-pilot",
+  "date": "2026-11-05",
+  "status": "pilot_complete_quota_limited",
+  "training": {
+    "windows_in_dataset": 151,
+    "microsteps_run": 100,
+    "optimizer_steps": 25,
+    "tokens_processed": 580382,
+    "trainable_params": 122429440,
+    "rank": 16,
+    "alpha": 16,
+    "window": 6144,
+    "truncated_windows": 117,
+    "wall_seconds": 6424.139043569565,
+    "loss_first_last": [
+      0.605487675629845,
+      0.36111090867278195
+    ],
+    "adapter_sha256": "a3c3f0140d26b6a068ac51128cb51de8643d5e3fa792556543eaa4c7310ccd06",
+    "adapter_bytes": 244982384
+  },
+  "evaluation": {
+    "tasks": 4,
+    "attempts": 8,
+    "arms": {
+      "base": {
+        "n": 4,
+        "resolved": 1,
+        "infrastructure_errors": 0
+      },
+      "adapter": {
+        "n": 4,
+        "resolved": 1,
+        "infrastructure_errors": 2
+      }
+    },
+    "paired": [
+      {
+        "task_id": "fastapi_11194",
+        "arm": "adapter",
+        "resolved": false,
+        "infrastructure_error": true,
+        "patch_chars": 0,
+        "tool_calls": 28
+      },
+      {
+        "task_id": "fastapi_11194",
+        "arm": "base",
+        "resolved": false,
+        "infrastructure_error": false,
+        "patch_chars": 1482,
+        "tool_calls": 28
+      },
+      {
+        "task_id": "fastapi_14306",
+        "arm": "adapter",
+        "resolved": false,
+        "infrastructure_error": true,
+        "patch_chars": 0,
+        "tool_calls": 16
+      },
+      {
+        "task_id": "fastapi_14306",
+        "arm": "base",
+        "resolved": false,
+        "infrastructure_error": false,
+        "patch_chars": 1215,
+        "tool_calls": 28
+      },
+      {
+        "task_id": "requests_7309",
+        "arm": "adapter",
+        "resolved": true,
+        "infrastructure_error": false,
+        "patch_chars": 692,
+        "tool_calls": 13
+      },
+      {
+        "task_id": "requests_7309",
+        "arm": "base",
+        "resolved": true,
+        "infrastructure_error": false,
+        "patch_chars": 692,
+        "tool_calls": 13
+      },
+      {
+        "task_id": "rich_3105",
+        "arm": "adapter",
+        "resolved": false,
+        "infrastructure_error": false,
+        "patch_chars": 0,
+        "tool_calls": 28
+      },
+      {
+        "task_id": "rich_3105",
+        "arm": "base",
+        "resolved": false,
+        "infrastructure_error": false,
+        "patch_chars": 0,
+        "tool_calls": 28
+      }
+    ]
+  },
+  "verdict": "no demonstrated improvement; valid pairs identical; 2 adapter timeouts; n=4",
+  "quota_remaining_gpu_hours": 1.24,
+  "quota_refresh_utc": "2026-11-07T00:00:00Z",
+  "artifacts": {
+    "training": "outputs/experiments/gemma-4-qlora-d50-pilot",
+    "evaluation": "outputs/experiments/gemma-4-d50-pilot-eval",
+    "teacher_pool": "data/sft/teacher_pool",
+    "dose_arms": "data/sft/dose"
+  }
+}

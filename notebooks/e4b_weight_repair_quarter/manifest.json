@@ -1,0 +1,8 @@
+{
+  "scale": 0.25,
+  "source_sha256": "5d67ece2e83e036729f24348ed029f0bffeb81cdf0259874df87424d16da5a02",
+  "source_kernel": "mdmobashirrahman/gemma-4-e4b-weight-repair/3",
+  "notebook_sha256": "366d6e95d4c017dfe6fcb4790ad7484316039acfbf195318b1d3b3e04eb684af",
+  "rationale": "First four full-strength attempts all exhausted 28 tool calls and 80 LLM calls; separate loss improves but behavior may regress.",
+  "scope": "Practice strength ablation. Does not establish a fresh heldout improvement."
+}

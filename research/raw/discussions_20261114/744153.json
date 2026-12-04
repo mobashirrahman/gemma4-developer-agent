@@ -1,0 +1,24 @@
+{
+  "topic": {
+    "id": 744153,
+    "title": "Get an error trying to submit a zip",
+    "url": "/competitions/gemma-4-developer-agent/discussion/744153",
+    "postDate": "2026-09-28T20:05:58.908000300Z",
+    "authorName": "Artem_JDS",
+    "authorUrl": "https://www.kaggle.com/artemjds",
+    "votes": 3,
+    "commentCount": 1,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>I keep getting this error when I try to submit a zip. Is it somehow related to <a href=\"https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/743683\" target=\"_blank\">this issue</a>?</p>\n<p><img src=\"https://www.googleapis.com/download/storage/v1/b/kaggle-forum-message-attachments/o/inbox%2F8213790%2Fdc0aeea3d8b2d4b8a9e15f78f470ea6d%2FScreenshot%202026-09-28%20at%2023.02.55.png?generation=1790625951140196&amp;alt=media\" alt=\"\"></p>"
+  },
+  "comments": [
+    {
+      "id": 3530894,
+      "authorName": "Yuanqing",
+      "postDate": "2026-10-01T00:53:01.223Z",
+      "content": "<p>very first submission. and just ran into the same problem.</p>"
+    }
+  ],
+  "next_page_token": ""
+}

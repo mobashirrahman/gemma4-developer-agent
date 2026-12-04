@@ -1,0 +1,30 @@
+{
+  "topic": {
+    "id": 743308,
+    "title": "VRAM to run Gemma locally",
+    "url": "/competitions/gemma-4-developer-agent/discussion/743308",
+    "postDate": "2026-09-25T16:08:26.145742500Z",
+    "authorName": "Slawek Biel",
+    "authorUrl": "https://www.kaggle.com/slawekbiel",
+    "votes": 1,
+    "commentCount": 2,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Hello!</p>\n<p>What's the minimal amount of memory needed to run inference on a single GPU? Has anyone managed to run it successfully with full context length on 24GB?</p>"
+  },
+  "comments": [
+    {
+      "id": 3528871,
+      "authorName": "JohnParkerson",
+      "postDate": "2026-09-26T18:24:37.830Z",
+      "content": "<p>Depends. Sometimes you can do some RAM offloading. But for 24g, post training is off the table. </p>"
+    },
+    {
+      "id": 3528262,
+      "authorName": "Joseph Adamski",
+      "postDate": "2026-09-25T18:19:35.120Z",
+      "content": "<p>I'm only figuring things out myself right now, but my 1 day tests are:</p>\n<p>On Mac: 26-29 for one agent task at the full 32k context. Local but Kaggle style (4 tasks in parallel) - 70-76 GB. </p>"
+    }
+  ],
+  "next_page_token": ""
+}

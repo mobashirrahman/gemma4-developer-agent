@@ -1,0 +1,201 @@
+{
+  "panel": [
+    "rich_3935",
+    "rich_3180",
+    "fastapi_15589",
+    "fastapi_13537",
+    "requests_7315",
+    "requests_7205"
+  ],
+  "controls": [
+    {
+      "instance_id": "rich_3935",
+      "recipe_key": "rich_bf21a9e8",
+      "recipe": {
+        "repo": "rich",
+        "python": "3.13",
+        "pins": {},
+        "_robustness_instance_id": "rich_3935"
+      },
+      "gold_exits": [
+        0,
+        0
+      ],
+      "empty_exits": [
+        1,
+        1
+      ],
+      "f2p": [
+        "test_columns::test_render",
+        "test_table::test_padding_width"
+      ],
+      "gold_tail": "......................                                                   [100%]\n=============================== warnings summary ===============================\n../../../../gemma4-devagent/data/task_envs/robustness_rich_pygments_2.19.2/venv/lib/python3.13/site-packages/_pytest/config/__init__.py:1464\n  /scratch/mdra00001/gemma4-devagent/data/task_envs/robustness_rich_pygments_2.19.2/venv/lib/python3.13/site-packages/_pytest/config/__init__.py:1464: PytestConfigWarning: Unknown config option: timeout\n  \n    self._warn_or_fail_if_strict(f\"Unknown config option: {key}\\n\")\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n22 passed, 1 warning in 0.19s\n",
+      "empty_tail": "vagent/data/task_envs/robustness_rich_pygments_2.19.2/venv/lib/python3.13/site-packages/_pytest/config/__init__.py:1464: PytestConfigWarning: Unknown config option: timeout\n  \n    self._warn_or_fail_if_strict(f\"Unknown config option: {key}\\n\")\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ============================\nFAILED tests/test_columns.py::test_render - AssertionError: assert '\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500...\nFAILED tests/test_table.py::test_padding_width - AssertionError: assert 'aaa ...\n2 failed, 20 passed, 1 warning in 0.22s\n",
+      "cause": null,
+      "valid": true,
+      "empty_hang": false
+    },
+    {
+      "instance_id": "rich_3180",
+      "recipe_key": "rich_bf21a9e8",
+      "recipe": {
+        "repo": "rich",
+        "python": "3.13",
+        "pins": {},
+        "_robustness_instance_id": "rich_3180"
+      },
+      "gold_exits": [
+        0,
+        0
+      ],
+      "empty_exits": [
+        1,
+        1
+      ],
+      "f2p": [
+        "test_cells::test_chop_cells",
+        "test_cells::test_chop_cells_double_width_boundary",
+        "test_cells::test_chop_cells_mixed_width",
+        "test_text::test_wrap_cjk_mixed"
+      ],
+      "gold_tail": "........................................................................ [ 63%]\n..........................................                               [100%]\n=============================== warnings summary ===============================\n../../../../gemma4-devagent/data/task_envs/robustness_rich_pygments_2.16.1/venv/lib/python3.13/site-packages/_pytest/config/__init__.py:1464\n  /scratch/mdra00001/gemma4-devagent/data/task_envs/robustness_rich_pygments_2.16.1/venv/lib/python3.13/site-packages/_pytest/config/__init__.py:1464: PytestConfigWarning: Unknown config option: timeout\n  \n    self._warn_or_fail_if_strict(f\"Unknown config option: {key}\\n\")\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n114 passed, 1 warning in 0.28s\n",
+      "empty_tail": "n: timeout\n  \n    self._warn_or_fail_if_strict(f\"Unknown config option: {key}\\n\")\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ============================\nFAILED tests/test_cells.py::test_chop_cells - AssertionError: assert ['kji', ...\nFAILED tests/test_cells.py::test_chop_cells_double_width_boundary - Assertion...\nFAILED tests/test_cells.py::test_chop_cells_mixed_width - AssertionError: ass...\nFAILED tests/test_text.py::test_wrap_cjk_mixed - AssertionError: assert '123...\n4 failed, 110 passed, 1 warning in 0.32s\n",
+      "cause": null,
+      "valid": true,
+      "empty_hang": false
+    },
+    {
+      "instance_id": "fastapi_15589",
+      "recipe_key": "fastapi_0e18760c",
+      "recipe": {
+        "repo": "fastapi",
+        "python": "3.13",
+        "pins": {
+          "starlette": "1.6.0",
+          "pydantic": "2.13.4"
+        },
+        "starlette_spec": ">=0.46.0",
+        "pydantic_spec": ">=2.9.0",
+        "_robustness_instance_id": "fastapi_15589"
+      },
+      "gold_exits": [
+        0,
+        0
+      ],
+      "empty_exits": [
+        1,
+        1
+      ],
+      "f2p": [
+        "tests.test_query_cookie_header_model_extra_params::test_header_model_prefers_hyphenated_header_with_convert_underscores",
+        "tests.test_query_cookie_header_model_extra_params::test_header_model_rejects_underscore_header_with_convert_underscores"
+      ],
+      "gold_tail": ".......                                                                  [100%]\n7 passed in 0.68s\n",
+      "empty_tail": " \"underscore-value\"}\n        )\n    \n>       assert resp.status_code == 422\nE       assert 200 == 422\nE        +  where 200 = <Response [200 OK]>.status_code\n\ntests/test_query_cookie_header_model_extra_params.py:125: AssertionError\n=========================== short test summary info ============================\nFAILED tests/test_query_cookie_header_model_extra_params.py::test_header_model_prefers_hyphenated_header_with_convert_underscores\nFAILED tests/test_query_cookie_header_model_extra_params.py::test_header_model_rejects_underscore_header_with_convert_underscores\n2 failed, 5 passed in 0.70s\n",
+      "cause": null,
+      "valid": true,
+      "empty_hang": false
+    },
+    {
+      "instance_id": "fastapi_13537",
+      "recipe_key": "fastapi_1f4252a7",
+      "recipe": {
+        "repo": "fastapi",
+        "python": "3.13",
+        "pins": {
+          "starlette": "0.50.0",
+          "pydantic": "2.13.4"
+        },
+        "starlette_spec": "<0.51.0,>=0.40.0",
+        "pydantic_spec": "!=1.8,!=1.8.1,!=2.0.0,!=2.0.1,!=2.1.0,<3.0.0,>=1.7.4",
+        "_robustness_instance_id": "fastapi_13537"
+      },
+      "gold_exits": [
+        0,
+        0
+      ],
+      "empty_exits": [
+        1,
+        1
+      ],
+      "f2p": [
+        "tests.test_form_default::test_form_default_multi_part",
+        "tests.test_form_default::test_form_default_url_encoded"
+      ],
+      "gold_tail": "..                                                                       [100%]\n2 passed in 0.64s\n",
+      "empty_tail": "default_multi_part _________________________\n\n    def test_form_default_multi_part():\n        response = client.post(\"/multipart\", data={\"age\": \"\"})\n>       assert response.status_code == 200\nE       assert 422 == 200\nE        +  where 422 = <Response [422 Unprocessable Entity]>.status_code\n\ntests/test_form_default.py:34: AssertionError\n=========================== short test summary info ============================\nFAILED tests/test_form_default.py::test_form_default_url_encoded - assert 422...\nFAILED tests/test_form_default.py::test_form_default_multi_part - assert 422 ...\n2 failed in 0.66s\n",
+      "cause": null,
+      "valid": true,
+      "empty_hang": false
+    },
+    {
+      "instance_id": "requests_7315",
+      "recipe_key": "requests_bf21a9e8",
+      "recipe": {
+        "repo": "requests",
+        "python": "3.13",
+        "pins": {},
+        "_robustness_instance_id": "requests_7315"
+      },
+      "gold_exits": [
+        0,
+        0
+      ],
+      "empty_exits": [
+        1,
+        1
+      ],
+      "f2p": [
+        "tests.test_adapters::test_request_url_handles_leading_path_separators"
+      ],
+      "gold_tail": ".                                                                        [100%]\n1 passed in 0.01s\n[2026-11-11 21:44:59,644] WARNING in core: flasgger is not installed; serving the static landing page at / and skipping the Swagger UI and /spec.json.\n",
+      "empty_tail": "ests.Request(method=\"GET\", url=\"http://127.0.0.1:10000//v:h\").prepare()\n>       assert \"//v:h\" == a.request_url(p, {})\nE       AssertionError: assert '//v:h' == '/v:h'\nE         \nE         - /v:h\nE         + //v:h\nE         ? +\n\ntests/test_adapters.py:8: AssertionError\n=========================== short test summary info ============================\nFAILED tests/test_adapters.py::test_request_url_handles_leading_path_separators\n1 failed in 0.03s\n[2026-11-11 21:45:00,715] WARNING in core: flasgger is not installed; serving the static landing page at / and skipping the Swagger UI and /spec.json.\n",
+      "cause": null,
+      "valid": true,
+      "empty_hang": false
+    },
+    {
+      "instance_id": "requests_7205",
+      "recipe_key": "requests_bf21a9e8",
+      "recipe": {
+        "repo": "requests",
+        "python": "3.13",
+        "pins": {},
+        "_robustness_instance_id": "requests_7205"
+      },
+      "gold_exits": [
+        0,
+        0
+      ],
+      "empty_exits": [
+        1,
+        1
+      ],
+      "f2p": [
+        "tests.test_utils.TestExtractZippedPaths::test_unzipped_paths_unchanged[/scratch/mdra00001/tmp/gemma4_teacher_work/v2/requests_7205.g0/tests/test_utils.py]",
+        "tests.test_utils.TestGetNetrcAuth::test_empty_default_credentials_ignored"
+      ],
+      "gold_tail": "..s..................................................................... [ 32%]\n........................................................................ [ 65%]\n..........................................................sssssssssss... [ 98%]\n..s                                                                      [100%]\n=============================== warnings summary ===============================\nsrc/requests/__init__.py:113\n  /scratch/mdra00001/tmp/gemma4_teacher_work/v2/requests_7205.g0/src/requests/__init__.py:113: RequestsDependencyWarning: urllib3 (2.7.0) or chardet (7.7.0)/charset_normalizer (3.5.1) doesn't match a supported version!\n    warnings.warn(\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n206 passed, 13 skipped, 1 warning in 0.49s\n[2026-11-11 21:45:00,003] WARNING in core: flasgger is not installed; serving the static landing page at / and skipping the Swagger UI and /spec.json.\n",
+      "empty_tail": "nit__.py:113: RequestsDependencyWarning: urllib3 (2.7.0) or chardet (7.7.0)/charset_normalizer (3.5.1) doesn't match a supported version!\n    warnings.warn(\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ============================\nFAILED tests/test_utils.py::TestGetNetrcAuth::test_empty_default_credentials_ignored\n1 failed, 205 passed, 13 skipped, 1 warning in 0.52s\n[2026-11-11 21:45:01,606] WARNING in core: flasgger is not installed; serving the static landing page at / and skipping the Swagger UI and /spec.json.\n",
+      "cause": null,
+      "valid": true,
+      "empty_hang": false
+    }
+  ],
+  "environment_repairs": {
+    "rich_3935": {
+      "base_commit": "fe55a131c2780fa856464ad04d7d6dc8a1079b72",
+      "source": "poetry.lock",
+      "pygments": "2.19.2",
+      "requirements": "colorama==0.4.6\niniconfig==2.3.0\nmarkdown-it-py==4.2.0\nmdurl==0.1.2\npackaging==26.3\npip==26.2.2\npluggy==1.6.0\npygments==2.19.2\npytest==9.1.1\ntyping-extensions==4.16.0\n"
+    },
+    "rich_3180": {
+      "base_commit": "e76f3c3ea78481342e21a7b3328075462ab69c2b",
+      "source": "poetry.lock",
+      "pygments": "2.16.1",
+      "requirements": "colorama==0.4.6\niniconfig==2.3.0\nmarkdown-it-py==4.2.0\nmdurl==0.1.2\npackaging==26.3\npip==26.2.2\npluggy==1.6.0\npygments==2.16.1\npytest==9.1.1\ntyping-extensions==4.16.0\n"
+    }
+  },
+  "valid": true,
+  "scope": "CPU development controls, not GPU inference or leaderboard scoring"
+}

@@ -1,0 +1,16 @@
+{
+  "topic": {
+    "id": 753277,
+    "title": "Gemma's Copying Bug: A One-Tensor Repair",
+    "url": "/competitions/gemma-4-developer-agent/discussion/753277",
+    "postDate": "2026-10-27T19:05:35.541408800Z",
+    "authorName": "Michi Yamamoto",
+    "authorUrl": "https://www.kaggle.com/michi883",
+    "votes": 4,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>I found that the 4-bit-ready (QAT) release of Gemma 4 E4B sometimes drops a final \"s\" when asked to copy text (<code>directs</code> → <code>direct</code>), which breaks exact-match edit tools. I traced many of these errors to one unusually small tensor (<code>per_layer_model_proj</code>, about 1/65 of the standard release's scale) that the following RMSNorm cannot compensate. Doubling it, or adding a training-free rank-128 LoRA built from the tensor itself, repairs most of the failures in our selected tests.</p>\n<p>Here's the code and evidence if you'd like to try it:</p>\n<ul>\n<li>Code, per-item data, hashes and a checker (<code>python verify_release.py</code>): <a href=\"https://github.com/michi883/gemma-copying-tensor-fix\" target=\"_blank\">https://github.com/michi883/gemma-copying-tensor-fix</a></li>\n<li>The adapter (two files, hashes in the description): <a href=\"https://www.kaggle.com/datasets/michi883/ple-proj-svd-r128\" target=\"_blank\">https://www.kaggle.com/datasets/michi883/ple-proj-svd-r128</a></li>\n<li>The executed comparison notebook (competition-attached, internet off, 4×L4; the unmodified model failed 15 of 18 copy inputs, the adapter 1): <a href=\"https://www.kaggle.com/code/michi883/copy-test-lora\" target=\"_blank\">https://www.kaggle.com/code/michi883/copy-test-lora</a></li>\n</ul>\n<p>These are targeted tests, not a general coding benchmark. The seven coding tasks were evaluated locally with llama.cpp, not vLLM.</p>"
+  },
+  "comments": [],
+  "next_page_token": ""
+}

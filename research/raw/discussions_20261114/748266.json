@@ -1,0 +1,41 @@
+{
+  "topic": {
+    "id": 748266,
+    "title": "Submission \"Scoring\" for 2 days, haven't been able to submit anything else due to \"pending submission\"",
+    "url": "/competitions/gemma-4-developer-agent/discussion/748266",
+    "postDate": "2026-10-11T10:10:12.467Z",
+    "authorName": "Sahil Das",
+    "authorUrl": "https://www.kaggle.com/normannweuifohpq9",
+    "votes": -2,
+    "commentCount": 3,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>I only have one submission being scored. But it has been that way for 2 days, and I can't submit anything. This has seriously impacted the speed at which I can experiment. Yes, I did do local evaluations, but they seem to have sped up the GPU utilization speed for 4 x L4, so it burns quota faster. \nAt this point, it seems like the competition is actively trying to fight you as you try to compete.\nIt's getting frustrating, Kaggle Staff, would be grateful if something was done about this…</p>"
+  },
+  "comments": [
+    {
+      "id": 3536830,
+      "authorName": "vovshvl",
+      "postDate": "2026-10-11T10:15:17.417Z",
+      "content": "<p>First of all not much can be done, everyone has the same problems as you do.\nSecond of all this has been an ongoing issue that has been covered in many discussions. </p>",
+      "votes": 1,
+      "replies": [
+        {
+          "id": 3536868,
+          "postDate": "2026-10-11T11:55:17.113Z",
+          "votes": -2,
+          "replies": [
+            {
+              "id": 3536892,
+              "authorName": "Raizel Kaewhawong",
+              "postDate": "2026-10-11T13:13:53.080Z",
+              "content": "<p>They are trying their best to make this competition run smoothly. Nobody wants these issues to happen. If they could magically get more GPUs and fix everything, I'm pretty sure they would have done it already.</p>",
+              "votes": 1
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "next_page_token": ""
+}

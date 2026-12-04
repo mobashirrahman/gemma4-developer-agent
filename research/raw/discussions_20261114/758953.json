@@ -1,0 +1,38 @@
+{
+  "topic": {
+    "id": 758953,
+    "title": "Are only November 9 submissions stuck in the queue",
+    "url": "/competitions/gemma-4-developer-agent/discussion/758953",
+    "postDate": "2026-11-13T03:30:37.297219500Z",
+    "authorName": "shyjin",
+    "authorUrl": "https://www.kaggle.com/shyjin",
+    "votes": 5,
+    "commentCount": 3,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>I've noticed that all the submissions I've seen stuck in the queue were submitted on November 9.</p>\n<p>Is this a normal queue delay, or is there an issue specifically affecting November 9 submissions?</p>\n<p>Has anyone who submitted on November 10 or later received a score yet?</p>"
+  },
+  "comments": [
+    {
+      "id": 3554880,
+      "authorName": "Kim Kumuha",
+      "postDate": "2026-11-14T02:09:58.013Z",
+      "content": "<p>Yes — and the window is under five hours. Every stuck submission reported across this thread, #747519,</p>\n<h1>743683 and #757993 was accepted on 2026-11-09 between 11:28 and 16:03 UTC, in the contiguous ID band</h1>\n<p>58162267-58169485.</p>\n<table>\n<thead>\n<tr>\n<th>Submission</th>\n<th>Accepted (UTC, 11-09)</th>\n<th>Team</th>\n<th>Last reported</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>58162267</td>\n<td>11:28</td>\n<td>Vincent Beltrani</td>\n<td>~77 h</td>\n</tr>\n<tr>\n<td>58162317</td>\n<td>11:29</td>\n<td>ours</td>\n<td>110 h (11-14 01:45)</td>\n</tr>\n<tr>\n<td>58167555</td>\n<td>14:32</td>\n<td>FakeEyes2W</td>\n<td>52 h, <code>totalBytes</code> 0</td>\n</tr>\n<tr>\n<td>—</td>\n<td>14:47</td>\n<td>amunozo</td>\n<td>73 h+</td>\n</tr>\n<tr>\n<td>58168259</td>\n<td>15:01</td>\n<td>Qiyu_Ma</td>\n<td>~87 h</td>\n</tr>\n<tr>\n<td>—</td>\n<td>15:07</td>\n<td>ubiluby</td>\n<td>~96 h</td>\n</tr>\n<tr>\n<td>58168380</td>\n<td>11-09</td>\n<td>Tong_Shan</td>\n<td>36 h+</td>\n</tr>\n<tr>\n<td>58168732</td>\n<td>15:22</td>\n<td>Rook86</td>\n<td>~81 h</td>\n</tr>\n<tr>\n<td>58169275</td>\n<td>15:48</td>\n<td>KyoungIk Jang</td>\n<td>pending; same file scored 0.17 on 11-06</td>\n</tr>\n<tr>\n<td>58169326</td>\n<td>15:51</td>\n<td>shyjin</td>\n<td>83 h+</td>\n</tr>\n<tr>\n<td>58169362</td>\n<td>15:53</td>\n<td>cryptozenith</td>\n<td>3 days+</td>\n</tr>\n<tr>\n<td>58169485</td>\n<td>16:03</td>\n<td>Cam-Mark</td>\n<td>~71 h</td>\n</tr>\n</tbody>\n</table>\n<p>Outside the band the queue is fine: Ankith Savio reports five straight days scoring in 13-14 h, and\nthe public leaderboard shows entries from early 11-12 already scored. Inside it, configuration does\nnot predict anything — 4.5, 5 and 8 minutes per task, one zip of 1,035 bytes with no adapter, one\nbyte-identical to a file that scored 0.17 three days earlier. The only shared property is the\nacceptance timestamp.</p>\n<p><a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a> <a href=\"/herbison\" target=\"_blank\">@herbison</a>, could you check whether that ID range is queued, running or stalled, and\neither rerun or error it out without costing a submission (as on 2026-09-26 and 2026-10-08)? Under the\none-pending limit each affected team has been unable to submit for five days, and the submissions\npage offers no cancel action.</p>",
+      "votes": 1
+    },
+    {
+      "id": 3554579,
+      "authorName": "zhudong1949",
+      "postDate": "2026-11-13T06:48:07.850Z",
+      "content": "<p>Kaggle must have had an outage around this time.</p>",
+      "votes": 1
+    },
+    {
+      "id": 3554613,
+      "authorName": "Ankith Savio",
+      "postDate": "2026-11-13T09:05:35.673Z",
+      "content": "<p>I dont want to jinx it (please god 🙏) but I have consecutively been submitting for the past 5 days which end in 13-14 hours</p>"
+    }
+  ],
+  "next_page_token": ""
+}

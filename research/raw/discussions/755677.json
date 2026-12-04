@@ -1,0 +1,89 @@
+{
+  "topic": {
+    "id": 755677,
+    "title": "Scoring zero when using LoRA adapters",
+    "url": "/competitions/gemma-4-developer-agent/discussion/755677",
+    "postDate": "2026-11-04T08:14:01.595023700Z",
+    "authorName": "Luca Massaron",
+    "authorUrl": "https://www.kaggle.com/lucamassaron",
+    "votes": 6,
+    "commentCount": 10,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<h1>Scoring zero when using LoRA adapters</h1>\n<p>Hi everyone,</p>\n<p>I am investigating an issue where submissions that include a LoRA adapter consistently score <strong>0.00</strong> on the public leaderboard, while submitting the <strong>exact same code, prompt, tools, and configs without the adapter scores 0.18</strong>.</p>\n<p>I would love to know if anyone has successfully submitted a scoring LoRA adapter on <code>gemma-4-31b-it-qat-w4a16-ct</code>, or if the Kaggle evaluation backend requires a specific adapter configuration.</p>\n<hr>\n<h3>1. My Submissions and Experimental Setup</h3>\n<p>Across all tests, my <code>agent.yaml</code>, <code>configs/sampling.yaml</code>, <code>eval_config.yaml</code>, tools, and system prompts were kept <strong>strictly identical</strong>:</p>\n<ul>\n<li><strong>Base Model</strong>: <code>gemma-4-31b-it-qat-w4a16-ct</code></li>\n<li><strong>Tools</strong>: <code>run_command</code>, <code>read_file</code>, <code>edit_file</code>, <code>write_file</code>, <code>get_status</code>, <code>submit_patch</code></li>\n<li><strong>Eval Config</strong>: <code>timeout_seconds: 240</code>, <code>max_tool_calls: 28</code>, <code>max_time_minutes: 8</code>, <code>max_turns: 80</code></li>\n<li><strong>Sampling Config</strong>: <code>temperature: 0.2</code>, <code>top_p: 0.95</code>, <code>thinking_budget: 4096</code>, <code>include_thoughts: true</code></li>\n</ul>\n<p>Here is what happened across three controlled submission tests:</p>\n<table>\n<thead>\n<tr>\n<th>Submission</th>\n<th>Adapter Config</th>\n<th>Target Modules</th>\n<th>Safetensors / Zip Size</th>\n<th>Local Benchmark (129 SWE-bench)</th>\n<th>Kaggle Public LB Score</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><strong><code>submission_v21_lora</code></strong></td>\n<td>$r=16, \\alpha=32$</td>\n<td>All 7 projections (<code>q, k, v, o, gate, up, down</code>)</td>\n<td>509 MB / 462 MB</td>\n<td><strong>17 / 129 (13.18%)</strong></td>\n<td><strong>0.00</strong></td>\n</tr>\n<tr>\n<td><strong><code>submission_v24_rank4_svd</code></strong></td>\n<td>$r=4, \\alpha=8$</td>\n<td>All 7 projections (SVD compressed)</td>\n<td>127 MB / 108 MB</td>\n<td><strong>14 / 129 (10.85%)</strong></td>\n<td><strong>0.00</strong></td>\n</tr>\n<tr>\n<td><strong><code>submission_v23_zero_shot</code></strong></td>\n<td><strong>None (Zero-shot)</strong></td>\n<td>—</td>\n<td><strong>0 MB / 7.7 KB</strong></td>\n<td>~12 / 129 (9.3%)</td>\n<td><strong>0.18</strong></td>\n</tr>\n</tbody>\n</table>\n<hr>\n<h3>2. Specifications of the Two Adapters That Scored 0.00</h3>\n<h4>Adapter 1: <code>submission_v21_lora.zip</code> (Full SFT Rank-16)</h4>\n<ul>\n<li>Trained with trajectory-level SFT on 2,377 gold verified SWE-bench traces.</li>\n<li><strong>Weights</strong>: 509.37 MB <code>adapter_model.safetensors</code>.</li>\n<li><strong>Config (<code>adapter_config.json</code>)</strong>:</li>\n</ul>\n<pre><code>{\n  \"peft_type\": \"LORA\",\n  \"task_type\": \"CAUSAL_LM\",\n  \"base_model_name_or_path\": \"google/gemma-4-31b-it-qat-w4a16-ct\",\n  \"r\": 16,\n  \"lora_alpha\": 32,\n  \"lora_dropout\": 0.05,\n  \"bias\": \"none\",\n  \"target_modules\": [\n    \"down_proj\",\n    \"gate_proj\",\n    \"k_proj\",\n    \"o_proj\",\n    \"q_proj\",\n    \"up_proj\",\n    \"v_proj\"\n  ]\n}\n</code></pre>\n<ul>\n<li><strong>Packaging in ZIP</strong>:</li>\n</ul>\n<pre><code>adapters/main_lora/adapter_config.json\nadapters/main_lora/adapter_model.safetensors\nagent.yaml (with `adapter: main_lora`)\n</code></pre>\n<ul>\n<li><strong>Result</strong>: Scored <strong>0.00</strong>.</li>\n</ul>\n<h4>Adapter 2: <code>submission_v24_rank4_svd.zip</code> (Ultra-Lightweight Rank-4 SVD)</h4>\n<ul>\n<li>Hypothesizing that 509 MB might exceed multi-GPU KV-cache allocations under vLLM, I factorized the weights via truncated SVD down to rank $r=4$, retaining 76.53% singular energy.</li>\n<li><strong>Weights</strong>: 127.47 MB <code>adapter_model.safetensors</code> (108.4 MB total zip archive).</li>\n<li><strong>Config (<code>adapter_config.json</code>)</strong>:</li>\n</ul>\n<pre><code>{\n  \"peft_type\": \"LORA\",\n  \"task_type\": \"CAUSAL_LM\",\n  \"base_model_name_or_path\": \"google/gemma-4-31b-it-qat-w4a16-ct\",\n  \"r\": 4,\n  \"lora_alpha\": 8,\n  \"lora_dropout\": 0.05,\n  \"bias\": \"none\",\n  \"target_modules\": [\n    \"down_proj\",\n    \"gate_proj\",\n    \"k_proj\",\n    \"o_proj\",\n    \"q_proj\",\n    \"up_proj\",\n    \"v_proj\"\n  ]\n}\n</code></pre>\n<ul>\n<li><strong>Result</strong>: Also scored <strong>0.00</strong>.</li>\n</ul>\n<hr>\n<h3>3. Why the Discrepancy? What I Noticed Locally</h3>\n<p>When testing locally with HuggingFace PEFT on <code>gemma-4-31b-it-qat-w4a16-ct</code>, I noticed that linear projections in this quantized checkpoint are wrapped inside <code>Gemma4ClippableLinear</code> container modules. Unpatched PEFT <code>_create_new_module</code> throws an exception unless monkey-patched to inspect <code>target.linear</code>:</p>\n<pre><code>ValueError: Target module Gemma4ClippableLinear(...) is not supported. \nCurrently, only torch.nn.Linear, torch.nn.Embedding... are supported.\n</code></pre>\n<p>If Kaggle's backend evaluation harness attempts to load <code>adapters/main_lora</code> via standard stock PEFT or vLLM without handling <code>Gemma4ClippableLinear</code> / <code>compressed-tensors</code>, it might be raising an uncaught exception at agent startup, causing the submission to terminate before Task 1 begins.</p>\n<hr>\n<h3>4. Questions for the Community and Hosts</h3>\n<ol>\n<li><strong>Has anyone obtained a non-zero public score with ANY LoRA adapter on <code>gemma-4-31b-it-qat-w4a16-ct</code>?</strong></li>\n<li><strong>Backend Engine</strong>: Is the evaluation runner loading the adapter via HuggingFace PEFT (<code>PeftModel.from_pretrained</code>), or via vLLM with <code>--enable-lora</code>?</li>\n<li><strong>Module Targeting</strong>: Does <code>target_modules</code> in <code>adapter_config.json</code> require a specific regex syntax (e.g. scoping strictly to <code>.*language_model.*</code>) rather than a list of module names?</li>\n<li><strong>Directory Structure</strong>: Does <code>agent.yaml</code> expect <code>adapter: main_lora</code> referencing <code>adapters/main_lora/</code>, or should the adapter files reside directly in the root or a different directory?</li>\n</ol>\n<p>Any insights from the hosts or competitors who have worked with adapters would be greatly appreciated!</p>"
+  },
+  "comments": [
+    {
+      "id": 3549851,
+      "authorName": "Yurnero",
+      "postDate": "2026-11-04T10:30:06.417Z",
+      "content": "<p>I think something is wrong with either your setup or with your submission stucture. It is possible to score &gt; 0 with a LoRA adapter</p>",
+      "votes": 2,
+      "replies": [
+        {
+          "id": 3551401,
+          "authorName": "Abiram Bharathi S.A",
+          "postDate": "2026-11-07T08:34:56.077Z",
+          "content": "<p>can you expain what haeppn and what you did</p>",
+          "votes": -1
+        }
+      ]
+    },
+    {
+      "id": 3549907,
+      "authorName": "xz",
+      "postDate": "2026-11-04T12:51:47.263Z",
+      "content": "<p>I came to test some training recipe ideas but there seems to be a lot of hoops to jump through. I’m reading that using LoRA reduces decoding speed and context limit. Are these claims true? I can’t even test these claims easily with submissions being 30+ hours.</p>",
+      "votes": 1
+    },
+    {
+      "id": 3549880,
+      "authorName": "Ankith Savio",
+      "postDate": "2026-11-04T11:41:27.197Z",
+      "content": "<p>I got a non zero score with rank 32 lora for the same model with 4 minute task timeout</p>",
+      "votes": 1,
+      "replies": [
+        {
+          "id": 3552784,
+          "authorName": "Jak Ma",
+          "postDate": "2026-11-10T09:27:05.607Z",
+          "content": "<p>Could you share your score of lora-solution?</p>",
+          "replies": [
+            {
+              "id": 3552828,
+              "authorName": "Ankith Savio",
+              "postDate": "2026-11-10T11:45:22.590Z",
+              "content": "<p>For the configuration mentioned above it was 0.06</p>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3549865,
+      "authorName": "Heisenberg",
+      "postDate": "2026-11-04T10:50:13.667Z",
+      "content": "<p>I think you also get 0 if your submission timed out.</p>",
+      "votes": 1
+    },
+    {
+      "id": 3550223,
+      "authorName": "Kapil Chopra",
+      "postDate": "2026-11-04T23:57:17.300Z",
+      "content": "<p>Data point from our team, same base model (gemma-4-31b-it-qat-w4a16-ct), and an adapter shaped like yours: rank 16, alpha 32, all 7 projections on all 60 language layers, served as main_lora.\n┌────────────┬───────────────────────────────────┬───────────────────────────┬───────────────────────────────────────┐\n│ Submission │              Adapter              │   Task cap / thinking     │                Result                 │\n│            │                                   │          budget           │                                       │\n├────────────┼───────────────────────────────────┼───────────────────────────┼───────────────────────────────────────┤\n│ A          │ run1, alpha 16                    │ 8 min / 4096              │ complete, no score                    │\n├────────────┼───────────────────────────────────┼───────────────────────────┼───────────────────────────────────────┤\n│ B          │ run2, alpha 32                    │ 8 min / 4096              │ complete, no score                    │\n├────────────┼───────────────────────────────────┼───────────────────────────┼───────────────────────────────────────┤\n│ C          │ run2, alpha 32 (same adapter as   │ 6 min / 2048              │ 0.17 (same as our no-adapter          │\n│            │ B)                                │                           │ baseline)                             │\n└────────────┴───────────────────────────────────┴───────────────────────────┴───────────────────────────────────────┘\nSo the adapter does load and score on the grader. On a Kaggle 4×L4 test run, vLLM listed and served it, but each task took about 29% longer (about 45% more tokens per step). With 120 tasks at an 8-minute cap, that pushed us over the 12-hour total limit. Cutting the task cap and the thinking budget fixed it.\nOne difference: ours came back as \"complete, no score\", not 0.00, so your failure may be a different one. A quick way to tell: rerun your v21 with a 5–6 min cap and thinking 2048. If it scores, it's time; if it's still 0.00, look at loading.</p>"
+    },
+    {
+      "id": 3550215,
+      "authorName": "kingofeverything",
+      "postDate": "2026-11-04T23:26:33.707Z",
+      "content": "<p>why your tensor takes 509mb？</p>"
+    },
+    {
+      "id": 3550072,
+      "authorName": "Harisdak Singh Banwait",
+      "postDate": "2026-11-04T18:41:36.137Z",
+      "content": "<p>I believe something is wrong with submission structure</p>"
+    }
+  ],
+  "next_page_token": ""
+}

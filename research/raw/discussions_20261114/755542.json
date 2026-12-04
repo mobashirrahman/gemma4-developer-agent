@@ -1,0 +1,24 @@
+{
+  "topic": {
+    "id": 755542,
+    "title": "Sending public tasks to a hosted model provider: how should the Competition Data rule be read?",
+    "url": "/competitions/gemma-4-developer-agent/discussion/755542",
+    "postDate": "2026-11-03T21:46:28.962532500Z",
+    "authorName": "medoHamza95",
+    "authorUrl": "https://www.kaggle.com/medohamza95",
+    "votes": 2,
+    "commentCount": 1,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Hello <a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a> and the Kaggle team,</p>\n<p>I would like a clear reading of the rules on one point, because several things seem to point in different directions.</p>\n<ul>\n<li>Section 4 says participants agree \"not to transmit, duplicate, publish, redistribute or otherwise provide or make available the Competition Data to any party not participating in the Competition\".</li>\n<li>Section 6 and the staff answer in discussion 742807 allow external models used in line with their license terms, but they do not say whether Competition Data may be sent to those models.</li>\n<li>Some participants have reported running public tasks through hosted APIs, for example in discussion 747168. I have not seen a staff comment on whether that is allowed.</li>\n<li>The public tasks come from open-source repositories, and some providers state that they process prompts only transiently and do not train on them.</li>\n</ul>\n<p>My questions:</p>\n<ol>\n<li>During development, may a participant run an agent on the public tasks in tasks.jsonl through a hosted model provider such as Ollama Cloud or OpenRouter, when the prompts contain task statements and repository code?</li>\n<li>Does it change the answer if the provider does not retain or train on the data, or if the content also exists in the public upstream repository?</li>\n<li>May participants use such providers with their own tasks, built from a public dataset outside the Competition Data?</li>\n</ol>\n<p>Thank you.</p>"
+  },
+  "comments": [
+    {
+      "id": 3549830,
+      "authorName": "medoHamza95",
+      "postDate": "2026-11-04T09:20:34.757Z",
+      "content": "<p>Two related questions on Rule 4.b, since \"Competition Data\" includes \"any prototype or executable code provided on the Competition Website\":</p>\n<ol>\n<li>May participants install the official wheelhouse on a private Google Colab runtime, or store it in their own Google Drive?</li>\n<li>May an AI coding assistant hosted by a third party read public task text, agent traces or the provided code while helping a participant?</li>\n</ol>"
+    }
+  ],
+  "next_page_token": ""
+}

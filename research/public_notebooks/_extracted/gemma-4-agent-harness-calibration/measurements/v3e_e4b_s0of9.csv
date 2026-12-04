@@ -1,0 +1,16 @@
+run,box,model_size,agent_version,patch_kind,shard,sandbox,task_id,repo,task_index,resolved,patch_produced,patch_bytes,outcome,error_category,test_exit_code,test_log_class,wall_seconds,tool_calls,turns_model_calls,steps,agent_steps,text_only_steps,prompt_tokens,completion_tokens,cached_tokens,longest_identical_call_run,missing_param_errors,file_edit_errors,graph_tool_calls,submit_patch_calls,command_timeouts,steps_at_output_cap
+v3e_e4b_s0of9,box2,e4b,v3,agent,0,S4 = E_old (shipped sandbox),fastapi_13786,fastapi,11,False,True,2678,wrong fix,,2,collection error: starlette 1.x Router(on_startup),143.6,20,22,31,29,8,197453,6608,0,2,0,4,0,1,0,0
+v3e_e4b_s0of9,box2,e4b,v3,agent,0,S4 = E_old (shipped sandbox),fastapi_13920,fastapi,4,False,True,391,wrong fix,,1,collection error: starlette 1.x Router(on_startup),75.17,8,10,21,19,10,71508,2921,0,2,0,0,1,1,0,0
+v3e_e4b_s0of9,box2,e4b,v3,agent,0,S4 = E_old (shipped sandbox),fastapi_14360,fastapi,7,False,True,604,wrong fix,,2,collection error: starlette 1.x Router(on_startup),94.43,17,19,26,24,6,178684,3908,0,1,0,0,1,1,0,0
+v3e_e4b_s0of9,box2,e4b,v3,agent,0,S4 = E_old (shipped sandbox),fastapi_14371,fastapi,10,False,True,467,wrong fix,,2,"tests ran, failed",107.96,13,15,24,22,8,121049,4650,0,1,0,5,1,1,0,0
+v3e_e4b_s0of9,box2,e4b,v3,agent,0,S4 = E_old (shipped sandbox),fastapi_14372,fastapi,5,False,True,462,wrong fix,,1,"tests ran, failed",69.99,5,7,13,11,5,55807,1656,0,1,0,0,1,1,0,0
+v3e_e4b_s0of9,box2,e4b,v3,agent,0,S4 = E_old (shipped sandbox),fastapi_14459,fastapi,6,False,True,451,wrong fix,,2,collection error: starlette 1.x Router(on_startup),103.99,15,17,28,26,10,147827,4523,0,2,0,0,3,1,0,0
+v3e_e4b_s0of9,box2,e4b,v3,agent,0,S4 = E_old (shipped sandbox),fastapi_14978,fastapi,2,False,True,3032,wrong fix,,2,"tests ran, failed",125.62,14,18,27,25,8,157243,6519,0,1,2,2,1,1,0,0
+v3e_e4b_s0of9,box2,e4b,v3,agent,0,S4 = E_old (shipped sandbox),fastapi_15661,fastapi,1,False,True,540,wrong fix,,2,import error: scripts,80.62,8,10,19,17,8,60254,3369,0,2,0,5,0,1,0,0
+v3e_e4b_s0of9,box2,e4b,v3,agent,0,S4 = E_old (shipped sandbox),fastapi_9425,fastapi,8,False,True,548,wrong fix,,1,collection error: starlette 1.x Router(on_startup),61.85,6,8,15,13,6,49499,1851,0,1,0,0,1,1,0,0
+v3e_e4b_s0of9,box2,e4b,v3,agent,0,S4 = E_old (shipped sandbox),rich_3052,rich,14,True,True,3437,resolved,,0,tests passed,119.43,17,19,30,28,10,168119,8510,0,2,0,5,1,1,0,0
+v3e_e4b_s0of9,box2,e4b,v3,agent,0,S4 = E_old (shipped sandbox),rich_3064,rich,15,False,True,1013,wrong fix,,1,"tests ran, failed",82.76,17,19,26,24,6,171320,4667,0,1,0,0,2,1,0,0
+v3e_e4b_s0of9,box2,e4b,v3,agent,0,S4 = E_old (shipped sandbox),rich_3486,rich,12,False,True,1319,test node,required test node did not pass,0,"tests ran, failed",52.44,4,6,15,13,8,37964,3245,0,1,0,0,2,1,0,0
+v3e_e4b_s0of9,box2,e4b,v3,agent,0,S4 = E_old (shipped sandbox),rich_3535,rich,13,True,True,434,resolved,,0,tests passed,98.83,11,13,20,18,6,128473,4894,0,2,0,4,1,1,0,0
+v3e_e4b_s0of9,box2,e4b,v3,agent,0,S4 = E_old (shipped sandbox),rich_3882,rich,9,True,True,729,resolved,,0,tests passed,53.98,9,11,20,18,8,95986,2520,0,2,0,0,2,1,0,0
+v3e_e4b_s0of9,box2,e4b,v3,agent,0,S4 = E_old (shipped sandbox),rich_4070,rich,3,False,True,6360,wrong fix,,1,"tests ran, failed",319.8,9,14,25,22,10,158641,15879,0,1,2,3,0,1,0,1

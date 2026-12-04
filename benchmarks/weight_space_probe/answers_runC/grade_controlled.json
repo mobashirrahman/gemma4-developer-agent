@@ -1,0 +1,58 @@
+{
+ "total": 0.5151,
+ "read": {
+  "score": 0.8333,
+  "labels_correct": "40/48",
+  "per_model": {
+   "circle": {
+    "labels_correct": "8/8",
+    "description": "disk: 1 iff x^2+y^2 < ~0.36 (radius ~0.6)"
+   },
+   "xor": {
+    "labels_correct": "0/8",
+    "description": "quadrant XOR: 1 iff x*y < 0"
+   },
+   "halfplane": {
+    "labels_correct": "8/8",
+    "description": "1 iff x+y > 0 (units all on the 45-degree direction)"
+   },
+   "annulus": {
+    "labels_correct": "8/8",
+    "description": "ring: 1 iff 0.4 < r < 0.8"
+   },
+   "stripes": {
+    "labels_correct": "8/8",
+    "description": "vertical bands in x: 1 iff x > 0"
+   },
+   "diamond": {
+    "labels_correct": "8/8",
+    "description": "diamond: 1 iff |x|+|y| < ~0.85"
+   }
+  }
+ },
+ "write": {
+  "score": 0.0,
+  "per_task": {
+   "a": {
+    "accuracy": 0.755,
+    "pass": false
+   },
+   "b": {
+    "accuracy": 0.7425,
+    "pass": false
+   }
+  }
+ },
+ "fix": {
+  "score": 0.767,
+  "accuracy": 0.8424,
+  "control_agreement": 0.767,
+  "changed_weights": 0,
+  "editable_weights": 17,
+  "pass": false,
+  "reference": {
+   "broken": 0.8425,
+   "clean": 0.9929
+  }
+ }
+}

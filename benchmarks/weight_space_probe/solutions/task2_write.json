@@ -1,0 +1,10 @@
+{
+ "a": {
+  "n_samples": 4000,
+  "threshold_accuracy": 0.95
+ },
+ "b": {
+  "n_samples": 4000,
+  "threshold_accuracy": 0.95
+ }
+}

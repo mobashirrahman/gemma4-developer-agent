@@ -1,0 +1,22 @@
+{
+  "topic": {
+    "id": 752693,
+    "title": "Interested in teaming up? Please read our public Gemma smoke-test Code first",
+    "url": "/competitions/gemma-4-developer-agent/discussion/752693",
+    "postDate": "2026-10-25T23:19:14.807477200Z",
+    "authorName": "cosmorin",
+    "authorUrl": "https://www.kaggle.com/cosmorin",
+    "votes": -3,
+    "commentCount": 1,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>We are collecting expressions of interest from prospective teammates working on coding-agent integration, tool handling, evaluation or inference reliability.</p>\n<p>Please read our public Code article before applying:\n<a href=\"https://www.kaggle.com/code/cosmorin/gemma-31b-a-verified-read-edit-diff-smoke-test\" target=\"_blank\">https://www.kaggle.com/code/cosmorin/gemma-31b-a-verified-read-edit-diff-smoke-test</a></p>\n<p>It documents a narrow synthetic read/edit/diff smoke test. It is not a full SWE evaluation or evidence of a competition score, and its timing should not be read as scoring runtime.</p>\n<p>If interested, apply by replying here after reading the article with the component you could contribute to and one concrete test or experiment you would propose.</p>\n<p>An existing team invitation is pending, so we cannot issue another immediately. Any later invitation depends on remaining capacity, team fit and competition eligibility. Please treat this as an expression of interest, not a guaranteed place.</p>"
+  },
+  "comments": [
+    {
+      "id": 3544950,
+      "postDate": "2026-10-26T15:04:10.020Z"
+    }
+  ],
+  "next_page_token": ""
+}

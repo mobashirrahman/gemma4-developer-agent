@@ -61,3 +61,37 @@ Top score: **0.24**, held by Yurnero (2026-10-18), Yike Xu (2026-10-08) and MUHA
 - `dmitriigluzdov/gemma-4-measure-before-you-tune` returns 404 now. Its results are cited only secondhand.
 - `yiyu0716/g4-pack-yiyu-v19-fixed-trace-t7p5` has no .ipynb (.py only). Its claims come from thread 747696.
 - No submissions made. No Kaggle write actions taken.
+
+## 14 November 2026 update
+
+The forum snapshot now has 342 threads. The rows below are the new measurements
+that change a decision; the full archive is in `research/raw/discussions_20261114/`
+and the index is `research/DISCUSSIONS.md`.
+
+| # | Technique (as reported) | Reported score / measured effect | Effect | Source | Verified / reproduced? |
+|---|---|---|---|---|---|
+| N1 | Patchsmith six-tool runtime, 60 s command timeout, 8k output, contract-first, edit in 6–8 paid calls, keep 4 calls / 75 s | Author reports **0.22** with the exact preserved archive; another one-variable candidate changes output to 16k | +2 to +4 vs our 0.20 family | `denpugovkin/gemma-4-repair-lab-compare-before-you-submit`; `hanifnoerrofiq/patchsmith-gemma-4-developer-agent` | File hashes verified; score author-reported. Submitted as 58343398 |
+| N2 | `max_output_tokens` 8,192 → 16,384 with thinking 4,096 | No score yet; official HARNESS_README §10.1 recommends this to avoid an unclosed `<|tool_call>` tag | Unknown, mechanically plausible | `denpugovkin` exp023; `data/competition/HARNESS_README.md` | Official schema audit passed; panel running |
+| N3 | 7-minute cap instead of 8 | 101 timed local runs: 8 min sits at ~12 h for 120 tasks; 7 min buys ~40 min and costs at most 1 task in 30 | +0 to +1 task (avoids timeout) | `alexust/one-bundle-three-outcomes-0-24-0-17-no-score` | Projection from measured runs; one 7-min live draw scored 0.15 |
+| N4 | Same bundle, repeated draws | Exact 0.24 bundle: 0.24, 0.17, no score. Our exact 0.20 baseline: 0.20 then 0.15 | σ ≈ 1.5 tasks | 757588; 758969; `alexust`; `mobassir`; `rodrigospalma` | Measured |
+| N5 | 0.22+ teams' submission count | Median **21** submissions for 0.22+, 5 for the field | Selection/quantity, not a mechanism | `mobassir/why-your-leaderboard-can-t-see-a-3-point-gain` | Measured from leaderboard snapshots |
+| N6 | LoRA "edit now" habit adapter, rank 8, 442 decision points | Offline edit rate 0–2% → 67% (93% valid); live **0.12** vs base 0.15 / 0.13 | Negative | 758968 | Self-reported; live draws |
+| N7 | 31B SFT/DPO on teacher trajectories (314 Qwen, 2,000 DeepSeek, 1,976 DeepSeek-only) | 98 held-out tasks: v11 38; A1 31; A2 37; A3 31. LB A2 0.12 | Negative / within noise | 751596 | Paired local runs; one LB draw |
+| N8 | 40 calls / 8 min; 40 calls / 6 min / thinking 1,024 | 40/8 timed out; 40/6/1024 scored 0.12 and 0.10 | Negative | `alexust` | Two live draws |
+| N9 | Graph tools added to a 6-tool agent (68 valid public tasks) | k0 50% (34/68); k4 47% (32/68), McNemar p=0.69; graph nudge 44% (14/32) | Negative / noise | 756400 | Local, 68 valid tasks |
+| N10 | Skill-only or `run_skill_script` bundle | 0.00 live while resolving ~40% locally in Docker; another skill name bug also 0.00 | Negative | 758547; 758854 | Self-reported live; scorer cause unresolved |
+| N11 | Context compaction | ~80% of runs exceed 14,336 tokens; solve rate ~80% (none) → ~30% (≥2); odds ratio 0.50 after one, 0.39 after two | Strong association, not causal | `mobassir` | 4,207 mined tasks; controlled for difficulty |
+| N12 | Agentless 31B run on 129 public tasks | 47/129 (36.4%) local, but a 50% local agent scored 0.05 hidden at a 15-min cap | Transfer gap | 758218; 756400 | Local + one hidden draw |
+| N13 | Public 0.24 title vs exact rerun | `honghanhhh` 0.24 title; exact reruns 0.17 and 0.15; V3 page badge 0.18 | Best-draw selection | 757588; `kashyapsinhgohil/contract-first-gemma-4-scorecard`; `alexust` | Two independent reruns |
+| N14 | Public 0.22 "Mega Ensemble" with localizer/check skill | 0.22 claim, unverified; asks for reports | Unknown | `kevlarzanderchi/0-22-mega-ensembl` | Not reproduced; skill execution risk |
+| N15 | Greedy decoding (temperature 0) vs 0.2 | 16/44 vs 14/44 on a fresh reference, 22 tasks × 2 seeds | +2 tasks local | Pilkwang Kim, *Measuring an Agent While Its Evaluator Moved* (blog) | Local only; not hosted |
+| N16 | Remove the 701-byte budget section | 17/44 → 22/44 locally, but hosted draws 0.10 and 0.15; a later local run 13/44 | Unstable | same blog; our `robustness_time6` 0.15 | Not a reliable gain |
+| N17 | 36 tool calls vs 28 | 14/44 vs 17/44 | Negative | same blog | Local, two seeds |
+| N18 | 16k output on the 12-task rich panel | 3/12 vs 4/12 for the 8k Patchsmith parent; baseline+16k 3/12 | Negative / noise | our `rich-c`/`rich-d` runs, 14 Nov | Live-scorable rich tasks, 12-task panel |
+| N19 | Contract-first / early-edit / producer prompts on the 12-task rich panel | baseline 3/12 and 4/12 in two kernels; hanh024 4/12 (+1, unique `rich_3470`); mirror_early 3/12 (unique `rich_3521`); patchsmith60_8k 4/12 (unique `rich_3521`) | No arm clears +3 | our `rich-c`/`rich-d` runs, 14 Nov | Rotating orders, gold/empty controls; 12 tasks underpowered |
+
+**Decision:** the only public mechanisms with repeatable evidence are the
+six-tool / 60 s / contract-first runtime, the 7-minute safety cap, and the
+context-hygiene rules. Output-headroom 16k is the cheapest untested mechanical
+change. LoRA, more calls, longer caps, graph tools and skill bundles are not
+supported by the current evidence.

@@ -1,0 +1,24 @@
+{
+  "topic": {
+    "id": 752220,
+    "title": "Two Final Submissions: is the private score the better of the two?",
+    "url": "/competitions/gemma-4-developer-agent/discussion/752220",
+    "postDate": "2026-10-24T00:37:25.436806500Z",
+    "authorName": "Zane Lim",
+    "authorUrl": "https://www.kaggle.com/zanelim",
+    "votes": 1,
+    "commentCount": 1,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>The rules allow up to two Final Submissions. For this code competition, is a team's private leaderboard score the better of the private scores of its two selected submissions, as in most Kaggle competitions, or is it computed some other way? And if one selected submission ends in an error, is the other one scored on its own?  <a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a> , could you confirm? Thanks.</p>"
+  },
+  "comments": [
+    {
+      "id": 3543771,
+      "authorName": "Elan Markowitz",
+      "postDate": "2026-10-24T01:05:55.197Z",
+      "content": "<p>It is the better of the two private leaderboard scores. There’s no downside to selecting a second submission.</p>"
+    }
+  ],
+  "next_page_token": ""
+}

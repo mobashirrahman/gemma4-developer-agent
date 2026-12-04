@@ -1,0 +1,44 @@
+{
+  "topic": {
+    "id": 746658,
+    "title": "ERROR OR STILL SCORING ?",
+    "url": "/competitions/gemma-4-developer-agent/discussion/746658",
+    "postDate": "2026-10-07T17:00:54.870640500Z",
+    "authorName": "VELVRIN",
+    "authorUrl": "https://www.kaggle.com/avioon",
+    "votes": 3,
+    "commentCount": 4,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>WHY IS IT SHOWING SCORING AFTER THE ERROR IS THIS ALSO ONE MORE ERROR ? \nAND THE ERROR APPEARED AFTER THE 15 HOURS </p>"
+  },
+  "comments": [
+    {
+      "id": 3534576,
+      "authorName": "yashraj2308",
+      "postDate": "2026-10-07T20:16:55.100Z",
+      "content": "<p>still scrolling 15 hrs</p>"
+    },
+    {
+      "id": 3534550,
+      "authorName": "Jaghadish Rajagopalan",
+      "postDate": "2026-10-07T19:45:34.623Z",
+      "content": "<p>i submitted one today and its running for more than 14 hours!</p>"
+    },
+    {
+      "id": 3534476,
+      "authorName": "Amanie El-Hajj",
+      "postDate": "2026-10-07T18:29:39.843Z",
+      "content": "<p>I had the same issue, and other competitions too, there seem to be a general Kaggle bug, and with being only able to submit once, it's very penalizing. </p>\n<p>In other competitions, I am ok wasting 1/5 submission, but here it means no submit for 24h</p>",
+      "replies": [
+        {
+          "id": 3534491,
+          "authorName": "Nir Aberman",
+          "postDate": "2026-10-07T18:53:51.970Z",
+          "content": "<p>same here</p>"
+        }
+      ]
+    }
+  ],
+  "next_page_token": ""
+}

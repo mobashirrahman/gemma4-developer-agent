@@ -1,0 +1,16 @@
+{
+  "topic": {
+    "id": 751986,
+    "title": "Ay update on the search_similar_code tool ?",
+    "url": "/competitions/gemma-4-developer-agent/discussion/751986",
+    "postDate": "2026-10-23T10:34:56.680228900Z",
+    "authorName": "Vaibhav Nakrani",
+    "authorUrl": "https://www.kaggle.com/vaibhavnakrani",
+    "votes": 4,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>hi competition maintainers,</p>\n<p><a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a> you guys are doing awesome work thank you for that. i have a question is open sourcing the model that did the embedding and how it did it on the cards ?</p>\n<p>currently i am looking at external data to train, but unfortunately i will have to disable this tool since i tried &gt;10 embedding models + many flavours of gnn to replicate the embeddings with no significant similarity.</p>\n<p>if it is gonna happen please do it sooner thanks.</p>"
+  },
+  "comments": [],
+  "next_page_token": ""
+}

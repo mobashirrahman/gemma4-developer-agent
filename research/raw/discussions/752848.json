@@ -1,0 +1,90 @@
+{
+  "topic": {
+    "id": 752848,
+    "title": "Why does nobody have a score of over 0.24?",
+    "url": "/competitions/gemma-4-developer-agent/discussion/752848",
+    "postDate": "2026-10-26T15:09:24.994411300Z",
+    "authorName": "Sahil Das",
+    "authorUrl": "https://www.kaggle.com/normannweuifohpq9",
+    "votes": 12,
+    "commentCount": 10,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>A score of 0.24 would be like 2 patches passing every 10. That just seems like terrible agentic performance. I think its the model we have to use being weak, because how can everything everyone tries just plateau to an objectively bad performance at the repo level tasks this model is supposed to work on?</p>"
+  },
+  "comments": [
+    {
+      "id": 3547117,
+      "authorName": "Anh Tuấn Nguyễn",
+      "postDate": "2026-10-30T08:25:41.897Z",
+      "content": "<p>The guy above got 0.29, what method do you think he used?</p>",
+      "votes": 4
+    },
+    {
+      "id": 3545049,
+      "authorName": "Yurnero",
+      "postDate": "2026-10-26T17:51:48.083Z",
+      "content": "<p>It's a hard task. Look at the previous <a href=\"https://www.kaggle.com/c/konwinski-prize\" target=\"_blank\">Konwinski Prize competition\n</a>. The winner solved 9 out of 120 problems. Now we have 14 out of 58 and we are not even near the end.</p>\n<p>I think 0.31 is pretty reachable</p>",
+      "votes": 9,
+      "replies": [
+        {
+          "id": 3545473,
+          "authorName": "MrMadsheep",
+          "postDate": "2026-10-27T10:35:54.950Z",
+          "content": "<p>It feels like part of it being hard is the weird configuration they force upon us. Not being able to configure compaction prompt  and/or compaction settings, the bugs that were initially in the harness etc. Lot's of hours lost on dancing around the setup, instead of squezing last bit of performance from the model. </p>",
+          "votes": 11
+        }
+      ]
+    },
+    {
+      "id": 3545716,
+      "authorName": "Tuấn Nguyễn",
+      "postDate": "2026-10-27T18:21:48.117Z",
+      "content": "<p>Do you think the problem is that the model itself is too weak? I've tried building more complex agent architectures by incorporating research from the Software Engineering (SWE) field, but the scores still haven't improved much. Do you think I should focus on architectural design or LoRA fine-tuning?</p>",
+      "replies": [
+        {
+          "id": 3546609,
+          "authorName": "Sahil Das",
+          "postDate": "2026-10-29T12:02:55.460Z",
+          "content": "<p>Yes. i also tried doing this. I tried to use the framework from the mini-swe agent to improve my score. But the problem I found was that the Gemma 4 model behaves similarly no matter what the system prompt is and repeats the same errors over and over again even though it seems to realize it is making mistakes (especially with writes). \nI do think this model is very weak. But that's probably part of the challenge…</p>"
+        }
+      ]
+    },
+    {
+      "id": 3545076,
+      "authorName": "Sukhendu Sain",
+      "postDate": "2026-10-26T18:35:03.287Z",
+      "content": "<p>True… had the same question, why no one can break 0.24 score for so long</p>"
+    },
+    {
+      "id": 3545023,
+      "authorName": "Adam Johnson",
+      "postDate": "2026-10-26T17:04:12.660Z",
+      "content": "<p>Did you debug the harness, I think there are a lot of issues with the Harness I believe someone found some pretty significant bugs down below. I ran all 129 tasks this weekend on the Kaggle side and I was doing much better on the 129 than I thought because I assumed I was only landing Rich tasks. But landing about 30%ish across the whole board. I was building to validate in Colab but Blew my budget in like 15 minutes. So that was worthless. </p>",
+      "replies": [
+        {
+          "id": 3545031,
+          "authorName": "nusrati",
+          "postDate": "2026-10-26T17:13:51.470Z",
+          "content": "<p>can you tag the discussion you speaking of?</p>",
+          "replies": [
+            {
+              "id": 3545053,
+              "authorName": "Yurnero",
+              "postDate": "2026-10-26T17:55:15.040Z",
+              "content": "<p>He talks about some wheel issues for public tasks. Gold patches are not working for all public tasks, but all private gold patches are correct, since hosts have properly verified them. </p>\n<p>You can find some EDA <a href=\"https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/751487\" target=\"_blank\">here</a> </p>",
+              "votes": 3
+            },
+            {
+              "id": 3547651,
+              "authorName": "Nir Aberman",
+              "postDate": "2026-10-31T07:11:46.943Z",
+              "content": "<p>Thanks, that clears it up: the unsolvable cases are a public-env artifact, not a hidden-set property.</p>\n<p>Since you asked earlier about locating vs. editing time, here is what we measured on 163 runs: the gold file is opened by call 2-3 in ~84% of runs, but the first edit lands at ~106 s in solved runs vs ~183 s in failed ones, and post-edit time is ~80 s in both. Prompt rules to edit earlier were mostly ignored.</p>\n<p>Curious whether your jump past 0.24 came from shrinking that find-to-commit gap, and if so, whether it was config/tooling rather than prompt wording?</p>"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "next_page_token": ""
+}

@@ -1,0 +1,15 @@
+{
+  "topic": {
+    "id": 750509,
+    "title": "Scorer test environment: published image resolves 0/64 fastapi reference patches",
+    "url": "/competitions/gemma-4-developer-agent/discussion/750509",
+    "postDate": "2026-10-18T16:27:24.085086400Z",
+    "authorName": "Nir Aberman",
+    "authorUrl": "https://www.kaggle.com/niraberman",
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Which test environment does the scorer use? On the public tasks, the published image resolves the\nreference patch on 0 of 64 fastapi tasks (dirty_equals / typing_inspection missing), while a fully\npinned environment resolves 107/129. Are hidden-task tests run with the repository's pinned test\ndependencies?</p>"
+  },
+  "comments": [],
+  "next_page_token": ""
+}

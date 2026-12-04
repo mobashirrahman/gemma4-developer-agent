@@ -1,0 +1,37 @@
+{
+ "compiled_agent": "swe_agent",
+ "models": [
+  "gemma-4-31b-it-qat-w4a16-ct"
+ ],
+ "compiler": "adk-submission 0.2.13",
+ "google_adk": "1.36.1",
+ "scope": "Official schema/compiler with placeholder host tools; no model inference or score measured",
+ "variant": "budget_fit_31b_v5",
+ "model": "gemma-4-31b-it-qat-w4a16-ct",
+ "base_agent": "agents/budget_fit (submission 57440472 = 0.20 public)",
+ "prompt": "configs/31b_system_prompt_v5.md",
+ "prompt_sha256": "247ff70f71fbbe7b08b70a5c2f0bd08da9383edecf5167abaca1953e4675aed0",
+ "changed_files": [
+  "prompts/system.md",
+  "agent.yaml",
+  "eval_config.yaml"
+ ],
+ "changes": {
+  "tools_removed": [
+   "get_code_neighbors",
+   "get_code_subgraph",
+   "search_similar_code"
+  ],
+  "max_time_minutes": 12,
+  "timeout_seconds": 180,
+  "max_tool_calls": 28
+ },
+ "unchanged": {
+  "configs/sampling.yaml": "571a934e89911734927533f1d36cbcc7b8d493592febe63b217e911cf7ed4926"
+ },
+ "sha256": "11266e73463981033b5c2e97ae296de00c2e7e69a5fb7eaaa72603c532f7dabe",
+ "bytes": 4689,
+ "weight_edit": false,
+ "public_score": null,
+ "status": "compiled, unscored"
+}

@@ -1,0 +1,21 @@
+run,box,model_size,agent_version,patch_kind,shard,sandbox,cited_in,n_tasks,resolved
+empty_nostar1,box1,none,empty,empty,0+1 (partial),S4 minus starlette 1.x,not cited; partial,1,0
+empty_star1,box1,none,empty,empty,0+1,"hybrid: wheels without starlette 1.x, cache built with it",not cited,30,7
+gold_nostar1,box1,none,gold,gold,0+1,S4 minus starlette 1.x,not cited (superseded by the census),30,20
+gold_star1,box1,none,gold,gold,0+1 fastapi,S4 with starlette 1.6.0,"not cited (superseded by the census, Paper B Table 1)",17,4
+probe_v3_31b_think,box1,31b,v3,agent,one task,S4 = E_old (shipped sandbox),Paper A 2 (thinking budget reaches the server),1,1
+v1_31b_s0of9,box1,31b,v1,agent,0,S0 public wheels,not cited (v1 config released),15,1
+v2_31b_s0of9,box1,31b,v2,agent,0,S0 public wheels,not cited (v2 config released),15,1
+v3_31b_s0of9,box1,31b,v3,agent,0,S0 public wheels,not cited (sandbox build history),15,1
+v3c_31b_s0of9,box1,31b,v3,agent,0,S2 cache rebuilt; scorer compaction,not cited (sandbox build history),15,2
+v3d_31b_s0of9,box1,31b,v3,agent,0,S3 +inline-snapshot,not cited (sandbox build history),15,1
+v3f_31b_s0of9,box1,31b,v3,agent,0,S4 = E_old (shipped sandbox),not cited in the final texts (earlier draft: Paper A 3.1 shipped sandbox),15,4
+v3f_31b_s1of9,box1,31b,v3,agent,1,S4 = E_old (shipped sandbox),not cited in the final texts (earlier draft: Paper A 3.1 shipped sandbox),15,4
+v3w_31b_s0of9,box1,31b,v3,agent,0,"S1 +typing-inspection, dirty-equals (stale cache)",not cited (sandbox build history),15,1
+fix_gold,box2,none,gold,gold,subset (partial),"S4 minus starlette 1.x, second box",not cited; partial,30,22
+v3_12b_s0of9,box2,12b,v3,agent,0,"S1 +typing-inspection, dirty-equals; no compaction",not cited in the final texts (earlier draft: compaction),15,1
+v3_e4b_s0of9,box2,e4b,v3,agent,0,S3 +inline-snapshot (no attrs),not cited,15,0
+v3c_12b_s0of9,box2,12b,v3,agent,0,S2 cache rebuilt; scorer compaction,not cited in the final texts (earlier draft: compaction),15,1
+v3e_e4b_s0of9,box2,e4b,v3,agent,0,S4 = E_old (shipped sandbox),not cited,15,3
+v3f_12b_s0of9,box2,12b,v3,agent,0,S4 = E_old (shipped sandbox),not cited,15,4
+v3f_12b_s1of9,box2,12b,v3,agent,1,S4 = E_old (shipped sandbox),not cited,15,2

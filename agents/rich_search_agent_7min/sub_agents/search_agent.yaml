@@ -1,0 +1,8 @@
+name: search_agent
+description: Read-only repository search agent. Finds the smallest set of source locations for an issue and returns file paths, symbol names, line ranges, the behavior contract, and a suggested minimal edit. Never edits files.
+model: gemma-4-31b-it-qat-w4a16-ct
+instruction: !include ../prompts/search_agent.md
+tools:
+  - run_command
+  - read_file
+generate_content_config: !include ../configs/sampling.yaml

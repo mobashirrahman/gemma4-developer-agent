@@ -1,0 +1,11 @@
+{
+  "checked_at": "2026-11-11T20:15:23.935065+00:00",
+  "gpu": {
+    "total_hours": 30.0,
+    "used_hours": 11.589331830277779,
+    "reserved_hours": 20.398049918055555,
+    "available_hours": 0
+  },
+  "raw_quota_response": "{\"quotaRefreshTime\": \"2026-11-14T00:00:00.000Z\", \"gpuQuota\": {\"timeUsed\": \"41721.594589.0s\", \"timeReserved\": \"73432.979705.0s\", \"totalTimeAllowed\": \"21600s\", \"minimumTimeAllowed\": \"21600s\", \"isPayToScaleEnabled\": false, \"hasEverRun\": true}, \"tpuQuota\": {\"timeUsed\": \"0s\", \"timeReserved\": \"0s\", \"totalTimeAllowed\": \"72000s\", \"minimumTimeAllowed\": \"72000s\", \"isPayToScaleEnabled\": false, \"hasEverRun\": true}}",
+  "note": "No GPU inference launched. Account reports used+reserved exceeding total; preserve raw response, do not infer running jobs from this."
+}

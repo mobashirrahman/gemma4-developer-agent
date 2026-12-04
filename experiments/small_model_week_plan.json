@@ -1,0 +1,194 @@
+{
+  "created_at": "2026-11-11T20:52:52+00:00",
+  "expires_at": "2026-11-18T20:52:52+00:00",
+  "max_gpu_hours": 28,
+  "jobs": [
+    {
+      "id": "01",
+      "folder": "notebooks/small_week_01",
+      "kernel": "mdmobashirrahman/gemma-4-small-week-01",
+      "timeout_seconds": 7200,
+      "required_gpu_hours": 4,
+      "notebook_sha256": "8bcdff18c7d9f6097dd917a001d7f9794c981dc9300bbecda322fcb8f0e459e2",
+      "metadata_sha256": "234d68051a321c7f7922c8598878f93f7735849cca0750ce277deec10777ff8e",
+      "panels": {
+        "A": [
+          "rich_3518",
+          "rich_3278",
+          "fastapi_14487",
+          "fastapi_9555",
+          "requests_6644",
+          "httpx_3672"
+        ]
+      },
+      "arms": [
+        "baseline",
+        "compact4096"
+      ],
+      "model": "gemma-4-e4b-it-qat-w4a16-ct",
+      "not_before": "2026-11-11T20:52:52+00:00",
+      "depends_on": []
+    },
+    {
+      "id": "02",
+      "folder": "notebooks/small_week_02",
+      "kernel": "mdmobashirrahman/gemma-4-small-week-02",
+      "timeout_seconds": 7200,
+      "required_gpu_hours": 4,
+      "notebook_sha256": "2a32d1121efb08c3c9948eb29d45b1cee669a00e0b98c81a805864e5a966e9ea",
+      "metadata_sha256": "db39045a22fdb818aa7979417ec1f34d19701e6376b2107a4526b0e31751966f",
+      "panels": {
+        "A": [
+          "rich_3518",
+          "rich_3278",
+          "fastapi_14487",
+          "fastapi_9555",
+          "requests_6644",
+          "httpx_3672"
+        ]
+      },
+      "arms": [
+        "baseline",
+        "compact4096"
+      ],
+      "model": "gemma-4-e2b-it-qat-w4a16-ct",
+      "not_before": "2026-11-12T20:52:52+00:00",
+      "depends_on": []
+    },
+    {
+      "id": "03",
+      "folder": "notebooks/small_week_03",
+      "kernel": "mdmobashirrahman/gemma-4-small-week-03",
+      "timeout_seconds": 7200,
+      "required_gpu_hours": 4,
+      "notebook_sha256": "df8462a87b0e2ac88c6c156fddee72844efd10d201a344dc0d7f03b773ca0c1a",
+      "metadata_sha256": "935080bb83de6544e520fe2cf6b246b5fbe312cca12ec09a5a88c8e5f022d18d",
+      "panels": {
+        "A": [
+          "rich_3518",
+          "rich_3278",
+          "fastapi_14487",
+          "fastapi_9555",
+          "requests_6644",
+          "httpx_3672"
+        ]
+      },
+      "arms": [
+        "compact4096",
+        "compact1024"
+      ],
+      "model": "gemma-4-e4b-it-qat-w4a16-ct",
+      "not_before": "2026-11-13T20:52:52+00:00",
+      "depends_on": []
+    },
+    {
+      "id": "04",
+      "folder": "notebooks/small_week_04",
+      "kernel": "mdmobashirrahman/gemma-4-small-week-04",
+      "timeout_seconds": 7200,
+      "required_gpu_hours": 4,
+      "notebook_sha256": "80c7f2c2bd6f65ee7b44290d63624167e8355ebea924246f7dff4be59f1e1cb1",
+      "metadata_sha256": "4442f2bb5f9d7c94cb83b5016e67f9de4e0af56c40f96040cfabe860c93c6044",
+      "panels": {
+        "A": [
+          "rich_3518",
+          "rich_3278",
+          "fastapi_14487",
+          "fastapi_9555",
+          "requests_6644",
+          "httpx_3672"
+        ]
+      },
+      "arms": [
+        "compact1024",
+        "compact0"
+      ],
+      "model": "gemma-4-e4b-it-qat-w4a16-ct",
+      "not_before": "2026-11-14T20:52:52+00:00",
+      "depends_on": []
+    },
+    {
+      "id": "05",
+      "folder": "notebooks/small_week_05",
+      "kernel": "mdmobashirrahman/gemma-4-small-week-05",
+      "timeout_seconds": 7200,
+      "required_gpu_hours": 4,
+      "notebook_sha256": "a33d8dbf30fcf5e2aafe24948001efb2766b063272919650980dd25a0eaa94eb",
+      "metadata_sha256": "0ce7b318e435795a7d490510b3c6d322b8af7654961f74793f35925a71928d23",
+      "panels": {
+        "A": [
+          "rich_3518",
+          "rich_3278",
+          "fastapi_14487",
+          "fastapi_9555",
+          "requests_6644",
+          "httpx_3672"
+        ]
+      },
+      "arms": [
+        "compact1024",
+        "visible_notes1024"
+      ],
+      "model": "gemma-4-e4b-it-qat-w4a16-ct",
+      "not_before": "2026-11-15T20:52:52+00:00",
+      "depends_on": []
+    },
+    {
+      "id": "06",
+      "folder": "notebooks/small_week_06",
+      "kernel": "mdmobashirrahman/gemma-4-small-week-06",
+      "timeout_seconds": 7200,
+      "required_gpu_hours": 4,
+      "notebook_sha256": "a10c85eb08c1c622a6fa0f243bd9f02b9c3a99c59c323e758f435279938b886b",
+      "metadata_sha256": "3fbfb938239ac3b9e0f3235baec9e3fb2251872c7a1490e516e86adbe2cff40f",
+      "panels": {
+        "A": [
+          "rich_3518",
+          "rich_3278",
+          "fastapi_14487",
+          "fastapi_9555",
+          "requests_6644",
+          "httpx_3672"
+        ]
+      },
+      "arms": [
+        "compact1024",
+        "compact1024_8min"
+      ],
+      "model": "gemma-4-e4b-it-qat-w4a16-ct",
+      "not_before": "2026-11-16T20:52:52+00:00",
+      "depends_on": []
+    },
+    {
+      "id": "07",
+      "folder": "notebooks/small_week_07",
+      "kernel": "mdmobashirrahman/gemma-4-small-week-07",
+      "timeout_seconds": 7200,
+      "required_gpu_hours": 4,
+      "notebook_sha256": "380b260c076a5912bae011d5b51cf12c4c329438e9bc044aedfd92419c163c20",
+      "metadata_sha256": "25efd6eef38ca71fba720672b4b98212024be4940491bb61516fa3d1de05fc0a",
+      "panels": {
+        "B": [
+          "rich_3935",
+          "rich_3180",
+          "fastapi_15589",
+          "fastapi_13537",
+          "requests_7315",
+          "requests_7205"
+        ]
+      },
+      "arms": [
+        "baseline",
+        "compact1024"
+      ],
+      "model": "gemma-4-e4b-it-qat-w4a16-ct",
+      "not_before": "2026-11-17T20:52:52+00:00",
+      "depends_on": []
+    }
+  ],
+  "policy": "Serial private experiments, one new release per day; live quota gate; collect before advancing; no launches after expiry; no paid hardware or automatic final selection.",
+  "metadata_revision": {
+    "at": "2026-11-11T20:59:49.886591+00:00",
+    "reason": "Explicit server HTTP400 requires internet disabled. Bundled85CPython3.12wheels as private input; all6 panelA gold/empty CPUcontrols pass with offline targets. Prior rejected plan/state archived."
+  }
+}

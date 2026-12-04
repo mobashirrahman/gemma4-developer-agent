@@ -1,0 +1,15 @@
+{
+  "compiled_agent": "patchsmith",
+  "models": [
+    "gemma-4-31b-it-qat-w4a16-ct"
+  ],
+  "compiler": "adk-submission 0.2.13",
+  "google_adk": "1.36.1",
+  "scope": "Official schema/compiler with placeholder host tools; no model inference or score measured",
+  "sha256": "746a43a24fdb23f129ab66964b52479b884be52554e53f04fdb21c6df8ad883a",
+  "bytes": 3110,
+  "source": "patchsmith60_16k with max_time_minutes=7 only",
+  "variant": "rich_patchsmith16k_7min",
+  "public_score_evidence": "16k output + 7-minute safety cap; unscored combination of two mechanical changes.",
+  "credits": "Patchsmith runtime by hanifnoerrofiq; exp023 16k candidate by denpugovkin; Apache-2.0."
+}

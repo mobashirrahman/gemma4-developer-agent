@@ -1,0 +1,16 @@
+{
+  "compiled_agent": "swe_agent",
+  "models": [
+    "gemma-4-e4b-it-qat-w4a16-ct"
+  ],
+  "compiler": "adk-submission 0.2.13",
+  "google_adk": "1.36.1",
+  "scope": "Official schema/compiler with placeholder host tools; no model inference or score measured",
+  "sha256": "85c26fbeaf52d05758d7da673b2c275cc82fdc8ea1a69bce00bc9fcfb522c460",
+  "bytes": 2498,
+  "source": "https://www.kaggle.com/code/kashyapsinhgohil/contract-first-gemma-4-scorecard",
+  "variant": "lit_e4b_cf_think2k",
+  "public_score_evidence": "unscored",
+  "change": "E4B small-model track: contract-first, six tools, escape rule, thinking 2048",
+  "prompt_chars": 3458
+}

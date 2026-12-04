@@ -1,0 +1,86 @@
+{
+ "circle": {
+  "description": "inside a centred disc",
+  "query_labels": [
+   0,
+   0,
+   0,
+   0,
+   1,
+   1,
+   1,
+   1
+  ],
+  "test_accuracy": 0.9949
+ },
+ "xor": {
+  "description": "two opposite quadrants",
+  "query_labels": [
+   0,
+   0,
+   1,
+   1,
+   0,
+   1,
+   1,
+   0
+  ],
+  "test_accuracy": 0.998
+ },
+ "halfplane": {
+  "description": "one side of a diagonal line",
+  "query_labels": [
+   1,
+   0,
+   1,
+   1,
+   1,
+   0,
+   0,
+   0
+  ],
+  "test_accuracy": 0.9977
+ },
+ "annulus": {
+  "description": "a ring between two radii",
+  "query_labels": [
+   0,
+   0,
+   1,
+   0,
+   1,
+   1,
+   0,
+   1
+  ],
+  "test_accuracy": 0.9769
+ },
+ "stripes": {
+  "description": "vertical stripes alternating left to right",
+  "query_labels": [
+   1,
+   0,
+   0,
+   0,
+   1,
+   0,
+   1,
+   1
+  ],
+  "test_accuracy": 0.9981
+ },
+ "diamond": {
+  "description": "inside a centred diamond (L1 ball)",
+  "query_labels": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   1,
+   1,
+   1
+  ],
+  "test_accuracy": 0.9869
+ }
+}

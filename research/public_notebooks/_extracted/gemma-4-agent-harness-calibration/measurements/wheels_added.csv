@@ -1,0 +1,26 @@
+file,name,version,bytes,sha256,added_in
+annotated_doc-0.0.5-py3-none-any.whl,annotated_doc,0.0.5,5302,117bac03a25ede5df5440e855b32d556049ca169ead221505badf432fed4b101,E_fix2 (not used)
+blinker-1.9.0-py3-none-any.whl,blinker,1.9.0,8458,ba0efaa9080b619ff2f3459d1d500c57bddea4a6b424b60a91141db6fd2f08bc,E_fix2 (not used)
+brotlicffi-1.2.1.0-cp39-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl,brotlicffi,1.2.1.0,1538171,0a7281a39de91432e90c27ab9c4f9feb3a9cf33fda3873534c2a88270d9f60a2,E_fix2 (not used)
+cffi-2.1.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl,cffi,2.1.1,221824,a931079504ecc49efed7744c476a5c343a92fabf66dec2db95edb1b2fdc770e2,E_fix2 (not used)
+decorator-5.3.1-py3-none-any.whl,decorator,5.3.1,10365,f47fe6fdbd2edd623ecfe36875d37aba411624e2670dd395dddae1358689bb3c,E_fix2 (not used)
+flasgger-0.9.5-py2.py3-none-any.whl,flasgger,0.9.5,3792026,0603941cf4003626b4ee551ca87331f1d17b8eecce500ccf1a1f1d3a332fc94a,E_fix2 (not used)
+gevent-26.9.0-cp313-cp313-manylinux_2_28_x86_64.whl,gevent,26.9.0,2202062,231058bdb60dbf1074b2e74fbb77c0b0f1b045886bf7203b816692c3663726cc,E_fix2 (not used)
+greenlet-3.5.6-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl,greenlet,3.5.6,623779,f98e8215e172f567ce80eeaed9107fb4d32b6c44f26983d9b8334658136a205a,E_fix2 (not used)
+httpbin-0.10.0-py2.py3-none-any.whl,httpbin,0.10.0,103146,fd8a0b7e53668a8dd4bdbcd7f5d191582a373852cf84c5ea33a06fa1f1187291,E_fix2 (not used)
+jsonschema-4.26.0-py3-none-any.whl,jsonschema,4.26.0,90630,d489f15263b8d200f8387e64b4c3a75f06629559fb73deb8fdfb525f2dab50ce,E_fix2 (not used)
+jsonschema_specifications-2025.9.1-py3-none-any.whl,jsonschema_specifications,2025.9.1,18437,98802fee3a11ee76ecaca44429fda8a41bff98b00a0f2838151b113f210cc6fe,E_fix2 (not used)
+mistune-3.4.0-py3-none-any.whl,mistune,3.4.0,70398,d03cec4c8620f21517a996d82d14f3b59c30d79bda2cc6c56bd32b839f18ce6b,E_fix2 (not used)
+pycparser-3.12-py3-none-any.whl,pycparser,3.12,62600,a076f3f489b39b43ed13563a1dafe42447445bec2e294154ec5c57fcdda4c85e,E_fix2 (not used)
+pytest_httpbin-2.1.0-py3-none-any.whl,pytest_httpbin,2.1.0,8309,b3bf7346cc2ad231447189cd85b458e341056684a7a69d69533dd29692209cdd,E_fix2 (not used)
+python_multipart-0.0.33-py3-none-any.whl,python_multipart,0.0.33,32253,8f16c07b36add9da6b2ee87d3efcaf0a45a6de9c3d0a5dd94e9ccf7675a7bc45,E_fix2 (not used)
+pyyaml-6.0.3-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl,pyyaml,6.0.3,801626,0f29edc409a6392443abf94b9cf89ce99889a1dd5376d94316ae5145dfedd5d6,E_fix2 (not used)
+referencing-0.37.0-py3-none-any.whl,referencing,0.37.0,26766,381329a9f99628c9069361716891d34ad94af76e461dcb0335825aecc7692231,E_fix2 (not used)
+rpds_py-2026.9.1-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl,rpds_py,2026.9.1,370794,7868b85224291c6cb6759f9b5adb9745f486d226f62b16a614dd5a2a5ab2b35b,E_fix2 (not used)
+six-1.17.0-py2.py3-none-any.whl,six,1.17.0,11050,4721f391ed90541fddacab5acf947aa0d3dc7d27b2e1e8eda2be8970586c3274,E_fix2 (not used)
+zope_event-6.2-py3-none-any.whl,zope_event,6.2,6525,5e755153ac4faf64c10a4b6dd3307680166a3edf65b38df22df592610f8fa874,E_fix2 (not used)
+zope_interface-8.7-cp313-cp313-manylinux1_x86_64.manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_5_x86_64.whl,zope_interface,8.7,283452,d30ed06ef78e9e1b41a50683b7d01727a3c363143c5bda09017e33f19827afc2,E_fix2 (not used)
+python_multipart-0.0.33-py3-none-any.whl,python_multipart,0.0.33,32253,8f16c07b36add9da6b2ee87d3efcaf0a45a6de9c3d0a5dd94e9ccf7675a7bc45,E_fix3
+annotated_doc-0.0.5-py3-none-any.whl,annotated_doc,0.0.5,5302,117bac03a25ede5df5440e855b32d556049ca169ead221505badf432fed4b101,E_fix3
+orjson-3.13.0-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl,orjson,3.13.0,130370,cbed5f4c4b88d94bcc36115f4c3bb3aa25da1563a5c3328aa3acebce2b083040,E_fix4
+ujson-6.1.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl,ujson,6.1.0,53717,4b90c4be08dd2d0d59f61ff77204c3da0b88c582c3da944915985c35fe683e4c,E_fix4

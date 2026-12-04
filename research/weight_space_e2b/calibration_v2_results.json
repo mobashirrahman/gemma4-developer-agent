@@ -1,0 +1,120 @@
+{
+  "collected_at": "2026-11-05T04:14:33.635120+00:00",
+  "raw_path": "/scratch/mdra00001/gemma4-devagent/outputs/weight_space_e2b/calibration_v2/weight_space_e2b",
+  "stage_summary": {
+    "stage": "unchanged",
+    "seconds": 536.1059392450001,
+    "inference_runs": 0,
+    "corrective_candidates_evaluated": 0,
+    "note": "Calibration/transport only. Candidate and held-out comparisons are separate gated stages."
+  },
+  "failure": {
+    "stage": "unchanged",
+    "error": "Traceback (most recent call last):\n  File \"/tmp/ipykernel_65/1636357661.py\", line 61, in run_one\n    row = save_record('inference', arm, task, result, timings=timings)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nTypeError: save_record() got an unexpected keyword argument 'timings'\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/tmp/ipykernel_65/1636357661.py\", line 124, in <cell line: 0>\n    run_one(task, 'unchanged', models)\n  File \"/tmp/ipykernel_65/1636357661.py\", line 68, in run_one\n    save_record('inference', arm, task, error=traceback.format_exc(), timings=timings)\nTypeError: save_record() got an unexpected keyword argument 'timings'\n"
+  },
+  "fixed_task_mask": [
+    "rich_2725",
+    "rich_3278"
+  ],
+  "baseline": {
+    "attempted": 0,
+    "resolved": 0,
+    "infrastructure_errors": 0,
+    "resolution_rate": null,
+    "scope": "Retrospective calibration panel, not held-out SWE resolution"
+  },
+  "primary_comparison": {
+    "comparison": "unchanged E2B versus edited E2B",
+    "complete": false,
+    "fixed_tasks": 2,
+    "pairs": [],
+    "missing_pairs": [
+      [
+        "rich_2725",
+        3407
+      ],
+      [
+        "rich_3278",
+        3407
+      ]
+    ],
+    "infrastructure_pairs": [],
+    "paired_wins": 0,
+    "paired_losses": 0,
+    "unchanged_resolution": null,
+    "edited_resolution": null,
+    "absolute_difference_pp": null,
+    "descriptive_complete_pairs": 0,
+    "exact_sign_p_unclustered_descriptive": null,
+    "repositories": [],
+    "repository_mean_difference_95pct_hoeffding_pp": null,
+    "uncertainty_note": "Repository bound assumes independent sampled repositories; retrospective selection limits generalization. Few repositories give an uninformative interval."
+  },
+  "records": [
+    {
+      "kind": "controls",
+      "arm": "gold",
+      "task_id": "rich_2725",
+      "repo": "Textualize/rich",
+      "recorded_at": "2026-11-04T18:58:07.089881+00:00",
+      "session_elapsed_seconds": 162.050496132,
+      "resolved": true,
+      "test_exit_code": 0,
+      "duration_seconds": 3.670741082999996,
+      "tool_calls": 0,
+      "total_llm_calls": 0,
+      "error": null,
+      "trace_json_path": null,
+      "patch_chars": 1009
+    },
+    {
+      "kind": "controls",
+      "arm": "empty",
+      "task_id": "rich_2725",
+      "repo": "Textualize/rich",
+      "recorded_at": "2026-11-04T18:58:09.518834+00:00",
+      "session_elapsed_seconds": 164.47945110999999,
+      "resolved": false,
+      "test_exit_code": 1,
+      "duration_seconds": 2.4022059369999624,
+      "tool_calls": 0,
+      "total_llm_calls": 0,
+      "error": null,
+      "trace_json_path": null,
+      "patch_chars": 0
+    },
+    {
+      "kind": "controls",
+      "arm": "gold",
+      "task_id": "rich_3278",
+      "repo": "Textualize/rich",
+      "recorded_at": "2026-11-04T18:58:13.665551+00:00",
+      "session_elapsed_seconds": 168.626166148,
+      "resolved": true,
+      "test_exit_code": 0,
+      "duration_seconds": 4.118284275000008,
+      "tool_calls": 0,
+      "total_llm_calls": 0,
+      "error": null,
+      "trace_json_path": null,
+      "patch_chars": 176
+    },
+    {
+      "kind": "controls",
+      "arm": "empty",
+      "task_id": "rich_3278",
+      "repo": "Textualize/rich",
+      "recorded_at": "2026-11-04T18:58:16.051507+00:00",
+      "session_elapsed_seconds": 171.012121984,
+      "resolved": false,
+      "test_exit_code": 1,
+      "duration_seconds": 2.3586678730000017,
+      "tool_calls": 0,
+      "total_llm_calls": 0,
+      "error": null,
+      "trace_json_path": null,
+      "patch_chars": 0
+    }
+  ],
+  "official_effective_module_operation_verified": false
+}

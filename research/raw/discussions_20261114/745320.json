@@ -1,0 +1,47 @@
+{
+  "topic": {
+    "id": 745320,
+    "title": "Why official starter notebook fails in second with no specific error msg",
+    "url": "/competitions/gemma-4-developer-agent/discussion/745320",
+    "postDate": "2026-10-03T02:10:05.302146500Z",
+    "authorName": "Shoto",
+    "authorUrl": "https://www.kaggle.com/bloodymonday",
+    "votes": 1,
+    "commentCount": 4,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Easy step to reproduce: \n1) Copy and Run from <a href=\"https://www.kaggle.com/code/ryanholbrook/getting-started-gemma-4-developer-agent\" target=\"_blank\">ryanholbrook</a>\n2) You see immediate fail</p>\n<p>I am assuming this is part of GPU issue that people talked about? But GPU issue for immediate failure? really? Appreciate your help in advance. </p>\n<p><img src=\"https://www.googleapis.com/download/storage/v1/b/kaggle-forum-message-attachments/o/inbox%2F5578954%2F342551f690c65838c3609b43f4309642%2FScreenshot%202026-10-03%20at%2011.06.23AM.png?generation=1790993244280411&amp;alt=media\" alt=\"\"></p>"
+  },
+  "comments": [
+    {
+      "id": 3532263,
+      "authorName": "Kozykorpesh",
+      "postDate": "2026-10-03T07:26:10.333Z",
+      "content": "<p>Hi Shoto! To submit your work you need to wait till your notebook will be finished, dont cancel it. After that you go to submissions section and press submit prediction,then notebook part. Select exact notebook and press submit. So after this procedure your submission will have score, you just need to wait for 10-12 hours`</p>",
+      "replies": [
+        {
+          "id": 3532735,
+          "authorName": "Shoto",
+          "postDate": "2026-10-04T14:47:30.117Z",
+          "content": "<p><a href=\"/kozykappa\" target=\"_blank\">@kozykappa</a> \nHi, thanks for the suggestion. I followed those steps, which I let the notebook finish, submitted the completed notebook version from the Submissions page, and did not cancel it. However, my submission has now been waiting for about 13 hours without getting a score. At this point, I suspect this may be related to the competition GPU queue rather than the submission procedure itself.<br>\nIf anyone else is seeing the same behavior, please let me know!! It would also be helpful if the organizers could clarify whether this is expected at the moment. </p>\n<p><img src=\"https://www.googleapis.com/download/storage/v1/b/kaggle-forum-message-attachments/o/inbox%2F5578954%2F31ce5d4de8a24cce01c200acf9ec05b1%2FScreenshot%202026-10-04%20at%2011.43.52PM.png?generation=1791125049795083&amp;alt=media\" alt=\"\"></p>",
+          "replies": [
+            {
+              "id": 3532776,
+              "authorName": "Kozykorpesh",
+              "postDate": "2026-10-04T17:06:48.663Z",
+              "content": "<p>Oh, you just need to wait till it comes to your order to use GPU, most of the users are utilizing L4 x4, dont worry competition author will solve this problem asap, wait and your notebook will run, after full run you can submit your notebook to score, score will run without queue</p>",
+              "votes": 1
+            },
+            {
+              "id": 3533096,
+              "authorName": "Shoto",
+              "postDate": "2026-10-05T13:29:40.180Z",
+              "content": "<p><a href=\"/kozykappa\" target=\"_blank\">@kozykappa</a> \nthank you, you are the best. </p>"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "next_page_token": ""
+}

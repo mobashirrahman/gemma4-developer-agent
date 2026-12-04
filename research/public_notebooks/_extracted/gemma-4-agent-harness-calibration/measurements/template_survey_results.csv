@@ -1,0 +1,31 @@
+model,source,sha256,handles_tool_calls,dictsort_in_template,dict_transformers,dict_jinja2,string_transformers,string_jinja2
+Qwen/Qwen2.5-Coder-32B-Instruct,saved copy,cd8e9439f0570856fd70470bf8889ebd8b5d1107207f67a5efb46e342330527f,yes,no,kept,"reordered (new, old, path)",kept,kept
+Qwen/Qwen3-32B,saved copy,a55ee1b1660128b7098723e0abcd92caa0788061051c62d51cbe87d9cf1974d8,yes,no,kept,"reordered (new, old, path)",kept,kept
+Qwen/Qwen2.5-7B-Instruct,saved copy,cd8e9439f0570856fd70470bf8889ebd8b5d1107207f67a5efb46e342330527f,yes,no,kept,"reordered (new, old, path)",kept,kept
+mistralai/Mistral-Nemo-Instruct-2407,saved copy,e4676cb56dffea7782fd3e2b577cfaf1e123537e6ef49b3ec7caa6c095c62272,yes,no,error: TemplateError,error: TemplateError,error: TemplateError,error: TemplateError
+NousResearch/Hermes-3-Llama-3.1-8B,saved copy,7ce09d55d3690e06c70b5c07228cc7e8c99c43a23cdc027762be4011efcdea6c,yes,no,kept,"reordered (new, old, path)",kept,kept
+microsoft/Phi-4-mini-instruct,saved copy,febf589225c9728ab791f52e8897d7607a823d45368f0a4c92fa68997b40cce9,no,no,,,,
+deepseek-ai/DeepSeek-R1-Distill-Qwen-32B,saved copy,56a1447ad31926fdc21fb07e56e5642bd9c850c4f52d8c8af7bbe5f079a84f5f,yes,no,arguments not rendered,arguments not rendered,arguments not rendered,arguments not rendered
+deepseek-ai/DeepSeek-V3,saved copy,3b8267e54b67df6500f231ffa969955cc9d26b3444a291ced4eb96ca7d3ca1ea,yes,no,arguments not rendered,arguments not rendered,arguments not rendered,arguments not rendered
+ibm-granite/granite-3.3-8b-instruct,saved copy,0bea7711316005a1c37c9941a7ee2a26311d223c979abee416aab0a402fc5b56,no,no,,,,
+HuggingFaceTB/SmolLM2-1.7B-Instruct,saved copy,872be49dbb638044ad01b60388f48d469ff2980e5f0dccdc22ec907db54d0788,no,no,,,,
+unsloth/Llama-3.3-70B-Instruct,saved copy,e10ca381b1ccc5cf9db52e371f3b6651576caee0a630b452e2816b2d404d4b65,yes,no,kept,"reordered (new, old, path)",kept,kept
+unsloth/Meta-Llama-3.1-8B-Instruct,saved copy,e10ca381b1ccc5cf9db52e371f3b6651576caee0a630b452e2816b2d404d4b65,yes,no,kept,"reordered (new, old, path)",kept,kept
+unsloth/gemma-3-27b-it,saved copy,7de1c58e208eda46e9c7f86397df37ec49883aeece39fb961e0a6b24088dd3c4,no,no,,,,
+unsloth/gemma-3n-E4B-it,saved copy,ac03dcb3b09726f1e50ac55ae58fc8d5930eadc3b3a12cb04286dc1d82ac8001,no,no,,,,
+openai/gpt-oss-20b,saved copy,a4c9919cbbd4acdd51ccffe22da049264b1b73e59055fa58811a99efbd7c8146,yes,no,kept,"reordered (new, old, path)",kept,kept
+moonshotai/Kimi-K2-Instruct,saved copy,39e8c195b474c1a4148046f41fedd177b2ff8f420fa376e52fcdddb829e8f0c5,yes,no,kept,error: TypeError,kept,error: TypeError
+zai-org/GLM-4.5,saved copy,44f815868bf02fa458dd2f741a338046f4bf45f398eb6d067766726b9d96cce3,yes,no,kept,error: TypeError,error: UndefinedError,error: TypeError
+THUDM/glm-4-9b-chat,saved copy,27288f957f8364c990a2ce13bf5f8bf86921c4bce467ce698c76dcc69466d821,no,no,,,,
+tiiuae/Falcon3-10B-Instruct,saved copy,914ccd80356f5822d1a50d97546e37f60c04ed831fe431aa40346574ec266901,yes,no,kept,"reordered (new, old, path)",kept,kept
+01-ai/Yi-1.5-34B-Chat,saved copy,91aa728ae59c8e30443382f44f48d594b5f7afe91a449c0e5ed0e920a71d60a2,no,no,,,,
+internlm/internlm3-8b-instruct,saved copy,49aa7cb516942cc5a17d45ed2939828e3b5e4188dc487a3c4b64a570e5b5111f,no,no,,,,
+Salesforce/xLAM-2-32b-fc-r,saved copy,0ce792efd121e97f1b88a984ec8ea85a67e148eacdb1f311228cf6d980b34bc7,yes,no,kept,"reordered (new, old, path)",kept,kept
+meetkai/functionary-medium-v3.2,saved copy,5c7c96c27cfecf3418411d1ebd0d11d691ab6bd2155bb38dacc62250fe47c3c8,yes,no,error: TypeError,error: TypeError,kept,kept
+Team-ACE/ToolACE-2-Llama-3.1-8B,saved copy,e10ca381b1ccc5cf9db52e371f3b6651576caee0a630b452e2816b2d404d4b65,yes,no,kept,"reordered (new, old, path)",kept,kept
+katanemo/Arch-Function-7B,saved copy,cd8e9439f0570856fd70470bf8889ebd8b5d1107207f67a5efb46e342330527f,yes,no,kept,"reordered (new, old, path)",kept,kept
+allenai/OLMo-2-1124-13B-Instruct,saved copy,fe689ffbd6a4e2d0532d7480696b065b10e0e1eff3f9b9fc4bea415761e4bf4a,no,no,,,,
+LiquidAI/LFM2-1.2B,saved copy,5504d163d879bfb6fd4135b7fa3d56768b2e69dd718338f7b146750289f46ab0,yes,no,kept,kept,error: TemplateError,error: TemplateError
+mistralai/Mistral-Small-3.1-24B-Instruct-2503,not saved,,,,,,,
+mistralai/Devstral-Small-2505,not saved,,,,,,,
+CohereLabs/c4ai-command-r-plus,not saved,,,,,,,

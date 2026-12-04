@@ -1,0 +1,36 @@
+{
+  "topic": {
+    "id": 751264,
+    "title": "ServerStartupError: Inference server did not become healthy within 1200s.",
+    "url": "/competitions/gemma-4-developer-agent/discussion/751264",
+    "postDate": "2026-10-21T06:47:07.753638500Z",
+    "authorName": "Geremie Yeo",
+    "authorUrl": "https://www.kaggle.com/yeoyunsianggeremie",
+    "votes": 3,
+    "commentCount": 3,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>I committed a notebook with L4x4 GPU configuration and hit this issue. It seems to be transient, yesterday with the same model loading code it started in 6 mins.  It seems to be an infrastructure issue.</p>\n<p>If it could happen during commit, I wouldn't rule out this happening during submission too and then we get a vague \"Notebook Threw Exception\" error. I wonder if this is causing a lot of unexpected submission errors.</p>\n<p><img src=\"https://www.googleapis.com/download/storage/v1/b/kaggle-forum-message-attachments/o/inbox%2F5256933%2Fa26b2fd853a92cff82178fc326b2d863%2FScreenshot%202026-10-20%20at%2011.45.22PM.png?generation=1792565133900858&amp;alt=media\" alt=\"\"></p>"
+  },
+  "comments": [
+    {
+      "id": 3542073,
+      "authorName": "cc",
+      "postDate": "2026-10-21T10:14:13.933Z",
+      "content": "<p>Hi <a href=\"https://www.kaggle.com/herbison\" target=\"_blank\">@herbison</a> <a href=\"https://www.kaggle.com/ryanholbrook\" target=\"_blank\">@ryanholbrook</a>, I encountered a similar issue with my submission <strong>57471486</strong> (2026-10-21 07:24 UTC), which failed with \"Notebook Threw Exception\" and received no score.</p>\n<p>The CLI reports the submission as COMPLETE, but the score is empty and no error message is available.</p>\n<ul>\n<li>The submission failed within approximately 2.6 hours, well below the 12-hour runtime limit.</li>\n<li>The zip passes the official <code>adk-submission</code> compiler.</li>\n<li>My previous submission (57390853, 2026-10-19) used essentially the same structure with only minor changes and completed successfully.</li>\n</ul>\n<p>I've noticed other participants reporting similar failures recently, including submissions that pass local compilation and testing. This makes me wonder whether there might be a broader issue with the scoring infrastructure rather than individual submission configurations.</p>\n<p>Could you please check which stage my submission failed at and share the first exception, if available? Is there any way for participants to access these error logs?</p>\n<p>If this turns out to be a scorer-side issue, would it be possible to restore the affected daily submission slots?</p>\n<p>Thank you!</p>"
+    },
+    {
+      "id": 3542021,
+      "authorName": "100rabh",
+      "postDate": "2026-10-21T08:05:19.363Z",
+      "content": "<p>Thanks for documenting the transient ServerStartupError and Notebook Threw Exception cases. Has Kaggle identified a recommended diagnostic bundle for distinguishing queue or infrastructure startup failures from model-load failures? Should participants record the model alias, wheelhouse version, server-health timeline, and evaluator logs before retrying? A short checklist would help avoid duplicate submissions and improve reproducibility.</p>"
+    },
+    {
+      "id": 3542011,
+      "authorName": "letit6e",
+      "postDate": "2026-10-21T07:42:25.653Z",
+      "content": "<p>My submission 57452423 passed local validation but failed with \"Notebook Threw Exception\". This could be another indication of an issue on Kaggle's side</p>"
+    }
+  ],
+  "next_page_token": ""
+}

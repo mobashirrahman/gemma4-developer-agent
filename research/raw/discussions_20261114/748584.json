@@ -1,0 +1,24 @@
+{
+  "topic": {
+    "id": 748584,
+    "title": "Regarding the Compaction threshold",
+    "url": "/competitions/gemma-4-developer-agent/discussion/748584",
+    "postDate": "2026-10-12T16:12:15.611248100Z",
+    "authorName": "htn",
+    "authorUrl": "https://www.kaggle.com/iztanmaymohan",
+    "votes": 1,
+    "commentCount": 1,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>HARNESS_README section 7.2 says the scorer builds EventsCompactionConfig(compaction_interval=15, overlap_size=2, token_threshold=32768, event_retention_size=5). The Getting Started notebook uses token_threshold=14336. With max_model_len=32768 the first value can never trigger, while the second triggers on most multi-step tasks and adds a summarizer call each time. Which value does the scoring run use today?</p>"
+  },
+  "comments": [
+    {
+      "id": 3537870,
+      "authorName": "Ayush Thakur",
+      "postDate": "2026-10-13T07:42:44.103Z",
+      "content": "<p>this one <code>token_threshold=14336</code>.</p>"
+    }
+  ],
+  "next_page_token": ""
+}

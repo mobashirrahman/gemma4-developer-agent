@@ -1,0 +1,66 @@
+{
+  "topic": {
+    "id": 751104,
+    "title": "🌟Bonus Prize: Small Model Development ($10,000)",
+    "url": "/competitions/gemma-4-developer-agent/discussion/751104",
+    "postDate": "2026-10-20T19:12:03.947149Z",
+    "authorName": "Elan Markowitz",
+    "authorUrl": "https://www.kaggle.com/elanlearns",
+    "votes": 39,
+    "commentCount": 8,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>We are offering an additional <strong>$10,000 bonus prize</strong> dedicated to small-footprint developer agents:</p>\n<ul>\n<li><p><strong>Award:</strong> $10,000 to the highest-ranking submission utilizing <strong>Gemma E2B</strong> or <strong>Gemma E4B</strong>. Final scores are based on the private test set performance. Same submission rules and tie-breaking apply.</p></li>\n<li><p><strong>Eligibility:</strong> Submissions must explicitly use either Gemma E2B or Gemma E4B as the base model. For a submission to be eligible it must be one of the team’s two selected final submissions. LoRA fine-tuning is allowed just as done for the main track. </p></li>\n<li><p><strong>Daily Leaderboard Tracking:</strong> A <a href=\"https://www.kaggle.com/code/ryanholbrook/gemma-4-developer-agent-small-model-leaderboard\" target=\"_blank\">separate Kaggle notebook</a> will be released and updated daily to display public standings for eligible small model entries. </p></li>\n<li><p><strong>Cross-Track Eligibility:</strong> Submissions eligible for the Small Model Prize remain fully eligible for general leaderboard awards and the Paper Track.</p></li>\n<li><p><strong>Deadline:</strong> Same submission deadlines apply as the main track prizes. </p></li>\n</ul>"
+  },
+  "comments": [
+    {
+      "id": 3551300,
+      "authorName": "Mikhail",
+      "postDate": "2026-11-07T00:18:21.353Z",
+      "content": "<p>Fascinating study and very clean empirical methodology, especially using exact McNemar tests on paired instances! 👏\n Regarding your core question about retrieval gains disappearing once the relevant file fits in context:\n We observed very similar dynamics while benchmarking local Gemma 4 on real-world multi-file repositories:</p>\n<ol>\n<li>Context Saturation Threshold: When a module fits comfortably within the model's high-fidelity attention window (&lt; 4k tokens), giving the full file or\nsurrounding context often performs on par with AST slicing. The model utilizes contextual clues across helper definitions. However, as module size crosses\n~600+ lines (or multi-file imports), un-sliced files trigger context dilution, and deterministic AST code slicing yields a 44.6% reduction in prompt tokens,\npreventing attention decay.</li>\n<li>The \"Broken Patch\" Bottleneck in Test-Driven Self-Correction: Like your findings with test feedback (26% → 42%), running reproduction tests is where real\ngains happen. However, on local quantized models, multi-turn retries often introduce invalid indentation or incomplete ASTs. We found that gating patches with\nan instantaneous local AST parse gate (47.2 µs latency) before spinning up execution environments prevents wasteful container churn and avoids burning budget\non unparseable diffs.</li>\n<li>Traceback Compression: One trap we encountered with test feedback is that raw pytest logs (often 75–100+ lines of setup/teardown boilerplate) quickly\nexhaust the remaining context budget across 3 retry attempts. Compressing logs down to the root cause assertion while discarding runner frames gave us a 30.6%\ntoken saving without losing the fault signal.\nOur full verification suite and benchmarks are open under Apache 2.0 on GitHub (search for msingatullin/gemma-4-developer-agent) and in our public Kaggle\nnotebook (\"AST-Guided Loops Verification for Gemma 4\").</li>\n</ol>\n<p>Kudos on the great paper and reproducible setup!</p>",
+      "votes": -2
+    },
+    {
+      "id": 3542217,
+      "authorName": "ZHYLAR",
+      "postDate": "2026-10-21T15:54:36.723Z",
+      "content": "<p>Thank you for introducing this meaningful small-model prize!\nWould you consider making it a separate Kaggle competition? This would preserve the two final submission slots for the main competition while giving small-model-focused teams a chance to earn Kaggle medals.🎉 </p>",
+      "votes": 8
+    },
+    {
+      "id": 3551089,
+      "authorName": "amunozo",
+      "postDate": "2026-11-06T15:15:57.633Z",
+      "content": "<p>Thanks! Could you update the leaderboard's notebook daily?</p>"
+    },
+    {
+      "id": 3546318,
+      "authorName": "erich_prompt_perfect",
+      "postDate": "2026-10-28T20:36:08.247Z",
+      "content": "<p>this is cool! </p>"
+    },
+    {
+      "id": 3544449,
+      "authorName": "Aditya Vishwakarma",
+      "postDate": "2026-10-25T14:32:43.260Z",
+      "content": "<p>I read the Harness readme markdown file and it has gemma4-27b-it and gemma4-27b in it:</p>\n<pre><code>3.3. Pre-Registered Model Aliases &amp; Routing\nmodels.yaml and _build_cli_model_registry() (src/swegemma/cli.py) register the following Gemma 4 aliases in ModelRegistry:\n\ngemma-4-31b-it-qat-w4a16-ct, gemma-4-12b-it-qat-w4a16-ct, gemma-4-e4b-it-qat-w4a16-ct, gemma-4-e2b-it-qat-w4a16-ct (Official quantized competition models)\ngemma-4-31b-it, gemma-4-31b\ngemma-4-27b-it, gemma-4-27b\ngemma-4-26b-a4b-it, gemma-4-26b-a4b, diffusiongemma-26b-a4b-it\ngemma-4-12b-it, gemma-4-12b\ngemma-4-9b-it, gemma-4-9b\ngemma-4-e4b-it, gemma-4-e4b\ngemma-4-e2b-it, gemma-4-e2b\n</code></pre>\n<p>Can you please correct it <a href=\"/elanlearns\" target=\"_blank\">@elanlearns</a> </p>"
+    },
+    {
+      "id": 3543069,
+      "authorName": "roll0ver",
+      "postDate": "2026-10-22T21:11:33.963Z",
+      "content": "<p>This is a great addition, looking into those models now.</p>"
+    },
+    {
+      "id": 3541847,
+      "authorName": "RISHAV KUMAR",
+      "postDate": "2026-10-20T22:49:46.337Z",
+      "content": "<p>That's really encouraging! Thanks <a href=\"/elanlearns\" target=\"_blank\">@elanlearns</a>. </p>"
+    },
+    {
+      "id": 3543905,
+      "postDate": "2026-10-24T10:03:33.503Z"
+    }
+  ],
+  "next_page_token": ""
+}

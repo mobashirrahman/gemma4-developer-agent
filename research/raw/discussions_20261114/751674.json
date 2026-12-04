@@ -1,0 +1,24 @@
+{
+  "topic": {
+    "id": 751674,
+    "title": "How can we test the same Docker isolation used by the scorer ",
+    "url": "/competitions/gemma-4-developer-agent/discussion/751674",
+    "postDate": "2026-10-22T12:57:46.742171400Z",
+    "authorName": "Hamam Ahmed",
+    "authorUrl": "https://www.kaggle.com/hamamelsanousi",
+    "votes": 1,
+    "commentCount": 1,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Hi</p>\n<p>I’m trying to reproduce the same filesystem isolation used by the official scorer before I start running my Paper Track experiments.\nFrom the competition docs, <code>run_command</code> and <code>run_skill_script</code> run inside the same persistent Docker container. But in CPU and verified 4×L4 Kaggle notebook runtimes, I couldn’t find a Docker CLI, Docker socket, or <code>DOCKER_HOST</code>.\nThe public Getting Started flow seems to use the subprocess sandbox instead, and in that setup the shell is still running in the notebook filesystem. For my experiment, I need to make sure the agent cannot access things like reference patches, verification tests, or other evaluator-only files.\nSo I wanted to ask:</p>\n<ol>\n<li>Is there a supported way to invoke the scorer’s Docker sandbox from a Kaggle notebook or the public harness? If it is available only during submission scoring, what supported external setup — image, configuration, and invocation — should researchers use to reproduce its filesystem isolation?</li>\n<li>Which evaluator-only artifacts, including reference patches and verification tests, are structurally inaccessible to agent shell/skill execution during scoring, and how can researchers validate that same boundary using synthetic files?</li>\n</ol>\n<p>I’m not asking for hidden evaluation data or special access. I just want to reproduce and validate the same isolation boundary before collecting experiment results.</p>\n<p>Thanks</p>"
+  },
+  "comments": [
+    {
+      "id": 3544826,
+      "authorName": "Jordan Skinner",
+      "postDate": "2026-10-26T10:56:50.090Z",
+      "content": "<p>For local development runs, which supported execution path should we use when repository tests need TCP loopback and asyncio?</p>\n<p>In our Kaggle notebook, network and user-namespace creation fail with EPERM, and no Docker daemon or KVM device is available. We need per-task private loopback with no access to notebook or model services and no external network, keeping the official harness and budgets unchanged.</p>\n<p>Is the harness's Docker backend (with network none) available through a supported setup, or is another isolation configuration recommended? Does the official scoring environment provide loopback to repository tests? And are there any rules constraints on using that path for private development runs?</p>"
+    }
+  ],
+  "next_page_token": ""
+}

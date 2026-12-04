@@ -1,0 +1,39 @@
+{
+  "topic": {
+    "id": 754295,
+    "title": "Will private leaderboard evaluation use multiple runs to reduce variance?",
+    "url": "/competitions/gemma-4-developer-agent/discussion/754295",
+    "postDate": "2026-10-30T22:26:07.766050600Z",
+    "authorName": "Haoran Zhang",
+    "authorUrl": "https://www.kaggle.com/harryzhanghr111",
+    "votes": 13,
+    "commentCount": 3,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Hi <a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a> and team,</p>\n<p>Could you clarify how randomness will be handled in the final private leaderboard evaluation?</p>\n<p>Participants have reported different public scores when resubmitting byte-identical ZIP files. Although evaluator updates may explain some differences, stochastic agent behavior could also affect rankings, especially with roughly 60 tasks in the private split.</p>\n<p>Specifically:</p>\n<p>Will each selected submission run once per private task, or will it be evaluated across multiple independent runs/seeds?</p>\n<p>If multiple runs are planned, how many, and will the final score be the average success rate?</p>\n<p>Will private scores use the results already generated during submission scoring, or will selected submissions be rerun after the deadline?</p>\n<p>If the current plan is a single run, would you consider averaging several runs for the final evaluation? I understand the compute cost, but this could help reduce the influence of a few lucky or unlucky trajectories on the final standings.</p>\n<p>Thanks for clarifying!</p>"
+  },
+  "comments": [
+    {
+      "id": 3548455,
+      "authorName": "Yurnero",
+      "postDate": "2026-11-02T07:08:22.223Z",
+      "content": "<p>Kaggle has never done that and highly likely never will.</p>\n<p>I think making your solution stable is one of the intended challenges</p>",
+      "votes": 1,
+      "replies": [
+        {
+          "id": 3548507,
+          "authorName": "Ankith Savio",
+          "postDate": "2026-11-02T09:38:11.563Z",
+          "content": "<p>You dont have to share if its too revealing but do you get your score reliably or does it fluctuate a lot?</p>"
+        }
+      ]
+    },
+    {
+      "id": 3548503,
+      "authorName": "Heisenberg",
+      "postDate": "2026-11-02T09:32:31.943Z",
+      "content": "<p>How many tasks are in the final evaluation? 60 right. So the variance should be around the same as for the test set.</p>"
+    }
+  ],
+  "next_page_token": ""
+}

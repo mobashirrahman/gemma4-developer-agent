@@ -1,0 +1,103 @@
+{
+  "source": "data/sft/v1_B/train.jsonl",
+  "excluded_rows": [
+    "own:fastapi_9753:a3:w2",
+    "own:rich_4077:a1:w1",
+    "own:fastapi_9753:a1:w2",
+    "own:fastapi_9425:a1:w4",
+    "own:fastapi_9753:a1:w1",
+    "own:fastapi_9425:a1:w2",
+    "own:fastapi_9425:a3:w2",
+    "own:fastapi_9753:a3:w4",
+    "own:fastapi_14794:a2:w0",
+    "own:rich_4077:a1:w0",
+    "own:fastapi_9753:a3:w0",
+    "own:rich_4077:a3:w1",
+    "own:rich_3043:a1:w0",
+    "own:fastapi_9425:a3:w1",
+    "own:fastapi_14794:a2:w2",
+    "own:fastapi_9425:a1:w0",
+    "own:fastapi_14794:a2:w1",
+    "own:fastapi_9753:a1:w3",
+    "deepseek_teacher:rich_4077:s1:w1",
+    "own:rich_4077:a3:w0",
+    "deepseek_teacher:rich_4077:s1:w0",
+    "own:fastapi_9425:a1:w3",
+    "own:fastapi_9753:a3:w1",
+    "own:fastapi_9425:a1:w1",
+    "own:fastapi_9753:a1:w0",
+    "own:rich_3043:a1:w1",
+    "own:fastapi_9425:a3:w0",
+    "own:fastapi_9753:a3:w3"
+  ],
+  "excluded_panel": [
+    "rich_4075",
+    "fastapi_14306",
+    "rich_3470",
+    "rich_4070",
+    "fastapi_14616",
+    "rich_3043",
+    "rich_4077",
+    "rich_3052",
+    "rich_3675",
+    "fastapi_9753",
+    "fastapi_14448",
+    "fastapi_15800",
+    "rich_3535",
+    "fastapi_14258",
+    "rich_3935",
+    "fastapi_14487",
+    "fastapi_9425",
+    "rich_3067",
+    "rich_3061",
+    "rich_3942",
+    "fastapi_14794",
+    "rich_3521",
+    "rich_3782",
+    "fastapi_14873"
+  ],
+  "splits": {
+    "train": 160,
+    "validation": 6
+  },
+  "sources": {
+    "swe_smith": 35,
+    "r2egym": 38,
+    "deepseek_teacher": 53,
+    "own_gemma31b_rollout": 40
+  },
+  "data_sha256": "3f88c2edbee9e6b6d86fd97a7ac63ae6742fffc83b68e8b6767bff52fe8c90c0",
+  "train_validation_task_overlap": 0,
+  "training_practice_panel_task_overlap": 0,
+  "scope": "Task-disjoint split; repositories overlap. Panel is retrospective practice, not a fresh heldout test.",
+  "pool_splits": {
+    "train": 428,
+    "validation": 51
+  },
+  "original_data_sha256": "753659da8e8acd508c3f53676eb86ff1e383549f9deac765ed89da3d1d8f5718",
+  "restored_continuation_openers": 825,
+  "protocol_weight": 1.0,
+  "selection": {
+    "gains": [
+      1.0,
+      0.5,
+      0.25
+    ],
+    "mean_boundary_nll_slack": 0.05,
+    "maximum_boundary_nll_slack": 0.25,
+    "require_response_nll_improvement": true,
+    "uses_swe_outcomes": false
+  },
+  "source_sha256": {
+    "scripts/train_qlora.py": "41e7d282f8397814c5bd8cd262a552f913b0416291bd2ef1f570d0deb7f60cd9",
+    "scripts/opus_ws/load_e2b.py": "a65c4fc9749807717055eefc770713b1f4b320fc4f6edda219280376cf0b1246",
+    "scripts/build_sft_v1.py": "0d252cc213aaeceee6a3807987a0a64175c85ea42098379a030329dd626eb214",
+    "scripts/gemma_tools.py": "5ca4e63163869774a1db85776623dab38a2f24d646d52cce30a3071f748cbc1c",
+    "scripts/e4b_repair/train.py": "46ec2b33cbb1a126c7025a56ea29f13b32765149b7292ffb62fbfc3744fc8154",
+    "scripts/e4b_repair/protocol.py": "4b9f4f5f8265a59edde7fedea3121348625fc7a702979162daaa7bca82005368",
+    "scripts/e4b_repair/test_train.py": "8d73442b2139dc9e01d1a559cc71bca26439920c88faa62e626c134369d7e816",
+    "scripts/e4b_repair/test_protocol.py": "92e0aace2cc66c87b9837498f46fdc6c82ddbb015064c2ba6a2e809696034aa2"
+  },
+  "notebook_sha256": "445ef82f895a51f9efe098b3bca557a3c79c18bd84767874e6d0482c26d19ac5",
+  "maximum_job_seconds": 14400
+}

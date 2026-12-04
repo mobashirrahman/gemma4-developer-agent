@@ -1,0 +1,16 @@
+{
+  "topic": {
+    "id": 754294,
+    "title": "small model experiments",
+    "url": "/competitions/gemma-4-developer-agent/discussion/754294",
+    "postDate": "2026-10-30T22:21:49.611468200Z",
+    "authorName": "Gholamali Aminian",
+    "authorUrl": "https://www.kaggle.com/gholamaliaminian",
+    "votes": 4,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>For small models experiments, please allow one parallel submission where we can submit with small models (not 31B). </p>"
+  },
+  "comments": [],
+  "next_page_token": ""
+}

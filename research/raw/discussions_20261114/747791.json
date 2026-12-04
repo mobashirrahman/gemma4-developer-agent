@@ -1,0 +1,16 @@
+{
+  "topic": {
+    "id": 747791,
+    "title": "Can the harness compact and retry on context-window overflow?",
+    "url": "/competitions/gemma-4-developer-agent/discussion/747791",
+    "postDate": "2026-10-09T16:27:28.674600600Z",
+    "authorName": "Ruihuan",
+    "authorUrl": "https://www.kaggle.com/rhuan3",
+    "votes": 2,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Hi! We encountered a context-window overflow during local evaluation with the published settings:</p>\n<pre><code># vLLM context window\nmax_model_len = 32768\n\n# ADK compaction threshold\ntoken_threshold = 14336\n\n# Agent output limit\nmax_output_tokens = 16384\n</code></pre>\n<p>This leaves only <strong>2,048 tokens of headroom</strong> for growth between model calls:</p>\n<pre><code>32768 - 14336 - 16384 = 2048\n</code></pre>\n<p>ADK normally checks the threshold using the <strong>last reported prompt-token count</strong>, which does not yet include the assistant content and tool results added afterward. If this growth crosses the remaining headroom, the next request can exceed the window before compaction triggers.</p>\n<p>In our captured case, the previous prompt count was <strong>13,498</strong>, while the next input was reconstructed as approximately <strong>17,540</strong> tokens. With <strong>16,384</strong> output tokens requested, vLLM rejected the request.</p>\n<p>Could the competition harness <strong>compact history and retry after a context-window error</strong>, instead of ending the agent’s attempt on the task? Is this recovery already supported in the scoring environment?</p>\n<p>This occurred in the root agent with compaction configured, so it appears separate from <a href=\"https://github.com/google/adk-python/issues/7397\" target=\"_blank\">ADK #7397</a>.</p>\n<p>Happy to provide a reproduction.</p>"
+  },
+  "comments": [],
+  "next_page_token": ""
+}

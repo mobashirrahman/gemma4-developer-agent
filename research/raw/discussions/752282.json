@@ -1,0 +1,16 @@
+{
+  "topic": {
+    "id": 752282,
+    "title": "The submission with directory entries fails",
+    "url": "/competitions/gemma-4-developer-agent/discussion/752282",
+    "postDate": "2026-10-24T08:09:46.638839200Z",
+    "authorName": "Victor Paslay",
+    "authorUrl": "https://www.kaggle.com/vpaslay",
+    "votes": 3,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Please, be advised that if you archive your submission with directory entries - your submission will fail in an hour without any explanation. Already lost two submissions. The proper command to execute zip inside your submission folder should be:\n<code>zip -D -X -r ../submission.zip .</code>\nIf you skip <code>-D</code> argument (without directory entries) - your submission may fail.</p>\n<p><img src=\"https://www.googleapis.com/download/storage/v1/b/kaggle-forum-message-attachments/o/inbox%2F525226%2Ff8536ecbedbf40d1c7be9e9bce869770%2FScreenshot%20from%202026-10-24%2011-10-03.png?generation=1792829440272203&amp;alt=media\" alt=\"\"></p>"
+  },
+  "comments": [],
+  "next_page_token": ""
+}

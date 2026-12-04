@@ -1,0 +1,664 @@
+[
+  {
+    "ref": "flexonafft/gemma-4-budget-aware-coding-agent-v2",
+    "title": "Gemma 4 | Budget - Aware Coding Agent v2",
+    "author": "Igor Zharov",
+    "lastRunTime": "2026-10-13T10:14:40.733Z",
+    "totalVotes": 666
+  },
+  {
+    "ref": "ayush04barai/version-1-added-adaptor",
+    "title": "Version 1 added Adaptor",
+    "author": "Ayush Barai",
+    "lastRunTime": "2026-11-08T06:17:56.373Z",
+    "totalVotes": 26
+  },
+  {
+    "ref": "denpugovkin/gemma-4-repair-lab-compare-before-you-submit",
+    "title": "Gemma 4 Repair Lab: Compare Before You Submit",
+    "author": "Den Pugovkin",
+    "lastRunTime": "2026-11-13T21:37:40.440Z",
+    "totalVotes": 75
+  },
+  {
+    "ref": "evgendvorkin/can-gemma-4-become-a-software-engineer",
+    "title": "\ud83d\udc08\u200d\u2b1b Can Gemma 4 Become a Software Engineer?",
+    "author": "\u0414\u0432\u043e\u0440\u043a\u0438\u043d \u0415\u0432\u0433\u0435\u043d\u0438\u0439 \u0412\u043b\u0430\u0434\u0438\u043c\u0438\u0440\u043e\u0432\u0438\u0447",
+    "lastRunTime": "2026-11-13T21:28:27.700Z",
+    "totalVotes": 32
+  },
+  {
+    "ref": "prvsiyan/gemma-and-the-shape-of-doubt",
+    "title": "Gemma and the Shape of Doubt",
+    "author": "prvsiyan",
+    "lastRunTime": "2026-10-28T19:23:52.927Z",
+    "totalVotes": 153
+  },
+  {
+    "ref": "leoprovorov/score-to-gemma-4",
+    "title": "Score To\ud83e\udea9| Gemma 4",
+    "author": "AlekseiProvorov",
+    "lastRunTime": "2026-11-01T16:33:45.547Z",
+    "totalVotes": 70
+  },
+  {
+    "ref": "hanifnoerrofiq/patchsmith-gemma-4-developer-agent",
+    "title": "Patchsmith | Gemma 4 Developer Agent",
+    "author": "Hanif Noer Rofiq",
+    "lastRunTime": "2026-11-11T03:38:05.830Z",
+    "totalVotes": 11
+  },
+  {
+    "ref": "jvnhonglei/gemma-4-superagent-reproduction",
+    "title": "Gemma 4 SuperAgent Reproduction",
+    "author": "sont",
+    "lastRunTime": "2026-10-14T05:33:08.933Z",
+    "totalVotes": 85
+  },
+  {
+    "ref": "navyadevadiga/gemma4-swe-agent-t8-static",
+    "title": "Gemma4 SWE Agent T8 Static",
+    "author": "Navya Devadiga",
+    "lastRunTime": "2026-10-31T10:21:36.830Z",
+    "totalVotes": 70
+  },
+  {
+    "ref": "xiuchisun/gemma-4-agent-budget-fit-31b-mainline",
+    "title": "Gemma 4 Agent Budget-Fit 31B Mainline",
+    "author": "xiuchi sun",
+    "lastRunTime": "2026-10-22T08:09:32.697Z",
+    "totalVotes": 3
+  },
+  {
+    "ref": "victorzhong0110/gemma4-submission-pack-upstream-v8",
+    "title": "gemma4-submission-pack-upstream-v8",
+    "author": "Victor Zhong",
+    "lastRunTime": "2026-10-30T21:16:48.637Z",
+    "totalVotes": 26
+  },
+  {
+    "ref": "victorzhong0110/gemma4-submission-pack-flexonafft-v10",
+    "title": "gemma4-submission-pack-flexonafft-v10",
+    "author": "Victor Zhong",
+    "lastRunTime": "2026-10-29T16:26:59.463Z",
+    "totalVotes": 11
+  },
+  {
+    "ref": "shimauchu/gemma-davis-v19-temp04",
+    "title": "Gemma Davis v19 Temp04",
+    "author": "shimauchu",
+    "lastRunTime": "2026-11-01T05:44:07.783Z",
+    "totalVotes": 15
+  },
+  {
+    "ref": "basselashraf/gemma-4-developer-agent",
+    "title": "Gemma 4 Developer Agent",
+    "author": "Bassel Elbahnasy",
+    "lastRunTime": "2026-11-12T19:45:45.063Z",
+    "totalVotes": 2
+  },
+  {
+    "ref": "leoprovorov/single-agent-anytime-patch",
+    "title": "\u266b Single Agent Anytime Patch ",
+    "author": "AlekseiProvorov",
+    "lastRunTime": "2026-11-07T19:33:18.557Z",
+    "totalVotes": 18
+  },
+  {
+    "ref": "dmitriigluzdov/gemma-4-task-soundness-serving-and-evaluation",
+    "title": "Gemma 4: Task Soundness, Serving and Evaluation",
+    "author": "Dmitrii Gluzdov",
+    "lastRunTime": "2026-10-20T17:38:51.047Z",
+    "totalVotes": 118
+  },
+  {
+    "ref": "verracodeguacas/gemma-4-agent-budget-fit-single-agent",
+    "title": "Gemma 4 Agent: Budget-Fit Single Agent",
+    "author": "Wilmer E. Henao",
+    "lastRunTime": "2026-10-05T01:35:46.230Z",
+    "totalVotes": 243
+  },
+  {
+    "ref": "honghanhhh/gemma-4-baseline-lb-0-24",
+    "title": "Gemma 4 Baseline | LB 0.24",
+    "author": "Hanh Tran",
+    "lastRunTime": "2026-10-23T08:11:35.553Z",
+    "totalVotes": 73
+  },
+  {
+    "ref": "samvalladares/gemma-4-agent-budget-fit-single-agent",
+    "title": "Gemma 4 Agent: Budget-Fit Single Agent",
+    "author": "Hibachi Fried Rice",
+    "lastRunTime": "2026-10-11T18:42:37.357Z",
+    "totalVotes": 50
+  },
+  {
+    "ref": "nilanjansaha123/gemma-4-dev-agent-contract-first-1-agent-bundle",
+    "title": "Gemma 4 Dev Agent:contract-first 1-agent bundle",
+    "author": "Nilanjan_Saha123",
+    "lastRunTime": "2026-10-10T19:23:37.627Z",
+    "totalVotes": 5
+  },
+  {
+    "ref": "leoprovorov/gemma-4-the-complete-guide-expanded-full",
+    "title": "\ud83d\udcd8Gemma-4 | The Complete Guide. Expanded full",
+    "author": "AlekseiProvorov",
+    "lastRunTime": "2026-11-06T18:21:07.357Z",
+    "totalVotes": 24
+  },
+  {
+    "ref": "spiritofvishwakarma/gemma4-agent1",
+    "title": "gemma4-agent1",
+    "author": "Aditya Vishwakarma",
+    "lastRunTime": "2026-11-07T06:24:51.080Z",
+    "totalVotes": 9
+  },
+  {
+    "ref": "nilanjansaha123/gemma-4-v5",
+    "title": "Gemma 4 v5",
+    "author": "Nilanjan_Saha123",
+    "lastRunTime": "2026-10-12T21:51:00.333Z",
+    "totalVotes": 7
+  },
+  {
+    "ref": "lynnsakurai/gemma-4-budget-fit-agent-w-bounded-rescue",
+    "title": "Gemma 4: Budget-Fit Agent w/ Bounded Rescue",
+    "author": "Arlene",
+    "lastRunTime": "2026-10-24T08:36:08.807Z",
+    "totalVotes": 30
+  },
+  {
+    "ref": "arrtaa/gemma4-agent-s08-graph-tools",
+    "title": "gemma4-agent-s08-graph-tools",
+    "author": "Arrtaa",
+    "lastRunTime": "2026-10-14T18:55:47.407Z"
+  },
+  {
+    "ref": "dmitriigluzdov/gemma-4-public-agent-ideas-and-evidence",
+    "title": "Gemma 4: Public Agent Ideas and Evidence",
+    "author": "Dmitrii Gluzdov",
+    "lastRunTime": "2026-11-03T08:14:30.457Z",
+    "totalVotes": 45
+  },
+  {
+    "ref": "shorooghahmadi/gemma-4-budget-aware-agent-v10-v2",
+    "title": "Gemma 4 Budget-Aware Agent V10-V2",
+    "author": "Shoroogh Ahmadi",
+    "lastRunTime": "2026-10-25T07:20:26.190Z",
+    "totalVotes": 2
+  },
+  {
+    "ref": "spiritofvishwakarma/gemma4-agent2",
+    "title": "gemma4-agent2",
+    "author": "Aditya Vishwakarma",
+    "lastRunTime": "2026-11-13T03:09:20.517Z",
+    "totalVotes": 4
+  },
+  {
+    "ref": "shipship/gemma-4-dev-agent-lb024-fork",
+    "title": "Gemma 4 Dev Agent lb024 Fork",
+    "author": "ship ship",
+    "lastRunTime": "2026-10-29T18:08:15.773Z",
+    "totalVotes": 2
+  },
+  {
+    "ref": "kawh1111/g4-baseline-024",
+    "title": "G4 baseline 024",
+    "author": "kawh1111",
+    "lastRunTime": "2026-11-03T13:44:00.310Z",
+    "totalVotes": 1
+  },
+  {
+    "ref": "kazeneko77/gemma-4-budget-aware-coding-agent-v2",
+    "title": "Gemma 4 | Budget - Aware Coding Agent v2",
+    "author": "Kazeneko",
+    "lastRunTime": "2026-11-12T22:34:39.113Z"
+  },
+  {
+    "ref": "kevlarzanderchi/0-22-mega-ensembl",
+    "title": "0.22 Mega Ensembl ",
+    "author": "KevlarZanderChi",
+    "lastRunTime": "2026-11-10T01:09:38.760Z"
+  },
+  {
+    "ref": "akmalshahbaz/gemma-4-developer-agent-baseline-harness",
+    "title": "Gemma 4 Developer Agent Baseline Harness",
+    "author": "Akmal Khan",
+    "lastRunTime": "2026-11-11T20:28:59.530Z",
+    "totalVotes": 6
+  },
+  {
+    "ref": "crsuthikshnkumar/gemma4-testgraph-ai-code-comp-crsk",
+    "title": "Gemma4_TestGraph-AI_Code_Comp_CRSK",
+    "author": "C R Suthikshn Kumar",
+    "lastRunTime": "2026-11-13T16:09:10.380Z",
+    "totalVotes": 2
+  },
+  {
+    "ref": "kapilchopra/gemma-4-submit-v8b",
+    "title": "Gemma 4 Submit V8b",
+    "author": "Kapil Chopra",
+    "lastRunTime": "2026-11-11T18:58:13.800Z"
+  },
+  {
+    "ref": "nihilisticneuralnet/gemma-4-developer-agent-direct-code-verifier",
+    "title": "Gemma 4 Developer Agent: Direct Code Verifier",
+    "author": "parthenos",
+    "lastRunTime": "2026-10-15T01:21:32.187Z",
+    "totalVotes": 15
+  },
+  {
+    "ref": "matterhorn3838/gemma-4-superagent",
+    "title": "Gemma 4 SuperAgent",
+    "author": "Matterhorn3838",
+    "lastRunTime": "2026-10-09T09:21:56.163Z",
+    "totalVotes": 69
+  },
+  {
+    "ref": "juna1013/gemma4-agent-submission",
+    "title": "gemma4-agent-submission",
+    "author": "Juna1013",
+    "lastRunTime": "2026-10-06T12:07:35.577Z",
+    "totalVotes": 29
+  },
+  {
+    "ref": "yiyu0716/g4-pack-yiyu-v19-fixed-trace-t7p5",
+    "title": "g4-pack-yiyu-v19-fixed-trace-t7p5",
+    "author": "yiyu0716",
+    "lastRunTime": "2026-10-08T09:06:21.760Z",
+    "totalVotes": 6
+  },
+  {
+    "ref": "lambdaderta/single-agent-tuning",
+    "title": "Single-Agent tuning",
+    "author": "lyambdadelta",
+    "lastRunTime": "2026-10-17T15:54:07.567Z",
+    "totalVotes": 3
+  },
+  {
+    "ref": "ozertuu/gemma-4-gold-submit",
+    "title": "gemma-4-gold-submit",
+    "author": "Ertu\u011frul \u00d6zer",
+    "lastRunTime": "2026-11-11T17:41:04.807Z",
+    "totalVotes": 1
+  },
+  {
+    "ref": "flexonafft/gemma-4-budget-aware-coding-agent-lean-conte",
+    "title": "Gemma 4 | Budget-Aware Coding Agent: Lean Conte",
+    "author": "Igor Zharov",
+    "lastRunTime": "2026-11-14T10:41:45.553Z"
+  },
+  {
+    "ref": "denpugovkin/gemma-4-same-check-before-and-after",
+    "title": "Gemma 4 | Same Check, Before and After",
+    "author": "Den Pugovkin",
+    "lastRunTime": "2026-10-29T11:42:00.493Z",
+    "totalVotes": 6
+  },
+  {
+    "ref": "ajprem/gemma4-agent-g3-6min",
+    "title": "gemma4 agent g3 6min",
+    "author": "AjPrem",
+    "lastRunTime": "2026-10-15T20:48:30.327Z"
+  },
+  {
+    "ref": "kaiwalyaatulraut/google-the-gemma-4",
+    "title": "Google - The Gemma 4",
+    "author": "KAIWALYA RAUT",
+    "lastRunTime": "2026-10-29T09:58:44.487Z",
+    "totalVotes": 1
+  },
+  {
+    "ref": "qiuqiuh/gemma4-sprint-20261018-reference-pack",
+    "title": "Gemma4 Sprint 20261018 Reference Pack",
+    "author": "qiuqiu",
+    "lastRunTime": "2026-10-18T13:51:34.407Z"
+  },
+  {
+    "ref": "davis0178/gemma-4-agent-baseline",
+    "title": "Gemma 4 Agent Baseline",
+    "author": "Davis Lin",
+    "lastRunTime": "2026-10-19T14:02:58.577Z",
+    "totalVotes": 22
+  },
+  {
+    "ref": "ajprem/gemma4-agent-g7-finish",
+    "title": "gemma4 agent g7 finish",
+    "author": "AjPrem",
+    "lastRunTime": "2026-10-21T00:40:22.187Z"
+  },
+  {
+    "ref": "yuvrajlamba01/gemma-4-developer-agent-sota-autonomous-swe-agent",
+    "title": "Gemma 4 Developer Agent SOTA Autonomous SWE Agent",
+    "author": "YuvrajLamba01",
+    "lastRunTime": "2026-10-22T12:05:50.063Z"
+  },
+  {
+    "ref": "boristown/03-kaggle-agent-optimization",
+    "title": "03_kaggle_agent_optimization",
+    "author": "\u6697\u9ed1AGI",
+    "lastRunTime": "2026-10-24T12:52:54.927Z",
+    "totalVotes": 15
+  },
+  {
+    "ref": "shorooghahmadi/budget-aware-v10-heredoc-edits",
+    "title": "Budget-Aware V10 + Heredoc Edits",
+    "author": "Shoroogh Ahmadi",
+    "lastRunTime": "2026-10-23T07:34:34.813Z"
+  },
+  {
+    "ref": "dheerajkr1a1a/gemma-4-idris-v24-e07-replica-byte-verified",
+    "title": "Gemma 4 Idris v24 E07 replica (byte-verified)",
+    "author": "DHEERAJ KUMAR",
+    "lastRunTime": "2026-10-28T05:50:12.080Z"
+  },
+  {
+    "ref": "mohanrajvelu/gemma-agent-submission-v1",
+    "title": "gemma-agent-submission-v1",
+    "author": "Mohan Raj Velu",
+    "lastRunTime": "2026-11-08T16:06:37.573Z"
+  },
+  {
+    "ref": "abl4z3/g4-noise-repeat-budget-fit",
+    "title": "G4 noise repeat - Budget-Fit",
+    "author": "ABL4Z3",
+    "lastRunTime": "2026-10-31T16:55:57.207Z"
+  },
+  {
+    "ref": "kawh1111/g4-v2-edit9",
+    "title": "G4 v2 edit9",
+    "author": "kawh1111",
+    "lastRunTime": "2026-11-03T13:47:03.703Z",
+    "totalVotes": 1
+  },
+  {
+    "ref": "maestro/gemma-4-strategy-bundle-submission-helper",
+    "title": "Gemma 4 Strategy Bundle Submission Helper",
+    "author": "sudhanshu parashar",
+    "lastRunTime": "2026-11-12T23:24:25.927Z"
+  },
+  {
+    "ref": "prvsiyan/gemma-op1104-control-c1b",
+    "title": "gemma op1104 control c1b",
+    "author": "prvsiyan",
+    "lastRunTime": "2026-11-04T14:42:19.063Z"
+  },
+  {
+    "ref": "natakumi/gemma4-v17-think512-packaging",
+    "title": "gemma4 v17 think512 packaging",
+    "author": "Na-Takumi",
+    "lastRunTime": "2026-11-11T23:52:37.307Z"
+  },
+  {
+    "ref": "zhukovoleksiy/gemma-4-walkthrough-findings-submission",
+    "title": "Gemma 4 | Walkthrough, Findings & Submission",
+    "author": "Oleksii Zhukov",
+    "lastRunTime": "2026-10-15T22:31:57.447Z",
+    "totalVotes": 101
+  },
+  {
+    "ref": "fernandosr85/closed-world-grounding-for-autonomous-swe-agents",
+    "title": "Closed-World Grounding for autonomous SWE agents",
+    "author": "Fernando Rodrigues",
+    "lastRunTime": "2026-11-02T17:03:24.500Z"
+  },
+  {
+    "ref": "matterhorn3838/gemma-gemini-the-ultimate-duo",
+    "title": "Gemma + Gemini - The Ultimate Duo",
+    "author": "Matterhorn3838",
+    "lastRunTime": "2026-10-10T21:09:04.553Z",
+    "totalVotes": 40
+  },
+  {
+    "ref": "zhongyanxu/gemma-4-walkthrough-first-submission",
+    "title": "Gemma 4 | Walkthrough & First Submission",
+    "author": "Deian",
+    "lastRunTime": "2026-10-20T17:06:56.420Z"
+  },
+  {
+    "ref": "jingshuifu/gemma-4-dev-agent-budget-fit-v1",
+    "title": "Gemma 4 Dev Agent: Budget-Fit v1",
+    "author": "Jingshui Fu",
+    "lastRunTime": "2026-10-13T10:25:52.400Z",
+    "totalVotes": 1
+  },
+  {
+    "ref": "jingshuifu/gemma-4-dev-agent-lb024",
+    "title": "Gemma 4 Dev Agent lb024",
+    "author": "Jingshui Fu",
+    "lastRunTime": "2026-10-14T07:16:59.700Z",
+    "totalVotes": 1
+  },
+  {
+    "ref": "zikuanqi/kernel-eval",
+    "title": "kernel-eval",
+    "author": "Zikuan Qi",
+    "lastRunTime": "2026-11-09T07:10:16.917Z"
+  },
+  {
+    "ref": "ajnalkarismailsab/getting-started-gemma-4-developer-agent-042912",
+    "title": "Getting Started - Gemma 4 Developer Agent 042912",
+    "author": "Ismail Sab Ajnalkar",
+    "lastRunTime": "2026-10-26T20:30:46.933Z"
+  },
+  {
+    "ref": "johnsonhk88/gemma-4-developer-agent-competition",
+    "title": "Gemma 4 Developer Agent Competition",
+    "author": "Johnson chong",
+    "lastRunTime": "2026-10-28T13:02:30.717Z"
+  },
+  {
+    "ref": "haosky1/gemma-4-dev-agent-contract-first-1-agent-bundle",
+    "title": "Gemma 4 Dev Agent:contract-first 1-agent bundle",
+    "author": "HaoSky1",
+    "lastRunTime": "2026-10-24T12:19:34.570Z"
+  },
+  {
+    "ref": "mashirchele/notebook1a07f9b1ff",
+    "title": "notebook1a07f9b1ff",
+    "author": "Subham Mondal",
+    "lastRunTime": "2026-11-04T12:04:20.713Z"
+  },
+  {
+    "ref": "victorzhong0110/gemma4-submission-pack-v11p",
+    "title": "gemma4-submission-pack-v11p",
+    "author": "Victor Zhong",
+    "lastRunTime": "2026-10-25T13:21:13.653Z"
+  },
+  {
+    "ref": "masumhuq/gemma4-saf-v11-run",
+    "title": "gemma4-saf-v11-run",
+    "author": "Masum Huq",
+    "lastRunTime": "2026-10-27T23:26:51.123Z"
+  },
+  {
+    "ref": "shipship/gemma-4-baseline-lb-0-24-fork",
+    "title": "Gemma 4 Baseline LB 0.24 Fork",
+    "author": "ship ship",
+    "lastRunTime": "2026-10-28T15:19:30.737Z",
+    "totalVotes": 2
+  },
+  {
+    "ref": "boristown/gemma-4-e2b-lora-fine-tuning-swe-agent-baseline",
+    "title": "Gemma 4 E2B LoRA Fine-Tuning & SWE-Agent Baseline",
+    "author": "\u6697\u9ed1AGI",
+    "lastRunTime": "2026-11-14T01:31:31.367Z",
+    "totalVotes": 67
+  },
+  {
+    "ref": "ajprem/gemma4-agent-g9-9min",
+    "title": "gemma4 agent g9 9min",
+    "author": "AjPrem",
+    "lastRunTime": "2026-11-02T17:27:59.097Z"
+  },
+  {
+    "ref": "subsh2004/gemma-4-candidate-v3-hybrid-agent",
+    "title": "Gemma 4 Candidate v3 Hybrid Agent",
+    "author": "Subham Sharma",
+    "lastRunTime": "2026-11-11T02:22:54.410Z"
+  },
+  {
+    "ref": "tharunkumar369/g4da-patchcheck-agent",
+    "title": "g4da patchcheck agent",
+    "author": "K.THARUN KUMAR",
+    "lastRunTime": "2026-11-11T08:39:49.217Z"
+  },
+  {
+    "ref": "abisheksrivastav/getting-started-gemma-4-developer-agent",
+    "title": "Getting Started - Gemma 4 Developer Agent",
+    "author": "Ak",
+    "lastRunTime": "2026-11-11T18:27:52.893Z"
+  },
+  {
+    "ref": "alfira17/the-gemma-4-developer-agent-competition",
+    "title": "The Gemma 4 Developer Agent Competition",
+    "author": "AILEFEIRE MUHATI",
+    "lastRunTime": "2026-11-11T15:20:02.307Z",
+    "totalVotes": 4
+  },
+  {
+    "ref": "kozykappa/gemma-4-robust-single-agent",
+    "title": "Gemma 4 | Robust Single-Agent",
+    "author": "Kozykorpesh",
+    "lastRunTime": "2026-10-25T16:11:46.363Z",
+    "totalVotes": 6
+  },
+  {
+    "ref": "lucifer19/same-bytes-two-scores-gemma-4-agent-lab",
+    "title": "\ud83d\udc08\u200d\u2b1b Same Bytes, Two Scores | Gemma 4 Agent Lab \ud83c\udfb2",
+    "author": "Adaptive Agent Systems",
+    "lastRunTime": "2026-11-10T17:58:46.597Z",
+    "totalVotes": 12
+  },
+  {
+    "ref": "spiritofvishwakarma/gemma4-agent",
+    "title": "gemma4-agent",
+    "author": "Aditya Vishwakarma",
+    "lastRunTime": "2026-10-22T02:39:30.447Z"
+  },
+  {
+    "ref": "sourabghosh/googleabcd",
+    "title": "googleabcd",
+    "author": "Sourab Ghosh",
+    "lastRunTime": "2026-10-13T14:40:52.430Z"
+  },
+  {
+    "ref": "ajprem/gemma4-agent-v2-budget",
+    "title": "gemma4 agent v2 budget",
+    "author": "AjPrem",
+    "lastRunTime": "2026-10-13T00:29:18.413Z"
+  },
+  {
+    "ref": "sushanthtiruvaipati/gemma4-swe-agent-v11-matterhorn",
+    "title": "gemma4-swe-agent-v11-matterhorn",
+    "author": "Sushanth Tiruvaipati",
+    "lastRunTime": "2026-10-13T06:17:01.947Z"
+  },
+  {
+    "ref": "ozertuu/gemma-4-v4-submit",
+    "title": "gemma-4-v4-submit",
+    "author": "Ertu\u011frul \u00d6zer",
+    "lastRunTime": "2026-10-17T01:39:24.537Z"
+  },
+  {
+    "ref": "icfoer/gemma4-developer-agent-lora-200-test",
+    "title": "Gemma4_developer_agent_lora_200_test",
+    "author": "icfoer",
+    "lastRunTime": "2026-10-19T19:49:19.050Z",
+    "totalVotes": 1
+  },
+  {
+    "ref": "rainycloudss/gemma-4-agent-apex-v16-tdd-reproducer",
+    "title": "Gemma 4 Agent Apex V16 TDD Reproducer",
+    "author": "rainy-cloudss",
+    "lastRunTime": "2026-10-18T19:10:23.993Z"
+  },
+  {
+    "ref": "narenthirabalaji/gemma4-submission",
+    "title": "Gemma4 - submission",
+    "author": "Narenthira Balaji",
+    "lastRunTime": "2026-11-09T07:08:04.187Z"
+  },
+  {
+    "ref": "rajesh1joc/gemma4ageincg04",
+    "title": "GEMMA4AGEINCG04",
+    "author": "Moonlight",
+    "lastRunTime": "2026-11-09T14:09:23.383Z"
+  },
+  {
+    "ref": "mozune4002/gemma4-s02-anytime-patch-31b",
+    "title": "gemma4-s02-anytime-patch-31b",
+    "author": "Mozune4002",
+    "lastRunTime": "2026-11-11T12:15:10.253Z",
+    "totalVotes": 5
+  },
+  {
+    "ref": "lucifer19/black-cat-swe-agent-pack-instinct",
+    "title": "\ud83d\udc08\u200d\u2b1b Black Cat SWE Agent | Pack Instinct",
+    "author": "Adaptive Agent Systems",
+    "lastRunTime": "2026-10-03T15:59:23.510Z",
+    "totalVotes": 144
+  },
+  {
+    "ref": "romanrozen/gemma-eda-baseline-for-a-start-lb-top-1",
+    "title": "GEMMA: EDA, Baseline for a start | LB TOP 1",
+    "author": "Roman Rozen",
+    "lastRunTime": "2026-09-23T19:14:08.027Z",
+    "totalVotes": 260
+  },
+  {
+    "ref": "leoprovorov/gemma-4-the-complete-guide-expanded",
+    "title": "\ud83d\udcd8Gemma-4 | The Complete Guide. Expanded",
+    "author": "AlekseiProvorov",
+    "lastRunTime": "2026-11-08T12:36:48.057Z",
+    "totalVotes": 33
+  },
+  {
+    "ref": "mizeroluckygall/pathfinder-gemma-4-agent-eda-baseline",
+    "title": "Pathfinder  | Gemma 4 Agent: EDA + Baseline+",
+    "author": "Mizero Lucky Gall",
+    "lastRunTime": "2026-09-25T19:41:46.330Z",
+    "totalVotes": 54
+  },
+  {
+    "ref": "kaitofukami/gemma4-agent-v8-shell",
+    "title": "gemma4-agent-v8-shell",
+    "author": "Kaito Fukami",
+    "lastRunTime": "2026-10-04T03:48:16.607Z",
+    "totalVotes": 2
+  },
+  {
+    "ref": "hitarthjain0/gemma-4-apex-budget-fit-single-agent",
+    "title": "Gemma 4 Apex: Budget-Fit Single Agent",
+    "author": "Hitarth Jain",
+    "lastRunTime": "2026-10-08T18:16:03.093Z",
+    "totalVotes": 4
+  },
+  {
+    "ref": "shorooghahmadi/gemma-4-budget-aware-agent-v10",
+    "title": "Gemma 4 Budget-Aware Agent V10",
+    "author": "Shoroogh Ahmadi",
+    "lastRunTime": "2026-10-22T07:05:37.750Z",
+    "totalVotes": 2
+  },
+  {
+    "ref": "prvsiyan/gemma-4-agent-bundles-side-by-side-what-changes",
+    "title": "Gemma-4 Agent Bundles Side by Side: What Changes",
+    "author": "prvsiyan",
+    "lastRunTime": "2026-11-04T19:27:39.170Z",
+    "totalVotes": 2
+  },
+  {
+    "ref": "grandmastashake/getting-started-gemma-4-developer-agent",
+    "title": "Getting Started - Gemma 4 Developer Agent",
+    "author": "Alex Smith",
+    "lastRunTime": "2026-11-13T00:39:05.887Z"
+  },
+  {
+    "ref": "shipship/gemma-4-dev-agent-v3",
+    "title": "Gemma 4 Dev Agent v3",
+    "author": "ship ship",
+    "lastRunTime": "2026-10-31T06:19:09.680Z",
+    "totalVotes": 1
+  }
+]

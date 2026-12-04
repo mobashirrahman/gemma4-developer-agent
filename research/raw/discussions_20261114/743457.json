@@ -1,0 +1,23 @@
+{
+  "topic": {
+    "id": 743457,
+    "title": "First scored run on the board 🎉",
+    "url": "/competitions/gemma-4-developer-agent/discussion/743457",
+    "postDate": "2026-09-26T04:46:11.605386900Z",
+    "authorName": "Narendar Kumar Ale",
+    "authorUrl": "https://www.kaggle.com/narendarkumarale",
+    "commentCount": 1,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Hi everyone,</p>\n<p>Just wanted to share a small milestone. After a first submission that errored out, my second attempt went through and scored 0.08 on the public leaderboard. It's great to see an agent built on a 4-bit Gemma 4 31B actually fix real bugs on its own, offline, on L4 GPUs.</p>\n<p>A lot of the early work went into making the run itself reliable rather than into the model: the scorer runs tasks sequentially with a 12-hour ceiling, so pacing matters as much as smarts. If your submission errored, check that your budget fits the whole run.</p>\n<p>Thanks to the hosts for the harness, the wheelhouse and the quick answers on the forum. Good luck to everyone, see you further up the leaderboard!</p>"
+  },
+  "comments": [
+    {
+      "id": 3528559,
+      "authorName": "Chandram Dutta",
+      "postDate": "2026-09-26T07:29:30.177Z",
+      "content": "<p>congrats! my first run failed with no score as failing the 12 hr ceiling just results in an error 😑. hope they fix it!</p>"
+    }
+  ],
+  "next_page_token": ""
+}

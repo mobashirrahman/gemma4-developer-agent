@@ -1,0 +1,15 @@
+{
+  "topic": {
+    "id": 750622,
+    "title": "Submission 57361964 got “Submission Scoring Error” — is it covered by the queue recovery?",
+    "url": "/competitions/gemma-4-developer-agent/discussion/750622",
+    "postDate": "2026-10-19T07:53:22.006978Z",
+    "authorName": "Satish ",
+    "authorUrl": "https://www.kaggle.com/satishkommanaboina",
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Hi <a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a>,</p>\n<p>I saw the recent update regarding submissions receiving Kaggle Error after waiting &gt;15h in the L4 queue. Thanks for the clarification.</p>\n<p>I think my submission may be a different case, so I wanted to check before resubmitting.</p>\n<p>Submission 57361964 (2026-10-18 16:48 UTC) ended with Submission Scoring Error, not Kaggle Error, with:</p>\n<p>“Your notebook generated a submission file with incorrect format.”</p>\n<p>The complete elapsed period was also under 15 hours, so it doesn't appear to fit the &gt;15h queue-timeout case.</p>\n<p>I verified the exact submitted submission.zip locally with the current harness and compiler, and the notebook output SHA matches the frozen artifact.</p>\n<p>Could you check whether this submission is also included in the current recovery/re-scoring process, or whether this is a separate scoring issue?</p>\n<p>Submission ref: 57361964</p>\n<p>Thanks!</p>"
+  },
+  "comments": [],
+  "next_page_token": ""
+}

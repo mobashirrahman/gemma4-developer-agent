@@ -1,0 +1,15 @@
+{
+  "topic": {
+    "id": 755183,
+    "title": "Why not cap submissions to once in two days",
+    "url": "/competitions/gemma-4-developer-agent/discussion/755183",
+    "postDate": "2026-11-02T23:33:04.659120700Z",
+    "authorName": "Murugesan Narayanaswamy",
+    "authorUrl": "https://www.kaggle.com/murugesann",
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>The current long running submissions are severely restricting experiments. We dont know how much time really the submission notebook takes to run. At present, it is already only one submission per two days. </p>\n<p>To solve the gpu resource constraint, why not cap the submissions to once in two days but ensure there is no queing so that we know how much time it takes to complete the tasks?</p>\n<p>However, if the objective is to prevent knowing the exact time it takes to run a submission and thereby prevent probing the private dataset, this wont help. </p>"
+  },
+  "comments": [],
+  "next_page_token": ""
+}

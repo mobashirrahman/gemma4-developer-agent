@@ -1,0 +1,14 @@
+model,arm,arm_name,completions,complete,lacks_one_text,lacks_old_string,lacks_new_string,kept_text_names_missing_key,other_malformed,no_call,finish_length,request_failed,values_correct,prompts_with_lacks_one_text
+qwen7b,A,"single turn, declaration as declared",500,475,0,0,0,0,25,0,0,0,347,0
+qwen7b,B,"single turn, declaration sorted",500,448,0,0,0,0,52,0,0,0,366,0
+qwen7b,E,past call as declared,500,483,0,0,0,0,17,0,0,0,335,0
+qwen7b,C,past call sorted,500,471,1,1,0,0,28,0,0,0,432,1
+hermes8b,A,"single turn, declaration as declared",500,483,3,0,3,0,14,0,3,0,326,2
+hermes8b,B,"single turn, declaration sorted",500,474,3,0,3,0,23,0,3,0,324,2
+hermes8b,E,past call as declared,500,492,1,0,1,0,7,0,1,0,385,1
+hermes8b,C,past call sorted,500,496,2,2,0,0,2,0,2,0,416,2
+falcon10b,A,"single turn, declaration as declared",500,479,0,0,0,0,21,0,1,0,249,0
+falcon10b,B,"single turn, declaration sorted",500,478,0,0,0,0,22,0,0,0,258,0
+falcon10b,G,"single turn, declaration sorted (order-only text)",500,471,1,0,1,0,28,0,1,0,223,1
+falcon10b,E,past call as declared,500,499,0,0,0,0,1,0,0,0,382,0
+falcon10b,C,past call sorted,500,499,0,0,0,0,1,0,0,0,406,0

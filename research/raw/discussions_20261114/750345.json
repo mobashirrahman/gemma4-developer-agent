@@ -1,0 +1,16 @@
+{
+  "topic": {
+    "id": 750345,
+    "title": "Calibrating in a notebook? About a third of the fastapi tasks cannot pass there (missing test dependencies)",
+    "url": "/competitions/gemma-4-developer-agent/discussion/750345",
+    "postDate": "2026-10-17T21:01:41.218157Z",
+    "authorName": "Domenic Federico",
+    "authorUrl": "https://www.kaggle.com/domenicfederico",
+    "votes": -1,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>If you evaluate agents in a Kaggle notebook with the subprocess sandbox and the official data, note that the hidden tests of 21 of the 67 public fastapi tasks import dirty_equals or inline_snapshot, and neither package has a wheel in data/wheels. Those test files fail at collection (pytest exit code 2) regardless of the patch. We saw it as a run of v15e on the 60-task set we use: 17 of 35 fastapi tasks exited with code 2, and 7 of those 16 patches pass in a sandbox that has the two packages installed. The organizers’ task_soundness.csv shows the gold patches passing in the scoring environment, so this is a notebook-calibration floor, not a scorer issue, but it means notebook numbers understate fastapi by roughly a third of its tasks. Workaround for local evaluation: preinstall dirty-equals and inline-snapshot in the sandbox base; it would be good if the wheels dataset included them.</p>\n<p>— Domenic Federico</p>"
+  },
+  "comments": [],
+  "next_page_token": ""
+}

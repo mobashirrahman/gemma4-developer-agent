@@ -1,0 +1,287 @@
+{
+  "topic": {
+    "id": 751339,
+    "title": "\"Notebook Threw Exception\" on a non-LoRA submission that validates and compiles locally",
+    "url": "/competitions/gemma-4-developer-agent/discussion/751339",
+    "postDate": "2026-10-21T13:18:53.695664300Z",
+    "authorName": "Sultan Fawad",
+    "authorUrl": "https://www.kaggle.com/sultanfawad",
+    "votes": 20,
+    "commentCount": 44,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Hi <a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a>,\nI have a submission ID 57474927 returned Notebook Threw Exception with no score. I've ruled out what I can locally and would appreciate a look at the log.</p>\n<p>I ran a submission just a day earlier and that one worked just fine.\nWhat changed was that I added my own eval_config.yaml, rewrote the system.md prompt and lowered max_output_tokens, and no adapters for it either.</p>\n<p>evaluation:\n  max_time_minutes: 5\n  max_tool_calls: 40\n  max_turns: 80\n  timeout_seconds: 300</p>\n<p>Questions:</p>\n<ol>\n<li>Could you check the log for submission 57474927 and relay it?</li>\n<li>As per a previous post, a ServerStartupError is uncaught and ends rerun before task, is that the only uncaught path, or can load_submission_eval_config() also fail this way?</li>\n<li>Are the budgets above within what the scorer expects within the 12-hour cap?</li>\n</ol>\n<p>Happy to share the bundle or rerun anything useful.</p>"
+  },
+  "comments": [
+    {
+      "id": 3542818,
+      "authorName": "Ryan Holbrook",
+      "postDate": "2026-10-22T13:45:08.967Z",
+      "content": "<p>Hi <a href=\"/sultanfawad\" target=\"_blank\">@sultanfawad</a> and everyone,</p>\n<p>This looks like a failure on our side. We're investigating the root cause and will rerun any submissions that failed on account of it.</p>\n<p>Our apologies for the incident.</p>",
+      "votes": 2,
+      "replies": [
+        {
+          "id": 3542825,
+          "authorName": "tammamalasha",
+          "postDate": "2026-10-22T13:59:39.693Z",
+          "content": "<p>I have this issue three times i lost 3 dayes </p>"
+        },
+        {
+          "id": 3543000,
+          "postDate": "2026-10-22T18:56:47.480Z",
+          "votes": -1
+        },
+        {
+          "id": 3543956,
+          "authorName": "Ayush Thakur",
+          "postDate": "2026-10-24T12:52:06.113Z",
+          "content": "<p>Hey <a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a> is this fixed on your end?</p>"
+        }
+      ]
+    },
+    {
+      "id": 3542168,
+      "authorName": "g john rao",
+      "postDate": "2026-10-21T13:58:19.337Z",
+      "content": "<p>yeah same issue for me aswell, two identical submissions, two different errors - scoring error and exception error </p>",
+      "votes": 2
+    },
+    {
+      "id": 3543522,
+      "authorName": "Zehao Zhao",
+      "postDate": "2026-10-23T15:27:24.300Z",
+      "content": "<p>Hi <a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a> , same issue for our team. Could you include these in the rerun?</p>\n<p>57477114, submitted 2026-10-21: \"Notebook Threw Exception\", no score\n57507851, submitted 2026-10-22: same error, no score\nBoth are prompt-only bundles (4 files, no adapters), both pass adk_submission validation locally. Thanks!</p>",
+      "votes": -1
+    },
+    {
+      "id": 3543517,
+      "authorName": "tammamalasha",
+      "postDate": "2026-10-23T15:07:41.110Z",
+      "content": "<p><a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a>  do you know if the issue is solved </p>",
+      "votes": -1
+    },
+    {
+      "id": 3543445,
+      "authorName": "Дворкин Евгений Владимирович",
+      "postDate": "2026-10-23T12:46:17.927Z",
+      "content": "<p>Hi everyone!</p>\n<p>I've run into the same issue. Version 17 of my notebook was scored successfully at 0.15, but versions 19 and 21 both failed with <code>Notebook Threw Exception</code> after I made changes to the system prompt.</p>\n<p>The notebook itself runs without errors and successfully generates <code>submission.zip</code>.</p>\n<p>My failed submission IDs:</p>\n<ul>\n<li>Version 19: <strong>57479594</strong></li>\n<li>Version 21: <strong>57537713</strong></li>\n</ul>\n<p>I'd appreciate it if these two submissions could also be included in the reruns. Thanks!</p>",
+      "votes": -2
+    },
+    {
+      "id": 3543423,
+      "authorName": "Marcin Edward Adamczyk",
+      "postDate": "2026-10-23T12:20:49.047Z",
+      "content": "<p>Hi <a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a>, same issue for our team. Could you include these two in the rerun?</p>\n<ul>\n<li>57469124, submitted 2026-10-21 06:16 UTC: COMPLETE with no score,\n\"Your notebook hit an unhandled error while rerunning your code.\" (less than 3 h after submit)</li>\n<li>57530251, submitted 2026-10-22 15:40 UTC: COMPLETE with no score.</li>\n</ul>\n<p>Both are 31B base model, no LoRA adapter. Both zips pass adk_submission.validate_directory,\nand the same harness setup scored 0.12 twice (57036038, 57354973).\nThank you!</p>",
+      "votes": -1
+    },
+    {
+      "id": 3546766,
+      "authorName": "Muhammad Akhtar Quddus",
+      "postDate": "2026-10-29T17:32:57.967Z",
+      "content": "<p>Hi <a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a>, please add 57746712 (Oct 28) to the reruns. It ended with \"Notebook Threw Exception\" and no score. It's a config-only 31B bundle (Budget-Fit config, no adapters), and similar E4B bundles from my account scored normally. Thanks.</p>",
+      "replies": [
+        {
+          "id": 3547197,
+          "authorName": "Muhammad Akhtar Quddus",
+          "postDate": "2026-10-30T13:38:23.180Z",
+          "content": "<p>Update: please ignore 57746712. The failure was on my side (the bundle mixed two model variants by mistake). Fixed and resubmitted. Thanks!</p>"
+        }
+      ]
+    },
+    {
+      "id": 3546567,
+      "authorName": "Sungjoon Park",
+      "postDate": "2026-10-29T10:11:35.327Z",
+      "content": "<p>Hi <a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a> , please add 57735635 (Oct 28) to the reruns.\n\"Succeeded\" with score 0.00, no error. \nConfig-only 31B bundle, nearly identical to 57329350 (scored 0.18). Thanks.</p>",
+      "replies": [
+        {
+          "id": 3546672,
+          "authorName": "Jak Ma",
+          "postDate": "2026-10-29T14:44:16.547Z",
+          "content": "<p>Hi bro, could tell me how to get submission id? Thank you.</p>",
+          "replies": [
+            {
+              "id": 3546805,
+              "authorName": "cmasch",
+              "postDate": "2026-10-29T18:55:26.573Z",
+              "content": "<p>The easiest way is the Kaggle CLI: <code>kaggle competitions submissions gemma-4-developer-agent --page-size 3</code></p>\n<p>This lists your latest submissions (here the last 3), and the submission ID is included in the output in the ref column.</p>"
+            },
+            {
+              "id": 3546964,
+              "authorName": "Jak Ma",
+              "postDate": "2026-10-30T01:04:24.873Z",
+              "content": "<p>Thank you.</p>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3546095,
+      "authorName": "Ahmed_Sherif382",
+      "postDate": "2026-10-28T10:51:40.807Z",
+      "content": "<p>Same here, 5 in a row, including one that's byte-identical to a submission that scored</p>\n<p>Thanks for confirming it's on your side <a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a>. Posting our IDs in case they're useful, plus two things I haven't seen mentioned in the thread yet.</p>\n<p>Five in a row, all COMPLETE with no score, and all five show Notebook Timeout in the UI:</p>\n<p>57145400 (Oct 13)\n57390543 (Oct 19)\n57430290 (Oct 20)\n57472801 (Oct 21)\n57693514 (Oct 27)</p>\n<p>For what it's worth the timeout label doesn't look like real compute to me. The Oct 20 one is the useful one. By that point we suspected the problem wasn't on our end, so we resubmitted our September bundle completely unchanged as a control. 57430290 is the same archive as 56703353, which scored 0.13 on Sep 30. Not a tweak, not a rebuild, same bytes. Came back COMPLETE with an empty score.</p>\n<p>Two things that might help narrow it down:\nOur first failure is Oct 13 and the last submission we got a score on was Oct 7. Most reports here seem to start around the 20th or 21st, so this may go back a week further than it looks.\n57693514 went in on Oct 27, five days after your post, and also came back blank. So it was still happening then.</p>",
+      "replies": [
+        {
+          "id": 3546437,
+          "authorName": "whoami",
+          "postDate": "2026-10-29T03:34:08.793Z",
+          "content": "<p>same experience here</p>"
+        }
+      ]
+    },
+    {
+      "id": 3546081,
+      "authorName": "Jason Krijgsman",
+      "postDate": "2026-10-28T09:55:26.970Z",
+      "content": "<p>Hi <a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a>, a follow-up on submission 57521679 (22 October). You wrote that submissions that failed on your side would be rerun. Six days later it still shows COMPLETE with no score, and the daily slot it used was not returned. Its ZIP is byte-identical to 57497100, which scored 0.15. Could you confirm whether it is in the rerun batch, or restore the slot? Thank you.</p>"
+    },
+    {
+      "id": 3545964,
+      "authorName": "baharak Al",
+      "postDate": "2026-10-28T03:04:03.297Z",
+      "content": "<p>Hi <a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a>, please add 57669257 (Oct 26, 14:23 UTC) to the reruns: COMPLETE, no score, total_bytes 0, \"unhandled error while rerunning your code.\"</p>\n<p>No adapter, 31B QAT only, zip SHA-256 b0508d82…bbdc29. The same files ran cleanly five times on 4×L4 with wheelhouse v31, and our previous bundle with the same structure (57398116) scored normally.</p>\n<p>Could you rerun it or restore the slot, and tell us the failing stage? Thanks!</p>"
+    },
+    {
+      "id": 3545705,
+      "authorName": "Özgün Genç",
+      "postDate": "2026-10-27T18:08:13.900Z",
+      "content": "<p><a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a> Same issue here: 57680806 (Oct 26, 23:09 UTC) failed with \"unhandled error while rerunning your code\", no score. No adapters, and our previous zip from the same notebook scored. Could you include it in the reruns? Thanks!</p>"
+    },
+    {
+      "id": 3545580,
+      "authorName": "Young Uk Song",
+      "postDate": "2026-10-27T15:20:11.903Z",
+      "content": "<p>Hi <a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a> , two of our submissions from the same days also ended with \"Your notebook hit an unhandled error\" and still have no score: 57458172 (Oct 21) and 57503174 (Oct 22, this one has no LoRA adapter). </p>\n<p>Could you include them in the rerun as well..? Thanks!</p>"
+    },
+    {
+      "id": 3543786,
+      "authorName": "Konstantin Simonchik",
+      "postDate": "2026-10-24T02:01:17.170Z",
+      "content": "<p>Hi <a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a>, thanks for looking into this. Adding one more affected submission for the rerun:</p>\n<ul>\n<li>57480512 (2026-10-21 11:55 UTC): \"Your notebook hit an unhandled error while rerunning your code\" less than an hour after submission, no score.</li>\n</ul>\n<p>The same notebook version (identical submission.zip) was resubmitted as 57506125 on 2026-10-22 and ran to completion with a score, so the failure doesn't look package-related. Could you please include 57480512 in the reruns? Thank you!</p>"
+    },
+    {
+      "id": 3543765,
+      "authorName": "Chih-Kai Wang",
+      "postDate": "2026-10-24T00:52:12.090Z",
+      "content": "<p>Adding our IDs for the rerun: 57501847 (Oct 22 00:06 UTC) failed with \"notebook hit an unhandled error\" in under 30 minutes; the same harness scored normally on Oct 19-20 and our wheelhouse has not changed since Oct 12. Thanks for rerunning these.</p>"
+    },
+    {
+      "id": 3543643,
+      "authorName": "roll0ver",
+      "postDate": "2026-10-23T19:22:27.023Z",
+      "content": "<p><a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a> Two submissions from us, both a prompt/config-only bundle with no adapters, for the incident you described. 57455672 (Oct 20, 23:13 UTC) ended with “Your notebook hit an unhandled error while rerunning your code.” 57479824 (Oct 21, 11:35 UTC), the byte-identical ZIP (sha256 6ff73d104725…4887, verified against the downloaded submission), ended with “Your submission notebook exceeded the allowed runtime.” Could you confirm (1) whether 57455672 is covered by the rerun, and (2) whether the runtime message on 57479824 is a genuine timeout or a symptom of the same scorer-side failure? We’re holding further submissions on this ZIP until we know. Thanks.</p>"
+    },
+    {
+      "id": 3543547,
+      "authorName": "Dr ChandraShekar",
+      "postDate": "2026-10-23T16:17:27.663Z",
+      "content": "<p><a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a> Thank you for confirming the scorer-side failure and for planning reruns. Could you please include our two affected submissions?</p>\n<ul>\n<li>57464948 (2026-10-21 04:12 UTC)</li>\n<li>57503836 (2026-10-22 01:02 UTC)</li>\n</ul>\n<p>Both show COMPLETE with an empty score and no error message. Both are byte-identical to 57396050 (2026-10-19), which scored normally (SHA-256 b9a81e76b651934a603555e7a64f0574b4322e6991ec1de07f194771394e0f08; details in my comment of 21 Oct above). Prompt-only bundle, no LoRA adapter. Thank you!</p>"
+    },
+    {
+      "id": 3543352,
+      "authorName": "Binh Thanh",
+      "postDate": "2026-10-23T09:19:35.450Z",
+      "content": "<p>Hi <a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a> , thanks for looking into this. Our team was hit by the same scorer-side failure. Two of our submissions ended with \"Your notebook hit an unhandled error while rerunning your code…\" (Notebook Threw Exception), with no traceback:</p>\n<p>Submission 57463521 — 2026-10-21 03:24 UTC\nSubmission 57511251 — 2026-10-22 05:26 UTC</p>\n<p>Both were built from the same kernel version that scored normally on 2026-10-19 (submission 57376939, public 0.13). Nothing in the bundle changed between the scored run and the failed ones. We'd be very grateful if these two could be included in the rerun, or the daily quota credited back. Thank you for your help!</p>"
+    },
+    {
+      "id": 3543346,
+      "authorName": "Nazmul Huda",
+      "postDate": "2026-10-23T09:00:04.487Z",
+      "content": "<p>Hi <a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a>, same issue for us: submissions 57471712 (Oct 21) and 57509224 (Oct 22), both \"unhandled error\", prompt-only bundles (4 files, no adapters). Could you include both in the rerun? Thanks!</p>"
+    },
+    {
+      "id": 3543295,
+      "authorName": "zhudong1949",
+      "postDate": "2026-10-23T06:15:04.017Z",
+      "content": "<p><a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a> Hi, same issue. submit id 57529699</p>"
+    },
+    {
+      "id": 3543293,
+      "authorName": "MY",
+      "postDate": "2026-10-23T06:10:04.843Z",
+      "content": "<p>Submission 57541670 (sent 2026-10-23 00:01 UTC) completed about 4.4 h later with a public score of 0.00 and no error message; the same zip (sha256 fc854bb4…) scored 0.15 as 57456916 on 10-21. Could it be included in the reruns?</p>"
+    },
+    {
+      "id": 3543202,
+      "authorName": "whoami",
+      "postDate": "2026-10-23T02:32:40.100Z",
+      "content": "<p>same with submission 57534634 (it is a base-model submission with no lora adapter), would appreciate if it was included in the reruns</p>"
+    },
+    {
+      "id": 3543034,
+      "authorName": "eviltsundera",
+      "postDate": "2026-10-22T20:00:34.147Z",
+      "content": "<p>Hi <a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a> , same issue for me: 57475322 and 57501138, both failed ~20–30 min in with \"unhandled error\". Same zip (31B + zero-init r16 LoRA); it runs cleanly on 4×L4 with the Getting Started cells. Could you include both in the rerun? Thanks!</p>"
+    },
+    {
+      "id": 3542861,
+      "authorName": "In5an1ty W. L.",
+      "postDate": "2026-10-22T15:13:16.290Z",
+      "content": "<p><a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a> I also meet the same issue on my latest submission 57520582 .</p>"
+    },
+    {
+      "id": 3542820,
+      "authorName": "Diosnys Ferreira",
+      "postDate": "2026-10-22T13:46:16.277Z",
+      "content": "<p><a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a> Same \"Notebook Threw Exception\" for us on two submissions (IDs: <strong>_ on Oct 21, _</strong> on Oct 22). Both bundles have the same structure as our submission of Oct 20, which ran on the scorer until the time limit; only eval_config.yaml changed (time budget reduced to 5 min/task). No adapters, no .pyc, real timestamps, and it compiles locally with the official wheelhouse. Could you check whether these failed at inference-server startup and, if so, restore the slots? Thanks!</p>"
+    },
+    {
+      "id": 3542817,
+      "authorName": "Nicola Bova",
+      "postDate": "2026-10-22T13:44:14.003Z",
+      "content": "<p>Hi, did you get any update from the organizers or identify the cause? I’m seeing the same issue.</p>\n<p>Submission <strong>57525032</strong> failed after approximately <strong>22 minutes</strong> with “Notebook Threw Exception.” The ZIP contains only <code>agent.yaml</code>, <code>configs/sampling.yaml</code>, <code>eval_config.yaml</code>, and <code>prompts/system.md</code>—no adapters or extraneous files. It passes local validation and compilation with <code>adk-submission 0.2.13</code> and <code>swegemma 0.2.11</code>.</p>\n<p>My previous submission <strong>57496795</strong> scored <strong>0.13</strong>. Comparing the actual ZIPs, the model, tools, sampling settings and evaluation budgets are identical. Only the system prompt, agent name and YAML comments changed.</p>\n<p>Have you received a traceback or confirmation of whether your failure happened during model startup or after task execution began?</p>\n<p><a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a> Could you please check the failing stage and first exception for <strong>57525032</strong> as well?</p>"
+    },
+    {
+      "id": 3542776,
+      "authorName": "Jason Krijgsman",
+      "postDate": "2026-10-22T12:30:38.340Z",
+      "content": "<p>Hi <a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a> <a href=\"/herbison\" target=\"_blank\">@herbison</a>, I have another matching failure: submission 57521679, submitted on 22 October at 12:54 Amsterdam time.</p>\n<p>It used the exact same ZIP as submission 57497100, which scored 0.15. I verified that both archives have SHA-256:</p>\n<p>97c6e6394b49de46218901b58a636550f45e71b34bbe26b411dd5c7c78976212</p>\n<p>My package includes a LoRA adapter. The adapter, prompt, sampling settings and evaluation limits were unchanged between these two submissions.</p>\n<p>The API reports COMPLETE, but no score, with this error:</p>\n<p>\"Your notebook hit an unhandled error while rerunning your code. Note that the hidden dataset can be larger/smaller/different than the public dataset\"</p>\n<p>The failed evaluation also consumed the daily slot. The submission-limits API reports numToday: 1 and numAllowedNow: 0, and a retry was refused.</p>\n<p>Could you inspect submission 57521679, share the failure stage and first exception, and rerun it or restore the slot if the failure was on the scoring infrastructure?</p>\n<p>Thank you.</p>"
+    },
+    {
+      "id": 3542736,
+      "authorName": "rutashubanyuma nestory",
+      "postDate": "2026-10-22T10:28:06.937Z",
+      "content": "<p>Same \"Notebook Threw Exception\" here, on two submissions in two days:</p>\n<p>57487946 (Oct 21, 15:29 UTC)\n57517061 (Oct 22, 08:30 UTC)\nBoth are plain bundles with no adapters. The second differs from our submission 57441494 (Oct 20, scored 0.12) only by one number in a prompt file (\"at most 5 tool calls\" changed to \"at most 3\"). The tools, sampling, eval_config.yaml and sub-agent wiring are identical. The API shows status COMPLETE, no score, total_bytes 0 and the generic error text. It matches the failures other teams report in this thread since about 04:00 UTC on Oct 21.</p>\n<p><a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a> <a href=\"/herbison\" target=\"_blank\">@herbison</a> could you:</p>\n<p>tell us whether these runs stopped before the first task (for example at inference-server startup), and give the first exception;\nrestore the two daily slots if this was scorer-side;\nsay in the error text whether the failure happened before the first task, so teams can tell an infrastructure failure from a bug in their own bundle.\nHappy to share the bundle if useful.</p>"
+    },
+    {
+      "id": 3542678,
+      "authorName": "Mohammad Shadab Alam",
+      "postDate": "2026-10-22T08:51:27.747Z",
+      "content": "<p>Hi <a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a> , \nI am encountering the same issue. I submitted two identical notebooks one was scored successfully three days ago, while the other failed yesterday with a \"<strong>Notebook Threw Exception</strong>\" error.</p>\n<p>Given that multiple participants are reporting similar failures, this appears to indicate a potential platform-level issue rather than a problem with individual notebook implementations.</p>\n<p>Could you please investigate whether there have been any recent changes or infrastructure issues affecting notebook execution and scoring?</p>"
+    },
+    {
+      "id": 3542676,
+      "postDate": "2026-10-22T08:46:49.637Z"
+    },
+    {
+      "id": 3542654,
+      "postDate": "2026-10-22T07:53:31.950Z"
+    },
+    {
+      "id": 3542651,
+      "postDate": "2026-10-22T07:37:55.203Z"
+    },
+    {
+      "id": 3542369,
+      "postDate": "2026-10-21T20:04:00.450Z",
+      "replies": [
+        {
+          "id": 3542523,
+          "postDate": "2026-10-22T02:59:14.897Z",
+          "replies": [
+            {
+              "id": 3543528,
+              "postDate": "2026-10-23T15:43:06.290Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3542187,
+      "postDate": "2026-10-21T15:06:58.110Z"
+    }
+  ],
+  "next_page_token": ""
+}

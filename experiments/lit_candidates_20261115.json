@@ -1,0 +1,97 @@
+{
+ "lit_cf_60s_7min": {
+  "sha256": "e1a21d56a43fe2891f5b605419354c9a14ba52fa0728840570f4cae784fa96b5",
+  "prompt_chars": 3240,
+  "change": "contract-first prompt unchanged except the stated cap; 60 s commands, 7 min"
+ },
+ "lit_cf_sibling_7min": {
+  "sha256": "ed59fdce8ae451a917da7d1420f3ec8d799ac738e4e5e5ba9d879a115c8d3f6f",
+  "prompt_chars": 3572,
+  "change": "adds a sibling/co-change conformance rule"
+ },
+ "lit_cf_evidence_7min": {
+  "sha256": "1a57a8884420a492a53b1dde30220ae71ac16004dd2b304101ac7650dc8a036e",
+  "prompt_chars": 3758,
+  "change": "adds a first-call evidence grep for unstated contract names"
+ },
+ "lit_cf_recovery_7min": {
+  "sha256": "87f70e9be016219813a4a1d6f8696c3c18894a08cd2b04640abf7e902a729085",
+  "prompt_chars": 3861,
+  "change": "adds edit-failure recovery and a loop breaker"
+ },
+ "lit_cf_finalize_7min": {
+  "sha256": "431640d2e62e7395340f9542eb4da11e52ceaa31e7d44d12880fab102fe5334c",
+  "prompt_chars": 3614,
+  "change": "adds a one-command finalize check (diff, compile, revert tests)"
+ },
+ "lit_cf_edit8_7min": {
+  "sha256": "ed02a68e7e444d5b57676ddbbf51b8a5d53f65854ce61db8369b75c28dfebab1",
+  "prompt_chars": 3311,
+  "change": "moves the edit deadline from call 12 to call 8 with a 4-call reserve"
+ },
+ "lit_cf_status_7min": {
+  "sha256": "b33185ce9396b66011de7d226109da68512b0649fc4777f469699e8c5b0b35bd",
+  "prompt_chars": 3421,
+  "change": "adds two get_status checkpoints"
+ },
+ "lit_cf_16k_7min": {
+  "sha256": "449348cca78b4e843ab9f5f56676e318f3452c095763549d4d857e7db5f55cd4",
+  "prompt_chars": 3240,
+  "change": "max_output_tokens 16384 only"
+ },
+ "lit_cf_think2k_7min": {
+  "sha256": "f484213fb76a78526d53d8ce9bd289635bddd16b0262b2b213bbb608f688b7cf",
+  "prompt_chars": 3240,
+  "change": "thinking_budget 2048 only"
+ },
+ "lit_cf_calls34_think2k_7min": {
+  "sha256": "d8e5c1ec9091778b35fc3d355858d9b97bd1ed1222e0e96606f6915eca01d524",
+  "prompt_chars": 3240,
+  "change": "34 calls with thinking_budget 2048, same 7 min cap"
+ },
+ "lit_cf_temp0_7min": {
+  "sha256": "adeeda23e2147cda74f00c8d6d9264a6999fb202805271b3270c8dcb4552aab1",
+  "prompt_chars": 3240,
+  "change": "temperature 0.0 only"
+ },
+ "lit_cf_shell_only_7min": {
+  "sha256": "9536f1efcdc7fdf769ffb72e936980f1669867a36fef1ddbd66d87be2cb38ad9",
+  "prompt_chars": 3445,
+  "change": "single-string shell actions only (run_command, get_status, submit_patch)"
+ },
+ "lit_cf_combo_7min": {
+  "sha256": "026a6b5b5e6fb18402d22567312fb881b836f3002a01c48b0f748ea37cb87586",
+  "prompt_chars": 5156,
+  "change": "combines edit-by-8, sibling, evidence, recovery and finalize rules"
+ },
+ "lit_e4b_cf_think2k": {
+  "sha256": "85c26fbeaf52d05758d7da673b2c275cc82fdc8ea1a69bce00bc9fcfb522c460",
+  "prompt_chars": 3458,
+  "change": "E4B small-model track: contract-first, six tools, escape rule, thinking 2048"
+ },
+ "lit_e4b_cf_testloop": {
+  "sha256": "e2f0db180967d47674e75f326322c72ea9ed7fd7ab129ef2438f34a0bf805823",
+  "prompt_chars": 4221,
+  "change": "E4B small-model track: as lit_e4b_cf_think2k plus a three-round test-feedback loop and edit recovery"
+ },
+ "lit_ps_cf_submit_7min": {
+  "sha256": "bed08b8adb326502de74a2fbb60a931e39a125139910788b9b20a948f6e2baea",
+  "prompt_chars": 5248,
+  "change": "Patchsmith plus the contract-first grading paragraph, submit-when-red and the under-90-seconds rule"
+ },
+ "lit_ps_evidence_7min": {
+  "sha256": "f8c48dec0cd0d5c8f01e7740bbd8ba1302443db7d7322ea74e46cbdf31535441",
+  "prompt_chars": 5122,
+  "change": "Patchsmith plus the unstated-contract evidence rule"
+ },
+ "lit_davis_60s_7min": {
+  "sha256": "6db3e73789b59a816b387b8a3aec7acd0eb672fc07908615ef38f71446f66a36",
+  "prompt_chars": 3993,
+  "change": "Davis v19 prompt with 60 s commands and a 7 min cap"
+ },
+ "lit_cf_kashyap_exact": {
+  "sha256": "9387949b1e035d4ad4dc6d26713dcb5eaaa888e14a62a23ba66edd33eaff7d3c",
+  "prompt_chars": 3240,
+  "change": "exact public archive, 8 min / 240 s"
+ }
+}

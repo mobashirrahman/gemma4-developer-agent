@@ -1,0 +1,56 @@
+{
+  "topic": {
+    "id": 751487,
+    "title": "Local eval in a scorer-like sandbox: gold patches pass on 127/129 public tasks (was 52)",
+    "url": "/competitions/gemma-4-developer-agent/discussion/751487",
+    "postDate": "2026-10-21T20:32:20.000915700Z",
+    "authorName": "Zbigniew Kirchner",
+    "authorUrl": "https://www.kaggle.com/zbigniewkirchner",
+    "votes": 18,
+    "commentCount": 5,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>If you evaluate your agent in a Kaggle notebook, your local score may be much lower than it should be because of environment mismatches. I ran every reference (gold) patch through the official swegemma grader in a plain notebook, and only <strong>52 of 129</strong> tasks passed (fastapi: 10 of 67).</p>\n<p>I rebuilt a scorer-like sandbox inside a notebook, based on the published Dockerfile.sandbox: a clean venv, pytest, the competition wheels, and the missing test packages. With this setup, gold patches now pass on <strong>127 of 129</strong> public tasks. The remaining 2 tasks appear internally inconsistent because their required tests have opposite skip conditions.</p>\n<table>\n<thead>\n<tr>\n<th></th>\n<th>plain notebook</th>\n<th>scorer-like</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>fastapi</td>\n<td>10 / 67</td>\n<td>66 / 67</td>\n</tr>\n<tr>\n<td>rich</td>\n<td>39 / 48</td>\n<td>47 / 48</td>\n</tr>\n<tr>\n<td>requests</td>\n<td>3 / 13</td>\n<td>13 / 13</td>\n</tr>\n<tr>\n<td>httpx</td>\n<td>0 / 1</td>\n<td>1 / 1</td>\n</tr>\n</tbody>\n</table>\n<p>Notebook: <strong>Gemma 4 Agent: Do Gold Patches Pass Locally?</strong> in <a href=\"https://www.kaggle.com/zbigniewkirchner/code\" target=\"_blank\">https://www.kaggle.com/zbigniewkirchner/code</a></p>\n<p>Wheels: <a href=\"https://www.kaggle.com/datasets/zbigniewkirchner/gemma-4-agent-local-eval-wheels\" target=\"_blank\">https://www.kaggle.com/datasets/zbigniewkirchner/gemma-4-agent-local-eval-wheels</a></p>\n<p>Pythons: <a href=\"https://www.kaggle.com/datasets/zbigniewkirchner/gemma-4-agent-local-eval-pythons\" target=\"_blank\">https://www.kaggle.com/datasets/zbigniewkirchner/gemma-4-agent-local-eval-pythons</a></p>\n<p>A few old public tasks need period-correct versions (e.g. Pygments for 7 rich tasks). The CSV marks them, so the calibration stays transparent.</p>"
+  },
+  "comments": [
+    {
+      "id": 3545535,
+      "authorName": "medoHamza95",
+      "postDate": "2026-10-27T13:30:39.980Z",
+      "content": "<p>Hi Zbigniew, thanks a lot for sharing this scorer-like sandbox, it's very useful. Could you tell us under which licence your two notebooks and the \"gemma-4-agent-local-eval-wheels\" / \"gemma-4-agent-local-eval-pythons\" datasets can be reused? We'd like to apply the same approach for local evaluation only (nothing from them goes into a submission). Also, were the wheels and Python builds taken unmodified from PyPI / python.org? Thanks!</p>",
+      "replies": [
+        {
+          "id": 3545548,
+          "authorName": "Zbigniew Kirchner",
+          "postDate": "2026-10-27T14:12:46.650Z",
+          "content": "<p>Thanks! My two notebooks are under Apache 2.0, and so is my own file in the datasets (<code>gold_patch_check.csv</code>). Everything else is unmodified and keeps the licence of its source. Wheels from PyPI, Python builds from <a href=\"https://github.com/astral-sh/python-build-standalone/releases/tag/20261013\" target=\"_blank\">https://github.com/astral-sh/python-build-standalone/releases/tag/20261013</a>.</p>"
+        }
+      ]
+    },
+    {
+      "id": 3542601,
+      "authorName": "Ahmed Awelkair",
+      "postDate": "2026-10-22T06:06:22.807Z",
+      "content": "<p>It was clear that subprocess (local) uses python 3.12.13 and the Docker image's used python 3.13. Docker was the default though according to the HARNESS_README.md.\nSo do you think our kaggle submissions are just using the subprocess as the sandbox?</p>",
+      "replies": [
+        {
+          "id": 3542900,
+          "authorName": "Zbigniew Kirchner",
+          "postDate": "2026-10-22T16:25:49.447Z",
+          "content": "<p>Good question. I don't know whether Kaggle submissions use Docker or subprocess as the sandbox.</p>\n<p>My goal wasn't to claim an exact match with the scorer, but to make local evaluation more reliable. In a plain notebook only 52 of the 129 public gold patches pass, and in my calibrated scorer-like sandbox 127 do. That's why I changed my wording from \"matches the scorer\" to \"scorer-like\": I don't want to suggest I know which sandbox the official evaluator uses.</p>\n<p>Either way, when the gold patches pass, a failure in your local run is about the agent, not the environment. That makes comparisons between agent configs much more trustworthy.</p>",
+          "votes": 1,
+          "replies": [
+            {
+              "id": 3542922,
+              "authorName": "Ahmed Awelkair",
+              "postDate": "2026-10-22T16:45:21.237Z",
+              "content": "<p>Cool thanks for sharing!!</p>",
+              "votes": 1
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "next_page_token": ""
+}

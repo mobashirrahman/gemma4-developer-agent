@@ -1,0 +1,16 @@
+{
+  "topic": {
+    "id": 743566,
+    "title": "Local eval with docker sandbox, Error Module not found",
+    "url": "/competitions/gemma-4-developer-agent/discussion/743566",
+    "postDate": "2026-09-26T08:23:41.227991500Z",
+    "authorName": "Bharat",
+    "authorUrl": "https://www.kaggle.com/bharat0",
+    "votes": 1,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>I'm trying to run the swegemma eval in local. I'm using ollama(cloud) for inference.\nI've created the docker image using the Dockefile.public</p>\n<p><code>docker build -t swebench-sandbox:latest -f Dockerfile.public .</code></p>\n<p>When I ran the eval, for fastapi tasks it is giving </p>\n<p><code>ModuleNotFoundError: No module named 'typing_inspection'</code></p>\n<p>and the whl is not there for typing_inspection. So I've to add the wheels manually and run it.</p>\n<p>Did anyone face the same issue?</p>"
+  },
+  "comments": [],
+  "next_page_token": ""
+}

@@ -1,0 +1,60 @@
+{
+  "commit": "4d09ba6d6a7e891dd8063974dfe81b3d78e3494f",
+  "files": [
+    {
+      "path": "exp8_math/README.md",
+      "url": "https://github.com/RikiyaT/lm_understand-logs/blob/4d09ba6d6a7e891dd8063974dfe81b3d78e3494f/exp8_math/README.md",
+      "sha256": "473e386ade21ff52240103003b6b125e4362d9fa11010916c1b770ddb0edcbbd"
+    },
+    {
+      "path": "exp8_math/code/apply_edit.py",
+      "url": "https://github.com/RikiyaT/lm_understand-logs/blob/4d09ba6d6a7e891dd8063974dfe81b3d78e3494f/exp8_math/code/apply_edit.py",
+      "sha256": "d2b627a6cf344f309cca4bcab4ff6ccc6ad1c8f29cabda78d11f99c19d1b1c5d"
+    },
+    {
+      "path": "exp8_math/code/evaluate.py",
+      "url": "https://github.com/RikiyaT/lm_understand-logs/blob/4d09ba6d6a7e891dd8063974dfe81b3d78e3494f/exp8_math/code/evaluate.py",
+      "sha256": "c93f477c02b3ae0d6b37abe3afad8bb7353e273322ff963eec7ff2270012035d"
+    },
+    {
+      "path": "exp8_math/code/profiles.py",
+      "url": "https://github.com/RikiyaT/lm_understand-logs/blob/4d09ba6d6a7e891dd8063974dfe81b3d78e3494f/exp8_math/code/profiles.py",
+      "sha256": "ba4be365e44c3e165b9c3982af9dbcd8ec94f7fd0430e5fd9de1d57f249a4ae4"
+    },
+    {
+      "path": "exp8_math/gemma_followup/README.md",
+      "url": "https://github.com/RikiyaT/lm_understand-logs/blob/4d09ba6d6a7e891dd8063974dfe81b3d78e3494f/exp8_math/gemma_followup/README.md",
+      "sha256": "a1920da492020d92a24439bbe5ffa711faf1c48e17b071d09a9bc3a26575e674"
+    },
+    {
+      "path": "exp8_math/gemma_followup/runs/g50b/final_answer.md",
+      "url": "https://github.com/RikiyaT/lm_understand-logs/blob/4d09ba6d6a7e891dd8063974dfe81b3d78e3494f/exp8_math/gemma_followup/runs/g50b/final_answer.md",
+      "sha256": "d09b024ac484112f5cb40d5ee3c4359ddd17446be5787f1896d48cbeea355d8c"
+    },
+    {
+      "path": "exp8_math/runs/p50c/edit/manifest.json",
+      "url": "https://github.com/RikiyaT/lm_understand-logs/blob/4d09ba6d6a7e891dd8063974dfe81b3d78e3494f/exp8_math/runs/p50c/edit/manifest.json",
+      "sha256": "83185c1db46e3dafb34af645f8c5ce033c09cc99d4512b9e1b8e3aba9d269225"
+    },
+    {
+      "path": "exp8_math/runs/p50c/final_answer.md",
+      "url": "https://github.com/RikiyaT/lm_understand-logs/blob/4d09ba6d6a7e891dd8063974dfe81b3d78e3494f/exp8_math/runs/p50c/final_answer.md",
+      "sha256": "497ea024210e9bbc10826756997ef41b454dd524390fff1b2d4cdec6782c30d1"
+    },
+    {
+      "path": "exp8_math/runs/p50c/work_notes/final_choice.json",
+      "url": "https://github.com/RikiyaT/lm_understand-logs/blob/4d09ba6d6a7e891dd8063974dfe81b3d78e3494f/exp8_math/runs/p50c/work_notes/final_choice.json",
+      "sha256": "42ce17c23a7396a3639f3fbdfeb7a7c602ee725bba6353b0bfcdde46c298a1c1"
+    },
+    {
+      "path": "exp8_math/runs/p50c/work_notes/final_report.md",
+      "url": "https://github.com/RikiyaT/lm_understand-logs/blob/4d09ba6d6a7e891dd8063974dfe81b3d78e3494f/exp8_math/runs/p50c/work_notes/final_report.md",
+      "sha256": "d74088bc1ebe81aa00ebbef148dc40c446a99ec89c731b61b68a49061d452178"
+    },
+    {
+      "path": "exp8_math/runs/p50c/work_notes/frozen_weights_manifest.json",
+      "url": "https://github.com/RikiyaT/lm_understand-logs/blob/4d09ba6d6a7e891dd8063974dfe81b3d78e3494f/exp8_math/runs/p50c/work_notes/frozen_weights_manifest.json",
+      "sha256": "f0a76e3cbebce1dd373a2f5e351368f3fdb51be70c494109edf8adc5452f3564"
+    }
+  ]
+}

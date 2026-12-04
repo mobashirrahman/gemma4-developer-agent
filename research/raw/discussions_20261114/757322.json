@@ -1,0 +1,16 @@
+{
+  "topic": {
+    "id": 757322,
+    "title": "Kernel Stopped working while running Evaluation then failure to submit to competition then failed to authorize session",
+    "url": "/competitions/gemma-4-developer-agent/discussion/757322",
+    "postDate": "2026-11-09T15:08:42.094654100Z",
+    "authorName": "Allan Kipruto",
+    "authorUrl": "https://www.kaggle.com/allankipruto",
+    "votes": 2,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Kernel Stopped working while running Evaluation and a kernel pop up appeared on the notebook.  then when i try to submit to competition it fails, then cancelling runs for several hours, i'm still seeing failed to authorize session</p>"
+  },
+  "comments": [],
+  "next_page_token": ""
+}

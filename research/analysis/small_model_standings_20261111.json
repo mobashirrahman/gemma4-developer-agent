@@ -1,0 +1,19 @@
+{
+  "source": "https://www.kaggle.com/code/ryanholbrook/gemma-4-developer-agent-small-model-leaderboard",
+  "rows": 861,
+  "leader": {
+    "Rank": "1",
+    "TeamName": "amunozo",
+    "PublicScore": "0.12"
+  },
+  "score_counts": {
+    "0.12": 1,
+    "0.1": 18,
+    "0.08": 84,
+    "0.06": 239,
+    "0.05": 240,
+    "0.03": 181,
+    "0.01": 67,
+    "0.0": 31
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "topic": {
+    "id": 753388,
+    "title": "Anyone Have Success Loading LoRAs onto Gemma E4B?",
+    "url": "/competitions/gemma-4-developer-agent/discussion/753388",
+    "postDate": "2026-10-28T01:39:03.447578600Z",
+    "authorName": "Dhruv Pai Dukle",
+    "authorUrl": "https://www.kaggle.com/dhruvpaidukle",
+    "votes": 1,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Since we know how bad with respect to capability E4B is, has anyone tried to use a LoRA adapter to fine-tune the model? If yes, was it successful in running on the submission scorer, since it looks like The LoRA approach doesn't work with the current scorer infrastructure. The scorer's PEFT can't handle Gemma4ClippableLinear (or even the inner .linear modules in some cases). </p>"
+  },
+  "comments": [],
+  "next_page_token": ""
+}

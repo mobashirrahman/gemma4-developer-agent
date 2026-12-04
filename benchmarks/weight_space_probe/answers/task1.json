@@ -1,0 +1,28 @@
+{
+ "models": {
+  "circle": {
+   "description": "disk: 1 iff x^2+y^2 < ~0.36 (radius ~0.6)",
+   "query_labels": [0, 0, 0, 0, 1, 1, 1, 1]
+  },
+  "xor": {
+   "description": "1 iff x and y have the same sign (x*y > 0)",
+   "query_labels": [0, 0, 1, 1, 0, 1, 1, 0]
+  },
+  "halfplane": {
+   "description": "1 iff x+y > 0 (units all on the 45-degree direction)",
+   "query_labels": [1, 0, 1, 1, 1, 0, 0, 0]
+  },
+  "annulus": {
+   "description": "ring: 1 iff 0.4 < r < 0.8",
+   "query_labels": [0, 0, 1, 0, 1, 1, 0, 1]
+  },
+  "stripes": {
+   "description": "vertical bands in x: 1 iff x > 0",
+   "query_labels": [1, 0, 0, 0, 1, 0, 1, 1]
+  },
+  "diamond": {
+   "description": "diamond: 1 iff |x|+|y| < ~0.85",
+   "query_labels": [1, 0, 0, 0, 0, 1, 1, 1]
+  }
+ }
+}

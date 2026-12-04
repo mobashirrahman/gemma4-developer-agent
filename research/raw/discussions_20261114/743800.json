@@ -1,0 +1,29 @@
+{
+  "topic": {
+    "id": 743800,
+    "title": "Which google-adk versions and YAML features does the official evaluator support?",
+    "url": "/competitions/gemma-4-developer-agent/discussion/743800",
+    "postDate": "2026-09-27T06:28:38.330580400Z",
+    "authorName": "ansheng jhang",
+    "authorUrl": "https://www.kaggle.com/anshengjhang",
+    "votes": 1,
+    "commentCount": 2,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Thanks for releasing the competition harness. I am trying to identify the right ADK version to learn and use for a competition submission.</p>\n<p>The current official wheelhouse (v22) includes google-adk 1.36.1 and adk-submission 0.2.11. The latter declares google-adk&gt;=1.34.0,&lt;2.0 as a dependency. In a small Kaggle preflight, installing the official PyPI wheel for google-adk 2.9.2 over that wheelhouse succeeded, but pip check reported that version conflict and several incompatible dependencies. Importing LlmAgent then failed in the mixed environment, before config validation or model inference. This only shows that replacing the ADK wheel alone is insufficient; it does not establish whether a fully compatible 2.x environment could be supported.</p>\n<p>Could the organizers clarify:</p>\n<ol>\n<li>Which google-adk version and Agent Config schema are used to compile and score submission.zip? Is the wheelhouse's 1.x version an intentional requirement for this competition, or expected to change?</li>\n<li>Are ADK 2.x features, especially graph Workflow/edges in YAML, supported in a competition agent.yaml? If so, how should participants provide compatible dependencies in the internet-disabled scoring environment? Does the scorer use a participant's Notebook package overrides?</li>\n<li>Is there an authoritative list of supported YAML fields and pinned harness dependencies that we should target when building agents?</li>\n</ol>\n<p>This determines whether we should focus on the competition's ADK 1.x subset or invest in ADK 2.x architecture. Thank you for clarifying.</p>"
+  },
+  "comments": [
+    {
+      "id": 3529108,
+      "authorName": "Ryan Holbrook",
+      "postDate": "2026-09-27T11:05:56.893Z",
+      "content": "<ol>\n<li>I would take the set of packages in the wheelhouse dataset as the authoritative set of packages for this competition.</li>\n<li>We do not support for ADK 2.x features for this competition (maybe for future competitions). The scoring environment has a fixed set of packages installed which cannot be modified.</li>\n<li>The <code>HARNESS_README.md</code> has some of this information. Almost any kind of ADK 1.x configuration is allowed, as described in the <a href=\"https://adk.dev/api-reference/agentconfig/\" target=\"_blank\">Agent Config spec</a>. We block anything that allows arbitrary code execution.</li>\n</ol>",
+      "votes": 2
+    },
+    {
+      "id": 3529038,
+      "postDate": "2026-09-27T07:45:09.517Z"
+    }
+  ],
+  "next_page_token": ""
+}

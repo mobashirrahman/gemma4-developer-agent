@@ -1,0 +1,19 @@
+{
+ "task": "write",
+ "architecture": [
+  3,
+  8,
+  8,
+  1
+ ],
+ "activation": "tanh",
+ "output_rule": "logit = (h2 @ W3 + b3)[0]; label = 1 iff logit > 0",
+ "subtasks": {
+  "a": {
+   "spec": "3->8->8->1 tanh MLP. Inputs in [0,1]. Output must be >0 (label 1) iff at least two of the three inputs are greater than 0.5, else <=0."
+  },
+  "b": {
+   "spec": "3->8->8->1 tanh MLP. Inputs in [-1,1]. Output must be >0 (label 1) iff both |x0|>0.5 and |x1|>0.5, else <=0. x2 is always 0 and must not affect the answer."
+  }
+ }
+}

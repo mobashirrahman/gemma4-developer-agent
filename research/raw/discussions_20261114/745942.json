@@ -1,0 +1,30 @@
+{
+  "topic": {
+    "id": 745942,
+    "title": "Submissions stuck in queue for a long time",
+    "url": "/competitions/gemma-4-developer-agent/discussion/745942",
+    "postDate": "2026-10-05T11:30:59.040911200Z",
+    "authorName": "Choko",
+    "authorUrl": "https://www.kaggle.com/decayfourier",
+    "votes": 2,
+    "commentCount": 2,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>It's been few hours now since I tried to submit a baseline, and it's still \"queued\" is this normal?</p>"
+  },
+  "comments": [
+    {
+      "id": 3534997,
+      "authorName": "Arun P Idiculla",
+      "postDate": "2026-10-08T07:15:42.430Z",
+      "content": "<p>any resolution to this ?</p>",
+      "replies": [
+        {
+          "id": 3538426,
+          "postDate": "2026-10-14T07:00:16.420Z"
+        }
+      ]
+    }
+  ],
+  "next_page_token": ""
+}

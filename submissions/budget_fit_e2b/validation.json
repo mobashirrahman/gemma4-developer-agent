@@ -1,0 +1,14 @@
+{
+  "compiled_agent": "swe_agent",
+  "models": [
+    "gemma-4-e2b-it-qat-w4a16-ct"
+  ],
+  "compiler": "adk-submission 0.2.13",
+  "google_adk": "1.36.1",
+  "scope": "Official schema/compiler with placeholder host tools; no model inference or score measured",
+  "sha256": "98bd9ae400e81dd262c9afde386acf06310915b6111a02b635ccf4af8b781776",
+  "bytes": 3031,
+  "public_score": null,
+  "weight_edit": false,
+  "status": "compiled, unscored E2B baseline; not a validated improved model"
+}

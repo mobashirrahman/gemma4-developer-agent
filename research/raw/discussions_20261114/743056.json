@@ -1,0 +1,46 @@
+{
+  "topic": {
+    "id": 743056,
+    "title": "Gemma4 allowed variant",
+    "url": "/competitions/gemma-4-developer-agent/discussion/743056",
+    "postDate": "2026-09-24T19:01:33.990482Z",
+    "authorName": "Rising",
+    "authorUrl": "https://www.kaggle.com/bouadoumohamedlouai",
+    "commentCount": 4,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Hello! Are all Gemma 4 variants allowed in this competition, including E2B and E4B, or must participants use a specific version?\nI have a laptop with an RTX 4050 and 16 GB of RAM. Does the competition provide any free GPU/TPU resources or training credits?\nAre quantized models and LoRA/QLoRA fine-tuning allowed?\nThank you!</p>"
+  },
+  "comments": [
+    {
+      "id": 3527837,
+      "authorName": "Fritz Cremer",
+      "postDate": "2026-09-24T20:27:21.040Z",
+      "content": "<p>It says in <a href=\"http://www.kaggle.com/competitions/gemma-4-developer-agent/overview/model-selection-budget-and-harness-rules\" target=\"_blank\">www.kaggle.com/competitions/gemma-4-developer-agent/overview/model-selection-budget-and-harness-rules</a> :</p>\n<blockquote>\n  <p>At present, we only support the gemma-4-31b-it-qat-w4a16-ct Gemma 4 model variant. You must choose this model for every agent and subagent.</p>\n</blockquote>\n<p>The idea is not that you upload your own model/checkpoint. You must upload a LoRA that is applied to this model.</p>",
+      "replies": [
+        {
+          "id": 3528109,
+          "authorName": "Bharat",
+          "postDate": "2026-09-25T11:37:02.453Z",
+          "content": "<p>Harness file says, any one of the below variants can be used. We can't use 2 different variants.</p>\n<p>\"All agents in a submission must declare at most ONE unique base model (len(models) == 1). Declaring two different base models (e.g., gemma-4-31b-it in the root agent and gemma-4-9b-it in a sub-agent) raises ParticipantVisibleError.\"</p>\n<p>gemma-4-31b-it-qat-w4a16-ct (Starter Kit default)\ngemma-4-31b-it, gemma-4-31b\ngemma-4-27b-it, gemma-4-27b\ngemma-4-26b-a4b-it, gemma-4-26b-a4b, diffusiongemma-26b-a4b-it\ngemma-4-12b-it, gemma-4-12b\ngemma-4-9b-it, gemma-4-9b\ngemma-4-e4b-it, gemma-4-e4b\ngemma-4-e2b-it, gemma-4-e2b</p>",
+          "replies": [
+            {
+              "id": 3528110,
+              "authorName": "Bharat",
+              "postDate": "2026-09-25T11:39:41.150Z",
+              "content": "<p>I'm also not sure now. Is the overview section correct or the Harness md file? <a href=\"/elanlearns\" target=\"_blank\">@elanlearns</a> </p>"
+            },
+            {
+              "id": 3528134,
+              "authorName": "Ryan Holbrook",
+              "postDate": "2026-09-25T13:37:58.260Z",
+              "content": "<p>It's only the one model listed in the Overview. We're working on supporting others.</p>",
+              "votes": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "next_page_token": ""
+}

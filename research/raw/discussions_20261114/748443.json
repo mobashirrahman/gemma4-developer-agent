@@ -1,0 +1,60 @@
+{
+  "topic": {
+    "id": 748443,
+    "title": "Scoring runs now take 22\u201346 h with a 6-min agent cap. Does the 12 h limit include queue time?",
+    "url": "/competitions/gemma-4-developer-agent/discussion/748443",
+    "postDate": "2026-10-12T04:07:20.091221500Z",
+    "authorName": "dennis palatov",
+    "authorUrl": "https://www.kaggle.com/dennispalatov",
+    "votes": 2,
+    "commentCount": 6,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Hi <a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a>, a question about how long scoring takes, since one pending submission per team means grading time decides how many daily slots we can use.</p>\n<p><strong>Our setup</strong> (identical apart from the noted changes):</p>\n<ul>\n<li><code>max_time_minutes: 6</code>, <code>max_tool_calls: 45</code>, <code>max_turns: 40</code>;</li>\n<li><code>timeout_seconds: 300</code>, except the last one at 600.</li>\n</ul>\n<p>In swegemma 0.2.7, the agent session is wrapped in <code>asyncio.timeout(max_time_minutes*60)</code> (<code>agent_runner.py</code>), so each task's agent phase is at most 6 min. The grading pytest runs once per task, bounded by <code>timeout_seconds</code>.</p>\n<p><strong>Observed, submit time \u2192 scored:</strong></p>\n<table>\n<thead>\n<tr>\n<th>ref</th>\n<th>timeout_seconds</th>\n<th>submitted (UTC)</th>\n<th>time to score</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>56864122</td>\n<td>300</td>\n<td>10-06 00:00</td>\n<td>~13 h</td>\n</tr>\n<tr>\n<td>56893958</td>\n<td>300</td>\n<td>10-07 00:02</td>\n<td>&lt; 24 h</td>\n</tr>\n<tr>\n<td>56924966</td>\n<td>300</td>\n<td>10-08 00:02</td>\n<td>&lt; 24 h</td>\n</tr>\n<tr>\n<td>56979096</td>\n<td>300</td>\n<td>10-09 00:00</td>\n<td><strong>~46 h</strong> (COMPLETE 10-10 ~22:15)</td>\n</tr>\n<tr>\n<td>57053652</td>\n<td>600</td>\n<td>10-10 22:22</td>\n<td>still PENDING at 23 h+</td>\n</tr>\n</tbody>\n</table>\n<p>With ~120 sequential tasks, 6 min of agent time plus a 300 s test cap, the run can't exceed roughly 22\u201324 h even if every test hits its timeout. So 56979096 spent at least ~22 h on something other than running our agent and tests.</p>\n<p><strong>Our local measurement:</strong> we ran the wheel's own <code>verify_task</code> on all 129 public snapshots, with the gold patch and with no patch.</p>\n<ul>\n<li>Grading costs ~5 s of setup plus ~1\u201340 s of pytest per task.</li>\n<li>3 no-patch runs hang to the cap: infinite-loop bugs, with <code>-o timeout=0</code>.</li>\n<li>That predicts a full run of ~13 h, which matches our 10-06 run. It can't produce 46 h.</li>\n</ul>\n<p><strong>Questions:</strong></p>\n<ol>\n<li>Does the clock we see (submission \u2192 COMPLETE) include time queued before the run starts? Is there a queue shared across teams, and did it grow around Oct 9?</li>\n<li>Does the 12 h limit count from run start or from submission? A participant in #743063 reported runs past 12 h that still scored and another that errored; queue time would explain that.</li>\n<li>Are runs ever restarted after an infrastructure failure, so a submission is scored twice end to end?</li>\n<li>There's no cancel in the UI (\"dismiss\" on the active-events popup only hides the notice). Could teams cancel a PENDING submission, or could the one-pending limit allow a second submission to queue behind it?</li>\n</ol>\n<p>Thanks!</p>"
+  },
+  "comments": [
+    {
+      "id": 3537515,
+      "authorName": "tammamalasha",
+      "postDate": "2026-10-12T17:47:31.457Z",
+      "content": "<p>I'm experiencing the same issue. My submission has been stuck in PENDING for an unusually long time, preventing me from submitting new experiments.</p>\n<p>With only one pending submission allowed per team, these delays significantly reduce our ability to test and improve our solutions.</p>\n<p>Could the organizers please clarify whether queue time is included in the 12-hour limit and whether there is any way to cancel a stuck submission?</p>\n<p>Thanks for raising this issue!</p>",
+      "votes": -1,
+      "replies": [
+        {
+          "id": 3537590,
+          "authorName": "Sukhendu Sain",
+          "postDate": "2026-10-12T19:31:52.067Z",
+          "content": "<p>No, queue time is NOT included in the 12-hour limit, it consists of only the run and as far as I know there is NO way to cancel a stuck submission</p>"
+        }
+      ]
+    },
+    {
+      "id": 3537208,
+      "authorName": "khalil hennara",
+      "postDate": "2026-10-12T06:08:22.143Z",
+      "content": "<p>Please <a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a> confirm the statement if actually can get score even if the time on submession exced the 12h, I 've done submession and it's exced the 24h and still, no response, at all.</p>",
+      "votes": -2,
+      "replies": [
+        {
+          "id": 3537592,
+          "authorName": "Sukhendu Sain",
+          "postDate": "2026-10-12T19:32:40.353Z",
+          "content": "<p>yes, it can get score if you see it exceeding 12 hours, as it doesn't include the queue time which can take few hours. Mine scored after 2+ days of run</p>"
+        }
+      ]
+    },
+    {
+      "id": 3537520,
+      "authorName": "Fususu",
+      "postDate": "2026-10-12T17:56:37.943Z",
+      "content": "<p>It took me 2 days to see the score, and while scoring I could not submit other :(</p>"
+    },
+    {
+      "id": 3537259,
+      "authorName": "Sukhendu Sain",
+      "postDate": "2026-10-12T08:43:54.510Z",
+      "content": "<p>As far as I know, currently:\n1) Yes\n2) From run start\n3) Not sure\n4) No</p>"
+    }
+  ],
+  "next_page_token": ""
+}

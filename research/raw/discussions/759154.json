@@ -1,0 +1,15 @@
+{
+  "topic": {
+    "id": 759154,
+    "title": "Testing configs offline on the 129 training tasks: my harness and results",
+    "url": "/competitions/gemma-4-developer-agent/discussion/759154",
+    "postDate": "2026-11-14T01:00:56.280927200Z",
+    "authorName": "Sum YEUNG",
+    "authorUrl": "https://www.kaggle.com/sumyeung",
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>My harness for testing agent configs offline, before spending a daily submission, is public: <a href=\"https://github.com/SumYg/telling-is-not-teaching\" target=\"_blank\">https://github.com/SumYg/telling-is-not-teaching</a> (Apache 2.0). It also backs my paper-track entry (<a href=\"https://www.kaggle.com/competitions/gemma-4-developer-agent-paper/discussion/759153\" target=\"_blank\">topic there</a>), so I'm sharing it here too, as the rules ask.</p>\n<p><strong>What's in it</strong></p>\n<ul>\n<li><code>kaggle_swe/gonogo/</code>: a Kaggle notebook harness that runs configs on the 129 training tasks on 4×L4. It can run one task at a time, as the scorer does, and alternates several configs within one session.</li>\n<li><code>kaggle_swe/build_submission.py</code>: builds my leaderboard zips from the official sample.</li>\n<li><code>results/</code>: every leaderboard score I got, plus each test's pre-registered plan and report.</li>\n</ul>\n<p><strong>What I found, in case it saves you a submission</strong></p>\n<ul>\n<li>5.5 minutes per task instead of 4: +1.6 points on the training tasks (95% CI −1.6 to +4.7), so no clear gain.</li>\n<li>A code-context skill and self-written lessons in the prompt didn't help either.</li>\n<li>Single scores are noisy: the same zip has scored from 0.12 to 0.17. Scores are truncated to two decimals, and one task of 58 is about 0.017.</li>\n</ul>\n<p>Not included: the competition data and the notebooks that embed the sample agent; the scripts regenerate them from the data.</p>"
+  },
+  "comments": [],
+  "next_page_token": ""
+}

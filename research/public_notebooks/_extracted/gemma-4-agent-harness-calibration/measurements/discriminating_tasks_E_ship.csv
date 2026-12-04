@@ -1,0 +1,130 @@
+task_id,repo,gold_pass,empty_pass,discriminating,cause_if_gold_fails
+fastapi_11194,fastapi,0,0,0,missing_package:typing_inspection
+fastapi_11355,fastapi,0,0,0,missing_package:typing_inspection
+fastapi_12942,fastapi,0,0,0,missing_package:dirty_equals
+fastapi_13207,fastapi,0,0,0,missing_package:typing_inspection
+fastapi_13537,fastapi,0,0,0,missing_package:typing_inspection
+fastapi_13713,fastapi,0,0,0,missing_package:typing_inspection
+fastapi_13786,fastapi,0,0,0,missing_package:typing_inspection
+fastapi_13920,fastapi,0,0,0,missing_package:typing_inspection
+fastapi_14077,fastapi,0,0,0,missing_package:typing_inspection
+fastapi_14099,fastapi,0,0,0,missing_package:typing_inspection
+fastapi_14186,fastapi,0,0,0,"task_defect_pydantic_v1: required test test_model_description_escaped_with_formfeed is @needs_pydanticv1 (skipif PYDANTIC_V2); the sandbox has Pydantic 2, so it is always skipped and the harness requires it to pass"
+fastapi_14246,fastapi,0,0,0,missing_package:typing_inspection
+fastapi_14258,fastapi,0,0,0,missing_package:typing_inspection
+fastapi_14262,fastapi,0,0,0,missing_package:typing_inspection
+fastapi_14266,fastapi,0,0,0,missing_package:typing_inspection
+fastapi_14297,fastapi,0,0,0,missing_package:typing_inspection
+fastapi_14301,fastapi,0,0,0,missing_package:typing_inspection
+fastapi_14303,fastapi,0,0,0,missing_package:dirty_equals
+fastapi_14306,fastapi,0,0,0,missing_package:typing_inspection
+fastapi_14349,fastapi,0,0,0,missing_package:typing_inspection
+fastapi_14356,fastapi,0,0,0,missing_package:typing_inspection
+fastapi_14360,fastapi,0,0,0,missing_package:dirty_equals
+fastapi_14361,fastapi,0,0,0,missing_package:typing_inspection
+fastapi_14371,fastapi,0,0,0,missing_package:dirty_equals
+fastapi_14372,fastapi,0,0,0,missing_package:typing_inspection
+fastapi_14419,fastapi,0,0,0,missing_package:typing_inspection
+fastapi_14430,fastapi,0,0,0,missing_package:typing_inspection
+fastapi_14448,fastapi,0,0,0,missing_package:typing_inspection
+fastapi_14455,fastapi,0,0,0,missing_package:typing_inspection
+fastapi_14458,fastapi,0,0,0,missing_package:typing_inspection
+fastapi_14459,fastapi,0,0,0,missing_package:typing_inspection
+fastapi_14463,fastapi,0,0,0,missing_package:typing_inspection
+fastapi_14479,fastapi,0,0,0,missing_package:typing_inspection
+fastapi_14482,fastapi,0,0,0,missing_package:typing_inspection
+fastapi_14485,fastapi,0,0,0,missing_package:typing_inspection
+fastapi_14487,fastapi,0,0,0,missing_package:typing_inspection
+fastapi_14492,fastapi,0,0,0,missing_package:typing_inspection
+fastapi_14512,fastapi,0,0,0,missing_package:typing_inspection
+fastapi_14583,fastapi,0,0,0,missing_package:typing_inspection
+fastapi_14605,fastapi,0,0,0,missing_package:typing_inspection
+fastapi_14609,fastapi,0,0,0,missing_package:typing_inspection
+fastapi_14616,fastapi,0,0,0,missing_package:typing_inspection
+fastapi_14786,fastapi,0,0,0,missing_package:typing_inspection
+fastapi_14791,fastapi,0,0,0,missing_package:typing_inspection
+fastapi_14794,fastapi,0,0,0,missing_package:typing_inspection
+fastapi_14851,fastapi,0,0,0,missing_package:typing_inspection
+fastapi_14873,fastapi,0,0,0,missing_package:typing_inspection
+fastapi_14953,fastapi,0,0,0,missing_package:typing_inspection
+fastapi_14962,fastapi,0,0,0,missing_package:typing_inspection
+fastapi_14964,fastapi,0,0,0,missing_package:typing_inspection
+fastapi_14978,fastapi,0,0,0,missing_package:typing_inspection
+fastapi_14986,fastapi,0,0,0,missing_package:typing_inspection
+fastapi_15023,fastapi,0,0,0,missing_package:typing_inspection
+fastapi_15030,fastapi,0,0,0,missing_package:typing_inspection
+fastapi_15280,fastapi,0,0,0,missing_package:typing_inspection
+fastapi_15588,fastapi,0,0,0,missing_package:typing_inspection
+fastapi_15589,fastapi,0,0,0,missing_package:typing_inspection
+fastapi_15661,fastapi,1,0,1,
+fastapi_15745,fastapi,0,0,0,missing_package:typing_inspection
+fastapi_15763,fastapi,0,0,0,missing_package:typing_inspection
+fastapi_15785,fastapi,0,0,0,missing_package:typing_inspection
+fastapi_15800,fastapi,0,0,0,missing_package:typing_inspection
+fastapi_5077,fastapi,0,0,0,missing_package:typing_inspection
+fastapi_5624,fastapi,0,0,0,missing_package:typing_inspection
+fastapi_9425,fastapi,0,0,0,missing_package:typing_inspection
+fastapi_9555,fastapi,0,0,0,missing_package:typing_inspection
+fastapi_9753,fastapi,0,0,0,missing_package:typing_inspection
+httpx_3672,httpx,0,0,0,"bundled_release_shadows_repo:httpx: tests import the bundled httpx 0.28.1 release from site-packages (no attribute 'Stream'), not /workspace; E_fix removes only the rich/requests releases"
+requests_6589,requests,0,0,0,"harness_skips_pytest_httpbin: the httpbin fixture is missing because swegemma 0.2.11 never unpacks pytest_httpbin into the sandbox (container_setup.py skip_base_pkgs), with or without the wheel"
+requests_6592,requests,0,0,0,"harness_skips_pytest_httpbin: the httpbin fixture is missing because swegemma 0.2.11 never unpacks pytest_httpbin into the sandbox (container_setup.py skip_base_pkgs), with or without the wheel"
+requests_6629,requests,0,0,0,"harness_skips_pytest_httpbin: the httpbin fixture is missing because swegemma 0.2.11 never unpacks pytest_httpbin into the sandbox (container_setup.py skip_base_pkgs), with or without the wheel"
+requests_6644,requests,0,0,0,assertion
+requests_6757,requests,0,0,0,"harness_skips_pytest_httpbin: the httpbin fixture is missing because swegemma 0.2.11 never unpacks pytest_httpbin into the sandbox (container_setup.py skip_base_pkgs), with or without the wheel"
+requests_7205,requests,0,0,0,assertion
+requests_7309,requests,1,1,0,
+requests_7315,requests,1,1,0,
+requests_7328,requests,0,0,0,"harness_skips_pytest_httpbin: the httpbin fixture is missing because swegemma 0.2.11 never unpacks pytest_httpbin into the sandbox (container_setup.py skip_base_pkgs), with or without the wheel"
+requests_7427,requests,1,1,0,
+requests_7433,requests,0,0,0,"harness_skips_pytest_httpbin: the httpbin fixture is missing because swegemma 0.2.11 never unpacks pytest_httpbin into the sandbox (container_setup.py skip_base_pkgs), with or without the wheel"
+requests_7502,requests,0,0,0,"harness_skips_pytest_httpbin: the httpbin fixture is missing because swegemma 0.2.11 never unpacks pytest_httpbin into the sandbox (container_setup.py skip_base_pkgs), with or without the wheel"
+requests_7505,requests,0,0,0,"harness_skips_pytest_httpbin: the httpbin fixture is missing because swegemma 0.2.11 never unpacks pytest_httpbin into the sandbox (container_setup.py skip_base_pkgs), with or without the wheel"
+rich_2725,rich,1,0,1,
+rich_2943,rich,1,0,1,
+rich_3006,rich,1,0,1,
+rich_3043,rich,1,0,1,
+rich_3052,rich,1,0,1,
+rich_3061,rich,1,0,1,
+rich_3063,rich,1,0,1,
+rich_3064,rich,0,0,0,version_drift_rendering: ANSI/style output differs (likely Pygments version)
+rich_3067,rich,1,0,1,
+rich_3105,rich,1,0,1,
+rich_3130,rich,0,0,0,version_drift_rendering: ANSI/style output differs (likely Pygments version)
+rich_3180,rich,1,0,1,
+rich_3278,rich,1,0,1,
+rich_3296,rich,0,0,0,version_drift_rendering: ANSI/style output differs (likely Pygments version)
+rich_3454,rich,1,0,1,
+rich_3468,rich,1,1,0,
+rich_3469,rich,0,0,0,version_drift_rendering: ANSI/style output differs (likely Pygments version)
+rich_3470,rich,1,0,1,
+rich_3471,rich,1,0,1,
+rich_3472,rich,0,0,0,"version_drift_python: CPython 3.13 names the class by __qualname__ in a slot AttributeError ('test_attrs_broken_310.<locals>.Foo', checked in the sandbox image: plain __slots__ class too); the test expects 'Foo' (3.10-3.12 text)"
+rich_3480,rich,1,0,1,
+rich_3486,rich,0,0,0,"task_defect_python_version: required test is skipif(sys.version_info.minor >= 11); the sandbox runs CPython 3.13, so it never runs"
+rich_3506,rich,1,0,1,
+rich_3518,rich,1,0,1,
+rich_3521,rich,1,0,1,
+rich_3535,rich,1,0,1,
+rich_3675,rich,1,0,1,
+rich_3676,rich,1,0,1,
+rich_3718,rich,1,0,1,
+rich_3772,rich,1,0,1,
+rich_3777,rich,1,0,1,
+rich_3782,rich,0,0,0,version_drift_rendering: ANSI/style output differs (likely Pygments version)
+rich_3882,rich,1,0,1,
+rich_3894,rich,1,0,1,
+rich_3905,rich,1,0,1,
+rich_3930,rich,1,0,1,
+rich_3934,rich,1,0,1,
+rich_3935,rich,1,0,1,
+rich_3938,rich,1,0,1,
+rich_3942,rich,1,0,1,
+rich_3944,rich,1,0,1,
+rich_3953,rich,1,0,1,
+rich_4006,rich,1,0,1,
+rich_4070,rich,0,0,0,version_drift_rendering: ANSI/style output differs (likely Pygments version)
+rich_4075,rich,1,0,1,
+rich_4076,rich,1,0,1,
+rich_4077,rich,1,0,1,
+rich_4079,rich,0,0,0,version_drift_rendering: ANSI/style output differs (likely Pygments version)

@@ -1,0 +1,16 @@
+{
+  "topic": {
+    "id": 753225,
+    "title": "Compaction summary call ignores the submission's temperature, top_p and top_k",
+    "url": "/competitions/gemma-4-developer-agent/discussion/753225",
+    "postDate": "2026-10-27T16:33:15.798005400Z",
+    "authorName": "Alan Chen",
+    "authorUrl": "https://www.kaggle.com/pondspiffy",
+    "votes": 1,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>The compaction summary is sampled without the submission's sampling settings: its request carries no <code>temperature</code>, <code>top_p</code> or <code>top_k</code>, so vLLM falls back to Gemma 4's <code>generation_config.json</code> (temperature 1.0, top_p 0.95, top_k 64), whatever <code>generate_content_config</code> sets. A submission at temperature 0.2 gets its summaries at 1.0.</p>\n<ul>\n<li>Measured: 4,248 summary calls across 463 local evaluations (swegemma 0.2.11, google-adk 1.36.1, compaction at 14,336 tokens), none with a sampling field; every agent call in the same runs sent the configured temperature.</li>\n<li>Source: <code>LlmEventSummarizer.maybe_summarize_events</code> builds its <code>LlmRequest</code> without a config, so <code>LiteLlm</code> sends no sampling fields (same code in google-adk 1.39.1).</li>\n<li>Thinking: summary calls do carry the submission's thinking settings (<code>thinking_token_budget</code>, <code>enable_thinking</code>), so only sampling is dropped.</li>\n<li>Scorer: not measured. HARNESS_README 7.2 lists no custom summarizer, so I expect the same there.</li>\n<li>Effect on solves: not measured.</li>\n</ul>\n<p>Is this intended? If not, try passing the agent's sampling fields to the summarizer? If it is, one line in HARNESS_README saying <code>generate_content_config</code> sampling does not apply to the summary would do.</p>"
+  },
+  "comments": [],
+  "next_page_token": ""
+}

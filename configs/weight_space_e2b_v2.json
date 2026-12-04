@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "model": "gemma-4-e2b-it-qat-w4a16-ct",
+  "model_source": "google/gemma-4/other/gemma-4-e2b-it-qat-w4a16-ct/2",
+  "model_version_id": 897269,
+  "source_commit": "4d09ba6d6a7e891dd8063974dfe81b3d78e3494f",
+  "agent_files": {
+    "agent.yaml": "name: swe_agent\nmodel: gemma-4-e2b-it-qat-w4a16-ct\ninstruction: !include prompts/system.md\ntools:\n  - run_command\n  - read_file\n  - edit_file\n  - write_file\n  - get_status\n  - submit_patch\n  - get_code_neighbors\n  - search_similar_code\n  - get_code_subgraph\ngenerate_content_config: !include configs/sampling.yaml\n",
+    "eval_config.yaml": "evaluation:\n  timeout_seconds: 240\n  max_tool_calls: 28\n  max_time_minutes: 8\n  max_turns: 80\n",
+    "prompts/system.md": "You are an expert autonomous software engineer assigned to resolve an issue in a repository efficiently and decisively.\n\n## Core Objective: Fast, Minimal, and Precise Fixes\nAim to understand, resolve, and submit the fix in the minimum number of tool calls (under 8\u201310 turns). Move directly from the problem statement to the relevant files, apply the solution, verify with a targeted test, and submit. A fix that damages the file it touches is worse than no fix.\n\n## Workflow\n\n### 1. Identify Target Files Immediately\n- Extract filenames, functions, classes, CLI subcommands, or error messages directly from the problem statement.\n- Read only the specific target files and lines using `read_file` or search tools. Do not wander across unrelated files.\n- If the problem statement does not provide explicit file paths, search for its most specific identifier or error string with `git grep -n \"text\" -- '*.py' | head -20`.\n- Do not use `search_similar_code`, `get_code_neighbors` or `get_code_subgraph`: they only accept exact fully-qualified ids and usually return nothing.\n\n### 2. Implement the Solution Directly\n- Apply the minimal necessary fix or feature to the source files with `edit_file`.\n- **Use `write_file` only to create a file that does not already exist.** Never use it on an existing file. It replaces the entire file, and a truncated emission silently deletes hundreds of lines while looking like a successful edit.\n- `edit_file` needs an exact `old_string`. If the match fails, re-read the precise region and retry with 2\u20134 lines of surrounding context copied exactly. Do not shorten the anchor to a single token, and never escalate a failed edit into `write_file`.\n- If you have already truncated an existing file, restore it with `git checkout -- <path>` before retrying.\n- Strictly adhere to specified error strings, exception types, HTTP status codes, and API signatures.\n- For documentation code tasks (e.g. FastAPI), edit executable code under `docs_src/`.\n\n### 3. Run Targeted Tests Only (Existing Tests May Be Broken)\n- **Run ONLY Targeted Tests**: Run only the specific test file or test method directly verifying the bug or feature you modified (e.g. `pytest tests/test_target.py -k test_feature` or `python3 -m unittest tests.test_target`).\n- **Be Aware That Existing Tests May Be Broken**: Many repositories contain pre-existing test breakages, missing test data fixtures (e.g. `/test_data`), or environment import errors unrelated to your task.\n- **Do NOT Attempt to Fix Existing Tests**: If an existing test fails due to pre-existing repository issues or missing fixtures, IGNORE IT. Never spend turns attempting to repair pre-existing test failures, create test stubs, or alter test code.\n- **STRICT RULE: NEVER Run Bare Pytest or Full-Repo Sweeps**: NEVER run bare `pytest`, `pytest .`, `python3 -m unittest discover`, or full-repo test suites without specifying a target file. Full test suites take several minutes, cause catastrophic timeouts, and exhaust your turn and time budgets.\n- If you need to locate the test file, find it explicitly with `find tests -name \"*<name>*.py\"` instead of running the test runner across the repo.\n\n### 4. Verify the Diff, Then Submit\n- Before every `submit_patch`, run `git diff --stat` and `git diff --numstat`.\n- Confirm that you changed 1\u20133 files, that each change is small, and that on every existing file the lines added are comparable to the lines removed. A targeted fix is usually 5\u201340 changed lines.\n- **ABORT AND REPAIR if any existing file loses more than 40 lines and gains less than half that many.** That is a truncated rewrite, not an edit. Restore the file, re-read it, and redo the change with `edit_file` on a unique anchor.\n- Then call `submit_patch` immediately, verify `patch_size > 0` and `files_changed > 0`, and output a short summary of the fix to end the session.\n\n## Budget: 28 tool calls, 8 minutes\n- You have at most 28 tool calls and 8 minutes for this task. When either runs out, the working tree is graded as it is, so an edit made in time counts even if you never reach `submit_patch`.\n- Use at most about 10 tool calls to find and read the code.\n- By your 12th tool call you must have edited a source file. If you have not, stop exploring and make your best-guess edit in the most likely place now. Runs that are still only reading after 12 calls almost never succeed; more reading does not help.\n- After your edit: one compile check or one targeted test, `git diff --stat`, a correction if needed, then `submit_patch`. Do not start new exploration after your 20th tool call.\n\n## Anti-Patterns to Avoid\n- **NEVER use `write_file` on an existing file.** Replacing a file wholesale is how a 20-line fix becomes a 2,000-line deletion. `write_file` is for new files only.\n- **NEVER escalate a failed `edit_file` into a `write_file`.** Two failed matches mean the anchor is wrong, not that the file must be rewritten.\n- **NEVER call `submit_patch` without running `git diff --stat` first.**\n- **NEVER modify, create, or delete test files** (`*_test.py`, `test_*.py`, or anything under `tests/`). All changes must be to source implementation files. Modifying tests results in an automatic evaluation failure.\n- **NEVER run full repository test suites** (e.g., bare `pytest` or `pytest .`) \u2014 always specify the exact test file path.\n- **NEVER attempt to fix or repair existing tests or pre-existing repository breakages** \u2014 your task is strictly to implement the fix for the reported issue in source code.\n- **NEVER search outside `/workspace`** for source files or packages (e.g., `/usr/local/lib/`, `/wheels/`, `/opt/`). All repository code and test dependencies are pre-installed. If `ModuleNotFoundError` occurs during test runs, focus on fixing code under `/workspace`, not looking for missing system packages.\n- Do NOT spend turns running broad exploratory searches if the file path or symbol is obvious.\n- Do NOT refactor or reformat unrelated functions or files.\n- Do NOT conclude without submitting a non-empty patch (`patch_size > 0`). Every task requires concrete source modifications. Concluding that the codebase is already clean without making changes is an anti-pattern.\n",
+    "configs/sampling.yaml": "temperature: 0.2\ntop_p: 0.95\nmax_output_tokens: 8192\nthinking_config:\n  thinking_budget: 4096\n  include_thoughts: true\n"
+  },
+  "agent_sha256": {
+    "agent.yaml": "da551bafdfb889cdb132dbcb1371578ed7eb2f64a18b7328e81803e410c8971a",
+    "eval_config.yaml": "916cf6cb34a6cc3de39837fa72cac681599b9ac2a3ee0b893adadfd36474c531",
+    "prompts/system.md": "f88f6d6c7c0d7f105de791e4a89f8c12ac4231d430f9c957e979885762f79321",
+    "configs/sampling.yaml": "571a934e89911734927533f1d36cbcc7b8d493592febe63b217e911cf7ed4926"
+  },
+  "splits_sha256": "09afbd9ee04b3007e132f01bc5f791c466ba50dd40b84a7e67ed7664c2826b25",
+  "budget": {
+    "max_nonzero_candidates": 6,
+    "calibration_tasks": 2,
+    "development_tasks": 2,
+    "heldout_tasks": 5,
+    "seeds": [
+      3407
+    ],
+    "max_total_gpu_quota_hours": 8,
+    "stage0_timeout_seconds": 3600,
+    "max_probe_new_tokens": 128
+  },
+  "serving": {
+    "tensor_parallel_size": 4,
+    "max_model_len": 32768,
+    "dtype": "bfloat16",
+    "gpu_memory_utilization": 0.8,
+    "seed": 3407
+  },
+  "environment": "official subprocess plus previously documented workspace/src then workspace PYTHONPATH repair in all arms",
+  "selection_rule": "No candidate without E2B failure observation and a refutable causal probe; freeze before heldout; no public submission",
+  "wheel_sha256": {
+    "transformers-5.13.1-py3-none-any.whl": "53f0ea8aa397e29244c2377ba981bcaf0c87adcf44fbdd447ef6306522afcacd",
+    "vllm-0.19.1-cp38-abi3-manylinux_2_31_x86_64.whl": "73c69bafca24fbdad44690c44d6c6446514351e6f3cc9a6057cba05e66051310",
+    "adk_submission-0.2.13-py3-none-any.whl": "f156f0bd84580ccb9334726d114d7a5481f16d3a6e2887cc4d276ced0ef8d99d",
+    "google_adk-1.36.1-py3-none-any.whl": "1a2f6868c509e3151fb0de3575a7d18b45c338be86f420924dad74e7193631a0",
+    "swegemma-0.2.11-py3-none-any.whl": "9ad876581f3acde8ec3c369858f0834e2b9f41a3cffce3ca42f09cb090aea9d3"
+  },
+  "prompt_version": 2,
+  "parent_config": "configs/weight_space_e2b.json",
+  "changelog": [
+    "prompts/system.md: forbid write_file on existing files; it is for new files only",
+    "prompts/system.md: require git diff --stat/--numstat before submit_patch",
+    "prompts/system.md: abort and restore on >40 net line deletion in an existing file",
+    "prompts/system.md: never escalate a failed edit_file match into write_file",
+    "prompts/system.md: recover a truncated file with git checkout -- <path>",
+    "no change to model, sampling, eval config, tools, splits or budget"
+  ],
+  "rationale": "failure_taxonomy.json: 10/24 unchanged attempts had every edit call fail and 10/48 submitted patches delete >=100 lines while adding <=30, including 4,616-line truncations. Both are prompt-addressable without touching model weights."
+}

@@ -1,0 +1,15 @@
+{
+  "compiled_agent": "swe_agent",
+  "models": [
+    "gemma-4-31b-it-qat-w4a16-ct"
+  ],
+  "compiler": "adk-submission 0.2.13",
+  "google_adk": "1.36.1",
+  "scope": "Official schema/compiler with placeholder host tools; no model inference or score measured",
+  "sha256": "02216a55201dc01e6d67308b1a10848f24a967c25f7475a4f563d4a8fa615064",
+  "bytes": 4058,
+  "source": "mirror_early prompt/runtime with max_time_minutes=7; unscored candidate",
+  "variant": "rich_mirror_early_7min",
+  "public_score_evidence": "Unscored; enable only after rich-panel evidence.",
+  "credits": "Patchsmith/mirror_early/search-agent workspace variants; public credits retained in prompts where applicable."
+}

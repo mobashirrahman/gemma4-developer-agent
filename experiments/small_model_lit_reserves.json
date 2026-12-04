@@ -1,0 +1,25 @@
+{
+  "note": "E4B reserves moved out of the main-track queue (main track requires 31B). Small-model track: must be one of the two finals. Not enabled.",
+  "candidates": [
+    {
+      "id": "lit_e4b_cf_think2k",
+      "archive": "submissions/lit_e4b_cf_think2k/submission.zip",
+      "sha256": "85c26fbeaf52d05758d7da673b2c275cc82fdc8ea1a69bce00bc9fcfb522c460",
+      "message": "Lit candidate lit_e4b_cf_think2k: E4B small-model track: contract-first, six tools, escape rule, thinking 2048. Credit kashyapsinhgohil. Unscored reserve.",
+      "enabled": false,
+      "not_before": null,
+      "depends_on": [],
+      "seed": null
+    },
+    {
+      "id": "lit_e4b_cf_testloop",
+      "archive": "submissions/lit_e4b_cf_testloop/submission.zip",
+      "sha256": "e2f0db180967d47674e75f326322c72ea9ed7fd7ab129ef2438f34a0bf805823",
+      "message": "Lit candidate lit_e4b_cf_testloop: E4B small-model track: as lit_e4b_cf_think2k plus a three-round test-feedback loop and edit recovery. Credit kashyapsinhgohil. Unscored reserve.",
+      "enabled": false,
+      "not_before": null,
+      "depends_on": [],
+      "seed": null
+    }
+  ]
+}

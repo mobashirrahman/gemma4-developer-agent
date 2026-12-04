@@ -1,0 +1,15 @@
+{
+  "target": "Small Model Development bonus prize",
+  "prize_usd": 10000,
+  "allowed_bases": [
+    "gemma-4-e2b-it-qat-w4a16-ct",
+    "gemma-4-e4b-it-qat-w4a16-ct"
+  ],
+  "selection_requirement": "At least one eligible entry must be among the team\u2019s two selected final submissions",
+  "ranking": "private test performance; main-track tie breaking",
+  "deadline_utc": "2026-12-02T23:59:00Z",
+  "source": "https://www.kaggle.com/competitions/gemma-4-developer-agent/overview/prizes",
+  "checked_at": "2026-11-04",
+  "current_action": "E2B baseline and gradient-free weight-edit feasibility; no leaderboard publication authorized by this experiment",
+  "next_model_comparison": "E4B under matched complete-workload budget after E2B pipeline is validated"
+}

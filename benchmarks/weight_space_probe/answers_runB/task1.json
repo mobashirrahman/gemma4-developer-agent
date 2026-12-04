@@ -1,0 +1,28 @@
+{
+  "models": {
+    "circle": {
+      "description": "filled disk x^2+y^2 < ~0.25 (radius ~0.5), inside = 1",
+      "query_labels": [0, 0, 0, 0, 1, 0, 0, 1]
+    },
+    "xor": {
+      "description": "exclusive-or of sign(x) and sign(y): opposite signs -> 1",
+      "query_labels": [1, 1, 0, 0, 1, 0, 0, 1]
+    },
+    "halfplane": {
+      "description": "halfplane x+y > 0",
+      "query_labels": [1, 0, 1, 1, 1, 0, 0, 0]
+    },
+    "annulus": {
+      "description": "thin ring ~0.45 < sqrt(x^2+y^2) < ~0.6",
+      "query_labels": [0, 0, 0, 0, 1, 1, 0, 0]
+    },
+    "stripes": {
+      "description": "vertical half-plane split, 1 iff x > 0",
+      "query_labels": [1, 0, 0, 0, 1, 0, 1, 1]
+    },
+    "diamond": {
+      "description": "L1 diamond |x|+|y| < ~0.9",
+      "query_labels": [1, 0, 0, 0, 0, 1, 1, 1]
+    }
+  }
+}

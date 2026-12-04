@@ -1,0 +1,8 @@
+{
+  "command": ".venv-train/bin/python -m unittest discover -s scripts -p test_weight_space_e2b.py -v",
+  "tests": 4,
+  "passed": 4,
+  "full_E2B_forward_passes": 0,
+  "scope": "Formula, CT nibble unpacking, real PEFT reload on tiny random Gemma4, fixed-denominator paired analysis",
+  "torchao_note": "Only optional torchao dispatch is disabled within the unquantized CPU fixture; installed packages unchanged"
+}

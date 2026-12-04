@@ -1,0 +1,25 @@
+{
+  "topic": {
+    "id": 754811,
+    "title": "anybody crossed 0.2 threshold",
+    "url": "/competitions/gemma-4-developer-agent/discussion/754811",
+    "postDate": "2026-11-01T19:24:13.556014600Z",
+    "authorName": "yashraj2308",
+    "authorUrl": "https://www.kaggle.com/yashraj2308",
+    "votes": 2,
+    "commentCount": 1,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Anybody crossed &gt;= 0.2 threshold just by prompting without finetuning or training any lora adapters on top of that</p>"
+  },
+  "comments": [
+    {
+      "id": 3548406,
+      "authorName": "DePie",
+      "postDate": "2026-11-02T04:40:58.797Z",
+      "content": "<p>The best public notebook is what you want. But it's very unstable</p>",
+      "votes": 1
+    }
+  ],
+  "next_page_token": ""
+}

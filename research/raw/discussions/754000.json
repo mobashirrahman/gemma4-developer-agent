@@ -1,0 +1,16 @@
+{
+  "topic": {
+    "id": 754000,
+    "title": "Stuck Submission",
+    "url": "/competitions/gemma-4-developer-agent/discussion/754000",
+    "postDate": "2026-10-30T01:06:05.673296400Z",
+    "authorName": "Mohamed Khalil",
+    "authorUrl": "https://www.kaggle.com/mohamedtkhalil1995",
+    "votes": 3,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Hi hosts,</p>\n<p>My submission has been showing “Notebook Running” for over 16 hours, well past the 12-hour scoring limit:</p>\n<p>Notebook: baseline 024 control, Version 2 (scriptVersionId 363436664)\nSubmitted: Oct 29, ~08:30 UTC\nTeam: mohamedtkhalil1995</p>\n<p>Because it’s still pending, the submit dialog now says “Your team already has 1 pending submissions; please wait for one to finish scoring.” So I can’t use today’s slot.</p>\n<p>The bundle is a prompt-only agent (agent.yaml, eval_config.yaml, sampling config, system prompt). It’s the same structure as my two earlier submissions, which scored normally in a few hours.</p>\n<p>Could you cancel or fail this submission so the queue is free again? And if possible, could you restore the daily slot it has blocked? Thanks!</p>"
+  },
+  "comments": [],
+  "next_page_token": ""
+}

@@ -1,0 +1,16 @@
+{
+  "compiled_agent": "swe_agent",
+  "models": [
+    "gemma-4-31b-it-qat-w4a16-ct"
+  ],
+  "compiler": "adk-submission 0.2.13",
+  "google_adk": "1.36.1",
+  "scope": "Official schema/compiler with placeholder host tools; no model inference or score measured",
+  "sha256": "6db3e73789b59a816b387b8a3aec7acd0eb672fc07908615ef38f71446f66a36",
+  "bytes": 2740,
+  "source": "https://www.kaggle.com/code/davis0178/gemma-4-agent-baseline",
+  "variant": "lit_davis_60s_7min",
+  "public_score_evidence": "unscored",
+  "change": "Davis v19 prompt with 60 s commands and a 7 min cap",
+  "prompt_chars": 3993
+}

@@ -1,0 +1,8 @@
+{
+  "class": "GemmaTokenizer",
+  "vocab_size": 262144,
+  "on": "<bos><|turn>system\n<|think|>\n<turn|>\n<|turn>user\nReturn exactly READY.<turn|>\n<|turn>model\n",
+  "off": "<bos><|turn>user\nReturn exactly READY.<turn|>\n<|turn>model\n",
+  "templates_differ": true,
+  "model_execution": false
+}

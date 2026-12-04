@@ -1,0 +1,15 @@
+model,metric,sorted_arm,declared_arm,total_sorted,total_declared,prompts_more_in_sorted,prompts_more_in_declared,sign_p
+qwen7b,lacks_one_text,B,A,0,0,0,0,nan
+qwen7b,any_malformed,B,A,52,25,18,10,0.185
+qwen7b,lacks_one_text,C,E,1,0,1,0,1
+qwen7b,any_malformed,C,E,29,17,11,5,0.21
+hermes8b,lacks_one_text,B,A,3,3,1,1,1
+hermes8b,any_malformed,B,A,26,17,7,0,0.0156
+hermes8b,lacks_one_text,C,E,2,1,1,0,1
+hermes8b,any_malformed,C,E,4,8,2,5,0.453
+falcon10b,lacks_one_text,B,A,0,0,0,0,nan
+falcon10b,any_malformed,B,A,22,21,11,11,1
+falcon10b,lacks_one_text,G,A,1,0,1,0,1
+falcon10b,any_malformed,G,A,29,21,12,6,0.238
+falcon10b,lacks_one_text,C,E,0,0,0,0,nan
+falcon10b,any_malformed,C,E,1,1,0,0,nan

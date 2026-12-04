@@ -1,0 +1,24 @@
+{
+  "topic": {
+    "id": 749139,
+    "title": "Again, my second submission is at 17hr.. no result..",
+    "url": "/competitions/gemma-4-developer-agent/discussion/749139",
+    "postDate": "2026-10-14T02:45:15.831553900Z",
+    "authorName": "ghassan chebli",
+    "authorUrl": "https://www.kaggle.com/ghassanchebli",
+    "votes": -1,
+    "commentCount": 1,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Hello, thank you for your attention to this matter. My first submission was successful after roughly 17 hours, my second submission is at the 17hr mark. Is this normal?</p>"
+  },
+  "comments": [
+    {
+      "id": 3538393,
+      "authorName": "Raizel Kaewhawong",
+      "postDate": "2026-10-14T05:19:33.480Z",
+      "content": "<p>Yes, this is very normal</p>"
+    }
+  ],
+  "next_page_token": ""
+}

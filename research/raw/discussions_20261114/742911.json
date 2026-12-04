@@ -1,0 +1,60 @@
+{
+  "topic": {
+    "id": 742911,
+    "title": "Two data issues: half the graph/embedding files download empty, and the graphs contain no async functions",
+    "url": "/competitions/gemma-4-developer-agent/discussion/742911",
+    "postDate": "2026-09-24T03:08:51.350025200Z",
+    "authorName": "Jason Wold",
+    "authorUrl": "https://www.kaggle.com/jasonwold",
+    "votes": 10,
+    "commentCount": 6,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>1) Empty files in the download (affects local runs)</p>\n<p>The graphs and embeddings are described as task-named files hard-linked to commit-named files. Zip archives can't store hard links, and in the downloaded data one side of each linked group arrives as a 0-byte file:</p>\n<p>graphs: 129 of 256 files are empty\n  embeddings: 129 of 256 files are empty</p>\n<p>Exactly one readable copy survives per commit, but it can sit under any name in the group, including a different task's name where two tasks share a commit (requests_6589 and requests_6629; rich_3882 and rich_3894).</p>\n<p>HARNESS_README says the code intelligence tools are only enabled when the graph and embedding files exceed 100 bytes. If that holds, local swegemma runs on the downloaded data will silently lose get_code_neighbors, get_code_subgraph and search_similar_code on many tasks. The fix is to copy each commit's readable file over its empty siblings before running; every commit has a readable source.</p>\n<p>2) No async functions in the graphs</p>\n<p>For each of the 129 training tasks, I parsed every non-test .py file the reference patch touches (from the base_commit snapshot) with Python's ast module and checked whether each top-level function, method and class exists as a node ID in the task's graph. Coverage across those files:</p>\n<p>sync functions and methods: 4,739 of 4,740 present\n  classes: 855 of 857 present\n  async functions and methods: 0 of 305 present</p>\n<p>By repo: fastapi library 0/232 async present, fastapi docs_src 0/27, httpx 0/46. rich and requests have no async definitions in the audited files.</p>\n<p>Examples with no node: fastapi.routing.serialize_response, fastapi.dependencies.utils.solve_dependencies, fastapi.dependencies.utils.request_body_to_args. Agents using the graph tools therefore can't reach async code paths. In 16 of the 121 training tasks whose reference fix lands in function or class bodies, at least one changed function is async and absent from the graph.</p>\n<p>The graphs also contain a single edge type, calls, in all four repos (no import or containment edges), and no module-level nodes.</p>\n<p>Questions for the hosts:</p>\n<ol>\n<li>Is the async omission intended?</li>\n<li>The data description says the test set uses identical graph generation. Does the hidden test set share it?</li>\n<li>Are the embedding archives keyed to the same node set, so search_similar_code also can't surface async code?</li>\n<li>Does the scoring environment use real hard links, so the empty-file issue only affects the public download?</li>\n</ol>\n<p>Happy to share the audit and repair scripts as a public notebook.</p>"
+  },
+  "comments": [
+    {
+      "id": 3527654,
+      "authorName": "Ryan Holbrook",
+      "postDate": "2026-09-24T10:39:42.147Z",
+      "content": "<p>Hi <a href=\"/jasonwold\" target=\"_blank\">@jasonwold</a>,</p>\n<p>Thanks for the report. We will investigate and get back to you.</p>",
+      "replies": [
+        {
+          "id": 3528710,
+          "authorName": "wsc-MISX",
+          "postDate": "2026-09-26T10:48:30.373Z",
+          "content": "<p>Has this issue been fixed now? Do we need to re-download the dataset? Thanks!</p>",
+          "replies": [
+            {
+              "id": 3528743,
+              "authorName": "Ryan Holbrook",
+              "postDate": "2026-09-26T11:37:01.650Z",
+              "content": "<p>The embeddings are no longer empty; that has been fixed. The missing <code>async</code> functions are still missing. I don't have an ETA on that yet.</p>"
+            },
+            {
+              "id": 3534224,
+              "authorName": "Jason Wold",
+              "postDate": "2026-10-07T15:28:24.053Z",
+              "content": "<p>Thanks <a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a> for the quick fix on the embeddings, and for confirming the async status.</p>\n<p>Two things still open, in case they're useful to others:</p>\n<ol>\n<li>Were the 129 empty graph files fixed along with the embeddings, or only the embeddings? Anyone running swegemma locally needs both, since the code intelligence tools are only enabled when the graph and embedding files exceed 100 bytes.</li>\n<li>Does the hidden test data mounted during scoring carry the same empty files? If it did before the fix, some scored runs may have had the graph tools withheld.</li>\n</ol>\n<p>For anyone weighing the async gap: in 16 of the 121 training tasks whose reference fix lands in function or class bodies, at least one changed function is async and absent from the graph (15 fastapi, 1 httpx). Agents leaning on the graph tools for those tasks will need a text-search fallback.</p>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3527552,
+      "authorName": "Oleksii Zhukov",
+      "postDate": "2026-09-24T04:40:47.283Z",
+      "content": "<p>Thanks <a href=\"/jasonwold\" target=\"_blank\">@jasonwold</a> , I think I have answers to 2 of your questions. I am still verifying some things with my submission that I've pushed recently. In the meantime:</p>\n<blockquote>\n  <p>Does the scoring environment use real hard links, so the empty-file issue only affects the public download?</p>\n</blockquote>\n<p>It's not only the download. My notebook run showed Kaggle's own mounted copy has the same 129 + 129 empty files.</p>\n<p>For local runs I replaced each empty file with a hard link to its group's readable copy rather than a copy, which restores the documented layout without extra disk. Whether the scoring environment with the hidden test set is affected is still a question for the hosts.</p>\n<blockquote>\n  <p>Are the embedding archives keyed to the same node set, so search_similar_code also can't surface async code?</p>\n</blockquote>\n<p>Yes. For all 127 commits, the embedding archive's keys are exactly the graph's node IDs, no more and no less. So <code>search_similar_code</code> cannot surface async code either.</p>",
+      "replies": [
+        {
+          "id": 3534225,
+          "authorName": "Jason Wold",
+          "postDate": "2026-10-07T15:28:37.307Z",
+          "content": "<p>Thanks <a href=\"/zhukovoleksiy\" target=\"_blank\">@zhukovoleksiy</a>, that's a careful pair of checks. Confirming the empty files exist in Kaggle's own mounted copy settles that it wasn't a download artifact, and the embedding-key result means all three graph tools share the async gap, not just the two graph traversal tools. The hard-link repair is a nicer fix than copying, too.</p>"
+        }
+      ]
+    }
+  ],
+  "next_page_token": ""
+}

@@ -1,0 +1,16 @@
+{
+  "topic": {
+    "id": 756963,
+    "title": "Question regarding timelimits ",
+    "url": "/competitions/gemma-4-developer-agent/discussion/756963",
+    "postDate": "2026-11-08T09:49:40.823695500Z",
+    "authorName": "Heisenberg",
+    "authorUrl": "https://www.kaggle.com/moritzpaal",
+    "votes": 1,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>How much time do we have in total and how many tasks are there in total?\nWhat happens if the time runs out?\nIs the attempt just cut or do we get a score of 0?\n<a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a> </p>"
+  },
+  "comments": [],
+  "next_page_token": ""
+}

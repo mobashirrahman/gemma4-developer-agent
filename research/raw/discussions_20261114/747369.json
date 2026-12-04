@@ -1,0 +1,63 @@
+{
+  "topic": {
+    "id": 747369,
+    "title": "HELP: Infra ERROR Kaggle",
+    "url": "/competitions/gemma-4-developer-agent/discussion/747369",
+    "postDate": "2026-10-08T16:57:51.002144200Z",
+    "authorName": "Ulises Rayon",
+    "authorUrl": "https://www.kaggle.com/ulisesrayon",
+    "votes": 2,
+    "commentCount": 6,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Hi <a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a>, my two submissions ended in ERROR with “A system error. Please try resubmitting to resolve the error and contact Kaggle Support if it persists.” after about 15 hours each, the same pattern reported in #746480:</p>\n<ul>\n<li>56897000 (Oct 7, 01:50 UTC): prompt and config bundle with the two sample adapters, 10-minute task cap</li>\n<li>56927643 (Oct 8, 01:27 UTC): prompt and config bundle with one rank-16 LoRA adapter, 8-minute task cap</li>\n</ul>\n<p>Both archives compile with the current wheelhouse (adk-submission 0.2.12). The same adapter loads and serves normally in our 4×L4 notebook with vLLM 0.19.1, and the full runs there fit well within 12 hours. \nCould you check whether these were infrastructure failures and, if so, include them in the rerun or restore the slots? </p>\n<p>Thanks!</p>"
+  },
+  "comments": [
+    {
+      "id": 3535599,
+      "authorName": "Abdelghani Charouiti",
+      "postDate": "2026-10-08T23:28:46.453Z",
+      "content": "<p>Hi it seems that this is a problem that everyone has. I could see for my part that projects note error received a note 48 hours after . The best of things and not to touch the notebook and wait for the note in green.</p>",
+      "replies": [
+        {
+          "id": 3535600,
+          "authorName": "Ulises Rayon",
+          "postDate": "2026-10-08T23:38:01.643Z",
+          "content": "<p>I really though that was me, but I could deploy in Colab without trouble. Thanks! </p>",
+          "replies": [
+            {
+              "id": 3535602,
+              "authorName": "Ulises Rayon",
+              "postDate": "2026-10-08T23:38:25.463Z",
+              "content": "<p>Let's hope is fixed soon. </p>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3535426,
+      "authorName": "CTO",
+      "postDate": "2026-10-08T17:47:32.710Z",
+      "content": "<p>Many of us experiencing the same, <a href=\"https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/746480\" target=\"_blank\">https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/746480</a> - no word from organizers yet. </p>",
+      "replies": [
+        {
+          "id": 3535483,
+          "authorName": "Ulises Rayon",
+          "postDate": "2026-10-08T19:03:45.250Z",
+          "content": "<p>Where you able to submit before the errors? Is it something new? </p>",
+          "replies": [
+            {
+              "id": 3535485,
+              "authorName": "CTO",
+              "postDate": "2026-10-08T19:07:02.177Z",
+              "content": "<p>Yes, I think its an issue on kaggles side. I had many scored submissions before.</p>",
+              "votes": 1
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "next_page_token": ""
+}

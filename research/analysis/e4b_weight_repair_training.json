@@ -1,0 +1,43 @@
+{
+  "completed_windows": 156,
+  "steps": 39,
+  "trainable_parameters": 17440768,
+  "modules": 258,
+  "validation_before": [
+    1.6962690353393555,
+    1.2533543109893799,
+    1.879873514175415,
+    2.361424446105957,
+    2.1858789920806885,
+    1.9950191974639893
+  ],
+  "validation_after": [
+    1.316651701927185,
+    0.959628164768219,
+    1.5763988494873047,
+    1.6966148614883423,
+    1.7585886716842651,
+    1.4415647983551025
+  ],
+  "validation_mean_before": 1.8953032493591309,
+  "validation_mean_after": 1.4582411746184032,
+  "peak_gpu_gib": 18.819918155670166,
+  "seconds": 2628.162419853,
+  "args": {
+    "model": "/kaggle/input/models/google/gemma-4/other/gemma-4-e4b-it-qat-w4a16-ct/2",
+    "data": "/kaggle/working/training.jsonl",
+    "out": "/kaggle/working/training",
+    "max_windows": 160,
+    "minutes": 40.0,
+    "rank": 8,
+    "lr": 0.0001,
+    "seed": 20261105
+  },
+  "data_sha256": "753659da8e8acd508c3f53676eb86ff1e383549f9deac765ed89da3d1d8f5718",
+  "torch": "2.10.0+cu128",
+  "transformers": "5.13.1",
+  "scope": "Supervised training and task-disjoint NLL; SWE resolution must be measured separately.",
+  "nll_relative_reduction": 0.23060271483653805,
+  "public_score": null,
+  "practice_resolution_score": null
+}

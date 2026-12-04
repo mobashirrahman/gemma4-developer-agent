@@ -1,0 +1,17 @@
+{
+  "compiled_agent": "patchsmith",
+  "models": [
+    "gemma-4-31b-it-qat-w4a16-ct"
+  ],
+  "compiler": "adk-submission 0.2.13",
+  "google_adk": "1.36.1",
+  "scope": "Official schema/compiler with placeholder host tools; no model inference or score measured",
+  "sha256": "e03bd47739be3c8b9e648c3347664aa441dd89aa2b1e3a27733f0725c7c870b1",
+  "bytes": 4382,
+  "source": "patchsmith60_8k + AgentTool search_agent",
+  "variant": "rich_search_agent",
+  "public_score_evidence": "Unscored architectural candidate: exact Patchsmith runtime plus one read-only search sub-agent.",
+  "source_ref": "patchsmith60_8k + AgentTool search_agent",
+  "source_note": "One architectural change: read-only search sub-agent; unscored.",
+  "credits": "Patchsmith runtime by hanifnoerrofiq; search sub-agent design ours; Apache-2.0."
+}

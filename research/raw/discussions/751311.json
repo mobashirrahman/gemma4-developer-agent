@@ -1,0 +1,25 @@
+{
+  "topic": {
+    "id": 751311,
+    "title": "Request to hosts: inference kernels",
+    "url": "/competitions/gemma-4-developer-agent/discussion/751311",
+    "postDate": "2026-10-21T10:30:59.727549900Z",
+    "authorName": "Pranshu Bahadur",
+    "authorUrl": "https://www.kaggle.com/pranshubahadur",
+    "votes": 1,
+    "commentCount": 1,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Hey hosts,</p>\n<p>The stock w4a16 int4 kernels are slow for inference, my request to you is that you allow us the contestants to supply our own inference kernels.</p>\n<p>For instance, on training I get ~200 toks/sec (fwd+bwd) and inference using bespoke kernels is ~319 toks/sec. </p>"
+  },
+  "comments": [
+    {
+      "id": 3546185,
+      "authorName": "Dhruv Pai Dukle",
+      "postDate": "2026-10-28T14:37:17.790Z",
+      "content": "<p>Actually +1</p>",
+      "votes": 1
+    }
+  ],
+  "next_page_token": ""
+}

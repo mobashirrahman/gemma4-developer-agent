@@ -1,0 +1,16 @@
+run,box,model_size,agent_version,patch_kind,shard,sandbox,task_id,repo,task_index,resolved,patch_produced,patch_bytes,outcome,error_category,test_exit_code,test_log_class,wall_seconds,tool_calls,turns_model_calls,steps,agent_steps,text_only_steps,prompt_tokens,completion_tokens,cached_tokens,longest_identical_call_run,missing_param_errors,file_edit_errors,graph_tool_calls,submit_patch_calls,command_timeouts,steps_at_output_cap
+v2_31b_s0of9,box1,31b,v2,agent,0,S0 public wheels,fastapi_13786,fastapi,11,False,True,9692,wrong fix,,2,"import error: dirty_equals,typing_inspection",345.24,21,23,26,24,2,389886,9522,0,1,0,0,0,1,0,0
+v2_31b_s0of9,box1,31b,v2,agent,0,S0 public wheels,fastapi_13920,fastapi,4,False,True,1891,wrong fix,,2,import error: typing_inspection,224.81,25,28,31,29,2,271724,6107,0,1,0,0,0,1,0,0
+v2_31b_s0of9,box1,31b,v2,agent,0,S0 public wheels,fastapi_14360,fastapi,7,False,True,779,wrong fix,,2,import error: dirty_equals,199.21,6,9,14,11,4,54589,5524,0,1,0,0,0,1,0,1
+v2_31b_s0of9,box1,31b,v2,agent,0,S0 public wheels,fastapi_14371,fastapi,10,False,True,3237,wrong fix,,2,"import error: dirty_equals,typing_inspection",321.98,43,46,51,48,4,520977,9106,0,1,0,8,0,1,0,0
+v2_31b_s0of9,box1,31b,v2,agent,0,S0 public wheels,fastapi_14372,fastapi,5,False,True,526,wrong fix,,2,import error: typing_inspection,159.4,17,19,22,20,2,147696,4010,0,1,0,0,0,1,0,0
+v2_31b_s0of9,box1,31b,v2,agent,0,S0 public wheels,fastapi_14459,fastapi,6,False,False,0,no patch,context window exceeded,-1,no test log,309.32,33,33,35,33,0,511352,9289,0,2,0,0,0,0,0,0
+v2_31b_s0of9,box1,31b,v2,agent,0,S0 public wheels,fastapi_14978,fastapi,2,False,True,2310,wrong fix,,2,import error: typing_inspection,329.67,23,25,30,28,4,251741,9624,0,2,0,2,0,1,0,0
+v2_31b_s0of9,box1,31b,v2,agent,0,S0 public wheels,fastapi_15661,fastapi,1,False,True,2573,wrong fix,,2,import error: scripts,248.35,24,26,29,27,2,374598,6625,0,1,0,0,0,1,0,0
+v2_31b_s0of9,box1,31b,v2,agent,0,S0 public wheels,fastapi_9425,fastapi,8,False,True,544,wrong fix,,2,import error: typing_inspection,150.51,22,24,27,25,2,175996,3589,0,1,0,0,0,1,0,0
+v2_31b_s0of9,box1,31b,v2,agent,0,S0 public wheels,rich_3052,rich,14,False,True,2959,timeout,session timeout,1,"tests ran, failed",329.24,21,21,23,21,0,169400,5840,0,1,0,0,0,0,2,0
+v2_31b_s0of9,box1,31b,v2,agent,0,S0 public wheels,rich_3064,rich,15,False,True,1239,timeout,session timeout,1,"tests ran, failed",329.73,44,44,48,46,2,611079,10068,0,2,0,0,0,0,0,0
+v2_31b_s0of9,box1,31b,v2,agent,0,S0 public wheels,rich_3486,rich,12,False,True,3360,wrong fix,,1,"tests ran, failed",271.24,32,34,37,35,2,456289,8208,0,1,0,0,0,1,0,0
+v2_31b_s0of9,box1,31b,v2,agent,0,S0 public wheels,rich_3535,rich,13,False,True,465,wrong fix,,1,"tests ran, failed",115.87,11,13,16,14,2,84387,2588,0,1,0,0,0,1,0,0
+v2_31b_s0of9,box1,31b,v2,agent,0,S0 public wheels,rich_3882,rich,9,True,True,503,resolved,,0,tests passed,86.45,9,11,14,12,2,56696,2493,0,1,0,0,0,1,0,0
+v2_31b_s0of9,box1,31b,v2,agent,0,S0 public wheels,rich_4070,rich,3,False,True,9019,wrong fix,,2,"tests ran, failed",256.55,55,70,73,71,2,1403094,7106,0,8,13,0,0,1,0,0

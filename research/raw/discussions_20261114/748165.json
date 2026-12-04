@@ -1,0 +1,25 @@
+{
+  "topic": {
+    "id": 748165,
+    "title": "Title: Submission pending for 37+ hours, is scoring backlogged?",
+    "url": "/competitions/gemma-4-developer-agent/discussion/748165",
+    "postDate": "2026-10-10T22:55:59.405Z",
+    "authorName": "KevlarZanderChi",
+    "authorUrl": "https://www.kaggle.com/kevlarzanderchi",
+    "votes": -1,
+    "commentCount": 1,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Hi all and Kaggle staff,</p>\n<p>My submission from 2026-10-09 09:27 UTC has been in Pending for over 37 hours. It uses a per-task budget of 8 min / 28 tool calls with a 240 s command timeout. Earlier submissions with the same budget took about 24 hours to score.</p>\n<p>Is there currently a scoring backlog, or could this submission be stuck? While it's pending I can't submit anything else, since only one pending submission is allowed.</p>\n<p>Has anyone else seen unusually long scoring times this week? Thanks!</p>"
+  },
+  "comments": [
+    {
+      "id": 3536663,
+      "authorName": "Dat LQ.",
+      "postDate": "2026-10-11T00:48:56.893Z",
+      "content": "<p>Same situation, I just got it now with \"Unhandled error\".</p>",
+      "votes": -2
+    }
+  ],
+  "next_page_token": ""
+}

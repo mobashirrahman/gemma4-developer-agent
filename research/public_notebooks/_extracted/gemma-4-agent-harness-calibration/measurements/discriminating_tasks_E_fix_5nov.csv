@@ -1,0 +1,130 @@
+task_id,repo,gold_pass,empty_pass,discriminating,cause_if_gold_fails
+fastapi_11194,fastapi,0,0,0,missing_package:python-multipart
+fastapi_11355,fastapi,1,0,1,
+fastapi_12942,fastapi,1,0,1,
+fastapi_13207,fastapi,1,0,1,
+fastapi_13537,fastapi,0,0,0,missing_package:python-multipart
+fastapi_13713,fastapi,1,0,1,
+fastapi_13786,fastapi,0,0,0,missing_package:python-multipart
+fastapi_13920,fastapi,1,0,1,
+fastapi_14077,fastapi,1,1,0,
+fastapi_14099,fastapi,1,0,1,
+fastapi_14186,fastapi,0,0,0,"task_defect_pydantic_v1: required test test_model_description_escaped_with_formfeed is @needs_pydanticv1 (skipif PYDANTIC_V2); the sandbox has Pydantic 2, so it is always skipped and the harness requires it to pass"
+fastapi_14246,fastapi,1,0,1,
+fastapi_14258,fastapi,1,0,1,
+fastapi_14262,fastapi,1,0,1,
+fastapi_14266,fastapi,1,0,1,
+fastapi_14297,fastapi,0,0,0,missing_package:python-multipart
+fastapi_14301,fastapi,1,0,1,
+fastapi_14303,fastapi,0,0,0,missing_package:python-multipart
+fastapi_14306,fastapi,1,0,1,
+fastapi_14349,fastapi,1,0,1,
+fastapi_14356,fastapi,1,0,1,
+fastapi_14360,fastapi,1,0,1,
+fastapi_14361,fastapi,1,0,1,
+fastapi_14371,fastapi,0,0,0,missing_package:python-multipart
+fastapi_14372,fastapi,1,0,1,
+fastapi_14419,fastapi,1,0,1,
+fastapi_14430,fastapi,1,0,1,
+fastapi_14448,fastapi,1,0,1,
+fastapi_14455,fastapi,1,0,1,
+fastapi_14458,fastapi,1,0,1,
+fastapi_14459,fastapi,1,0,1,
+fastapi_14463,fastapi,1,0,1,
+fastapi_14479,fastapi,1,0,1,
+fastapi_14482,fastapi,1,0,1,
+fastapi_14485,fastapi,1,0,1,
+fastapi_14487,fastapi,1,0,1,
+fastapi_14492,fastapi,1,0,1,
+fastapi_14512,fastapi,1,0,1,
+fastapi_14583,fastapi,0,0,0,missing_package:python-multipart
+fastapi_14605,fastapi,0,0,0,missing_package:python-multipart
+fastapi_14609,fastapi,1,0,1,
+fastapi_14616,fastapi,0,0,0,missing_package:python-multipart
+fastapi_14786,fastapi,1,0,1,
+fastapi_14791,fastapi,0,0,0,missing_package:python-multipart
+fastapi_14794,fastapi,1,0,1,
+fastapi_14851,fastapi,1,1,0,
+fastapi_14873,fastapi,1,0,1,
+fastapi_14953,fastapi,0,0,0,missing_package:python-multipart
+fastapi_14962,fastapi,0,0,0,missing_package:ujson
+fastapi_14964,fastapi,0,0,0,missing_package:orjson
+fastapi_14978,fastapi,1,0,1,
+fastapi_14986,fastapi,1,0,1,
+fastapi_15023,fastapi,1,0,1,
+fastapi_15030,fastapi,1,0,1,
+fastapi_15280,fastapi,1,0,1,
+fastapi_15588,fastapi,1,0,1,
+fastapi_15589,fastapi,1,0,1,
+fastapi_15661,fastapi,1,0,1,
+fastapi_15745,fastapi,0,0,0,harness_config_no_anyio: @pytest.mark.anyio async tests cannot run because the harness pytest.ini adds '-p no:anyio' (sandbox/setup.py)
+fastapi_15763,fastapi,0,0,0,harness_config_no_anyio: @pytest.mark.anyio async tests cannot run because the harness pytest.ini adds '-p no:anyio' (sandbox/setup.py)
+fastapi_15785,fastapi,0,0,0,harness_config_no_anyio: @pytest.mark.anyio async tests cannot run because the harness pytest.ini adds '-p no:anyio' (sandbox/setup.py)
+fastapi_15800,fastapi,1,0,1,
+fastapi_5077,fastapi,1,0,1,
+fastapi_5624,fastapi,1,0,1,
+fastapi_9425,fastapi,1,0,1,
+fastapi_9555,fastapi,1,0,1,
+fastapi_9753,fastapi,1,0,1,
+httpx_3672,httpx,0,0,0,"bundled_release_shadows_repo:httpx: tests import the bundled httpx 0.28.1 release from site-packages (no attribute 'Stream'), not /workspace; E_fix removes only the rich/requests releases"
+requests_6589,requests,0,0,0,"harness_skips_pytest_httpbin: the httpbin fixture is missing because swegemma 0.2.11 never unpacks pytest_httpbin into the sandbox (container_setup.py skip_base_pkgs), with or without the wheel"
+requests_6592,requests,0,0,0,"harness_skips_pytest_httpbin: the httpbin fixture is missing because swegemma 0.2.11 never unpacks pytest_httpbin into the sandbox (container_setup.py skip_base_pkgs), with or without the wheel"
+requests_6629,requests,0,0,0,"harness_skips_pytest_httpbin: the httpbin fixture is missing because swegemma 0.2.11 never unpacks pytest_httpbin into the sandbox (container_setup.py skip_base_pkgs), with or without the wheel"
+requests_6644,requests,1,0,1,
+requests_6757,requests,0,0,0,"harness_skips_pytest_httpbin: the httpbin fixture is missing because swegemma 0.2.11 never unpacks pytest_httpbin into the sandbox (container_setup.py skip_base_pkgs), with or without the wheel"
+requests_7205,requests,1,0,1,
+requests_7309,requests,1,0,1,
+requests_7315,requests,1,0,1,
+requests_7328,requests,0,0,0,"harness_skips_pytest_httpbin: the httpbin fixture is missing because swegemma 0.2.11 never unpacks pytest_httpbin into the sandbox (container_setup.py skip_base_pkgs), with or without the wheel"
+requests_7427,requests,1,0,1,
+requests_7433,requests,0,0,0,"harness_skips_pytest_httpbin: the httpbin fixture is missing because swegemma 0.2.11 never unpacks pytest_httpbin into the sandbox (container_setup.py skip_base_pkgs), with or without the wheel"
+requests_7502,requests,0,0,0,"harness_skips_pytest_httpbin: the httpbin fixture is missing because swegemma 0.2.11 never unpacks pytest_httpbin into the sandbox (container_setup.py skip_base_pkgs), with or without the wheel"
+requests_7505,requests,0,0,0,"harness_skips_pytest_httpbin: the httpbin fixture is missing because swegemma 0.2.11 never unpacks pytest_httpbin into the sandbox (container_setup.py skip_base_pkgs), with or without the wheel"
+rich_2725,rich,1,0,1,
+rich_2943,rich,1,0,1,
+rich_3006,rich,1,0,1,
+rich_3043,rich,1,0,1,
+rich_3052,rich,1,0,1,
+rich_3061,rich,1,0,1,
+rich_3063,rich,1,0,1,
+rich_3064,rich,0,0,0,version_drift_rendering: ANSI/style output differs (likely Pygments version)
+rich_3067,rich,1,0,1,
+rich_3105,rich,1,0,1,
+rich_3130,rich,0,0,0,version_drift_rendering: ANSI/style output differs (likely Pygments version)
+rich_3180,rich,1,0,1,
+rich_3278,rich,1,0,1,
+rich_3296,rich,0,0,0,version_drift_rendering: ANSI/style output differs (likely Pygments version)
+rich_3454,rich,1,0,1,
+rich_3468,rich,1,0,1,
+rich_3469,rich,0,0,0,version_drift_rendering: ANSI/style output differs (likely Pygments version)
+rich_3470,rich,1,0,1,
+rich_3471,rich,1,0,1,
+rich_3472,rich,0,0,0,"version_drift_python: CPython 3.13 names the class by __qualname__ in a slot AttributeError ('test_attrs_broken_310.<locals>.Foo', checked in the sandbox image: plain __slots__ class too); the test expects 'Foo' (3.10-3.12 text)"
+rich_3480,rich,1,0,1,
+rich_3486,rich,0,0,0,"task_defect_python_version: required test is skipif(sys.version_info.minor >= 11); the sandbox runs CPython 3.13, so it never runs"
+rich_3506,rich,1,0,1,
+rich_3518,rich,1,0,1,
+rich_3521,rich,1,0,1,
+rich_3535,rich,1,0,1,
+rich_3675,rich,1,0,1,
+rich_3676,rich,1,0,1,
+rich_3718,rich,1,0,1,
+rich_3772,rich,1,0,1,
+rich_3777,rich,1,0,1,
+rich_3782,rich,0,0,0,version_drift_rendering: ANSI/style output differs (likely Pygments version)
+rich_3882,rich,1,0,1,
+rich_3894,rich,1,0,1,
+rich_3905,rich,1,0,1,
+rich_3930,rich,1,0,1,
+rich_3934,rich,1,0,1,
+rich_3935,rich,1,0,1,
+rich_3938,rich,1,0,1,
+rich_3942,rich,1,0,1,
+rich_3944,rich,1,0,1,
+rich_3953,rich,1,0,1,
+rich_4006,rich,1,0,1,
+rich_4070,rich,0,0,0,version_drift_rendering: ANSI/style output differs (likely Pygments version)
+rich_4075,rich,1,0,1,
+rich_4076,rich,1,0,1,
+rich_4077,rich,1,0,1,
+rich_4079,rich,0,0,0,version_drift_rendering: ANSI/style output differs (likely Pygments version)

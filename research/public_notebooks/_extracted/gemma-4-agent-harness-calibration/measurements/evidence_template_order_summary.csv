@@ -1,0 +1,5 @@
+arm,declarations,history,repeats,edit_file_first_declared,edit_file_first_sorted,edit_file_later_sorted,read_file_first_declared,read_file_first_sorted,read_file_later_sorted,resolved,edit_calls,malformed,folded,split,tasks_malformed_per_repeat,tasks_folded_ever,tasks_split_ever
+v3,sorted,sorted,123,1 of 96,95 of 96,125 of 125,102 of 110,5 of 110,769 of 806,56/120,524,296,178,118,9/10/11,9,17
+v3ds,sorted,emitted order,123,8 of 82,74 of 82,93 of 112,86 of 101,8 of 101,74 of 798,48/120,534,336,128,208,7/12/8,9,14
+v3hs,declared order,sorted,123,77 of 102,25 of 102,166 of 168,103 of 103,0 of 103,874 of 901,57/120,472,194,59,135,8/8/6,2,12
+v3kot,declared order,emitted order,1,31 of 31,0 of 31,1 of 56,37 of 37,0 of 37,0 of 235,16/40,121,32,0,32,4,0,4

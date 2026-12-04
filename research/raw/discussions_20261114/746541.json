@@ -1,0 +1,94 @@
+{
+  "topic": {
+    "id": 746541,
+    "title": "Max 1 Submission/day is too low",
+    "url": "/competitions/gemma-4-developer-agent/discussion/746541",
+    "postDate": "2026-10-07T14:39:19.830368300Z",
+    "authorName": "Sukhendu Sain",
+    "authorUrl": "https://www.kaggle.com/ssain18",
+    "votes": 10,
+    "commentCount": 10,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p><img src=\"https://www.googleapis.com/download/storage/v1/b/kaggle-forum-message-attachments/o/inbox%2F2384691%2F0b3c668eb124ef04b1d472a88c49b78c%2FScreenshot%202026-10-07%20200637.png?generation=1791383828340086&amp;alt=media\" alt=\"\">\nFor constant experimentation, 1 submission per day is a productivity breaker….\nBefore I thought the evaluation happened for only 60 tasks (so I did 12 or 10 mins/task), and thus 2 days wasted…\nI reduced to 8 mins/task and still couldn't happen, and now the 7mins/task could had worked, but it may error out as it is running for almost 15 hours, and for others it lead to error</p>"
+  },
+  "comments": [
+    {
+      "id": 3535043,
+      "authorName": "Whisper Last",
+      "postDate": "2026-10-08T08:32:03.103Z",
+      "content": "<p>I'm a little confused about why exceptions, especially those caused by the Kaggle platform, also count toward the daily submission limit.</p>",
+      "votes": 1,
+      "replies": [
+        {
+          "id": 3535197,
+          "authorName": "Sukhendu Sain",
+          "postDate": "2026-10-08T13:11:38.370Z",
+          "content": "<p>yes true… but ig they are also restrained/forced to do this due to compute problem</p>"
+        }
+      ]
+    },
+    {
+      "id": 3534216,
+      "authorName": "Ayush Thakur",
+      "postDate": "2026-10-07T15:19:13.867Z",
+      "content": "<p>I think 5 mins or 5 mins and 30 seconds are safe margins: <a href=\"https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/746250#3534191\" target=\"_blank\">https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/746250#3534191</a></p>\n<p>Also yes 1 submission/day especially when it errors out is frustrating.</p>",
+      "votes": 3,
+      "replies": [
+        {
+          "id": 3534442,
+          "authorName": "Sukhendu Sain",
+          "postDate": "2026-10-07T17:56:59.310Z",
+          "content": "<p>yes it seems…. not even 6 mins per task is possible as safe…\nAnd all these timeouts prevented me to know how well my agent would perform in a specific time…</p>",
+          "votes": 1,
+          "replies": [
+            {
+              "id": 3535200,
+              "authorName": "Ayush Thakur",
+              "postDate": "2026-10-08T13:12:42.010Z",
+              "content": "<p>You are right. My last submission used 5.5 mins and it errored -- even though it was system error but the eval was still running for 15 hours. </p>",
+              "votes": 1
+            },
+            {
+              "id": 3535203,
+              "authorName": "Sukhendu Sain",
+              "postDate": "2026-10-08T13:15:30.657Z",
+              "content": "<p>weird…. my submission ran for 19 hours…. but then I woke up in morning to see it accepted</p>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3534586,
+      "authorName": "Raizel Kaewhawong",
+      "postDate": "2026-10-07T20:30:05.097Z",
+      "content": "<p><img src=\"https://www.googleapis.com/download/storage/v1/b/kaggle-forum-message-attachments/o/inbox%2F37170011%2Ff47a71b3f54308ddaa5c57c3f437ddf1%2F2026-10-08-032611_hyprshot.png?generation=1791404787596642&amp;alt=media\" alt=\"\"></p>\n<p>Hello, I'm new to this competition from my screenshot i have to wait for my queue right? If my notebook is running it will show something like 7mins/task or something? I'm to excited to see the result haha.</p>\n<p>and do you guys try eval local or not? I only have 16GB vram hit OOM try to offloading but not working yet plus I see many people say that the eval is like 12 hours long so it is not worth it i think.</p>",
+      "votes": 1,
+      "replies": [
+        {
+          "id": 3535209,
+          "authorName": "Sukhendu Sain",
+          "postDate": "2026-10-08T13:28:23.443Z",
+          "content": "<p>Hey! I don't know if there is a queue system for submissions, but there is not any separate indicator for running mode as you said….\nYes, we do they evals, but not locally…. it's always mostly through cloud, the easiest being through kaggle notebooks - gives free 4xL4 GPUs</p>",
+          "votes": 1,
+          "replies": [
+            {
+              "id": 3535239,
+              "authorName": "Raizel Kaewhawong",
+              "postDate": "2026-10-08T14:15:22.437Z",
+              "content": "<p><img src=\"https://www.googleapis.com/download/storage/v1/b/kaggle-forum-message-attachments/o/inbox%2F37170011%2F5d7c6a6da663e8263c4f5725953e913b%2F2026-10-08-211154_hyprshot.png?generation=1791468746531675&amp;alt=media\" alt=\"\"></p>\n<p>Actually there is! :) I use swegemma but the speed is slow, yes i should use it on cloud. I'm new to kaggle notebook might have to give it a try now!</p>"
+            },
+            {
+              "id": 3535255,
+              "authorName": "Sukhendu Sain",
+              "postDate": "2026-10-08T14:44:48.950Z",
+              "content": "<p>I see… Ok then!</p>"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "next_page_token": ""
+}

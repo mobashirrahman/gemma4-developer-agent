@@ -1,0 +1,16 @@
+{
+  "topic": {
+    "id": 746503,
+    "title": "lora adapter oom in vllm warmup with scorer settings?",
+    "url": "/competitions/gemma-4-developer-agent/discussion/746503",
+    "postDate": "2026-10-07T11:01:13.029505800Z",
+    "authorName": "Manojhmshetty",
+    "authorUrl": "https://www.kaggle.com/manojhmshetty",
+    "votes": 1,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>tried a rank 16 lora (peft format, all linear layers) with the official VllmServer on the 4xL4 notebook, exact scorer settings (gpu util 0.8, max_model_len 32768, tp 4). base model starts fine, but with the adapter it dies with \"CUDA out of memory occurred when warming up sampler with 256 dummy requests\". same adapter works if i pass --max-num-seqs 8 through extra_args. does the scorer set max-num-seqs or something similar, or will lora submissions hit this? has anyone gotten a lora submission scored?</p>"
+  },
+  "comments": [],
+  "next_page_token": ""
+}

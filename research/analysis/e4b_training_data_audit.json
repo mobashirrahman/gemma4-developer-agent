@@ -1,0 +1,32 @@
+{
+  "local_windows": 507,
+  "uploaded_windows": 253,
+  "missing_windows": 254,
+  "missing_by_source": {
+    "deepseek_teacher": 156,
+    "r2egym": 98
+  },
+  "changed_rows": 0,
+  "uploaded_dataset": "mdmobashirrahman/gemma4-sft-v1b",
+  "checked_at_utc": "2026-11-05",
+  "repair": "Selected data embedded in the private E4B notebook; uploaded dataset left unchanged.",
+  "experiment_selection": {
+    "pool_splits": {
+      "train": 428,
+      "validation": 51
+    },
+    "splits": {
+      "train": 160,
+      "validation": 6
+    },
+    "sources": {
+      "swe_smith": 35,
+      "r2egym": 38,
+      "deepseek_teacher": 53,
+      "own_gemma31b_rollout": 40
+    },
+    "data_sha256": "753659da8e8acd508c3f53676eb86ff1e383549f9deac765ed89da3d1d8f5718",
+    "train_validation_task_overlap": 0,
+    "training_practice_panel_task_overlap": 0
+  }
+}

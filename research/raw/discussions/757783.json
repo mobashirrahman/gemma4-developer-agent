@@ -1,0 +1,16 @@
+{
+  "topic": {
+    "id": 757783,
+    "title": "Rules clarification — Using competition training examples on DeepInfra and RunPod (§4.b)",
+    "url": "/competitions/gemma-4-developer-agent/discussion/757783",
+    "postDate": "2026-11-10T19:03:54.264253800Z",
+    "authorName": "Alvaro Camacho De Pass",
+    "authorUrl": "https://www.kaggle.com/acamachodepass",
+    "votes": -3,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Hi Kaggle Staff,</p>\n<p>Could the competition host clarify how §4.b applies to development and evaluation outside Kaggle using examples from the released training set?</p>\n<p><strong>1. Hosted inference (DeepInfra).</strong> May we send task statements, repository excerpts, tool outputs, and generated edits or patch text to a hosted inference API? Does the answer change if the provider contractually disables retention and training on requests?</p>\n<p><strong>2. Private cloud GPU (RunPod).</strong>  May we stage the released examples and repository snapshots on an access-restricted instance and run inference or fine-tuning there under our own control? If permitted, what safeguards are required for provider access, storage, logs, and deletion?</p>\n<p><strong>3. Independently sourced public material.</strong>  Does the answer differ if we retrieve the issue and source directly from the public upstream repository and omit Kaggle-provided task rows, tests, hints, reference patches, and other competition artifacts?</p>\n<p>These questions concern development and evaluation before submission. The scored submission would use the Kaggle harness and permitted model configuration. Please also identify any disclosure requirements.</p>\n<p>Thank you,</p>"
+  },
+  "comments": [],
+  "next_page_token": ""
+}

@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-05",
+  "files": {
+    "configs/weight_space_e2b.json": "580e3c01eba1fa446cea119d8b8eacf73c3187a9652101a454eca9bf7cd456b2",
+    "scripts/weight_space_e2b.py": "fa4c9ffc1a4b9d5af601220378e707f1bcc96deeffeff03c77f47123baedd4a5",
+    "scripts/weight_space_e2b_remote.py": "eca35368dec1ecc3d6e31cd94d50f9e10a3097efaf96021acf62f5350be2d4ae",
+    "scripts/weight_space_e2b_paired.py": "bacd173cba96d8f24fd642f39517bb8ca05c37eeb85b9964a5272ed0ef45dec0",
+    "scripts/make_weight_space_e2b_notebook.py": "6e18ba4012a88fa718b0c87f5b25878340f34eef0bcd1bcfbd3ad53d3a8c52e0",
+    "scripts/collect_weight_space_e2b.py": "9d8ba590c552aead7b437d17afea848aa9568bca24505bb14abb2d96cfda5d5b",
+    "scripts/test_weight_space_e2b.py": "22216ffd1146bc84c8f23178c024c29f9344d00be976c07045dd9d6826785999",
+    "research/weight_space_e2b/splits.json": "09afbd9ee04b3007e132f01bc5f791c466ba50dd40b84a7e67ed7664c2826b25"
+  },
+  "cpu_tests": 4,
+  "cpu_tests_passed": 4,
+  "logger_smoke": "passed",
+  "paired_notebook_generation_and_ast_smoke": "passed for development and heldout in isolated fixtures",
+  "published_leaderboard_submission": false,
+  "unrelated_work_modified": false
+}

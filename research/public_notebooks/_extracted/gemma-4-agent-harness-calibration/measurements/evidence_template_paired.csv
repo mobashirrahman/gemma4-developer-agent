@@ -1,0 +1,17 @@
+a,b,metric,reps_a,reps_b,tasks,a_more,b_more,sign_p
+v3ds,v3,folded,123,123,40,6,6,1
+v3ds,v3,split,123,123,40,7,7,1
+v3ds,v3,malformed,123,123,40,8,10,0.81
+v3ds,v3,resolved,123,123,40,3,8,0.23
+v3hs,v3,folded,123,123,40,1,8,0.039
+v3hs,v3,split,123,123,40,7,8,1
+v3hs,v3,malformed,123,123,40,7,12,0.36
+v3hs,v3,resolved,123,123,40,5,4,1
+v3kot,v3,folded,1,1,40,0,1,1
+v3kot,v3,split,1,1,40,1,5,0.22
+v3kot,v3,malformed,1,1,40,1,6,0.12
+v3kot,v3,resolved,1,1,40,3,4,1
+v3ds,v3hs,folded,123,123,40,9,2,0.065
+v3ds,v3hs,split,123,123,40,6,4,0.75
+v3ds,v3hs,malformed,123,123,40,8,5,0.58
+v3ds,v3hs,resolved,123,123,40,1,6,0.12

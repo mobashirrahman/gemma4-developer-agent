@@ -1,0 +1,7 @@
+{
+ "seed": 20261104,
+ "read_baseline_always_zero": 0.5,
+ "fix_broken_accuracy": 0.8425,
+ "fix_clean_accuracy": 0.9929,
+ "task3_editable_weights": 17
+}

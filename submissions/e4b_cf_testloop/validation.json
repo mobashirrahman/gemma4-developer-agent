@@ -1,0 +1,21 @@
+{
+ "compiled_agent": "swe_agent",
+ "models": [
+  "gemma-4-e4b-it-qat-w4a16-ct"
+ ],
+ "compiler": "adk-submission 0.2.13",
+ "google_adk": "1.36.1",
+ "scope": "Official schema/compiler with placeholder host tools; no model inference or score measured",
+ "bundle": "agents/e4b_cf_testloop",
+ "adapter_source": null,
+ "files": [
+  "agent.yaml",
+  "configs/sampling.yaml",
+  "eval_config.yaml",
+  "prompts/system.md"
+ ],
+ "sha256": "f5672dc498137dccce199fb55d678617a1b3fa9664b6a543dab8441d016b719f",
+ "bytes": 2814,
+ "unpacked_bytes": 4678,
+ "max_time_minutes": 5
+}

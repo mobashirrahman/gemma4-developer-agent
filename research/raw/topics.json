@@ -3,17 +3,17 @@
     "id": 742807,
     "title": "Clarification on distillation from external LLMs",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/742807",
-    "commentCount": 12,
-    "votes": 48,
+    "commentCount": 14,
+    "votes": 50,
     "postDate": "2026-09-23T15:38:32.632Z",
-    "lastCommentPostDate": "2026-10-19T20:46:53.376Z"
+    "lastCommentPostDate": "2026-11-04T06:32:52.633Z"
   },
   {
     "id": 742815,
     "title": "How to get started + Competition's Official Discord",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/742815",
     "commentCount": 2,
-    "votes": 7,
+    "votes": 8,
     "postDate": "2026-09-23T16:34:50.717Z",
     "lastCommentPostDate": "2026-10-04T12:01:26.573Z",
     "isSticky": true
@@ -23,7 +23,7 @@
     "title": "Is the swegemma harness available for local evaluation?",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/742882",
     "commentCount": 12,
-    "votes": 15,
+    "votes": 16,
     "postDate": "2026-09-23T21:47:08.957Z",
     "lastCommentPostDate": "2026-10-03T11:42:13.000Z"
   },
@@ -32,7 +32,7 @@
     "title": "Two data issues: half the graph/embedding files download empty, and the graphs contain no async functions",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/742911",
     "commentCount": 6,
-    "votes": 10,
+    "votes": 11,
     "postDate": "2026-09-24T03:08:51.350Z",
     "lastCommentPostDate": "2026-10-07T15:28:37.306Z"
   },
@@ -41,7 +41,7 @@
     "title": "Welcome to the Gemma 4 Developer Agent Competition",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/743007",
     "commentCount": 9,
-    "votes": 10,
+    "votes": 12,
     "postDate": "2026-09-24T15:59:36.202Z",
     "lastCommentPostDate": "2026-10-06T14:58:18.043Z",
     "isSticky": true
@@ -201,7 +201,7 @@
     "id": 743506,
     "title": "The public leaderboard has exactly 58 tasks",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/743506",
-    "votes": 16,
+    "votes": 22,
     "postDate": "2026-09-26T06:00:05.963Z",
     "lastCommentPostDate": "2026-09-26T06:00:05.963Z"
   },
@@ -219,7 +219,7 @@
     "title": "Local Models (E4B/E2B) possible? Separate LB likely?",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/743531",
     "commentCount": 5,
-    "votes": 5,
+    "votes": 6,
     "postDate": "2026-09-26T06:45:03.051Z",
     "lastCommentPostDate": "2026-10-01T09:04:05.080Z"
   },
@@ -271,10 +271,10 @@
     "id": 743683,
     "title": "Rerunning Failed Submissions",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/743683",
-    "commentCount": 98,
+    "commentCount": 108,
     "votes": 22,
     "postDate": "2026-09-26T12:01:49.976Z",
-    "lastCommentPostDate": "2026-10-13T03:16:11.430Z"
+    "lastCommentPostDate": "2026-11-11T02:53:12.766Z"
   },
   {
     "id": 743687,
@@ -473,17 +473,17 @@
     "id": 744272,
     "title": "Tool results reach the model double-JSON-encoded: a line of code with quotes turns into a wall of backslashes",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/744272",
-    "commentCount": 7,
-    "votes": 9,
+    "commentCount": 8,
+    "votes": 11,
     "postDate": "2026-09-29T07:18:38.207Z",
-    "lastCommentPostDate": "2026-10-20T03:33:52.423Z"
+    "lastCommentPostDate": "2026-11-08T15:08:48.166Z"
   },
   {
     "id": 744319,
     "title": "How well do your CV and LB correlate?",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/744319",
     "commentCount": 4,
-    "votes": 11,
+    "votes": 12,
     "postDate": "2026-09-29T11:32:01.507Z",
     "lastCommentPostDate": "2026-09-30T14:38:39.473Z"
   },
@@ -492,7 +492,7 @@
     "title": "With LoRA enabled, the 4xL4 KV cache shrinks to ~7.6k tokens; requests longer than that hang",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/744331",
     "commentCount": 4,
-    "votes": 4,
+    "votes": 5,
     "postDate": "2026-09-29T12:28:56.508Z",
     "lastCommentPostDate": "2026-10-04T11:22:14.336Z"
   },
@@ -500,10 +500,10 @@
     "id": 744354,
     "title": "Thinking mode drops the model's thoughts between tool calls (vLLM ignores `reasoning_content`). Will the scoring environment be patched?",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/744354",
-    "commentCount": 7,
-    "votes": 10,
+    "commentCount": 11,
+    "votes": 14,
     "postDate": "2026-09-29T14:05:56.996Z",
-    "lastCommentPostDate": "2026-10-19T07:17:58.006Z"
+    "lastCommentPostDate": "2026-11-12T07:13:09.273Z"
   },
   {
     "id": 744355,
@@ -517,19 +517,19 @@
     "id": 744370,
     "title": "FastApi tasks fail even with the gold patch, typing_inspection seems to be missing",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/744370",
-    "commentCount": 4,
-    "votes": 3,
+    "commentCount": 5,
+    "votes": 5,
     "postDate": "2026-09-29T15:39:00.921Z",
-    "lastCommentPostDate": "2026-10-06T22:17:37.503Z"
+    "lastCommentPostDate": "2026-10-21T19:49:54.666Z"
   },
   {
     "id": 744566,
     "title": "thinking_budget and seed are missing from HTTP requests in my wheelhouse test",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/744566",
-    "commentCount": 3,
+    "commentCount": 5,
     "votes": 1,
     "postDate": "2026-09-30T10:12:12.580Z",
-    "lastCommentPostDate": "2026-09-30T19:59:18.313Z"
+    "lastCommentPostDate": "2026-11-03T07:09:54.903Z"
   },
   {
     "id": 744577,
@@ -553,7 +553,7 @@
     "title": "How are you running local evaluations?",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/744611",
     "commentCount": 1,
-    "votes": 2,
+    "votes": 3,
     "postDate": "2026-09-30T14:27:08.057Z",
     "lastCommentPostDate": "2026-10-01T01:13:17.733Z"
   },
@@ -589,7 +589,7 @@
     "title": "Submission ended with \"Notebook Threw Exception\": could you check what raised?",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/744800",
     "commentCount": 6,
-    "votes": 4,
+    "votes": 5,
     "postDate": "2026-10-01T01:25:17.093Z",
     "lastCommentPostDate": "2026-10-12T16:24:56.300Z"
   },
@@ -597,7 +597,7 @@
     "id": 744802,
     "title": "Submission 56739788: Notebook Threw Exception after successful official-harness smoke",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/744802",
-    "votes": 3,
+    "votes": 4,
     "postDate": "2026-10-01T01:35:56.834Z",
     "lastCommentPostDate": "2026-10-01T01:35:56.833Z"
   },
@@ -605,7 +605,7 @@
     "id": 744805,
     "title": "Submission 56740049: Notebook Threw Exception, no score, prompt-text-only change",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/744805",
-    "votes": 7,
+    "votes": 9,
     "postDate": "2026-10-01T01:57:50.965Z",
     "lastCommentPostDate": "2026-10-01T01:57:50.966Z"
   },
@@ -640,10 +640,10 @@
     "id": 744844,
     "title": "Updating the Gemma 4 template to have July 15th fixes",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/744844",
-    "commentCount": 5,
+    "commentCount": 6,
     "votes": 5,
     "postDate": "2026-10-01T06:52:10.496Z",
-    "lastCommentPostDate": "2026-10-12T16:32:04.890Z"
+    "lastCommentPostDate": "2026-10-20T19:40:06.340Z"
   },
   {
     "id": 744861,
@@ -895,7 +895,7 @@
     "title": "The baseline agent repeats the same command up to 69 times (local eval, 10 tasks)",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/745774",
     "commentCount": 4,
-    "votes": 3,
+    "votes": 4,
     "postDate": "2026-10-04T10:19:07.574Z",
     "lastCommentPostDate": "2026-10-05T19:38:46.083Z"
   },
@@ -903,10 +903,10 @@
     "id": 745775,
     "title": "Missing FastAPI test dependencies in the evaluation sandbox",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/745775",
-    "commentCount": 6,
-    "votes": 6,
+    "commentCount": 8,
+    "votes": 8,
     "postDate": "2026-10-04T10:32:37.239Z",
-    "lastCommentPostDate": "2026-10-09T15:35:10.086Z"
+    "lastCommentPostDate": "2026-10-21T21:27:07.823Z"
   },
   {
     "id": 745780,
@@ -920,7 +920,7 @@
     "id": 745792,
     "title": "Expose ADK `exit_loop` as an allowed tool for LoopAgent submissions",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/745792",
-    "votes": 1,
+    "votes": 2,
     "postDate": "2026-10-04T12:32:39.460Z",
     "lastCommentPostDate": "2026-10-04T12:32:39.460Z"
   },
@@ -969,7 +969,7 @@
     "title": "The first task in the list (fastapi_15661) seems unsolvable from the prompt alone: hidden tests import names that appear nowhere in the task",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/745855",
     "commentCount": 2,
-    "votes": 8,
+    "votes": 9,
     "postDate": "2026-10-04T22:19:52.084Z",
     "lastCommentPostDate": "2026-10-05T19:08:09.833Z"
   },
@@ -1037,7 +1037,7 @@
     "id": 745998,
     "title": "Note on Code Graphs for Async Functions",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/745998",
-    "votes": 6,
+    "votes": 8,
     "postDate": "2026-10-05T17:37:49.016Z",
     "lastCommentPostDate": "2026-10-05T17:37:49.016Z",
     "isSticky": true
@@ -1103,10 +1103,10 @@
     "id": 746250,
     "title": "Gemma 4 agent experiments: sampling, thinking, time limits, and tool ablations",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/746250",
-    "commentCount": 10,
-    "votes": 33,
+    "commentCount": 11,
+    "votes": 49,
     "postDate": "2026-10-06T16:00:14.547Z",
-    "lastCommentPostDate": "2026-10-10T16:49:12.886Z"
+    "lastCommentPostDate": "2026-10-24T03:20:53.633Z"
   },
   {
     "id": 746251,
@@ -1128,9 +1128,10 @@
     "id": 746336,
     "title": "Possible server hang in vLLM 0.19.1’s Gemma 4 tool parser",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/746336",
+    "commentCount": 1,
     "votes": 1,
     "postDate": "2026-10-06T20:39:34.194Z",
-    "lastCommentPostDate": "2026-10-06T20:39:34.193Z"
+    "lastCommentPostDate": "2026-10-25T07:48:50.033Z"
   },
   {
     "id": 746469,
@@ -1145,7 +1146,7 @@
     "title": "submission is running for 15h. is this due to evaluation ?",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/746480",
     "commentCount": 37,
-    "votes": 22,
+    "votes": 21,
     "postDate": "2026-10-07T08:06:07.867Z",
     "lastCommentPostDate": "2026-10-09T06:39:49.376Z"
   },
@@ -1196,7 +1197,7 @@
     "title": "How are URL-pointer-only tasks (e.g. rich_3471) meant to be solved in the air-gapped sandbox?",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/746944",
     "commentCount": 1,
-    "votes": 5,
+    "votes": 6,
     "postDate": "2026-10-07T23:07:31.339Z",
     "lastCommentPostDate": "2026-10-08T10:23:03.733Z"
   },
@@ -1227,16 +1228,16 @@
     "id": 747168,
     "title": "Stronger models barely beat Gemma 4 31B in this harness — teacher comparison on 124 public tasks",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/747168",
-    "commentCount": 3,
-    "votes": 23,
+    "commentCount": 4,
+    "votes": 39,
     "postDate": "2026-10-08T08:34:09.033Z",
-    "lastCommentPostDate": "2026-10-09T08:07:35.433Z"
+    "lastCommentPostDate": "2026-10-24T03:21:50.930Z"
   },
   {
     "id": 747186,
     "title": "Request: let submissions set the compaction summary prompt (ADK already supports it)",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/747186",
-    "votes": 2,
+    "votes": 5,
     "postDate": "2026-10-08T09:14:12.135Z",
     "lastCommentPostDate": "2026-10-08T09:14:12.136Z"
   },
@@ -1244,10 +1245,10 @@
     "id": 747248,
     "title": " fastapi tasks can't pass even with the gold patch",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/747248",
-    "commentCount": 10,
-    "votes": 13,
+    "commentCount": 12,
+    "votes": 15,
     "postDate": "2026-10-08T12:29:23.347Z",
-    "lastCommentPostDate": "2026-10-16T03:22:20.270Z"
+    "lastCommentPostDate": "2026-10-23T04:04:21.933Z"
   },
   {
     "id": 747369,
@@ -1262,10 +1263,10 @@
     "id": 747519,
     "title": "Update on \"Kaggle Error\" Submissions & Queue Delays",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/747519",
-    "commentCount": 82,
-    "votes": 36,
+    "commentCount": 130,
+    "votes": 44,
     "postDate": "2026-10-08T22:09:44.425Z",
-    "lastCommentPostDate": "2026-10-16T21:50:50.240Z",
+    "lastCommentPostDate": "2026-11-14T10:46:43.806Z",
     "isSticky": true
   },
   {
@@ -1290,7 +1291,7 @@
     "id": 747696,
     "title": "Time, Budget, and Thinking: Gemma 4 Coding-Agent Experiments",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/747696",
-    "votes": 5,
+    "votes": 8,
     "postDate": "2026-10-09T11:03:18.444Z",
     "lastCommentPostDate": "2026-10-09T11:03:18.443Z"
   },
@@ -1306,9 +1307,10 @@
     "id": 747708,
     "title": "Submission stuck in \"Running\" for 30+ hours, blocking new submissions (pending limit)",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/747708",
-    "votes": 3,
+    "commentCount": 2,
+    "votes": 2,
     "postDate": "2026-10-09T11:53:57.771Z",
-    "lastCommentPostDate": "2026-10-09T11:53:57.770Z"
+    "lastCommentPostDate": "2026-11-03T18:03:53.090Z"
   },
   {
     "id": 747714,
@@ -1380,7 +1382,7 @@
     "id": 747857,
     "title": "Gemma 4 follow-up: Kaggle runtime calibration, command timeouts, and empty-prompt ablations",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/747857",
-    "votes": 7,
+    "votes": 10,
     "postDate": "2026-10-09T19:19:46.557Z",
     "lastCommentPostDate": "2026-10-09T19:19:46.556Z"
   },
@@ -1406,7 +1408,7 @@
     "title": "Suggestion: Temporarily Pause Gemma 4 for 24 Days to Address the L4x4 Shortage",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/747915",
     "commentCount": 3,
-    "votes": 28,
+    "votes": 30,
     "postDate": "2026-10-09T23:05:33.583Z",
     "lastCommentPostDate": "2026-10-10T22:41:39.430Z"
   },
@@ -1414,6 +1416,7 @@
     "id": 747923,
     "title": "robust-edit: a drop-in skill that makes file edits reliable on Gemma 4 31B (and keeps edited tests out of your patch)",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/747923",
+    "votes": 5,
     "postDate": "2026-10-10T00:15:16.705Z",
     "lastCommentPostDate": "2026-10-10T00:15:16.706Z"
   },
@@ -1421,7 +1424,7 @@
     "id": 747928,
     "title": "When the wheel will be stable and the reference patches of  the train data will be corrected ?",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/747928",
-    "votes": 1,
+    "votes": 2,
     "postDate": "2026-10-10T00:46:41.538Z",
     "lastCommentPostDate": "2026-10-10T00:46:41.540Z"
   },
@@ -1430,7 +1433,7 @@
     "title": "Submission running for 2 days",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/747961",
     "commentCount": 7,
-    "votes": 3,
+    "votes": 4,
     "postDate": "2026-10-10T03:30:56.160Z",
     "lastCommentPostDate": "2026-10-10T14:56:22.236Z"
   },
@@ -1438,7 +1441,7 @@
     "id": 747980,
     "title": "How often does the first grep hit find the file the fix touches? (all 129 public tasks)",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/747980",
-    "votes": 1,
+    "votes": 2,
     "postDate": "2026-10-10T05:01:42.266Z",
     "lastCommentPostDate": "2026-10-10T05:01:42.266Z"
   },
@@ -1447,7 +1450,6 @@
     "title": "Submission stuck in Pending for 35+ hours, which blocks the next submission",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/748044",
     "commentCount": 4,
-    "votes": -1,
     "postDate": "2026-10-10T10:55:11.373Z",
     "lastCommentPostDate": "2026-10-10T14:54:26.136Z"
   },
@@ -1455,17 +1457,16 @@
     "id": 748051,
     "title": "The top of the leaderboard is dominated by those who trained LoRA's.",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/748051",
-    "commentCount": 12,
-    "votes": 11,
+    "commentCount": 21,
+    "votes": 12,
     "postDate": "2026-10-10T11:43:33.268Z",
-    "lastCommentPostDate": "2026-10-14T07:25:08.253Z"
+    "lastCommentPostDate": "2026-10-29T14:01:32.783Z"
   },
   {
     "id": 748165,
     "title": "Title: Submission pending for 37+ hours, is scoring backlogged?",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/748165",
     "commentCount": 1,
-    "votes": -1,
     "postDate": "2026-10-10T22:55:59.405Z",
     "lastCommentPostDate": "2026-10-11T00:48:56.893Z"
   },
@@ -1473,7 +1474,7 @@
     "id": 748168,
     "title": "Some settings and Scores",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/748168",
-    "votes": 4,
+    "votes": 5,
     "postDate": "2026-10-10T23:43:47.584Z",
     "lastCommentPostDate": "2026-10-10T23:43:47.583Z"
   },
@@ -1481,7 +1482,7 @@
     "id": 748227,
     "title": "[10.0 Gold Resource] Gemma 4 TFD-Agentic Trajectories & SWE-bench Evaluation Suite",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/748227",
-    "votes": 2,
+    "votes": 3,
     "postDate": "2026-10-11T06:51:31.115Z",
     "lastCommentPostDate": "2026-10-11T06:51:31.116Z"
   },
@@ -1490,7 +1491,7 @@
     "title": "Submission \"Scoring\" for 2 days, haven't been able to submit anything else due to \"pending submission\"",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/748266",
     "commentCount": 3,
-    "votes": -4,
+    "votes": -3,
     "postDate": "2026-10-11T10:10:12.467Z",
     "lastCommentPostDate": "2026-10-11T13:13:53.080Z"
   },
@@ -1498,10 +1499,10 @@
     "id": 748287,
     "title": "New Gemma 4 Models Available: 12B, E4B, and E2B",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/748287",
-    "commentCount": 31,
-    "votes": 31,
+    "commentCount": 39,
+    "votes": 39,
     "postDate": "2026-10-11T11:48:20.757Z",
-    "lastCommentPostDate": "2026-10-17T14:30:03.966Z",
+    "lastCommentPostDate": "2026-11-13T02:51:59.870Z",
     "isSticky": true
   },
   {
@@ -1509,7 +1510,7 @@
     "title": "Same 314 code-graph queries, four wheelhouse builds: results 82 → 11 → 270 → 270 (a CPU replay)",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/748323",
     "commentCount": 3,
-    "votes": 5,
+    "votes": 6,
     "postDate": "2026-10-11T14:49:45.894Z",
     "lastCommentPostDate": "2026-10-14T05:56:58.850Z"
   },
@@ -1517,6 +1518,7 @@
     "id": 748400,
     "title": "Local Environment Evaluation Issue",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/748400",
+    "votes": 1,
     "postDate": "2026-10-11T20:00:52.241Z",
     "lastCommentPostDate": "2026-10-11T20:00:52.240Z"
   },
@@ -1525,7 +1527,7 @@
     "title": "A few scoring-setup questions, so we can test offline and lean less on the queue",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/748428",
     "commentCount": 8,
-    "votes": 2,
+    "votes": 3,
     "postDate": "2026-10-12T01:48:01.910Z",
     "lastCommentPostDate": "2026-10-13T14:31:38.406Z"
   },
@@ -1534,7 +1536,7 @@
     "title": "Scoring runs now take 22–46 h with a 6-min agent cap. Does the 12 h limit include queue time?",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/748443",
     "commentCount": 6,
-    "votes": 2,
+    "votes": 3,
     "postDate": "2026-10-12T04:07:20.091Z",
     "lastCommentPostDate": "2026-10-12T19:32:40.353Z"
   },
@@ -1543,7 +1545,7 @@
     "title": "Some training tasks can't be solved from the task text alone",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/748482",
     "commentCount": 2,
-    "votes": 2,
+    "votes": 4,
     "postDate": "2026-10-12T08:49:19.171Z",
     "lastCommentPostDate": "2026-10-14T14:23:47.450Z"
   },
@@ -1552,7 +1554,7 @@
     "title": "Contest standstill",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/748500",
     "commentCount": 6,
-    "votes": 1,
+    "votes": 2,
     "postDate": "2026-10-12T10:21:55.539Z",
     "lastCommentPostDate": "2026-10-12T15:58:37.803Z"
   },
@@ -1560,7 +1562,7 @@
     "id": 748572,
     "title": "Looking for a Team / Team Up? (Solo dev looking to join 2-3 member teams)",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/748572",
-    "votes": -2,
+    "votes": -1,
     "postDate": "2026-10-12T15:17:38.184Z",
     "lastCommentPostDate": "2026-10-12T15:17:38.183Z"
   },
@@ -1568,16 +1570,17 @@
     "id": 748584,
     "title": "Regarding the Compaction threshold",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/748584",
-    "commentCount": 1,
-    "votes": 1,
+    "commentCount": 2,
+    "votes": 3,
     "postDate": "2026-10-12T16:12:15.611Z",
-    "lastCommentPostDate": "2026-10-13T07:42:44.103Z"
+    "lastCommentPostDate": "2026-10-21T11:57:09.196Z"
   },
   {
     "id": 748618,
     "title": "Follow-up on the 12 h limit: what counts, and are the four fields enforced as hard cuts?",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/748618",
     "commentCount": 2,
+    "votes": 1,
     "postDate": "2026-10-12T17:52:46.633Z",
     "lastCommentPostDate": "2026-10-13T01:18:40.653Z"
   },
@@ -1586,7 +1589,7 @@
     "title": "How are you generating high-quality training data",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/748756",
     "commentCount": 7,
-    "votes": 4,
+    "votes": 5,
     "postDate": "2026-10-13T01:22:53.425Z",
     "lastCommentPostDate": "2026-10-16T15:28:33.006Z"
   },
@@ -1595,7 +1598,7 @@
     "title": "How are the embeddings in embeddings/ generated?",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/748801",
     "commentCount": 2,
-    "votes": 3,
+    "votes": 4,
     "postDate": "2026-10-13T05:06:13.714Z",
     "lastCommentPostDate": "2026-10-17T21:02:28.746Z"
   },
@@ -1604,6 +1607,7 @@
     "title": "[Fixed] Unable to download data.",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/748890",
     "commentCount": 3,
+    "votes": 1,
     "postDate": "2026-10-13T13:31:53.561Z",
     "lastCommentPostDate": "2026-10-14T01:06:26.310Z"
   },
@@ -1612,6 +1616,7 @@
     "title": "Problem statements with PR descriptions without issue detail",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/748919",
     "commentCount": 1,
+    "votes": 1,
     "postDate": "2026-10-13T15:19:05.242Z",
     "lastCommentPostDate": "2026-10-13T20:02:17.400Z"
   },
@@ -1619,15 +1624,16 @@
     "id": 748999,
     "title": "Looking for a team or team mates",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/748999",
+    "commentCount": 4,
+    "votes": 1,
     "postDate": "2026-10-13T18:39:49.531Z",
-    "lastCommentPostDate": "2026-10-13T18:39:49.530Z"
+    "lastCommentPostDate": "2026-11-08T10:42:11.140Z"
   },
   {
     "id": 749090,
     "title": "Can't submit for more than a day",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/749090",
     "commentCount": 3,
-    "votes": -1,
     "postDate": "2026-10-13T23:43:58.964Z",
     "lastCommentPostDate": "2026-10-18T06:46:30.413Z"
   },
@@ -1635,16 +1641,16 @@
     "id": 749114,
     "title": "Question on the public Docker grading path: wheel selection for older base commits",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/749114",
-    "votes": 1,
+    "commentCount": 1,
+    "votes": 3,
     "postDate": "2026-10-14T00:55:57.440Z",
-    "lastCommentPostDate": "2026-10-14T00:55:57.440Z"
+    "lastCommentPostDate": "2026-10-29T20:03:01.750Z"
   },
   {
     "id": 749139,
     "title": "Again, my second submission is at 17hr.. no result..",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/749139",
     "commentCount": 1,
-    "votes": -1,
     "postDate": "2026-10-14T02:45:15.831Z",
     "lastCommentPostDate": "2026-10-14T05:19:33.480Z"
   },
@@ -1652,15 +1658,16 @@
     "id": 749191,
     "title": "Question about LoRA",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/749191",
-    "commentCount": 6,
+    "commentCount": 8,
+    "votes": 2,
     "postDate": "2026-10-14T08:12:06.062Z",
-    "lastCommentPostDate": "2026-10-15T18:56:22.090Z"
+    "lastCommentPostDate": "2026-11-03T01:18:01.113Z"
   },
   {
     "id": 749198,
     "title": "Found, not fixed: 38% of default-prompt tasks never edit a source file; an edit deadline turns most into wrong edits",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/749198",
-    "votes": 1,
+    "votes": 3,
     "postDate": "2026-10-14T09:03:40.617Z",
     "lastCommentPostDate": "2026-10-14T09:03:40.616Z"
   },
@@ -1669,7 +1676,7 @@
     "title": "Constantly facing \"Notebook threw Exception\"",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/749200",
     "commentCount": 4,
-    "votes": 1,
+    "votes": 2,
     "postDate": "2026-10-14T09:26:37.271Z",
     "lastCommentPostDate": "2026-10-14T15:09:04.560Z"
   },
@@ -1677,6 +1684,7 @@
     "id": 749205,
     "title": "Hugginface LoRA Adapters or Datasets",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/749205",
+    "votes": 1,
     "postDate": "2026-10-14T09:43:38.771Z",
     "lastCommentPostDate": "2026-10-14T09:43:38.770Z"
   },
@@ -1685,6 +1693,7 @@
     "title": "Does hosted ZIP scoring use our weekly GPU quota?",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/749224",
     "commentCount": 1,
+    "votes": 1,
     "postDate": "2026-10-14T11:30:31.677Z",
     "lastCommentPostDate": "2026-10-14T11:34:31.790Z"
   },
@@ -1693,7 +1702,7 @@
     "title": "Notebook threw Exception with 12B model varient?",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/749259",
     "commentCount": 7,
-    "votes": 4,
+    "votes": 5,
     "postDate": "2026-10-14T14:34:08.359Z",
     "lastCommentPostDate": "2026-10-19T03:38:45.756Z"
   },
@@ -1701,7 +1710,7 @@
     "id": 749439,
     "title": "Reference patches failing in the starter notebook — is this expected?",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/749439",
-    "votes": 1,
+    "votes": 2,
     "postDate": "2026-10-14T22:03:09.752Z",
     "lastCommentPostDate": "2026-10-14T22:03:09.753Z"
   },
@@ -1709,6 +1718,7 @@
     "id": 749501,
     "title": "Notebook threw exception error - LoRa",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/749501",
+    "votes": 1,
     "postDate": "2026-10-15T05:44:27.791Z",
     "lastCommentPostDate": "2026-10-15T05:44:27.790Z"
   },
@@ -1717,7 +1727,7 @@
     "title": "Getting Started notebook fails: wheelhouse is cp312 but environment is Python 3.13 / torch 2.11",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/749505",
     "commentCount": 1,
-    "votes": 1,
+    "votes": 2,
     "postDate": "2026-10-15T06:43:00.228Z",
     "lastCommentPostDate": "2026-10-15T14:09:06.960Z"
   },
@@ -1726,6 +1736,7 @@
     "title": "It's been 3 days since i started i am still doing the pre prep.",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/749510",
     "commentCount": 1,
+    "votes": 1,
     "postDate": "2026-10-15T07:08:10.776Z",
     "lastCommentPostDate": "2026-10-15T07:09:00.243Z"
   },
@@ -1734,7 +1745,7 @@
     "title": "LoRA adapter loads and is served, but has no effect on outputs (current wheelhouse, 4×L4) – repro inside",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/749528",
     "commentCount": 1,
-    "votes": 1,
+    "votes": 2,
     "postDate": "2026-10-15T08:52:16.521Z",
     "lastCommentPostDate": "2026-10-15T13:44:55.940Z"
   },
@@ -1743,6 +1754,7 @@
     "title": "Clarification on Using Claude/GPT-Generated Trajectories for Training",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/749585",
     "commentCount": 1,
+    "votes": 1,
     "postDate": "2026-10-15T14:05:50.858Z",
     "lastCommentPostDate": "2026-10-15T15:05:15.146Z"
   },
@@ -1751,7 +1763,7 @@
     "title": "Could the 12 h be one budget for the whole run, instead of a per-task cap?",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/749597",
     "commentCount": 5,
-    "votes": 1,
+    "votes": 3,
     "postDate": "2026-10-15T14:59:35.612Z",
     "lastCommentPostDate": "2026-10-17T18:15:44.516Z"
   },
@@ -1760,6 +1772,7 @@
     "title": "Supported isolation backend for Kaggle notebook development",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/749743",
     "commentCount": 1,
+    "votes": 1,
     "postDate": "2026-10-15T21:53:51.805Z",
     "lastCommentPostDate": "2026-10-16T02:14:16.763Z"
   },
@@ -1768,7 +1781,7 @@
     "title": "Kaggle Gemma vs Openrouter Gemma",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/749801",
     "commentCount": 1,
-    "votes": 2,
+    "votes": 3,
     "postDate": "2026-10-16T02:13:33.735Z",
     "lastCommentPostDate": "2026-10-16T11:29:48.796Z"
   },
@@ -1777,6 +1790,7 @@
     "title": "Request: publish top-agent episode/replay datasets (as in Orbit Wars / Pokémon TCG)",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/749953",
     "commentCount": 1,
+    "votes": 1,
     "postDate": "2026-10-16T14:43:45.825Z",
     "lastCommentPostDate": "2026-10-16T15:02:53.270Z"
   },
@@ -1785,6 +1799,7 @@
     "title": "Distribution of best public score per team, teams that submitted in the last 7 days (n = 1,860)",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/749955",
     "commentCount": 1,
+    "votes": 1,
     "postDate": "2026-10-16T14:46:55.076Z",
     "lastCommentPostDate": "2026-10-16T14:48:50.603Z"
   },
@@ -1792,6 +1807,7 @@
     "id": 750169,
     "title": "Notebook Timeout",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/750169",
+    "votes": 1,
     "postDate": "2026-10-17T04:02:24.959Z",
     "lastCommentPostDate": "2026-10-17T04:02:24.960Z"
   },
@@ -1799,6 +1815,7 @@
     "id": 750175,
     "title": " Does patch verification include existing regression tests outside test_patch?",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/750175",
+    "votes": 1,
     "postDate": "2026-10-17T04:50:05.912Z",
     "lastCommentPostDate": "2026-10-17T04:50:05.913Z"
   },
@@ -1806,6 +1823,7 @@
     "id": 750253,
     "title": "[Observation] Pytest 8 Incompatibility with Legacy `httpbin` Fixture in `psf/requests` Tasks",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/750253",
+    "votes": 1,
     "postDate": "2026-10-17T13:22:54.990Z",
     "lastCommentPostDate": "2026-10-17T13:22:54.990Z"
   },
@@ -1814,6 +1832,7 @@
     "title": "How to format the training data for SFT ?",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/750270",
     "commentCount": 4,
+    "votes": 1,
     "postDate": "2026-10-17T14:31:04.351Z",
     "lastCommentPostDate": "2026-10-19T18:53:29.170Z"
   },
@@ -1821,16 +1840,16 @@
     "id": 750345,
     "title": "Calibrating in a notebook? About a third of the fastapi tasks cannot pass there (missing test dependencies)",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/750345",
-    "votes": -1,
+    "commentCount": 1,
     "postDate": "2026-10-17T21:01:41.218Z",
-    "lastCommentPostDate": "2026-10-17T21:01:41.216Z"
+    "lastCommentPostDate": "2026-10-21T19:43:12.380Z"
   },
   {
     "id": 750350,
     "title": "Submission with a skill scored 0.00 with no error: do skills still work on the scorer?",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/750350",
     "commentCount": 6,
-    "votes": 1,
+    "votes": 2,
     "postDate": "2026-10-17T21:45:13.070Z",
     "lastCommentPostDate": "2026-10-20T10:19:43.413Z"
   },
@@ -1838,13 +1857,16 @@
     "id": 750490,
     "title": "budget warning from harness - can it be given for all tool responses?",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/750490",
+    "commentCount": 1,
+    "votes": 1,
     "postDate": "2026-10-18T13:57:10.191Z",
-    "lastCommentPostDate": "2026-10-18T13:57:10.190Z"
+    "lastCommentPostDate": "2026-11-12T11:57:58.263Z"
   },
   {
     "id": 750493,
     "title": "Notebook threw exception errors 😭😔",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/750493",
+    "votes": 1,
     "postDate": "2026-10-18T14:46:13.199Z",
     "lastCommentPostDate": "2026-10-18T14:46:13.200Z"
   },
@@ -1853,7 +1875,7 @@
     "title": "Architectural Questions for 0.22 - 0.24+ Single-Agent Configurations",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/750496",
     "commentCount": 3,
-    "votes": 4,
+    "votes": 6,
     "postDate": "2026-10-18T15:14:35.615Z",
     "lastCommentPostDate": "2026-10-19T15:34:53.620Z"
   },
@@ -1861,6 +1883,7 @@
     "id": 750509,
     "title": "Scorer test environment: published image resolves 0/64 fastapi reference patches",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/750509",
+    "votes": 1,
     "postDate": "2026-10-18T16:27:24.085Z",
     "lastCommentPostDate": "2026-10-18T16:27:24.086Z"
   },
@@ -1868,16 +1891,16 @@
     "id": 750521,
     "title": "Different public scores from an identical submission ZIP - reproducibility question",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/750521",
-    "commentCount": 5,
-    "votes": 4,
+    "commentCount": 7,
+    "votes": 6,
     "postDate": "2026-10-18T17:28:24.746Z",
-    "lastCommentPostDate": "2026-10-19T03:20:40.836Z"
+    "lastCommentPostDate": "2026-11-01T08:18:18.480Z"
   },
   {
     "id": 750573,
     "title": "OOD-45: 45 post-release tasks to check if your agent's local score carries over",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/750573",
-    "votes": 2,
+    "votes": 5,
     "postDate": "2026-10-18T23:45:17.154Z",
     "lastCommentPostDate": "2026-10-18T23:45:17.153Z"
   },
@@ -1886,7 +1909,7 @@
     "title": "If training Gemma4 31b, which checkpoint are people using: unquantized or the competition checkpoint? ",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/750597",
     "commentCount": 2,
-    "votes": 1,
+    "votes": 3,
     "postDate": "2026-10-19T05:47:26.902Z",
     "lastCommentPostDate": "2026-10-19T15:39:28.556Z"
   },
@@ -1908,10 +1931,10 @@
     "id": 750713,
     "title": "Fine-tuning Gemma 4 31B on 1,500 agent trajectories: LoRA scaling, budgets, and why my adapter lost to the base model",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/750713",
-    "commentCount": 2,
-    "votes": 1,
+    "commentCount": 10,
+    "votes": 7,
     "postDate": "2026-10-19T16:32:03.309Z",
-    "lastCommentPostDate": "2026-10-19T21:01:52.193Z"
+    "lastCommentPostDate": "2026-10-21T17:44:20.926Z"
   },
   {
     "id": 750753,
@@ -1926,25 +1949,27 @@
     "id": 750887,
     "title": "Submission with a skill scored 0.00 with no error",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/750887",
-    "commentCount": 1,
-    "votes": 1,
+    "commentCount": 4,
+    "votes": 3,
     "postDate": "2026-10-20T02:07:21.938Z",
-    "lastCommentPostDate": "2026-10-20T02:08:54.746Z"
+    "lastCommentPostDate": "2026-10-21T03:14:23.256Z"
   },
   {
     "id": 750905,
     "title": "Submission stuck in judging",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/750905",
+    "commentCount": 1,
     "postDate": "2026-10-20T04:32:39.634Z",
-    "lastCommentPostDate": "2026-10-20T04:32:39.633Z"
+    "lastCommentPostDate": "2026-10-20T14:38:26.573Z"
   },
   {
     "id": 750907,
     "title": "Looking for 1–2 teammates — TPU eval engine that matches the scorer + LoRA pipeline (0.17)",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/750907",
-    "votes": -3,
+    "commentCount": 5,
+    "votes": -12,
     "postDate": "2026-10-20T04:39:28.259Z",
-    "lastCommentPostDate": "2026-10-20T04:39:28.260Z"
+    "lastCommentPostDate": "2026-11-07T00:01:09.423Z"
   },
   {
     "id": 750933,
@@ -1958,17 +1983,915 @@
     "id": 750961,
     "title": "Has anyone achieved reliable gains from LoRA trajectory SFT on Gemma 4 coding agents?",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/750961",
-    "commentCount": 1,
-    "votes": 2,
+    "commentCount": 11,
+    "votes": 8,
     "postDate": "2026-10-20T09:47:41.170Z",
-    "lastCommentPostDate": "2026-10-20T13:02:40.986Z"
+    "lastCommentPostDate": "2026-10-21T15:25:44.486Z"
   },
   {
     "id": 750974,
     "title": "31B vs 12B vs E4B with the same agent files: a local comparison",
     "topicUrl": "/competitions/gemma-4-developer-agent/discussion/750974",
-    "votes": 1,
+    "commentCount": 2,
+    "votes": 19,
     "postDate": "2026-10-20T11:01:52.730Z",
-    "lastCommentPostDate": "2026-10-20T11:01:52.730Z"
+    "lastCommentPostDate": "2026-10-22T09:02:14.443Z"
+  },
+  {
+    "id": 751104,
+    "title": "🌟Bonus Prize: Small Model Development ($10,000)",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/751104",
+    "commentCount": 8,
+    "votes": 39,
+    "postDate": "2026-10-20T19:12:03.947Z",
+    "lastCommentPostDate": "2026-11-07T00:18:21.353Z",
+    "isSticky": true
+  },
+  {
+    "id": 751264,
+    "title": "ServerStartupError: Inference server did not become healthy within 1200s.",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/751264",
+    "commentCount": 3,
+    "votes": 3,
+    "postDate": "2026-10-21T06:47:07.753Z",
+    "lastCommentPostDate": "2026-10-21T10:14:13.933Z"
+  },
+  {
+    "id": 751311,
+    "title": "Request to hosts: inference kernels",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/751311",
+    "commentCount": 1,
+    "votes": 1,
+    "postDate": "2026-10-21T10:30:59.727Z",
+    "lastCommentPostDate": "2026-10-28T14:37:17.790Z"
+  },
+  {
+    "id": 751339,
+    "title": "\"Notebook Threw Exception\" on a non-LoRA submission that validates and compiles locally",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/751339",
+    "commentCount": 44,
+    "votes": 20,
+    "postDate": "2026-10-21T13:18:53.695Z",
+    "lastCommentPostDate": "2026-10-30T13:38:23.180Z"
+  },
+  {
+    "id": 751487,
+    "title": "Local eval in a scorer-like sandbox: gold patches pass on 127/129 public tasks (was 52)",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/751487",
+    "commentCount": 5,
+    "votes": 18,
+    "postDate": "2026-10-21T20:32:20.000Z",
+    "lastCommentPostDate": "2026-10-27T14:12:46.650Z"
+  },
+  {
+    "id": 751560,
+    "title": "Request: let skill scripts reach the code-graph data",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/751560",
+    "votes": 1,
+    "postDate": "2026-10-22T01:16:43.894Z",
+    "lastCommentPostDate": "2026-10-22T01:16:43.893Z"
+  },
+  {
+    "id": 751596,
+    "title": "SFT / distillation LoRAs on Gemma 4 31B: loss falls a lot, solve rate doesn’t move. What would you try next?",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/751596",
+    "commentCount": 2,
+    "votes": 5,
+    "postDate": "2026-10-22T05:40:02.089Z",
+    "lastCommentPostDate": "2026-10-22T05:51:44.626Z"
+  },
+  {
+    "id": 751674,
+    "title": "How can we test the same Docker isolation used by the scorer ",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/751674",
+    "commentCount": 1,
+    "votes": 1,
+    "postDate": "2026-10-22T12:57:46.742Z",
+    "lastCommentPostDate": "2026-10-26T10:56:50.090Z"
+  },
+  {
+    "id": 751707,
+    "title": "-p no:anyio and four other scorer conventions make about a quarter of real fixes unpassable",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/751707",
+    "commentCount": 2,
+    "votes": 1,
+    "postDate": "2026-10-22T15:01:25.535Z",
+    "lastCommentPostDate": "2026-10-30T02:04:20.196Z"
+  },
+  {
+    "id": 751760,
+    "title": "Difficult part in this competition is dealing with wheels, agree or not?",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/751760",
+    "commentCount": 2,
+    "votes": 6,
+    "postDate": "2026-10-22T17:58:28.624Z",
+    "lastCommentPostDate": "2026-10-24T12:53:35.936Z"
+  },
+  {
+    "id": 751872,
+    "title": "Two consecutive \"unhandled error\" submissions with a prompt-only bundle that is byte-identical to a public 0.17–0.24 recipe — could a host share the traceback?",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/751872",
+    "votes": 1,
+    "postDate": "2026-10-23T00:05:56.258Z",
+    "lastCommentPostDate": "2026-10-23T00:05:56.260Z"
+  },
+  {
+    "id": 751944,
+    "title": "training datasets for SWE agents",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/751944",
+    "votes": 2,
+    "postDate": "2026-10-23T06:05:23.483Z",
+    "lastCommentPostDate": "2026-10-23T06:05:23.483Z"
+  },
+  {
+    "id": 751959,
+    "title": "[Open Benchmark Suite - 10.0 Usability] Trap-25 Bug Traps, 300 SWE Loop Pairs & W4A16 <|think|> Budget Sweep for Gemma 4 Agents",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/751959",
+    "votes": 4,
+    "postDate": "2026-10-23T07:44:58.697Z",
+    "lastCommentPostDate": "2026-10-23T07:44:58.696Z"
+  },
+  {
+    "id": 751973,
+    "title": "Our whole entry is public: configs, local runs, hidden scores (Apache-2.0)",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/751973",
+    "commentCount": 3,
+    "votes": 2,
+    "postDate": "2026-10-23T09:15:01.183Z",
+    "lastCommentPostDate": "2026-10-23T21:49:10.063Z"
+  },
+  {
+    "id": 751986,
+    "title": "Ay update on the search_similar_code tool ?",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/751986",
+    "votes": 4,
+    "postDate": "2026-10-23T10:34:56.680Z",
+    "lastCommentPostDate": "2026-10-23T10:34:56.680Z"
+  },
+  {
+    "id": 752017,
+    "title": "Current scorer contract: charged time limit, compaction settings, and repository split",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/752017",
+    "commentCount": 2,
+    "votes": 4,
+    "postDate": "2026-10-23T12:55:44.413Z",
+    "lastCommentPostDate": "2026-10-24T23:55:03.230Z"
+  },
+  {
+    "id": 752128,
+    "title": " E4B submission returned \"Submission Scoring Error: incorrect format\"",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/752128",
+    "commentCount": 4,
+    "votes": 1,
+    "postDate": "2026-10-23T18:46:50.812Z",
+    "lastCommentPostDate": "2026-10-25T16:03:24.266Z"
+  },
+  {
+    "id": 752220,
+    "title": "Two Final Submissions: is the private score the better of the two?",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/752220",
+    "commentCount": 1,
+    "votes": 1,
+    "postDate": "2026-10-24T00:37:25.436Z",
+    "lastCommentPostDate": "2026-10-24T01:05:55.196Z"
+  },
+  {
+    "id": 752239,
+    "title": "LoRA adapters on smaller variants (12B / E4B / E2B): confirmed on the scorer’s vLLM 0.19.1?",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/752239",
+    "votes": 1,
+    "postDate": "2026-10-24T03:12:20.575Z",
+    "lastCommentPostDate": "2026-10-24T03:12:20.576Z"
+  },
+  {
+    "id": 752282,
+    "title": "The submission with directory entries fails",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/752282",
+    "votes": 3,
+    "postDate": "2026-10-24T08:09:46.638Z",
+    "lastCommentPostDate": "2026-10-24T08:09:46.640Z"
+  },
+  {
+    "id": 752312,
+    "title": "Upvote if you have no success with LoRA so far, downvote otherwise",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/752312",
+    "commentCount": 2,
+    "votes": -4,
+    "postDate": "2026-10-24T11:33:31.731Z",
+    "lastCommentPostDate": "2026-10-25T01:29:41.350Z"
+  },
+  {
+    "id": 752490,
+    "title": "Scorer sandbox/runtime parity and traceback request for unchanged 31B baseline",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/752490",
+    "votes": 1,
+    "postDate": "2026-10-25T05:02:48.175Z",
+    "lastCommentPostDate": "2026-10-25T05:02:48.176Z"
+  },
+  {
+    "id": 752511,
+    "title": "Practical lessons: keeping a Gemma 4 agent inside time and tool-call budgets (what we changed after a timeout)",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/752511",
+    "commentCount": 1,
+    "votes": 3,
+    "postDate": "2026-10-25T06:54:50.314Z",
+    "lastCommentPostDate": "2026-10-25T06:58:25.353Z"
+  },
+  {
+    "id": 752513,
+    "title": "Rerunning \"Notebook threw exception\" notebooks",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/752513",
+    "votes": 2,
+    "postDate": "2026-10-25T07:02:46.445Z",
+    "lastCommentPostDate": "2026-10-25T07:02:46.446Z"
+  },
+  {
+    "id": 752671,
+    "title": "Check your agent config locally before you submit",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/752671",
+    "votes": 4,
+    "postDate": "2026-10-25T20:53:07.504Z",
+    "lastCommentPostDate": "2026-10-25T20:53:07.503Z"
+  },
+  {
+    "id": 752672,
+    "title": "Local notebook evaluation imports the installed package instead of the snapshot for some repos",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/752672",
+    "votes": 1,
+    "postDate": "2026-10-25T21:14:17.433Z",
+    "lastCommentPostDate": "2026-10-25T21:14:17.433Z"
+  },
+  {
+    "id": 752693,
+    "title": "Interested in teaming up? Please read our public Gemma smoke-test Code first",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/752693",
+    "commentCount": 1,
+    "votes": -3,
+    "postDate": "2026-10-25T23:19:14.807Z",
+    "lastCommentPostDate": "2026-10-26T15:04:10.020Z"
+  },
+  {
+    "id": 752797,
+    "title": "Lora finetuning",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/752797",
+    "commentCount": 2,
+    "votes": 1,
+    "postDate": "2026-10-26T11:01:52.467Z",
+    "lastCommentPostDate": "2026-10-26T16:16:17.240Z"
+  },
+  {
+    "id": 752848,
+    "title": "Why does nobody have a score of over 0.24?",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/752848",
+    "commentCount": 10,
+    "votes": 12,
+    "postDate": "2026-10-26T15:09:24.994Z",
+    "lastCommentPostDate": "2026-10-31T07:11:46.943Z"
+  },
+  {
+    "id": 752875,
+    "title": "RUNNING FOR 21 hr . NOW WHAT IS HAPPENING ? ",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/752875",
+    "commentCount": 2,
+    "votes": 2,
+    "postDate": "2026-10-26T16:33:56.859Z",
+    "lastCommentPostDate": "2026-10-28T11:11:33.276Z"
+  },
+  {
+    "id": 753084,
+    "title": "Submission still running after 24+ hours, is this normal?",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/753084",
+    "commentCount": 5,
+    "votes": 6,
+    "postDate": "2026-10-27T04:21:37.425Z",
+    "lastCommentPostDate": "2026-10-27T19:12:39.910Z"
+  },
+  {
+    "id": 753225,
+    "title": "Compaction summary call ignores the submission's temperature, top_p and top_k",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/753225",
+    "votes": 1,
+    "postDate": "2026-10-27T16:33:15.798Z",
+    "lastCommentPostDate": "2026-10-27T16:33:15.796Z"
+  },
+  {
+    "id": 753277,
+    "title": "Gemma's Copying Bug: A One-Tensor Repair",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/753277",
+    "votes": 4,
+    "postDate": "2026-10-27T19:05:35.541Z",
+    "lastCommentPostDate": "2026-10-27T19:05:35.540Z"
+  },
+  {
+    "id": 753388,
+    "title": "Anyone Have Success Loading LoRAs onto Gemma E4B?",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/753388",
+    "votes": 1,
+    "postDate": "2026-10-28T01:39:03.447Z",
+    "lastCommentPostDate": "2026-10-28T01:39:03.446Z"
+  },
+  {
+    "id": 753389,
+    "title": "Looking for a big-box teammate — Gemma 4 Developer Agent",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/753389",
+    "votes": -3,
+    "postDate": "2026-10-28T01:39:36.890Z",
+    "lastCommentPostDate": "2026-10-28T01:39:36.890Z"
+  },
+  {
+    "id": 753488,
+    "title": "want to fine tune the gemma 4 31B model but need computing no worrires ",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/753488",
+    "votes": -3,
+    "postDate": "2026-10-28T08:59:10.398Z",
+    "lastCommentPostDate": "2026-10-28T08:59:10.400Z"
+  },
+  {
+    "id": 753499,
+    "title": "Test-set problem statements: issue text or PR description?",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/753499",
+    "votes": 1,
+    "postDate": "2026-10-28T10:54:12.237Z",
+    "lastCommentPostDate": "2026-10-28T10:54:12.236Z"
+  },
+  {
+    "id": 753521,
+    "title": "Scorer's vLLM 0.19.1 drops Gemma 4 tool calls emitted before the thought channel closes (MRE)",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/753521",
+    "votes": -2,
+    "postDate": "2026-10-28T12:38:01.418Z",
+    "lastCommentPostDate": "2026-10-28T12:38:01.416Z"
+  },
+  {
+    "id": 753524,
+    "title": "How noisy is the public score? 58 tasks, 1 task = 0.017 (simulation + leaderboard stats)",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/753524",
+    "commentCount": 2,
+    "votes": 6,
+    "postDate": "2026-10-28T12:48:48.691Z",
+    "lastCommentPostDate": "2026-10-29T18:01:17.030Z"
+  },
+  {
+    "id": 753613,
+    "title": "This Competition stinks",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/753613",
+    "commentCount": 1,
+    "votes": -2,
+    "postDate": "2026-10-28T18:58:37.297Z",
+    "lastCommentPostDate": "2026-10-29T11:46:49.290Z"
+  },
+  {
+    "id": 753624,
+    "title": "Graph and embedding generation pipeline ",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/753624",
+    "votes": 1,
+    "postDate": "2026-10-28T19:18:06.705Z",
+    "lastCommentPostDate": "2026-10-28T19:18:06.706Z"
+  },
+  {
+    "id": 753793,
+    "title": "Is LoRA really helpful?",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/753793",
+    "commentCount": 8,
+    "votes": 6,
+    "postDate": "2026-10-29T10:16:52.407Z",
+    "lastCommentPostDate": "2026-10-30T06:15:54.863Z"
+  },
+  {
+    "id": 753973,
+    "title": "[BUG REPORT] tool parser can loop forever on an array tool argument, freezing the inference server for the rest of the run",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/753973",
+    "commentCount": 5,
+    "votes": 9,
+    "postDate": "2026-10-29T23:20:44.660Z",
+    "lastCommentPostDate": "2026-11-09T01:17:28.956Z"
+  },
+  {
+    "id": 754000,
+    "title": "Stuck Submission",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/754000",
+    "votes": 3,
+    "postDate": "2026-10-30T01:06:05.673Z",
+    "lastCommentPostDate": "2026-10-30T01:06:05.673Z"
+  },
+  {
+    "id": 754023,
+    "title": " stuck in 'Notebook Running' ",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/754023",
+    "commentCount": 4,
+    "votes": 2,
+    "postDate": "2026-10-30T03:33:42.188Z",
+    "lastCommentPostDate": "2026-11-01T20:22:53.660Z"
+  },
+  {
+    "id": 754294,
+    "title": "small model experiments",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/754294",
+    "votes": 4,
+    "postDate": "2026-10-30T22:21:49.611Z",
+    "lastCommentPostDate": "2026-10-30T22:21:49.610Z"
+  },
+  {
+    "id": 754295,
+    "title": "Will private leaderboard evaluation use multiple runs to reduce variance?",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/754295",
+    "commentCount": 3,
+    "votes": 13,
+    "postDate": "2026-10-30T22:26:07.766Z",
+    "lastCommentPostDate": "2026-11-02T09:38:11.563Z"
+  },
+  {
+    "id": 754586,
+    "title": "Which public tasks cannot pass in the scorer's sandbox? Four questions about the grading image",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/754586",
+    "votes": -2,
+    "postDate": "2026-10-31T16:42:10.674Z",
+    "lastCommentPostDate": "2026-10-31T16:42:10.673Z"
+  },
+  {
+    "id": 754594,
+    "title": "Clarification: Are model adaptation methods other than LoRA allowed?",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/754594",
+    "votes": 1,
+    "postDate": "2026-10-31T17:18:14.274Z",
+    "lastCommentPostDate": "2026-10-31T17:18:14.273Z"
+  },
+  {
+    "id": 754636,
+    "title": "Request to Hosts: Fix Harness Continuation Nudge, Context Duplication & Compaction Bugs Breaking complex agent orchestrations",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/754636",
+    "commentCount": 3,
+    "votes": -1,
+    "postDate": "2026-10-31T23:17:43.946Z",
+    "lastCommentPostDate": "2026-11-01T12:17:31.110Z"
+  },
+  {
+    "id": 754783,
+    "title": "in EventsCompactionConfig: LlmEventSummarizer drops all tool calls and tool responses",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/754783",
+    "commentCount": 1,
+    "votes": 5,
+    "postDate": "2026-11-01T16:35:44.710Z",
+    "lastCommentPostDate": "2026-11-07T02:27:25.476Z"
+  },
+  {
+    "id": 754811,
+    "title": "anybody crossed 0.2 threshold",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/754811",
+    "commentCount": 1,
+    "votes": 2,
+    "postDate": "2026-11-01T19:24:13.556Z",
+    "lastCommentPostDate": "2026-11-02T04:40:58.796Z"
+  },
+  {
+    "id": 754845,
+    "title": "Submission pending for 29+ hours",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/754845",
+    "commentCount": 1,
+    "votes": 1,
+    "postDate": "2026-11-02T01:13:13.730Z",
+    "lastCommentPostDate": "2026-11-02T18:20:03.720Z"
+  },
+  {
+    "id": 755066,
+    "title": "Stage 1 of wrapper engineering: settings, budgets and lessons",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/755066",
+    "votes": 1,
+    "postDate": "2026-11-02T18:35:12.747Z",
+    "lastCommentPostDate": "2026-11-02T18:35:12.746Z"
+  },
+  {
+    "id": 755172,
+    "title": "Public code of my entry: gemma4-swe-agent (Apache 2.0)",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/755172",
+    "votes": 1,
+    "postDate": "2026-11-02T22:58:59.488Z",
+    "lastCommentPostDate": "2026-11-02T22:58:59.490Z"
+  },
+  {
+    "id": 755183,
+    "title": "Why not cap submissions to once in two days",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/755183",
+    "postDate": "2026-11-02T23:33:04.659Z",
+    "lastCommentPostDate": "2026-11-02T23:33:04.660Z"
+  },
+  {
+    "id": 755289,
+    "title": "Fine tuning with Lora is the only way??!",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/755289",
+    "votes": 3,
+    "postDate": "2026-11-03T05:49:33.664Z",
+    "lastCommentPostDate": "2026-11-03T05:49:33.663Z"
+  },
+  {
+    "id": 755291,
+    "title": "Where 76% of a 300-second agent budget actually goes (4 trace audits)",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/755291",
+    "commentCount": 1,
+    "votes": 2,
+    "postDate": "2026-11-03T06:01:19.523Z",
+    "lastCommentPostDate": "2026-11-03T14:04:50.006Z"
+  },
+  {
+    "id": 755318,
+    "title": "Why has my notebook been submitting for more than a day. ",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/755318",
+    "commentCount": 2,
+    "votes": -1,
+    "postDate": "2026-11-03T08:01:12.780Z",
+    "lastCommentPostDate": "2026-11-03T12:48:58.696Z"
+  },
+  {
+    "id": 755391,
+    "title": "Important dataset inquiry for better model alignment",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/755391",
+    "votes": 1,
+    "postDate": "2026-11-03T13:52:03.203Z",
+    "lastCommentPostDate": "2026-11-03T13:52:03.203Z"
+  },
+  {
+    "id": 755527,
+    "title": "The queue time should improve once the ARC-2 backlogs are cleared",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/755527",
+    "commentCount": 2,
+    "votes": 2,
+    "postDate": "2026-11-03T21:14:58.652Z",
+    "lastCommentPostDate": "2026-11-04T20:05:06.123Z"
+  },
+  {
+    "id": 755542,
+    "title": "Sending public tasks to a hosted model provider: how should the Competition Data rule be read?",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/755542",
+    "commentCount": 1,
+    "votes": 2,
+    "postDate": "2026-11-03T21:46:28.962Z",
+    "lastCommentPostDate": "2026-11-04T09:20:34.756Z"
+  },
+  {
+    "id": 755554,
+    "title": "[fastapi_14186] Task unresolvable: required test skipped due to @needs_pydanticv1 and Pydantic v2 setup",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/755554",
+    "votes": 1,
+    "postDate": "2026-11-03T22:28:16.773Z",
+    "lastCommentPostDate": "2026-11-03T22:28:16.773Z"
+  },
+  {
+    "id": 755611,
+    "title": "Are the reported LoRA issues fixed? I don't see any updates.",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/755611",
+    "votes": 3,
+    "postDate": "2026-11-04T03:54:25.650Z",
+    "lastCommentPostDate": "2026-11-04T03:54:25.650Z"
+  },
+  {
+    "id": 755677,
+    "title": "Scoring zero when using LoRA adapters",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/755677",
+    "commentCount": 10,
+    "votes": 6,
+    "postDate": "2026-11-04T08:14:01.595Z",
+    "lastCommentPostDate": "2026-11-10T11:45:22.590Z"
+  },
+  {
+    "id": 756044,
+    "title": "Stuck pending / Notebook Timeout on g4da-submit-v2 — no Public Score, cannot resubmit",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/756044",
+    "votes": 1,
+    "postDate": "2026-11-05T07:01:54.989Z",
+    "lastCommentPostDate": "2026-11-05T07:01:54.990Z"
+  },
+  {
+    "id": 756051,
+    "title": "Tool-call serialization issue: edit_file repeatedly emitted without old_string",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/756051",
+    "votes": 1,
+    "postDate": "2026-11-05T07:46:05.576Z",
+    "lastCommentPostDate": "2026-11-05T07:46:05.576Z"
+  },
+  {
+    "id": 756315,
+    "title": "Community resource: pytest-verified context-selection harness + gemma4-locbench-v1 (probe set)",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/756315",
+    "votes": 1,
+    "postDate": "2026-11-05T23:34:24.716Z",
+    "lastCommentPostDate": "2026-11-05T23:34:24.716Z"
+  },
+  {
+    "id": 756336,
+    "title": "swegemma, which is built on Google’s ADK",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/756336",
+    "votes": -1,
+    "postDate": "2026-11-06T00:40:01.183Z",
+    "lastCommentPostDate": "2026-11-06T00:40:01.183Z"
+  },
+  {
+    "id": 756400,
+    "title": "Audit: 61 of 129 public tasks can't tell agents apart (+ open configs and data)",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/756400",
+    "votes": 2,
+    "postDate": "2026-11-06T05:49:10.670Z",
+    "lastCommentPostDate": "2026-11-06T05:49:10.670Z"
+  },
+  {
+    "id": 756433,
+    "title": "Public code: configs, trajectories and analysis scripts for a Gemma 4 E2B agent failure study",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/756433",
+    "votes": 3,
+    "postDate": "2026-11-06T08:38:44.229Z",
+    "lastCommentPostDate": "2026-11-06T08:38:44.230Z"
+  },
+  {
+    "id": 756438,
+    "title": "How you guys considering time allocations",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/756438",
+    "commentCount": 1,
+    "votes": 4,
+    "postDate": "2026-11-06T09:14:24.472Z",
+    "lastCommentPostDate": "2026-11-06T18:33:50.926Z"
+  },
+  {
+    "id": 756461,
+    "title": "Gold patches fail",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/756461",
+    "commentCount": 1,
+    "votes": 1,
+    "postDate": "2026-11-06T11:59:07.349Z",
+    "lastCommentPostDate": "2026-11-06T18:34:51.733Z"
+  },
+  {
+    "id": 756587,
+    "title": "Local evals: 27 public fastapi tasks can never pass in the sandbox",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/756587",
+    "votes": 1,
+    "postDate": "2026-11-06T19:47:57.887Z",
+    "lastCommentPostDate": "2026-11-06T19:47:57.886Z"
+  },
+  {
+    "id": 756607,
+    "title": "Team up: root cause of the edit_file old_string loss (+1-line fix) and a 286-task eval set — our GPU died, looking to merge before 11/25",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/756607",
+    "commentCount": 2,
+    "votes": -1,
+    "postDate": "2026-11-06T21:12:24.548Z",
+    "lastCommentPostDate": "2026-11-08T16:02:30.566Z"
+  },
+  {
+    "id": 756622,
+    "title": "How to get started with the solution development of this hackathon problem",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/756622",
+    "commentCount": 1,
+    "votes": 1,
+    "postDate": "2026-11-06T22:20:40.315Z",
+    "lastCommentPostDate": "2026-11-07T02:34:48.840Z"
+  },
+  {
+    "id": 756693,
+    "title": "Team merger: which score does the merged Team carry?",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/756693",
+    "votes": -2,
+    "postDate": "2026-11-07T06:53:07.933Z",
+    "lastCommentPostDate": "2026-11-07T06:53:07.933Z"
+  },
+  {
+    "id": 756792,
+    "title": "Are hand-constructed LoRA adapters acceptable (weight edit from activation analysis, not gradient descent)?",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/756792",
+    "commentCount": 3,
+    "votes": 4,
+    "postDate": "2026-11-07T16:17:29.205Z",
+    "lastCommentPostDate": "2026-11-10T03:01:21.146Z"
+  },
+  {
+    "id": 756963,
+    "title": "Question regarding timelimits ",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/756963",
+    "votes": 1,
+    "postDate": "2026-11-08T09:49:40.823Z",
+    "lastCommentPostDate": "2026-11-08T09:49:40.823Z"
+  },
+  {
+    "id": 757149,
+    "title": "Will agents get the contents of issue links and screenshots during offline evaluation?",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/757149",
+    "commentCount": 2,
+    "votes": 2,
+    "postDate": "2026-11-09T04:12:47.575Z",
+    "lastCommentPostDate": "2026-11-09T12:54:08.880Z"
+  },
+  {
+    "id": 757223,
+    "title": "Are LLM chat tools allowed for annotating our own agent trajectories?",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/757223",
+    "votes": 1,
+    "postDate": "2026-11-09T08:42:20.670Z",
+    "lastCommentPostDate": "2026-11-09T08:42:20.670Z"
+  },
+  {
+    "id": 757244,
+    "title": "Clarification: Small Model Prize deadline",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/757244",
+    "commentCount": 2,
+    "votes": 2,
+    "postDate": "2026-11-09T10:09:34.995Z",
+    "lastCommentPostDate": "2026-11-09T17:19:17.490Z"
+  },
+  {
+    "id": 757322,
+    "title": "Kernel Stopped working while running Evaluation then failure to submit to competition then failed to authorize session",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/757322",
+    "votes": 2,
+    "postDate": "2026-11-09T15:08:42.094Z",
+    "lastCommentPostDate": "2026-11-09T15:08:42.093Z"
+  },
+  {
+    "id": 757564,
+    "title": "Is in-sandbox testing (enable_sandbox_testing) on during scoring?",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/757564",
+    "votes": 1,
+    "postDate": "2026-11-10T01:38:19.446Z",
+    "lastCommentPostDate": "2026-11-10T01:38:19.446Z"
+  },
+  {
+    "id": 757588,
+    "title": "I reran a public 0.24 bundle unchanged and got 0.17 (data and short paper)",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/757588",
+    "commentCount": 4,
+    "votes": 6,
+    "postDate": "2026-11-10T04:14:30.982Z",
+    "lastCommentPostDate": "2026-11-12T21:11:11.876Z"
+  },
+  {
+    "id": 757626,
+    "title": "Probing the public/private split to reallocate time",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/757626",
+    "commentCount": 6,
+    "votes": 4,
+    "postDate": "2026-11-10T06:23:04.571Z",
+    "lastCommentPostDate": "2026-11-10T16:28:15.090Z"
+  },
+  {
+    "id": 757661,
+    "title": "Question about the scoring environment for the reference patches",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/757661",
+    "commentCount": 1,
+    "postDate": "2026-11-10T09:53:23.120Z",
+    "lastCommentPostDate": "2026-11-10T10:10:26.086Z"
+  },
+  {
+    "id": 757782,
+    "title": "Exact wheelhouse and L4×4 runtime metadata for the Gemma 4 Developer Agent competition",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/757782",
+    "votes": -3,
+    "postDate": "2026-11-10T19:00:39.182Z",
+    "lastCommentPostDate": "2026-11-10T19:00:39.183Z"
+  },
+  {
+    "id": 757783,
+    "title": "Rules clarification — Using competition training examples on DeepInfra and RunPod (§4.b)",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/757783",
+    "votes": -3,
+    "postDate": "2026-11-10T19:03:54.264Z",
+    "lastCommentPostDate": "2026-11-10T19:03:54.263Z"
+  },
+  {
+    "id": 757893,
+    "title": "To the organizers: 5 concrete scorer fixes, plus an audited task list",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/757893",
+    "postDate": "2026-11-11T05:07:02.779Z",
+    "lastCommentPostDate": "2026-11-11T05:07:02.780Z"
+  },
+  {
+    "id": 757993,
+    "title": "Kaggle notebook runtime issue",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/757993",
+    "commentCount": 4,
+    "votes": 9,
+    "postDate": "2026-11-11T10:59:53.321Z",
+    "lastCommentPostDate": "2026-11-12T07:45:49.046Z"
+  },
+  {
+    "id": 758218,
+    "title": "How many of the 129 tasks are solved by the agentless 0.22 scorer?",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/758218",
+    "votes": 3,
+    "postDate": "2026-11-11T22:56:20.780Z",
+    "lastCommentPostDate": "2026-11-11T22:56:20.780Z"
+  },
+  {
+    "id": 758289,
+    "title": "Does the scorer serve with the vLLM / swegemma / adk-submission versions from the wheelhouse dataset?",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/758289",
+    "votes": 1,
+    "postDate": "2026-11-12T04:42:30.643Z",
+    "lastCommentPostDate": "2026-11-12T04:42:30.643Z"
+  },
+  {
+    "id": 758547,
+    "title": "Skill-only bundle scores 0.00 on the leaderboard but resolves tasks in the harness's Docker mode locally. Do skill scripts run on the scorer?",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/758547",
+    "commentCount": 1,
+    "votes": 1,
+    "postDate": "2026-11-12T14:58:15.757Z",
+    "lastCommentPostDate": "2026-11-12T19:38:00.540Z"
+  },
+  {
+    "id": 758599,
+    "title": "Submission stuck in \"Notebook Running\" for 3 days, blocking all new submissions (ID 58169362)",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/758599",
+    "commentCount": 1,
+    "votes": 3,
+    "postDate": "2026-11-12T16:29:40.346Z",
+    "lastCommentPostDate": "2026-11-13T10:01:43.153Z"
+  },
+  {
+    "id": 758729,
+    "title": "Public repo with our agent configs and run data",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/758729",
+    "votes": 1,
+    "postDate": "2026-11-12T19:33:29.566Z",
+    "lastCommentPostDate": "2026-11-12T19:33:29.566Z"
+  },
+  {
+    "id": 758817,
+    "title": "Open toolkit for measuring noise in your agent runs",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/758817",
+    "commentCount": 3,
+    "votes": 3,
+    "postDate": "2026-11-12T21:44:35.182Z",
+    "lastCommentPostDate": "2026-11-13T19:02:57.736Z"
+  },
+  {
+    "id": 758821,
+    "title": "Open code and data: agent configs, weight-editing library and held-out task sets (Gemma 4 E4B)",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/758821",
+    "votes": 3,
+    "postDate": "2026-11-12T21:51:09.352Z",
+    "lastCommentPostDate": "2026-11-12T21:51:09.353Z"
+  },
+  {
+    "id": 758854,
+    "title": "Harness pitfalls: no async functions in the code graph; bad skill names score 0.00",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/758854",
+    "votes": 1,
+    "postDate": "2026-11-12T22:54:42.508Z",
+    "lastCommentPostDate": "2026-11-12T22:54:42.510Z"
+  },
+  {
+    "id": 758953,
+    "title": "Are only November 9 submissions stuck in the queue",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/758953",
+    "commentCount": 3,
+    "votes": 5,
+    "postDate": "2026-11-13T03:30:37.297Z",
+    "lastCommentPostDate": "2026-11-14T02:09:58.013Z"
+  },
+  {
+    "id": 758954,
+    "title": "Scorer minutes: a toolkit to convert time caps between GPUs and measure run to run noise",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/758954",
+    "votes": 1,
+    "postDate": "2026-11-13T03:32:57.604Z",
+    "lastCommentPostDate": "2026-11-13T03:32:57.603Z"
+  },
+  {
+    "id": 758968,
+    "title": "LoRA habit adapters changed the agent's behaviour offline but not the live score: three mechanisms",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/758968",
+    "commentCount": 4,
+    "postDate": "2026-11-13T05:51:18.276Z",
+    "lastCommentPostDate": "2026-11-13T14:50:50.073Z"
+  },
+  {
+    "id": 758969,
+    "title": "Three lessons from 22 submissions: a zip bug, LB noise, and E4B quitting early",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/758969",
+    "votes": 2,
+    "postDate": "2026-11-13T05:54:42.702Z",
+    "lastCommentPostDate": "2026-11-13T05:54:42.703Z"
+  },
+  {
+    "id": 758972,
+    "title": "Eval in kernel is 3x slower than API, vLLM Config to optimise speed",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/758972",
+    "commentCount": 2,
+    "votes": 1,
+    "postDate": "2026-11-13T05:56:05.172Z",
+    "lastCommentPostDate": "2026-11-14T00:35:21.286Z"
+  },
+  {
+    "id": 759154,
+    "title": "Testing configs offline on the 129 training tasks: my harness and results",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/759154",
+    "postDate": "2026-11-14T01:00:56.280Z",
+    "lastCommentPostDate": "2026-11-14T01:00:56.280Z"
+  },
+  {
+    "id": 759162,
+    "title": "Submission stuck in PENDING for 5 days — please help unblock (Ref: 58167516)",
+    "topicUrl": "/competitions/gemma-4-developer-agent/discussion/759162",
+    "commentCount": 3,
+    "votes": 6,
+    "postDate": "2026-11-14T03:41:06.857Z",
+    "lastCommentPostDate": "2026-11-14T06:09:16.583Z"
   }
 ]

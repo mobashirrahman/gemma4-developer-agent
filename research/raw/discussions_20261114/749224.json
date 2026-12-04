@@ -1,0 +1,24 @@
+{
+  "topic": {
+    "id": 749224,
+    "title": "Does hosted ZIP scoring use our weekly GPU quota?",
+    "url": "/competitions/gemma-4-developer-agent/discussion/749224",
+    "postDate": "2026-10-14T11:30:31.677634900Z",
+    "authorName": "Auric Lee",
+    "authorUrl": "https://www.kaggle.com/auriclee",
+    "commentCount": 1,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Hi, I'm trying to budget experiments and wanted to check one point.</p>\n<p>If I upload <code>submission.zip</code> directly, without running a GPU notebook, does the competition's hosted agent evaluation count against my personal weekly Kaggle GPU quota?</p>\n<p>The overview says L4x4 notebooks use quota at 2x, and each submission has a 12-hour agent budget. I couldn't find whether those are separate budgets. Could the organizers confirm how direct ZIP submissions are charged, including setup and patch validation?</p>\n<p>Thanks!</p>"
+  },
+  "comments": [
+    {
+      "id": 3538511,
+      "authorName": "Ankith Savio",
+      "postDate": "2026-10-14T11:34:31.790Z",
+      "content": "<p>Submissions dont use your personal quota</p>",
+      "votes": 2
+    }
+  ],
+  "next_page_token": ""
+}

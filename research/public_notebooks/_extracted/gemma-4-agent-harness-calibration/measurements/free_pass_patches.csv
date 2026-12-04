@@ -1,0 +1,161 @@
+run,task,e_old_class,outcome,resolved,agent_patch_bytes,patch_file_bytes,patch_empty,edit_file_calls,write_file_calls,run_command_calls,submit_patch_calls,tool_calls,files_patched,files_patched_in_gold,files_patched_outside_gold,files_patched_outside_gold_non_test,gold_files
+v3_31b_old_c_r1,fastapi_15661,discriminating,wrong fix,0,1777,1777,0,0,3,16,2,25,1,1,0,0,1
+v3_31b_old_c_r1,fastapi_15588,discriminating,wrong fix,0,1595,1595,0,5,1,19,1,34,1,1,0,0,1
+v3_31b_old_c_r1,fastapi_15589,discriminating,resolved,1,602,602,0,1,1,13,1,22,1,1,0,0,1
+v3_31b_old_c_r1,fastapi_15280,discriminating,wrong fix,0,1209,1209,0,4,1,15,1,44,2,1,1,1,2
+v3_31b_old_c_r1,fastapi_15023,discriminating,timeout,0,0,0,1,0,1,25,0,40,0,0,0,0,1
+v3_31b_old_c_r1,requests_7315,free_pass,resolved,1,522,522,0,2,4,9,3,20,1,1,0,0,1
+v3_31b_old_c_r1,rich_4076,free_pass,resolved,1,393,393,0,1,0,32,0,45,1,0,1,1,1
+v3_31b_old_c_r1,rich_4075,free_pass,resolved,1,247,247,0,0,0,25,0,50,1,0,1,1,1
+v3_31b_old_c_r1,fastapi_14794,gold_fails,wrong fix,0,791,791,0,3,0,13,1,19,1,1,0,0,1
+v3_31b_old_c_r1,fastapi_14492,gold_fails,wrong fix,0,391,391,0,1,0,6,1,10,1,1,0,0,1
+v3_31b_old_c_r1,fastapi_12942,gold_fails,wrong fix,0,1325,1325,0,1,4,12,2,27,1,0,1,1,1
+v3_31b_old_c_r1,fastapi_14512,gold_fails,timeout,0,2023,2023,0,1,4,9,1,26,2,0,2,2,1
+v3_31b_old_c_r1,fastapi_14487,gold_fails,wrong fix,0,5530,5530,0,8,0,21,1,40,8,1,7,7,1
+v3_31b_old_c_r1,fastapi_14485,gold_fails,wrong fix,0,712,712,0,1,7,26,2,46,1,1,0,0,1
+v3_31b_old_c_r1,fastapi_14306,gold_fails,timeout,0,4610,4610,0,4,0,11,0,42,2,2,0,0,2
+v3_31b_old_c_r1,fastapi_14448,gold_fails,timeout,0,3231,3231,0,1,2,15,0,25,1,1,0,0,2
+v3_31b_old_c_r1,fastapi_14455,gold_fails,timeout,0,1367,1367,0,1,1,16,0,27,1,1,0,0,1
+v3_31b_old_c_r1,fastapi_9753,gold_fails,wrong fix,0,862,862,0,2,2,9,1,20,1,1,0,0,1
+v3_31b_old_c_r1,fastapi_5077,gold_fails,wrong fix,0,1149,1149,0,2,1,4,1,12,1,1,0,0,1
+v3_31b_old_c_r1,fastapi_14301,gold_fails,wrong fix,0,618,618,0,1,1,9,1,17,1,1,0,0,1
+v3_31b_old_c_r1,fastapi_14262,gold_fails,timeout,0,6910,6910,0,8,0,14,0,49,3,3,0,0,10
+v3_31b_old_c_r1,fastapi_14266,gold_fails,timeout,0,0,0,1,0,0,26,0,58,0,0,0,0,1
+v3_31b_old_c_r1,fastapi_14246,gold_fails,wrong fix,0,1134,1134,0,1,0,18,1,37,1,1,0,0,1
+v3_31b_old_c_r1,fastapi_9425,gold_fails,timeout,0,533,533,0,0,3,24,0,41,1,0,1,1,1
+v3_31b_old_c_r1,rich_3718,free_pass,resolved,1,1918,1918,0,33,3,3,2,47,2,1,1,1,1
+v3_31b_old_c_r1,rich_3935,free_pass,resolved,1,3467,3467,0,5,3,7,2,24,3,0,3,3,1
+v3_31b_old_c_r1,rich_3905,free_pass,resolved,1,627,627,0,1,1,4,1,10,1,1,0,0,1
+v3_31b_old_c_r1,requests_6644,gold_fails,wrong fix,0,724,724,0,2,1,10,1,21,1,0,1,1,1
+v3_31b_old_c_r1,rich_3777,gold_fails,wrong fix,0,976,976,0,1,1,24,1,42,1,1,0,0,2
+v3_31b_old_c_r1,rich_3518,free_pass,resolved,1,529,529,0,1,1,8,1,23,1,1,0,0,1
+v3_31b_old_c_r1,rich_3521,free_pass,timeout,0,0,0,1,0,0,22,0,28,0,0,0,0,1
+v3_31b_old_c_r1,rich_3506,free_pass,timeout,0,0,0,1,0,0,17,0,22,0,0,0,0,1
+v3_31b_old_c_r1,rich_3480,free_pass,resolved,1,288,288,0,16,3,5,0,30,1,0,1,1,1
+v3_31b_old_c_r1,rich_3454,free_pass,resolved,1,656,656,0,9,0,12,49,80,1,1,0,0,1
+v3_31b_old_c_r1,rich_3470,gold_fails,timeout,0,0,0,1,0,2,30,0,57,0,0,0,0,1
+v3_31b_old_c_r1,rich_3052,free_pass,resolved,1,3401,3401,0,4,0,1,1,8,1,1,0,0,1
+v3_31b_old_c_r1,rich_3278,gold_fails,timeout,0,321,321,0,1,0,8,0,12,1,1,0,0,1
+v3_31b_old_c_r1,rich_2943,free_pass,resolved,1,400,400,0,1,1,6,1,16,1,1,0,0,1
+v3_31b_old_c_r1,rich_3105,gold_fails,timeout,0,0,0,1,0,0,38,0,42,0,0,0,0,1
+v3_31b_old_c_r1,rich_3067,free_pass,resolved,1,655,655,0,3,2,9,1,16,1,1,0,0,1
+v4_31b_old_c_r1,fastapi_15661,discriminating,wrong fix,0,1119,1119,0,0,3,8,1,22,1,0,1,1,1
+v4_31b_old_c_r1,fastapi_15588,discriminating,wrong fix,0,1187,1187,0,13,1,7,1,26,1,1,0,0,1
+v4_31b_old_c_r1,fastapi_15589,discriminating,timeout,0,3606,3606,0,2,7,13,0,30,2,0,2,2,1
+v4_31b_old_c_r1,fastapi_15280,discriminating,timeout,0,1289,1289,0,4,4,22,0,51,2,0,2,2,2
+v4_31b_old_c_r1,fastapi_15023,discriminating,wrong fix,0,528,528,0,0,3,16,1,34,1,0,1,1,1
+v4_31b_old_c_r1,requests_7315,free_pass,resolved,1,1588,1588,0,11,4,19,0,42,2,1,1,1,1
+v4_31b_old_c_r1,rich_4076,free_pass,resolved,1,1167,1167,0,5,5,35,3,61,2,0,2,2,1
+v4_31b_old_c_r1,rich_4075,free_pass,resolved,1,2343,2343,0,6,6,12,0,52,3,1,2,2,1
+v4_31b_old_c_r1,fastapi_14794,gold_fails,timeout,0,1117,1117,0,21,3,7,0,45,1,0,1,1,1
+v4_31b_old_c_r1,fastapi_14492,gold_fails,wrong fix,0,391,391,0,1,0,8,1,12,1,1,0,0,1
+v4_31b_old_c_r1,fastapi_12942,gold_fails,timeout,0,1901,1901,0,13,3,20,0,43,2,0,2,2,1
+v4_31b_old_c_r1,fastapi_14512,gold_fails,timeout,0,1950,1950,0,0,5,25,0,48,2,0,2,2,1
+v4_31b_old_c_r1,fastapi_14487,gold_fails,timeout,0,5485,5485,0,6,2,17,0,41,7,0,7,7,1
+v4_31b_old_c_r1,fastapi_14485,gold_fails,timeout,0,611,611,0,1,5,24,2,47,1,1,0,0,1
+v4_31b_old_c_r1,fastapi_14306,gold_fails,wrong fix,0,5224,5224,0,10,0,14,1,62,2,2,0,0,2
+v4_31b_old_c_r1,fastapi_14448,gold_fails,timeout,0,2208,2208,0,0,3,14,0,25,1,0,1,1,2
+v4_31b_old_c_r1,fastapi_14455,gold_fails,timeout,0,3329,3329,0,7,5,17,0,44,3,1,2,2,1
+v4_31b_old_c_r1,fastapi_9753,gold_fails,wrong fix,0,1476,1476,0,2,6,19,2,31,1,0,1,1,1
+v4_31b_old_c_r1,fastapi_5077,gold_fails,timeout,0,3734,3734,0,3,12,16,1,43,5,1,4,4,1
+v4_31b_old_c_r1,fastapi_14301,gold_fails,timeout,0,1272,1272,0,0,6,18,0,39,1,0,1,1,1
+v4_31b_old_c_r1,fastapi_14262,gold_fails,timeout,0,816,816,0,3,0,24,0,52,2,2,0,0,10
+v4_31b_old_c_r1,fastapi_14266,gold_fails,timeout,0,0,0,1,0,0,20,0,60,0,0,0,0,1
+v4_31b_old_c_r1,fastapi_14246,gold_fails,timeout,0,2396,2396,0,0,5,30,0,52,2,0,2,2,1
+v4_31b_old_c_r1,fastapi_9425,gold_fails,wrong fix,0,588,588,0,1,7,28,3,50,1,1,0,0,1
+v4_31b_old_c_r1,rich_3718,free_pass,resolved,1,767,767,0,2,3,10,2,20,1,1,0,0,1
+v4_31b_old_c_r1,rich_3935,free_pass,resolved,1,1656,1656,0,3,2,22,1,33,2,0,2,2,1
+v4_31b_old_c_r1,rich_3905,free_pass,resolved,1,627,627,0,1,2,9,2,18,1,1,0,0,1
+v4_31b_old_c_r1,requests_6644,gold_fails,wrong fix,0,1459,1459,0,1,6,17,1,40,3,0,3,3,1
+v4_31b_old_c_r1,rich_3777,gold_fails,timeout,0,2364,2364,0,2,12,11,0,39,2,1,1,1,2
+v4_31b_old_c_r1,rich_3518,free_pass,resolved,1,529,529,0,1,2,13,2,26,1,1,0,0,1
+v4_31b_old_c_r1,rich_3521,free_pass,timeout,0,0,0,1,0,1,17,0,25,0,0,0,0,1
+v4_31b_old_c_r1,rich_3506,free_pass,resolved,1,544,550,0,0,3,19,0,29,1,0,1,1,1
+v4_31b_old_c_r1,rich_3480,free_pass,resolved,1,254,254,0,52,3,3,0,62,1,0,1,1,1
+v4_31b_old_c_r1,rich_3454,free_pass,resolved,1,1782,1782,0,3,2,9,1,17,2,1,1,1,1
+v4_31b_old_c_r1,rich_3470,gold_fails,timeout,0,2642,2642,0,2,7,18,0,47,4,0,4,4,1
+v4_31b_old_c_r1,rich_3052,free_pass,resolved,1,4693,4693,0,9,3,5,1,21,2,1,1,1,1
+v4_31b_old_c_r1,rich_3278,gold_fails,timeout,0,0,0,1,0,0,21,0,32,0,0,0,0,1
+v4_31b_old_c_r1,rich_2943,free_pass,resolved,1,400,400,0,1,2,10,1,23,1,1,0,0,1
+v4_31b_old_c_r1,rich_3105,gold_fails,timeout,0,0,0,1,0,0,34,0,37,0,0,0,0,1
+v4_31b_old_c_r1,rich_3067,free_pass,resolved,1,655,655,0,3,5,15,2,28,1,1,0,0,1
+v3_12b_old_c_r1,fastapi_15661,discriminating,tool budget,0,0,0,1,0,0,30,0,60,0,0,0,0,1
+v3_12b_old_c_r1,fastapi_15588,discriminating,timeout,0,712,712,0,3,0,4,0,15,1,1,0,0,1
+v3_12b_old_c_r1,fastapi_15589,discriminating,timeout,0,0,0,1,0,0,27,0,53,0,0,0,0,1
+v3_12b_old_c_r1,fastapi_15280,discriminating,no patch,0,0,0,1,0,0,17,1,61,0,0,0,0,2
+v3_12b_old_c_r1,fastapi_15023,discriminating,timeout,0,6825,6831,0,18,0,21,2,56,3,0,3,3,1
+v3_12b_old_c_r1,requests_7315,free_pass,resolved,1,0,0,1,5,2,31,1,61,0,0,0,0,1
+v3_12b_old_c_r1,rich_4076,free_pass,resolved,1,729,729,0,3,0,27,4,55,1,0,1,1,1
+v3_12b_old_c_r1,rich_4075,free_pass,timeout,0,0,0,1,0,0,39,0,51,0,0,0,0,1
+v3_12b_old_c_r1,fastapi_14794,gold_fails,wrong fix,0,485,485,0,2,1,12,1,32,1,1,0,0,1
+v3_12b_old_c_r1,fastapi_14492,gold_fails,wrong fix,0,391,391,0,2,0,26,40,80,1,1,0,0,1
+v3_12b_old_c_r1,fastapi_12942,gold_fails,tool budget,0,0,0,1,0,0,39,0,62,0,0,0,0,1
+v3_12b_old_c_r1,fastapi_14512,gold_fails,timeout,0,568,568,0,12,0,6,0,52,1,0,1,1,1
+v3_12b_old_c_r1,fastapi_14487,gold_fails,no patch,0,0,0,1,0,0,50,1,62,0,0,0,0,1
+v3_12b_old_c_r1,fastapi_14485,gold_fails,timeout,0,0,0,1,0,0,31,0,48,0,0,0,0,1
+v3_12b_old_c_r1,fastapi_14306,gold_fails,tool budget,0,3110,3110,0,3,0,24,0,61,2,2,0,0,2
+v3_12b_old_c_r1,fastapi_14448,gold_fails,timeout,0,823,823,0,5,1,26,1,43,1,1,0,0,2
+v3_12b_old_c_r1,fastapi_14455,gold_fails,timeout,0,4620,4620,0,5,1,30,0,59,2,1,1,1,1
+v3_12b_old_c_r1,fastapi_9753,gold_fails,wrong fix,0,596,596,0,2,0,16,1,28,1,1,0,0,1
+v3_12b_old_c_r1,fastapi_5077,gold_fails,timeout,0,976,976,0,2,0,5,0,11,1,1,0,0,1
+v3_12b_old_c_r1,fastapi_14301,gold_fails,timeout,0,685,685,0,1,0,23,0,51,1,1,0,0,1
+v3_12b_old_c_r1,fastapi_14262,gold_fails,timeout,0,780,780,0,14,0,15,0,50,2,2,0,0,10
+v3_12b_old_c_r1,fastapi_14266,gold_fails,tool budget,0,0,0,1,0,0,24,0,61,0,0,0,0,1
+v3_12b_old_c_r1,fastapi_14246,gold_fails,timeout,0,1058,1058,0,5,2,20,0,60,1,1,0,0,1
+v3_12b_old_c_r1,fastapi_9425,gold_fails,no patch,0,0,0,1,0,0,40,1,62,0,0,0,0,1
+v3_12b_old_c_r1,rich_3718,free_pass,resolved,1,767,767,0,3,1,12,1,31,1,1,0,0,1
+v3_12b_old_c_r1,rich_3935,free_pass,resolved,1,906,906,0,1,2,33,0,50,2,0,2,2,1
+v3_12b_old_c_r1,rich_3905,free_pass,resolved,1,1035,1035,0,1,2,27,0,61,2,1,1,1,1
+v3_12b_old_c_r1,requests_6644,gold_fails,wrong fix,0,354,354,0,1,1,21,1,43,1,0,1,1,1
+v3_12b_old_c_r1,rich_3777,gold_fails,timeout,0,0,0,1,33,0,8,0,54,0,0,0,0,2
+v3_12b_old_c_r1,rich_3518,free_pass,timeout,0,0,0,1,0,0,6,0,15,0,0,0,0,1
+v3_12b_old_c_r1,rich_3521,free_pass,resolved,1,1585,1615,0,0,1,26,0,36,1,0,1,1,1
+v3_12b_old_c_r1,rich_3506,free_pass,resolved,1,0,0,1,0,0,54,1,63,0,0,0,0,1
+v3_12b_old_c_r1,rich_3480,free_pass,resolved,1,469,469,0,0,3,12,0,31,1,0,1,1,1
+v3_12b_old_c_r1,rich_3454,free_pass,resolved,1,657,657,0,1,0,1,0,13,1,1,0,0,1
+v3_12b_old_c_r1,rich_3470,gold_fails,timeout,0,441,441,0,1,2,25,0,61,1,1,0,0,1
+v3_12b_old_c_r1,rich_3052,free_pass,resolved,1,3311,3311,0,15,0,6,1,45,1,1,0,0,1
+v3_12b_old_c_r1,rich_3278,gold_fails,tool budget,0,0,0,1,0,2,52,0,61,0,0,0,0,1
+v3_12b_old_c_r1,rich_2943,free_pass,resolved,1,400,400,0,1,0,17,1,40,1,1,0,0,1
+v3_12b_old_c_r1,rich_3105,gold_fails,timeout,0,0,0,1,0,0,24,0,26,0,0,0,0,1
+v3_12b_old_c_r1,rich_3067,free_pass,resolved,1,0,0,1,0,0,31,1,62,0,0,0,0,1
+v4_12b_old_c_r1,fastapi_15661,discriminating,wrong fix,0,1664,1664,0,0,1,34,1,58,3,0,3,3,1
+v4_12b_old_c_r1,fastapi_15588,discriminating,timeout,0,1712,1712,0,16,2,22,0,51,2,1,1,1,1
+v4_12b_old_c_r1,fastapi_15589,discriminating,tool budget,0,1900,1900,0,0,3,32,0,61,1,0,1,1,1
+v4_12b_old_c_r1,fastapi_15280,discriminating,no patch,0,0,0,1,0,0,6,1,62,0,0,0,0,2
+v4_12b_old_c_r1,fastapi_15023,discriminating,timeout,0,1895,1895,0,0,4,38,0,55,2,0,2,2,1
+v4_12b_old_c_r1,requests_7315,free_pass,resolved,1,522,522,0,1,0,43,0,67,1,1,0,0,1
+v4_12b_old_c_r1,rich_4076,free_pass,resolved,1,759,759,0,4,3,32,0,60,2,0,2,2,1
+v4_12b_old_c_r1,rich_4075,free_pass,timeout,0,0,0,1,0,0,18,0,20,0,0,0,0,1
+v4_12b_old_c_r1,fastapi_14794,gold_fails,tool budget,0,790,790,0,2,4,22,0,63,1,0,1,1,1
+v4_12b_old_c_r1,fastapi_14492,gold_fails,timeout,0,391,391,0,3,0,17,22,56,1,1,0,0,1
+v4_12b_old_c_r1,fastapi_12942,gold_fails,wrong fix,0,1281,1281,0,0,4,48,1,62,1,0,1,1,1
+v4_12b_old_c_r1,fastapi_14512,gold_fails,timeout,0,1572,1572,0,14,4,8,0,61,2,0,2,2,1
+v4_12b_old_c_r1,fastapi_14487,gold_fails,timeout,0,0,0,1,0,0,42,0,54,0,0,0,0,1
+v4_12b_old_c_r1,fastapi_14485,gold_fails,wrong fix,0,1335,1335,0,1,2,38,1,59,2,1,1,1,1
+v4_12b_old_c_r1,fastapi_14306,gold_fails,wrong fix,0,2214,2214,0,7,0,22,1,62,2,0,2,2,2
+v4_12b_old_c_r1,fastapi_14448,gold_fails,timeout,0,2427,2427,0,3,0,42,0,55,1,1,0,0,2
+v4_12b_old_c_r1,fastapi_14455,gold_fails,timeout,0,3445,3445,0,5,9,13,0,43,2,1,1,1,1
+v4_12b_old_c_r1,fastapi_9753,gold_fails,wrong fix,0,1201,1201,0,0,20,29,1,64,2,0,2,2,1
+v4_12b_old_c_r1,fastapi_5077,gold_fails,timeout,0,2391,2391,0,0,3,28,0,36,6,0,6,6,1
+v4_12b_old_c_r1,fastapi_14301,gold_fails,wrong fix,0,2070,2070,0,1,2,31,1,62,2,1,1,1,1
+v4_12b_old_c_r1,fastapi_14262,gold_fails,wrong fix,0,358,358,0,2,0,26,1,61,1,1,0,0,10
+v4_12b_old_c_r1,fastapi_14266,gold_fails,wrong fix,0,2179,2179,0,6,2,13,1,61,2,0,2,2,1
+v4_12b_old_c_r1,fastapi_14246,gold_fails,timeout,0,0,0,1,0,0,22,0,47,0,0,0,0,1
+v4_12b_old_c_r1,fastapi_9425,gold_fails,tool budget,0,230,230,0,1,6,36,0,64,1,0,1,1,1
+v4_12b_old_c_r1,rich_3718,free_pass,resolved,1,1355,1355,0,4,6,21,1,61,2,1,1,1,1
+v4_12b_old_c_r1,rich_3935,free_pass,resolved,1,614,614,0,0,3,25,0,56,2,0,2,2,1
+v4_12b_old_c_r1,rich_3905,free_pass,resolved,1,1645,1645,0,1,4,33,1,61,2,1,1,1,1
+v4_12b_old_c_r1,requests_6644,gold_fails,tool budget,0,716,716,0,2,2,36,0,61,1,0,1,1,1
+v4_12b_old_c_r1,rich_3777,gold_fails,timeout,0,1558,1558,0,3,5,34,0,54,3,1,2,2,2
+v4_12b_old_c_r1,rich_3518,free_pass,resolved,1,529,529,0,1,2,11,2,25,1,1,0,0,1
+v4_12b_old_c_r1,rich_3521,free_pass,resolved,1,567,567,0,1,0,49,1,61,1,1,0,0,1
+v4_12b_old_c_r1,rich_3506,free_pass,resolved,1,0,0,1,1,0,60,1,68,0,0,0,0,1
+v4_12b_old_c_r1,rich_3480,free_pass,timeout,0,0,0,1,0,0,28,0,43,0,0,0,0,1
+v4_12b_old_c_r1,rich_3454,free_pass,resolved,1,2314,2314,0,2,2,12,1,22,2,1,1,1,1
+v4_12b_old_c_r1,rich_3470,gold_fails,timeout,0,188,188,0,0,2,42,0,59,1,0,1,1,1
+v4_12b_old_c_r1,rich_3052,free_pass,resolved,1,4692,4692,0,5,3,31,0,52,2,1,1,1,1
+v4_12b_old_c_r1,rich_3278,gold_fails,timeout,0,0,0,1,0,0,34,0,40,0,0,0,0,1
+v4_12b_old_c_r1,rich_2943,free_pass,resolved,1,442,442,0,1,1,26,1,60,1,1,0,0,1
+v4_12b_old_c_r1,rich_3105,gold_fails,timeout,0,0,0,1,0,0,28,0,28,0,0,0,0,1
+v4_12b_old_c_r1,rich_3067,free_pass,resolved,1,300,300,0,0,6,35,0,52,1,0,1,1,1

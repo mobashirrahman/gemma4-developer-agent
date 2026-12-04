@@ -1,0 +1,23 @@
+{
+  "topic": {
+    "id": 750887,
+    "title": "Submission with a skill scored 0.00 with no error",
+    "url": "/competitions/gemma-4-developer-agent/discussion/750887",
+    "postDate": "2026-10-20T02:07:21.938458100Z",
+    "authorName": "flagg111",
+    "authorUrl": "https://www.kaggle.com/flagg111",
+    "commentCount": 1,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>the notebook have no problem but Submission with a skill scored 0.00 with no error</p>"
+  },
+  "comments": [
+    {
+      "id": 3541401,
+      "authorName": "flagg111",
+      "postDate": "2026-10-20T02:08:54.747Z",
+      "content": "<p>thanks for everyone i need helppp</p>"
+    }
+  ],
+  "next_page_token": ""
+}

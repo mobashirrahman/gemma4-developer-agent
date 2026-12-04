@@ -1,0 +1,29 @@
+{
+  "supervised_calls": 1055,
+  "counts": {
+    "('own_gemma31b_rollout', 'read_file')": 56,
+    "('own_gemma31b_rollout', 'run_command')": 58,
+    "('swe_smith', 'edit_file')": 24,
+    "('swe_smith', 'run_command')": 104,
+    "('swe_smith', 'submit_patch')": 37,
+    "('swe_smith', 'read_file')": 47,
+    "('swe_smith', 'write_file')": 52,
+    "('r2egym', 'run_command')": 126,
+    "('r2egym', 'read_file')": 70,
+    "('r2egym', 'write_file')": 37,
+    "('r2egym', 'edit_file')": 49,
+    "('r2egym', 'submit_patch')": 37,
+    "('deepseek_teacher', 'run_command')": 223,
+    "('deepseek_teacher', 'submit_patch')": 23,
+    "('own_gemma31b_rollout', 'edit_file')": 23,
+    "('deepseek_teacher', 'read_file')": 60,
+    "('own_gemma31b_rollout', 'write_file')": 14,
+    "('own_gemma31b_rollout', 'submit_patch')": 10,
+    "('deepseek_teacher', 'edit_file')": 2,
+    "('deepseek_teacher', 'get_status')": 1,
+    "('own_gemma31b_rollout', 'get_status')": 2
+  },
+  "schema_errors": [],
+  "unaligned_rows": [],
+  "scope": "Supervised function names, required fields and simple argument types; not semantic correctness or replay."
+}

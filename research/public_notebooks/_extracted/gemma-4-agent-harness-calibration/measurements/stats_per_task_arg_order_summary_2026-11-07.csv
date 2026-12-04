@@ -1,0 +1,13 @@
+group,tool,tasks,first_declared,later_calls,later_sorted,tasks_with_later,tasks_later_majority_sorted,tasks_first_more_declared,tasks_first_less_declared,sign_p
+S4 v3f 31B (Table 2),edit_file,26,0,38,37,16,16,0,1,1.0000
+S4 v3f 31B (Table 2),read_file,28,28,189,181,25,25,25,0,0.0000
+S4 v3f 12B (Table 2),edit_file,25,22,120,118,14,13,12,1,0.0034
+S4 v3f 12B (Table 2),read_file,27,14,242,232,24,23,12,3,0.0352
+E_fix v3 31B r1,edit_file,31,0,36,36,16,16,0,0,-
+E_fix v3 31B r1,read_file,35,33,286,274,30,30,29,0,0.0000
+E_fix v3 12B r1,edit_file,27,25,76,71,14,12,12,0,0.0005
+E_fix v3 12B r1,read_file,37,18,555,550,34,33,17,1,0.0001
+E_fix v3kot 31B r1 (keep-order template),edit_file,31,31,56,1,17,1,1,0,1.0000
+E_fix v3kot 31B r1 (keep-order template),read_file,37,37,235,0,32,0,0,0,-
+E_fix v3kot 12B r1 (keep-order template),edit_file,27,27,47,0,15,0,0,0,-
+E_fix v3kot 12B r1 (keep-order template),read_file,37,37,597,0,35,0,0,0,-

@@ -1,0 +1,16 @@
+{
+  "topic": {
+    "id": 755172,
+    "title": "Public code of my entry: gemma4-swe-agent (Apache 2.0)",
+    "url": "/competitions/gemma-4-developer-agent/discussion/755172",
+    "postDate": "2026-11-02T22:58:59.488370Z",
+    "authorName": "Emanuele Miranda",
+    "authorUrl": "https://www.kaggle.com/emanuelemiranda",
+    "votes": 1,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Sharing the public repository of my entry here, as General Rule 6.b asks for publicly shared competition code:</p>\n<p><a href=\"https://github.com/emamira02/gemma4-swe-agent\" target=\"_blank\">https://github.com/emamira02/gemma4-swe-agent</a></p>\n<p>It contains the frozen agent bundles (candidates/S1 to S18, including every submitted one, each with its zip SHA), the in-container localization skill and the single-argument heredoc editor, the dev-panel and failure-analysis code, and the localization study behind my paper-track submission. Licence: Apache 2.0. NOTICE credits the public notebooks whose prompts I adapted (Budget-Aware Coding Agent V10, SuperAgent, Shape of Doubt) and the Budget-Fit baseline. No competition data is included: scripts/fetch_data.sh downloads it from Kaggle.</p>"
+  },
+  "comments": [],
+  "next_page_token": ""
+}

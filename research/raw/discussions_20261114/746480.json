@@ -1,0 +1,244 @@
+{
+  "topic": {
+    "id": 746480,
+    "title": "submission is running for 15h. is this due to evaluation ?",
+    "url": "/competitions/gemma-4-developer-agent/discussion/746480",
+    "postDate": "2026-10-07T08:06:07.867441400Z",
+    "authorName": "RISHAV KUMAR",
+    "authorUrl": "https://www.kaggle.com/atomstack001",
+    "votes": 21,
+    "commentCount": 37,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>since the time limit is 12h why the notebook is running for 15h. \nis this normal?</p>"
+  },
+  "comments": [
+    {
+      "id": 3535170,
+      "authorName": "CypherNova1337",
+      "postDate": "2026-10-08T12:36:46.950Z",
+      "content": "<p>Same issue here, three in a row, each ending with \"A system error. Please try resubmitting…\" after running well past 12 hours:</p>\n<p>56862128 (Oct 5, 21:27 UTC)</p>\n<p>56892091 (Oct 6, 22:27 UTC)</p>\n<p>56919417 (Oct 7, 18:53 UTC, a resubmit of 56892091)</p>\n<p>They are config-only bundles (no adapters or skills) with 4.0–4.5-minute task caps. Our earlier submissions with the same structure scored normally. <a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a>, could you check these and rerun them or restore the slots? This is really messing up the competition deadline. Thanks!</p>",
+      "votes": 1
+    },
+    {
+      "id": 3535281,
+      "authorName": "Pranjal",
+      "postDate": "2026-10-08T15:21:36.780Z",
+      "content": "<p>Someone please look into this. I'm not even sure what I'm doing wrong. My submission failed the last two times (different configs). Can the error message at least be a bit more descriptive?</p>",
+      "votes": 2
+    },
+    {
+      "id": 3534057,
+      "authorName": "RISHAV KUMAR",
+      "postDate": "2026-10-07T08:50:15.150Z",
+      "content": "<p>it finished and now its saying kaggle error. \n<img src=\"https://www.googleapis.com/download/storage/v1/b/kaggle-forum-message-attachments/o/inbox%2F12607271%2F264adbc40a1b54b0d3822932300e6de6%2FScreenshot%202026-10-07%20at%202.19.51PM.png?generation=1791363007003992&amp;alt=media\" alt=\"\"></p>",
+      "votes": 3
+    },
+    {
+      "id": 3534078,
+      "authorName": "youchy",
+      "postDate": "2026-10-07T10:00:14.573Z",
+      "content": "<p>same, and it shows 'kaggle error'</p>",
+      "votes": 4
+    },
+    {
+      "id": 3534069,
+      "authorName": "vovshvl",
+      "postDate": "2026-10-07T09:26:00.440Z",
+      "content": "<p>Same here </p>",
+      "votes": 1,
+      "replies": [
+        {
+          "id": 3534096,
+          "authorName": "vovshvl",
+          "postDate": "2026-10-07T11:15:35.317Z",
+          "content": "<p>update i see that my submissio is still scoring </p>",
+          "replies": [
+            {
+              "id": 3534213,
+              "authorName": "VELVRIN",
+              "postDate": "2026-10-07T15:17:52.087Z",
+              "content": "<p>did error appeared ?</p>"
+            },
+            {
+              "id": 3534221,
+              "authorName": "vovshvl",
+              "postDate": "2026-10-07T15:25:14.943Z",
+              "content": "<p>it was already there when i go to my submissions </p>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3534136,
+      "authorName": "Pranjal",
+      "postDate": "2026-10-07T13:07:31.583Z",
+      "content": "<p>It happened with me too, the kegel error stuff.</p>",
+      "votes": 2
+    },
+    {
+      "id": 3534135,
+      "authorName": "prince22466",
+      "postDate": "2026-10-07T13:06:53.500Z",
+      "content": "<p>me too. 15h, then kaggle error.</p>",
+      "votes": 2
+    },
+    {
+      "id": 3534067,
+      "authorName": "Łukasz Wodniakowski",
+      "postDate": "2026-10-07T09:24:06.260Z",
+      "content": "<p>it's the same for me 15h then 'Kaggle error' </p>",
+      "votes": 2
+    },
+    {
+      "id": 3535750,
+      "authorName": "Hisham6",
+      "postDate": "2026-10-09T06:39:49.377Z",
+      "content": "<p>I am facing the same issue (mine is running for 22 hrs )</p>"
+    },
+    {
+      "id": 3535567,
+      "authorName": "Dustin",
+      "postDate": "2026-10-08T22:05:19.737Z",
+      "content": "<p>Please see: <a href=\"https://kaggle.com/competitions/gemma-4-developer-agent/discussion/747519\" target=\"_blank\">https://kaggle.com/competitions/gemma-4-developer-agent/discussion/747519</a></p>"
+    },
+    {
+      "id": 3535484,
+      "authorName": "Ulises Rayon",
+      "postDate": "2026-10-08T19:04:38.500Z",
+      "content": "<p>Just pushing a bit more here <a href=\"https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/747369#3535426\" target=\"_blank\">https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/747369#3535426</a></p>\n<p>Do you think I should delete my topic?</p>"
+    },
+    {
+      "id": 3535272,
+      "authorName": "Ardahan Doğru",
+      "postDate": "2026-10-08T15:13:58.963Z",
+      "content": "<p>Same here, twice: 56890546 (Oct 6, 20:43 UTC) and 56918840 (Oct 7, 18:26 UTC). Both ended with \"A system error\" after about 15 hours. Its the same config submitted twice. </p>"
+    },
+    {
+      "id": 3535242,
+      "authorName": "Yehuda Rubin",
+      "postDate": "2026-10-08T14:23:44.807Z",
+      "content": "<p>This is the second day in a row that this has happened to me, though I did get a grade yesterday.</p>"
+    },
+    {
+      "id": 3535223,
+      "authorName": "tammamalasha",
+      "postDate": "2026-10-08T13:50:11.403Z",
+      "content": "<p><a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a> I get an error twice and lost my right to submit again, what I should do  </p>"
+    },
+    {
+      "id": 3535206,
+      "authorName": "ManojKumar1237676576",
+      "postDate": "2026-10-08T13:22:47.877Z",
+      "content": "<p>+1 Same here with 7th Oct submission </p>"
+    },
+    {
+      "id": 3535156,
+      "authorName": "Ahmad Hassan",
+      "postDate": "2026-10-08T12:05:17.070Z",
+      "content": "<p>Same here I got kaggle error twice and submission ran about 16 hours. I think as too many people have the submission running for more than 12 hours, there might be an issue on Kaggle's side.</p>"
+    },
+    {
+      "id": 3535120,
+      "authorName": "Yerzhan Mamatov",
+      "postDate": "2026-10-08T11:03:10.657Z",
+      "content": "<p>Same for us, twice in a row. 56891825 (Oct 6, 22:08 UTC) and 56918880 (Oct 7, 18:28 UTC) both ended with \"A system error\" after about 16-20 hours. Our Oct 5 submission 56844046 scored fine (0.08). Both new archives compile with the released wheelhouse and run end to end in our L4x4 notebook with the official Evaluator. Our worst-case estimate for the scorer is under 11 hours. <a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a> is this on the platform side? Will these submissions be re-run?</p>"
+    },
+    {
+      "id": 3535110,
+      "authorName": "Ayush Thakur",
+      "postDate": "2026-10-08T10:40:24.703Z",
+      "content": "<p>Kaggle Error</p>\n<p>lost 15 hours. :) </p>"
+    },
+    {
+      "id": 3535030,
+      "authorName": "Eddy87",
+      "postDate": "2026-10-08T08:11:48.283Z",
+      "content": "<p>Same issue , Already happen two times-- after 15 h it shows kaggle error</p>"
+    },
+    {
+      "id": 3535029,
+      "authorName": "Dmitry Sokolevski",
+      "postDate": "2026-10-08T08:08:40.870Z",
+      "content": "<p>same issue, happen two times in a row. <a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a></p>"
+    },
+    {
+      "id": 3535016,
+      "authorName": "Nonjabulo Ntombelo",
+      "postDate": "2026-10-08T07:54:10.963Z",
+      "content": "<p>I also have the same issue.</p>"
+    },
+    {
+      "id": 3535005,
+      "authorName": "Yann",
+      "postDate": "2026-10-08T07:36:19.393Z",
+      "content": "<p>same issue. there are no error logs ?</p>"
+    },
+    {
+      "id": 3534639,
+      "authorName": "Yehuda Rubin",
+      "postDate": "2026-10-07T21:32:06.597Z",
+      "content": "<p>I've had this for 21 hours now, can I get some help, please?</p>"
+    },
+    {
+      "id": 3534445,
+      "authorName": "Sumanth Mallya",
+      "postDate": "2026-10-07T17:58:04.320Z",
+      "content": "<p>Same , I’m stuck at 15 hours but no error yet. Will these be automatically retried? I’m guessing it’s an error server side and not with the harness. <a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a> would you be able to help debug please ?</p>"
+    },
+    {
+      "id": 3534444,
+      "authorName": "Gholamali Aminian",
+      "postDate": "2026-10-07T17:57:41.783Z",
+      "content": "<p>same here.</p>"
+    },
+    {
+      "id": 3534443,
+      "authorName": "CTO",
+      "postDate": "2026-10-07T17:57:15.707Z",
+      "content": "<p>My yesterday submission ended this way as well</p>"
+    },
+    {
+      "id": 3534404,
+      "authorName": "Orion Chen",
+      "postDate": "2026-10-07T17:24:51.893Z",
+      "content": "<p>same here, it's over 17hr…</p>"
+    },
+    {
+      "id": 3534303,
+      "authorName": "Bugra Cinar",
+      "postDate": "2026-10-07T16:28:08.843Z",
+      "content": "<p>I had the same: my Oct 6 submission ran for many hours and then ended with \"Kaggle error\".</p>"
+    },
+    {
+      "id": 3534219,
+      "authorName": "omallo",
+      "postDate": "2026-10-07T15:23:29.670Z",
+      "content": "<p>Same for me 😔</p>"
+    },
+    {
+      "id": 3534217,
+      "postDate": "2026-10-07T15:19:37.053Z"
+    },
+    {
+      "id": 3534151,
+      "postDate": "2026-10-07T13:47:55.123Z"
+    },
+    {
+      "id": 3534140,
+      "postDate": "2026-10-07T13:20:11.997Z",
+      "replies": [
+        {
+          "id": 3534145,
+          "postDate": "2026-10-07T13:40:18.357Z"
+        }
+      ]
+    },
+    {
+      "id": 3534066,
+      "postDate": "2026-10-07T09:22:14.577Z"
+    }
+  ],
+  "next_page_token": ""
+}

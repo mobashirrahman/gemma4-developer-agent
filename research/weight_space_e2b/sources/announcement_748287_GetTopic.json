@@ -1,0 +1,15 @@
+{
+  "topic": {
+    "id": 748287,
+    "title": "New Gemma 4 Models Available: 12B, E4B, and E2B",
+    "url": "/competitions/gemma-4-developer-agent/discussion/748287",
+    "postDate": "2026-10-11T11:48:20.757631900Z",
+    "authorName": "Ryan Holbrook",
+    "authorUrl": "https://www.kaggle.com/ryanholbrook",
+    "votes": 35,
+    "commentCount": 38,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Hi everyone,</p>\n<p>We've added support for <a href=\"https://www.kaggle.com/models/google/gemma-4/other/\" target=\"_blank\">several smaller Gemma 4 variants</a>. You can now use any of the following models for your agents:</p>\n<ul>\n<li><code>gemma-4-31b-it-qat-w4a16-ct</code></li>\n<li><code>gemma-4-12b-it-qat-w4a16-ct</code></li>\n<li><code>gemma-4-e4b-it-qat-w4a16-ct</code></li>\n<li><code>gemma-4-e2b-it-qat-w4a16-ct</code></li>\n</ul>\n<p>We don't support mixing variants within a submission, however. Every agent and subagent in your submission must use the same variant (though they can attach different LoRA adapters.)</p>\n<p>These smaller models open up some new strategies:</p>\n<ol>\n<li><strong>More test time compute:</strong> Inference is faster and memory burden lower so you can execute more and longer reasoning turns and iteration cycles. You could also experiment with using <code>ParallelAgent</code> for concurrent LLM calls (though tool calls are still executed sequentially).</li>\n<li><strong>Faster and more accessible LoRA finetuning:</strong> Experiment with different setups more quickly and on more accessible GPUs. We provide L4x4s for use in interactive notebooks, but adapters can now be finetuned on a wider variety of consumer hardware.</li>\n<li><strong>More specialized agents:</strong> Smaller models use smaller LoRA adapters, so you can include more of them in your submission.</li>\n</ol>\n<p>We're excited to see what you build!</p>"
+  }
+}

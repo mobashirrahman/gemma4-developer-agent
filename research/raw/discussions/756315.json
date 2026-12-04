@@ -1,0 +1,16 @@
+{
+  "topic": {
+    "id": 756315,
+    "title": "Community resource: pytest-verified context-selection harness + gemma4-locbench-v1 (probe set)",
+    "url": "/competitions/gemma-4-developer-agent/discussion/756315",
+    "postDate": "2026-11-05T23:34:24.716047900Z",
+    "authorName": "Kris_shah123",
+    "authorUrl": "https://www.kaggle.com/krisshah123",
+    "votes": 1,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>While preparing our paper-track writeup we built a reusable harness for comparing context-selection strategies on the public training tasks under identical character budgets, with the competition's own pytest verification (patches applied with git apply; tests from each task's test_patch; offline wheelhouse deps).</p>\n<p>What's inside (public notebook: <a href=\"https://www.kaggle.com/code/krisshah123/gemma4-context-selection-harness-locbench-v1\" target=\"_blank\">https://www.kaggle.com/code/krisshah123/gemma4-context-selection-harness-locbench-v1</a>)</p>\n<ul>\n<li>Strategies: graph-guided AST call-graph traversal, embedding retrieval (offline bag-of-terms query - the same semantics as the sandbox's search_similar_code lexical fallback), hybrid, oracle upper bound, plus random/empty-context floors.</li>\n<li>gemma4-locbench-v1: per-task gold files / module paths / hunk symbols derived from the 129 reference patches - score ANY context selector without running a model.</li>\n<li>Paired statistics built in (exact McNemar + Wilson 95% CIs) so comparisons are defensible.</li>\n</ul>\n<p>Adopt in 3 minutes: attach the competition dataset + wheelhouse, run the cells top-to-bottom, then swap --strategy to benchmark your own selector under identical budgets. Localization-only scoring needs no GPU at all.</p>\n<p>A controlled, budget-matched structure-vs-similarity comparison in the small-model regime is coming as a paper-track writeup. Corrections, requests and critique welcome - if the harness is missing something your agent needs, we would rather fix it now.</p>"
+  },
+  "comments": [],
+  "next_page_token": ""
+}

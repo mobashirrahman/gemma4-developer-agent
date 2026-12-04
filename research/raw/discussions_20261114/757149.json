@@ -1,0 +1,31 @@
+{
+  "topic": {
+    "id": 757149,
+    "title": "Will agents get the contents of issue links and screenshots during offline evaluation?",
+    "url": "/competitions/gemma-4-developer-agent/discussion/757149",
+    "postDate": "2026-11-09T04:12:47.575321200Z",
+    "authorName": "song tao shi",
+    "authorUrl": "https://www.kaggle.com/songtaoshi",
+    "votes": 2,
+    "commentCount": 2,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Some public development tasks link to information that is missing from the task text:</p>\n<ul>\n<li><code>rich_3064</code> has a short title and links to <a href=\"https://github.com/Textualize/rich/issues/3053\" target=\"_blank\">Rich issue #3053</a>. The linked issue contains the reproducer and traceback. Neither is in the task's <code>problem_statement</code>, and <code>hints_text</code> is empty.</li>\n<li><code>rich_3296</code> includes Before and After screenshots as Markdown URLs. In the local harness we inspected, those URLs reached the agent as text, with no image attachments.</li>\n</ul>\n<p>Could the organizers confirm what the agent receives in the offline scored evaluation? If a linked issue or screenshot contains information needed to solve the task, is that content included in <code>problem_statement</code>, <code>hints_text</code>, or a local resource? If it is a resource, which path or tool should the agent use to read it?</p>\n<p>If links are passed as text only, are scored tasks checked to ensure the supplied materials contain enough information to reproduce the issue? This affects whether an agent can identify the intended fix from the inputs it receives.</p>\n<p>This follows up on the <a href=\"https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/744370\" target=\"_blank\">earlier discussion about issue links in the offline sandbox</a>. Thanks for clarifying.</p>"
+  },
+  "comments": [
+    {
+      "id": 3552129,
+      "authorName": "Navneet",
+      "postDate": "2026-11-09T07:06:21.817Z",
+      "content": "<p>Thank you for the offline evaluation info <a href=\"/songtaoshi\" target=\"_blank\">@songtaoshi</a> </p>",
+      "votes": -1
+    },
+    {
+      "id": 3552261,
+      "authorName": "song tao shi",
+      "postDate": "2026-11-09T12:54:08.880Z",
+      "content": "<p>Hi <a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a>, could you clarify what the agent receives when a hidden evaluation task references an issue URL? Is the URL passed through as plain text, or is the linked issue body made available offline? Thanks!</p>"
+    }
+  ],
+  "next_page_token": ""
+}

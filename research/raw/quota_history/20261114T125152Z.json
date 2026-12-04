@@ -1,0 +1,20 @@
+{
+  "checked_at": "2026-11-14T12:51:52.637957+00:00",
+  "refresh_at": "2026-11-21T00:00:00",
+  "refresh_berlin": "2026-11-21T01:00:00+01:00",
+  "gpu": {
+    "total_hours": 30.0,
+    "used_hours": 0.5682427058333334,
+    "reserved_hours": 0.0,
+    "unconsumed_hours": 29.431757294166665,
+    "available_hours": 29.431757294166665,
+    "estimated_l4x4_wall_hours_at_2x_rate": 14.715878647083333
+  },
+  "tpu": {
+    "total_hours": 20.0,
+    "used_hours": 0.0,
+    "reserved_hours": 0.0,
+    "unconsumed_hours": 20.0,
+    "available_hours": 20.0
+  }
+}

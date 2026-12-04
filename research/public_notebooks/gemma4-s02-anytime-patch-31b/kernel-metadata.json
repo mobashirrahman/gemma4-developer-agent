@@ -1,0 +1,21 @@
+{
+  "id": "mozune4002/gemma4-s02-anytime-patch-31b",
+  "id_no": 144394658,
+  "title": "gemma4-s02-anytime-patch-31b",
+  "code_file": "gemma4-s02-anytime-patch-31b.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [],
+  "dataset_sources": [],
+  "kernel_sources": [],
+  "competition_sources": [
+    "gemma-4-developer-agent"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:0717e81990be591f8c5f98f033d29ab23e9ffde057e5b3a6bd4371f93969e962",
+  "machine_shape": "None"
+}

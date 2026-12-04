@@ -1,0 +1,16 @@
+run,box,model_size,agent_version,patch_kind,shard,sandbox,task_id,repo,task_index,resolved,patch_produced,patch_bytes,outcome,error_category,test_exit_code,test_log_class,wall_seconds,tool_calls,turns_model_calls,steps,agent_steps,text_only_steps,prompt_tokens,completion_tokens,cached_tokens,longest_identical_call_run,missing_param_errors,file_edit_errors,graph_tool_calls,submit_patch_calls,command_timeouts,steps_at_output_cap
+v3d_31b_s0of9,box1,31b,v3,agent,0,S3 +inline-snapshot,fastapi_13786,fastapi,11,False,True,5535,timeout,session timeout,2,collection error: starlette 1.x Router(on_startup),356.85,18,18,20,18,0,178966,8926,0,1,0,3,0,0,0,0
+v3d_31b_s0of9,box1,31b,v3,agent,0,S3 +inline-snapshot,fastapi_13920,fastapi,4,False,True,1304,timeout,session timeout,1,collection error: starlette 1.x Router(on_startup),355.45,42,42,44,42,0,349327,9512,0,1,0,0,0,0,0,0
+v3d_31b_s0of9,box1,31b,v3,agent,0,S3 +inline-snapshot,fastapi_14360,fastapi,7,False,True,649,wrong fix,,2,collection error: starlette 1.x Router(on_startup),325.68,26,28,31,29,2,267337,7445,0,1,0,2,0,1,0,0
+v3d_31b_s0of9,box1,31b,v3,agent,0,S3 +inline-snapshot,fastapi_14371,fastapi,10,False,True,4867,wrong fix,,2,collection error: starlette 1.x Router(on_startup),272.17,24,26,28,26,1,251395,6527,0,1,0,0,0,1,0,0
+v3d_31b_s0of9,box1,31b,v3,agent,0,S3 +inline-snapshot,fastapi_14372,fastapi,5,True,True,1403,resolved,,0,tests passed,237.3,42,44,47,45,2,365185,5611,0,1,0,0,0,1,0,0
+v3d_31b_s0of9,box1,31b,v3,agent,0,S3 +inline-snapshot,fastapi_14459,fastapi,6,False,False,0,timeout,session timeout,-1,no test log,330.01,32,32,34,32,0,285747,8033,0,1,0,0,1,0,0,0
+v3d_31b_s0of9,box1,31b,v3,agent,0,S3 +inline-snapshot,fastapi_14978,fastapi,2,False,True,2460,wrong fix,,2,"tests ran, failed",245.11,28,31,34,31,2,247326,5901,0,1,0,0,0,1,0,0
+v3d_31b_s0of9,box1,31b,v3,agent,0,S3 +inline-snapshot,fastapi_15661,fastapi,1,False,True,1777,wrong fix,,2,"tests ran, failed",272.83,23,26,31,29,4,223795,6778,0,1,0,0,0,2,0,0
+v3d_31b_s0of9,box1,31b,v3,agent,0,S3 +inline-snapshot,fastapi_9425,fastapi,8,False,True,588,wrong fix,,1,collection error: starlette 1.x Router(on_startup),203.34,26,30,33,31,2,272091,5361,0,1,0,0,0,2,0,0
+v3d_31b_s0of9,box1,31b,v3,agent,0,S3 +inline-snapshot,rich_3052,rich,14,False,True,2931,wrong fix,,3,pytest INTERNALERROR: missing attr,145.39,12,14,17,15,2,135929,4336,0,1,0,0,0,1,0,0
+v3d_31b_s0of9,box1,31b,v3,agent,0,S3 +inline-snapshot,rich_3064,rich,15,False,True,861,wrong fix,,3,pytest INTERNALERROR: missing attr,282.41,20,33,35,33,1,281040,8217,0,11,11,0,0,1,0,0
+v3d_31b_s0of9,box1,31b,v3,agent,0,S3 +inline-snapshot,rich_3486,rich,12,False,True,1780,timeout,session timeout,3,pytest INTERNALERROR: missing attr,329.49,42,42,44,42,0,386029,8024,0,1,0,0,0,0,0,0
+v3d_31b_s0of9,box1,31b,v3,agent,0,S3 +inline-snapshot,rich_3535,rich,13,False,True,465,wrong fix,,3,pytest INTERNALERROR: missing attr,288.8,25,27,29,27,1,233824,7402,0,1,0,0,0,1,0,0
+v3d_31b_s0of9,box1,31b,v3,agent,0,S3 +inline-snapshot,rich_3882,rich,9,False,True,503,wrong fix,,3,pytest INTERNALERROR: missing attr,176.57,16,39,42,40,2,365847,4519,0,10,21,0,0,1,0,0
+v3d_31b_s0of9,box1,31b,v3,agent,0,S3 +inline-snapshot,rich_4070,rich,3,False,True,4013,timeout,session timeout,3,pytest INTERNALERROR: missing attr,328.71,47,63,65,63,0,571040,8277,0,7,16,1,0,0,0,0

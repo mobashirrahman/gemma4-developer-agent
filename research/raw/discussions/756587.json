@@ -1,0 +1,16 @@
+{
+  "topic": {
+    "id": 756587,
+    "title": "Local evals: 27 public fastapi tasks can never pass in the sandbox",
+    "url": "/competitions/gemma-4-developer-agent/discussion/756587",
+    "postDate": "2026-11-06T19:47:57.887583400Z",
+    "authorName": "Jason Wold",
+    "authorUrl": "https://www.kaggle.com/jasonwold",
+    "votes": 1,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>If you are tuning your agent on the 129 public tasks, note that 27 fastapi tasks fail at test collection whatever patch you write: their tests import <code>inline_snapshot</code> or <code>dirty_equals</code>, which the sandbox does not have. The host confirmed scoring uses private repos, so this only affects local evaluation, but it caps your measured resolve rate at about 79% and adds noise to any A/B comparison that includes them. Excluding them gives a cleaner signal.</p>\n<p>fastapi_11355, fastapi_12942, fastapi_13713, fastapi_13786, fastapi_14099, fastapi_14246, fastapi_14262, fastapi_14297, fastapi_14303, fastapi_14349, fastapi_14356, fastapi_14360, fastapi_14361, fastapi_14371, fastapi_14430, fastapi_14455, fastapi_14459, fastapi_14482, fastapi_14485, fastapi_14512, fastapi_14583, fastapi_14605, fastapi_14791, fastapi_14953, fastapi_14962, fastapi_14964, fastapi_15023</p>\n<p>Details: <a href=\"https://www.kaggle.com/competitions/gemma-4-developer-agent-paper/discussion\" target=\"_blank\">https://www.kaggle.com/competitions/gemma-4-developer-agent-paper/discussion</a> (my paper track thread)</p>"
+  },
+  "comments": [],
+  "next_page_token": ""
+}

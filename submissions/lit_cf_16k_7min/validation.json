@@ -1,0 +1,16 @@
+{
+  "compiled_agent": "swe_agent",
+  "models": [
+    "gemma-4-31b-it-qat-w4a16-ct"
+  ],
+  "compiler": "adk-submission 0.2.13",
+  "google_adk": "1.36.1",
+  "scope": "Official schema/compiler with placeholder host tools; no model inference or score measured",
+  "sha256": "449348cca78b4e843ab9f5f56676e318f3452c095763549d4d857e7db5f55cd4",
+  "bytes": 2399,
+  "source": "https://www.kaggle.com/code/kashyapsinhgohil/contract-first-gemma-4-scorecard",
+  "variant": "lit_cf_16k_7min",
+  "public_score_evidence": "unscored",
+  "change": "max_output_tokens 16384 only",
+  "prompt_chars": 3240
+}

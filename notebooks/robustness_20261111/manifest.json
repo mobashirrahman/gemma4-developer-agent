@@ -1,0 +1,91 @@
+{
+  "experiment": "robustness-20261111-paired-screen",
+  "created_at": "2026-11-11T20:21:31.148065+00:00",
+  "panel": [
+    "requests_6644",
+    "rich_3518",
+    "fastapi_14487",
+    "requests_7315",
+    "fastapi_9555",
+    "fastapi_14372",
+    "httpx_3672",
+    "requests_7427",
+    "rich_3278",
+    "fastapi_5077",
+    "rich_2943",
+    "rich_3782"
+  ],
+  "panel_arms": [
+    "baseline",
+    "localization_prepass",
+    "uncapped_calls"
+  ],
+  "manifest_path": "experiments/robustness_20261111/manifest.json",
+  "manifest_sha256": "4af4cd1e9c17c5005d37ccb9f4665cd57b244c53c26a038f1627f24a46d7633a",
+  "baseline_source": "experiments/rich_arms/baseline.json",
+  "baseline_source_sha256": "da5d395ce5aa4d5d61046df8bb5a2ad4eefb505a586bbd35db0844b43ab5b730",
+  "ranker_source": "agent_tools/localize.py",
+  "ranker_source_sha256": "122aba6e42735bd939d481783910b55ecc3132673debe3d1137b24e89eb29712",
+  "arms": {
+    "baseline": {
+      "file_hashes": {
+        "agent.yaml": "680799291cc7d156d06fb7bfb5577f683ccc0d555b00e8ddb662d577f9bfa5e4",
+        "eval_config.yaml": "916cf6cb34a6cc3de39837fa72cac681599b9ac2a3ee0b893adadfd36474c531",
+        "configs/sampling.yaml": "571a934e89911734927533f1d36cbcc7b8d493592febe63b217e911cf7ed4926",
+        "prompts/system.md": "475cc9b7fcc0dc295532f5cb5e1928f26a491f501837ad08b1c79bdbe1a3eaa4"
+      },
+      "limits": {
+        "timeout_seconds": 240.0,
+        "max_tool_calls": 28.0,
+        "max_time_minutes": 8.0,
+        "max_turns": 80.0
+      }
+    },
+    "localization_prepass": {
+      "file_hashes": {
+        "agent.yaml": "680799291cc7d156d06fb7bfb5577f683ccc0d555b00e8ddb662d577f9bfa5e4",
+        "eval_config.yaml": "916cf6cb34a6cc3de39837fa72cac681599b9ac2a3ee0b893adadfd36474c531",
+        "configs/sampling.yaml": "571a934e89911734927533f1d36cbcc7b8d493592febe63b217e911cf7ed4926",
+        "prompts/system.md": "475cc9b7fcc0dc295532f5cb5e1928f26a491f501837ad08b1c79bdbe1a3eaa4"
+      },
+      "limits": {
+        "timeout_seconds": 240.0,
+        "max_tool_calls": 28.0,
+        "max_time_minutes": 8.0,
+        "max_turns": 80.0
+      }
+    },
+    "uncapped_calls": {
+      "file_hashes": {
+        "agent.yaml": "680799291cc7d156d06fb7bfb5577f683ccc0d555b00e8ddb662d577f9bfa5e4",
+        "eval_config.yaml": "f1225e9e0d335ba14adcf8fcded572909cf928cfc128c935128179d42a848c56",
+        "configs/sampling.yaml": "571a934e89911734927533f1d36cbcc7b8d493592febe63b217e911cf7ed4926",
+        "prompts/system.md": "22e2d8078201ac1182c25e4babbdfbdce9c5e71034e65f3ad4f5abd033abe869"
+      },
+      "limits": {
+        "timeout_seconds": 240.0,
+        "max_tool_calls": null,
+        "max_time_minutes": 6,
+        "max_turns": null
+      }
+    }
+  },
+  "limits": {
+    "global_cap_seconds": 10800,
+    "control_runs": 2,
+    "gpu_quota_hours": 0,
+    "control_preflight": "gold resolved/exit0 and empty exit1 with a behavioral test failure, twice per label, for all 12; any failure aborts",
+    "time_budget": "uncapped_calls has max_tool_calls/max_turns null and six minutes; baseline 8 minutes/28 calls",
+    "environment": "workspace/src before workspace on PYTHONPATH for every control and arm; Rich Pygments pinned to per-task poetry.lock",
+    "arm_block": "rotate arm order per task and require the full three-arm block time before starting"
+  },
+  "control_runs": 2,
+  "global_cap_seconds": 10800,
+  "gpu_quota_hours": 0,
+  "scope": "Private paired GPU screen; generation does not launch. Recheck account quota before push.",
+  "labels": [
+    "host-side mechanism screen",
+    "localization_prepass is not submission-ready"
+  ],
+  "dependencies": "Only the pinned Rich Pygments repair is implemented. Any unresolved repository dependency or invalid control is an explicit abort blocker; 127/129 repaired parity is not claimed."
+}

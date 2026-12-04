@@ -1,0 +1,43 @@
+{
+  "seed": 20261111,
+  "panel": [
+    "requests_6644",
+    "rich_3518",
+    "fastapi_14487",
+    "requests_7315",
+    "fastapi_9555",
+    "fastapi_14372",
+    "httpx_3672",
+    "requests_7427",
+    "rich_3278",
+    "fastapi_5077",
+    "rich_2943",
+    "rich_3782"
+  ],
+  "selection": "Fixed from previously validated dev tasks; stratified 4 FastAPI, 4 Rich, 3 Requests, 1 HTTPX. No heldout tasks. Revalidate in repaired environment before GPU inference.",
+  "arms": [
+    "baseline",
+    "localization_prepass",
+    "uncapped_calls"
+  ],
+  "status": "cpu_validated_gpu_quota_blocked",
+  "gpu_quota": "Live quota reported no free allowance on 2026-11-11; no GPU launched.",
+  "controls": "research/analysis/robustness_controls_repaired_20261111.json",
+  "localization": "research/analysis/robustness_localization_20261111.json",
+  "quota": "research/analysis/robustness_quota_20261111.json",
+  "environment_repair": "Each Rich snapshot poetry.lock Pygments version (2.16.1,2.18.0,2.19.1); source/src imports; tests and verifier unchanged.12/12 gold pass and empty behaviorally fail twice each.",
+  "inference_runs": 0,
+  "live_submissions": {
+    "time6": {
+      "ref": 58249896,
+      "status": "PENDING",
+      "call_ceiling": 1000,
+      "turn_ceiling": 500,
+      "minutes": 6
+    },
+    "davis_v19": {
+      "status": "queued",
+      "receipt": "outputs/robustness_20261111/submission_receipt.json"
+    }
+  }
+}

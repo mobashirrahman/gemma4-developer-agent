@@ -1,0 +1,24 @@
+{
+  "checked_at": "2026-11-04T19:02:38.872483+00:00",
+  "nvidia_smi": "name, memory.total [MiB], memory.used [MiB], memory.free [MiB], compute_cap, driver_version\nNVIDIA GeForce RTX 2060 SUPER, 8192 MiB, 117 MiB, 7849 MiB, 7.5, 550.163.01\n",
+  "memory": "               total        used        free      shared  buff/cache   available\nMem:     33593044992  4071510016 10964885504     7925760 19041243136 29521534976\nSwap:     8589930496           0  8589930496\n",
+  "disk": "Filesystem         1B-blocks         Used     Available Use% Mounted on\n/dev/sda1      1967845998592 665369280512 1202440052736  36% /scratch\n",
+  "local_official_vllm_installed": false,
+  "full_local_qat_model_loaded": false,
+  "quantized_checkpoint_bytes": 8316306646,
+  "notes": [
+    "RTX 2060 SUPER cc7.5 lacks native BF16; official serving reserved for L4x4",
+    "Existing isolated training environment left intact",
+    "CPU test bypasses PEFT optional torchao dispatcher only for tiny unquantized fixture"
+  ],
+  "training_packages": {
+    "torch": "2.6.0+cu124",
+    "transformers": "5.17.0",
+    "peft": "0.21.2",
+    "unsloth": "2026.10.3",
+    "unsloth_zoo": "2026.10.3",
+    "bitsandbytes": "0.50.2",
+    "safetensors": "0.8.0",
+    "torchao": "0.13.0"
+  }
+}

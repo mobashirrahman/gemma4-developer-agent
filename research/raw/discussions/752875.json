@@ -1,0 +1,30 @@
+{
+  "topic": {
+    "id": 752875,
+    "title": "RUNNING FOR 21 hr . NOW WHAT IS HAPPENING ? ",
+    "url": "/competitions/gemma-4-developer-agent/discussion/752875",
+    "postDate": "2026-10-26T16:33:56.859107100Z",
+    "authorName": "VELVRIN",
+    "authorUrl": "https://www.kaggle.com/avioon",
+    "votes": 2,
+    "commentCount": 2,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p><img src=\"https://www.googleapis.com/download/storage/v1/b/kaggle-forum-message-attachments/o/inbox%2F36288249%2F118415c1447c91de862196b928ab0a9a%2FScreenshot%202026-10-26%20at%2010.01.58PM.png?generation=1793032424948292&amp;alt=media\" alt=\"\"></p>"
+  },
+  "comments": [
+    {
+      "id": 3546109,
+      "authorName": "Starright",
+      "postDate": "2026-10-28T11:11:33.277Z",
+      "content": "<p>Sometimes we will encounter the long time waiting, for one previous competition, the server even encouter the submission queued, where everyone's submission cannot be scored and on leadboard score cannot be normally rated.</p>"
+    },
+    {
+      "id": 3545077,
+      "authorName": "Sukhendu Sain",
+      "postDate": "2026-10-26T18:35:40.750Z",
+      "content": "<p>queue times (you can be in queue for several hours, for high demand)</p>"
+    }
+  ],
+  "next_page_token": ""
+}

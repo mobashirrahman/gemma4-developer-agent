@@ -1,0 +1,20 @@
+ref,fileName,date,description,status,publicScore,privateScore
+59229387,submission.zip,2026-12-02 00:29:16.593000,"[e4b:cf_testloop] cf + test loop, 5min cap (local 51/327 vs base 45, +6)",SubmissionStatus.COMPLETE,0.06,0.05
+59112812,submission.zip,2026-11-29 16:31:47.940000,"E4B testloop_shell + LoRA all r16 (local +11/-6 vs no-adapter, 300 paired)",SubmissionStatus.COMPLETE,0.03,0.01
+59061345,submission.zip,2026-11-28 16:33:46.143000,"[e4b:testloop_shell] cf + test loop + heredoc exact-replace edits, no edit_file, 5min cap; credit verracodeguacas",SubmissionStatus.COMPLETE,0.05,0.03
+59004262,submission.zip,2026-11-27 13:46:52.827000,"[e4b:base] budget_fit E4B, prompt v2, 5min cap; credit verracodeguacas",SubmissionStatus.COMPLETE,0.06,0.05
+58748632,submission.zip,2026-11-23 00:06:49.450000,"[q:patchsmith60_7min] Patchsmith exact 0.22 parent, 7min safety cap; credit hanifnoerrofiq + denpugovkin",SubmissionStatus.COMPLETE,0.13,0.12
+58376682,submission.zip,2026-11-15 08:28:07.070000,[q:patchsmith022_notebook] Notebook re-roll of exact Patchsmith 0.22 archive (same SHA); credit denpugovkin + hanifnoerrofiq,SubmissionStatus.COMPLETE,0.15,0.18
+58343398,submission.zip,2026-11-14 12:47:11.463000,"Banker: exact Patchsmith exp021 0.22 parent (author-verified, 6 tools, 60s command timeout, 28c/8min, 8k output); credit denpugovkin + hanifnoerrofiq; sha 369bcce2",SubmissionStatus.COMPLETE,0.17,0.13
+58315379,submission.zip,2026-11-13 16:38:34.283000,"Exact budget_fit baseline resubmit (SHA eb3d5ebf), same archive as 0.20 submission 57440472; noise-floor control",SubmissionStatus.COMPLETE,0.15,0.15
+58269014,submission.zip,2026-11-12 10:02:02.460000,"Robustness Davis v19: existing six-tool prompt, 300s command timeout, 28 calls/8min; unchanged 31B sampling; sha f864c66b",SubmissionStatus.COMPLETE,0.17,0.17
+58249896,submission.zip,2026-11-11 20:25:48.357000,"Robustness time6: incumbent prompt without Budget deadlines; 6min, 1000-call/500-turn ceilings, unchanged 31B sampling and tools; sha 6d516e4d",SubmissionStatus.COMPLETE,0.15,0.13
+58108319,submission.zip,2026-11-08 00:04:05.900000,control: public budget-aware prompt verbatim on Budget-Fit agent; sha 91ab8a0c,SubmissionStatus.COMPLETE,0.12,0.12
+58072315,submission.zip,2026-11-07 00:01:35.017000,"ablation: v2-prompt merged arm (public budget-aware prompt + 3 guards), 8min cap, 9 tools; sha 5b198e37",SubmissionStatus.COMPLETE,0.15,0.12
+58038833,submission.zip,2026-11-06 00:04:05.790000,v5: 31B Budget-Fit + repro discipline + token-efficiency + 12min cap + graph tools dropped; sha 11266e73,SubmissionStatus.COMPLETE,,
+58011540,submission.zip,2026-11-05 05:47:03.090000,"submit_guard: hard 20/24 submit checkpoints, one-test rule, write_file guard (SHA 1cf5374f)",SubmissionStatus.COMPLETE,0.15,0.12
+57473995,submission.zip,2026-10-21 08:39:08.263000,"Arm B shortlist setup sub-agent, skill script (SHA 08c92a1d)",SubmissionStatus.COMPLETE,,
+57440472,submission.zip,2026-10-20 13:48:33.743000,"Noise-floor resubmit: exact budget_fit baseline (SHA eb3d5ebf), identical to 57085975",SubmissionStatus.COMPLETE,0.20,0.15
+57253584,submission.zip,2026-10-16 03:43:47.127000,optimized_prompt_v2: Codex deep-research prompt (SHA 0f356d25),SubmissionStatus.COMPLETE,0.15,0.17
+57220391,submission.zip,2026-10-15 06:57:00.217000,SuperAgent prompt protocol (original: matterhorn3838; identical repackaging: jvnhonglei). Prompt-only variant of baseline 57085975; archive SHA 8dfd2bf8ddfbcc84182c024358a55fd3556fbc89345b4688f383d93f5b9c10b1,SubmissionStatus.COMPLETE,0.10,0.15
+57085975,submission.zip,2026-10-11 21:31:52.710000,"Initial reproduced Budget-Fit single-agent baseline, exact published archive hash, no adapters",SubmissionStatus.COMPLETE,0.18,0.13

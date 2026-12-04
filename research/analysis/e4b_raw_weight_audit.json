@@ -1,0 +1,7381 @@
+{
+  "checkpoint": "models/opus_ws/e4b_qat_v2",
+  "config_sha256": "7f0cd2d17bdb0d5adc6db8e7168bb9a9aa68a6c4ad879d80ecf83e6819c893d3",
+  "file_bytes": 11513861828,
+  "architecture": {
+    "hidden_size": 2560,
+    "num_hidden_layers": 42,
+    "intermediate_size": 10240,
+    "num_kv_shared_layers": 18,
+    "hidden_size_per_layer_input": 256,
+    "vocab_size": 262144,
+    "final_logit_softcapping": 30.0
+  },
+  "quantization": {
+    "actorder": null,
+    "block_structure": null,
+    "dynamic": false,
+    "group_size": 32,
+    "num_bits": 4,
+    "observer": "memoryless_minmax",
+    "observer_kwargs": {},
+    "scale_dtype": null,
+    "strategy": "group",
+    "symmetric": true,
+    "type": "int",
+    "zp_dtype": null
+  },
+  "stored_text_elements_by_dtype": {
+    "BF16": 3614370858,
+    "I32": 496599040,
+    "I64": 686
+  },
+  "dequantized_linear_parameters": 3972792320,
+  "floating_parameters": 3490221098,
+  "errors": [],
+  "linears": [
+    {
+      "name": "model.language_model.layers.0.mlp.down_proj",
+      "shape": [
+        2560,
+        10240
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.00107574462890625,
+      "scale_max": 0.0140380859375,
+      "scale_mean": 0.0029538548551499844,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.0.mlp.gate_proj",
+      "shape": [
+        10240,
+        2560
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.00177764892578125,
+      "scale_max": 0.0250244140625,
+      "scale_mean": 0.005734994541853666,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.0.mlp.up_proj",
+      "shape": [
+        10240,
+        2560
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.0018768310546875,
+      "scale_max": 0.0255126953125,
+      "scale_mean": 0.005630744155496359,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.0.per_layer_input_gate",
+      "shape": [
+        256,
+        2560
+      ],
+      "parameters": 655360,
+      "scale_min": 0.0001220703125,
+      "scale_max": 0.00170135498046875,
+      "scale_mean": 0.00046392460353672504,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.0.per_layer_projection",
+      "shape": [
+        2560,
+        256
+      ],
+      "parameters": 655360,
+      "scale_min": 0.0025787353515625,
+      "scale_max": 0.08642578125,
+      "scale_mean": 0.018678447231650352,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.0.self_attn.k_proj",
+      "shape": [
+        512,
+        2560
+      ],
+      "parameters": 1310720,
+      "scale_min": 0.00160980224609375,
+      "scale_max": 0.0159912109375,
+      "scale_mean": 0.005801103077828884,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.0.self_attn.o_proj",
+      "shape": [
+        2560,
+        2048
+      ],
+      "parameters": 5242880,
+      "scale_min": 0.00174713134765625,
+      "scale_max": 0.0284423828125,
+      "scale_mean": 0.00601560715585947,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.0.self_attn.q_proj",
+      "shape": [
+        2048,
+        2560
+      ],
+      "parameters": 5242880,
+      "scale_min": 0.0014801025390625,
+      "scale_max": 0.02392578125,
+      "scale_mean": 0.005770988296717405,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.0.self_attn.v_proj",
+      "shape": [
+        512,
+        2560
+      ],
+      "parameters": 1310720,
+      "scale_min": 0.0025177001953125,
+      "scale_max": 0.026123046875,
+      "scale_mean": 0.005881034769117832,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.1.mlp.down_proj",
+      "shape": [
+        2560,
+        10240
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.0008697509765625,
+      "scale_max": 0.013916015625,
+      "scale_mean": 0.0029545440338552,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.1.mlp.gate_proj",
+      "shape": [
+        10240,
+        2560
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.00109100341796875,
+      "scale_max": 0.024658203125,
+      "scale_mean": 0.005765801761299372,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.1.mlp.up_proj",
+      "shape": [
+        10240,
+        2560
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.0015869140625,
+      "scale_max": 0.025146484375,
+      "scale_mean": 0.0056953150779008865,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.1.per_layer_input_gate",
+      "shape": [
+        256,
+        2560
+      ],
+      "parameters": 655360,
+      "scale_min": 0.00041961669921875,
+      "scale_max": 0.00390625,
+      "scale_mean": 0.0010468371910974383,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.1.per_layer_projection",
+      "shape": [
+        2560,
+        256
+      ],
+      "parameters": 655360,
+      "scale_min": 0.00101470947265625,
+      "scale_max": 0.08447265625,
+      "scale_mean": 0.014364284463226795,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.1.self_attn.k_proj",
+      "shape": [
+        512,
+        2560
+      ],
+      "parameters": 1310720,
+      "scale_min": 0.0023040771484375,
+      "scale_max": 0.0255126953125,
+      "scale_mean": 0.006000326480716467,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.1.self_attn.o_proj",
+      "shape": [
+        2560,
+        2048
+      ],
+      "parameters": 5242880,
+      "scale_min": 0.00131988525390625,
+      "scale_max": 0.0296630859375,
+      "scale_mean": 0.005898537579923868,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.1.self_attn.q_proj",
+      "shape": [
+        2048,
+        2560
+      ],
+      "parameters": 5242880,
+      "scale_min": 0.00173187255859375,
+      "scale_max": 0.02587890625,
+      "scale_mean": 0.005874664522707462,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.1.self_attn.v_proj",
+      "shape": [
+        512,
+        2560
+      ],
+      "parameters": 1310720,
+      "scale_min": 0.002655029296875,
+      "scale_max": 0.02099609375,
+      "scale_mean": 0.005912083201110363,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.10.mlp.down_proj",
+      "shape": [
+        2560,
+        10240
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.00048828125,
+      "scale_max": 0.01300048828125,
+      "scale_mean": 0.0029022430535405874,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.10.mlp.gate_proj",
+      "shape": [
+        10240,
+        2560
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.0016021728515625,
+      "scale_max": 0.0279541015625,
+      "scale_mean": 0.006097402423620224,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.10.mlp.up_proj",
+      "shape": [
+        10240,
+        2560
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.0016937255859375,
+      "scale_max": 0.027587890625,
+      "scale_mean": 0.0061842515133321285,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.10.per_layer_input_gate",
+      "shape": [
+        256,
+        2560
+      ],
+      "parameters": 655360,
+      "scale_min": 0.000904083251953125,
+      "scale_max": 0.0167236328125,
+      "scale_mean": 0.004324450623244047,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.10.per_layer_projection",
+      "shape": [
+        2560,
+        256
+      ],
+      "parameters": 655360,
+      "scale_min": 0.0009002685546875,
+      "scale_max": 0.08349609375,
+      "scale_mean": 0.01566961407661438,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.10.self_attn.k_proj",
+      "shape": [
+        512,
+        2560
+      ],
+      "parameters": 1310720,
+      "scale_min": 0.0017852783203125,
+      "scale_max": 0.025390625,
+      "scale_mean": 0.005793043412268162,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.10.self_attn.o_proj",
+      "shape": [
+        2560,
+        2048
+      ],
+      "parameters": 5242880,
+      "scale_min": 0.000942230224609375,
+      "scale_max": 0.0306396484375,
+      "scale_mean": 0.006236494984477758,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.10.self_attn.q_proj",
+      "shape": [
+        2048,
+        2560
+      ],
+      "parameters": 5242880,
+      "scale_min": 0.001678466796875,
+      "scale_max": 0.0255126953125,
+      "scale_mean": 0.0057458532974123955,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.10.self_attn.v_proj",
+      "shape": [
+        512,
+        2560
+      ],
+      "parameters": 1310720,
+      "scale_min": 0.00262451171875,
+      "scale_max": 0.0262451171875,
+      "scale_mean": 0.006323188543319702,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.11.mlp.down_proj",
+      "shape": [
+        2560,
+        10240
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.000514984130859375,
+      "scale_max": 0.01348876953125,
+      "scale_mean": 0.0029562502168118954,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.11.mlp.gate_proj",
+      "shape": [
+        10240,
+        2560
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.001129150390625,
+      "scale_max": 0.0252685546875,
+      "scale_mean": 0.005689654499292374,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.11.mlp.up_proj",
+      "shape": [
+        10240,
+        2560
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.001312255859375,
+      "scale_max": 0.027099609375,
+      "scale_mean": 0.00569986691698432,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.11.per_layer_input_gate",
+      "shape": [
+        256,
+        2560
+      ],
+      "parameters": 655360,
+      "scale_min": 0.001251220703125,
+      "scale_max": 0.0162353515625,
+      "scale_mean": 0.004307500086724758,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.11.per_layer_projection",
+      "shape": [
+        2560,
+        256
+      ],
+      "parameters": 655360,
+      "scale_min": 0.00101470947265625,
+      "scale_max": 0.08837890625,
+      "scale_mean": 0.015788326039910316,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.11.self_attn.k_proj",
+      "shape": [
+        1024,
+        2560
+      ],
+      "parameters": 2621440,
+      "scale_min": 0.00124359130859375,
+      "scale_max": 0.024658203125,
+      "scale_mean": 0.005942304618656635,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.11.self_attn.o_proj",
+      "shape": [
+        2560,
+        4096
+      ],
+      "parameters": 10485760,
+      "scale_min": 0.000598907470703125,
+      "scale_max": 0.02099609375,
+      "scale_mean": 0.004119128920137882,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.11.self_attn.q_proj",
+      "shape": [
+        4096,
+        2560
+      ],
+      "parameters": 10485760,
+      "scale_min": 0.00138092041015625,
+      "scale_max": 0.025146484375,
+      "scale_mean": 0.005602579563856125,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.11.self_attn.v_proj",
+      "shape": [
+        1024,
+        2560
+      ],
+      "parameters": 2621440,
+      "scale_min": 0.0020294189453125,
+      "scale_max": 0.0220947265625,
+      "scale_mean": 0.005978435277938843,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.12.mlp.down_proj",
+      "shape": [
+        2560,
+        10240
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.0003147125244140625,
+      "scale_max": 0.013427734375,
+      "scale_mean": 0.002871778327971697,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.12.mlp.gate_proj",
+      "shape": [
+        10240,
+        2560
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.0011138916015625,
+      "scale_max": 0.02685546875,
+      "scale_mean": 0.005980068352073431,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.12.mlp.up_proj",
+      "shape": [
+        10240,
+        2560
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.00179290771484375,
+      "scale_max": 0.0272216796875,
+      "scale_mean": 0.006029779091477394,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.12.per_layer_input_gate",
+      "shape": [
+        256,
+        2560
+      ],
+      "parameters": 655360,
+      "scale_min": 0.0015716552734375,
+      "scale_max": 0.017333984375,
+      "scale_mean": 0.005071219988167286,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.12.per_layer_projection",
+      "shape": [
+        2560,
+        256
+      ],
+      "parameters": 655360,
+      "scale_min": 0.00136566162109375,
+      "scale_max": 0.08447265625,
+      "scale_mean": 0.01686640828847885,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.12.self_attn.k_proj",
+      "shape": [
+        512,
+        2560
+      ],
+      "parameters": 1310720,
+      "scale_min": 0.00153350830078125,
+      "scale_max": 0.0238037109375,
+      "scale_mean": 0.005862332880496979,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.12.self_attn.o_proj",
+      "shape": [
+        2560,
+        2048
+      ],
+      "parameters": 5242880,
+      "scale_min": 0.000759124755859375,
+      "scale_max": 0.029541015625,
+      "scale_mean": 0.005870702676475048,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.12.self_attn.q_proj",
+      "shape": [
+        2048,
+        2560
+      ],
+      "parameters": 5242880,
+      "scale_min": 0.00182342529296875,
+      "scale_max": 0.0245361328125,
+      "scale_mean": 0.005678875837475061,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.12.self_attn.v_proj",
+      "shape": [
+        512,
+        2560
+      ],
+      "parameters": 1310720,
+      "scale_min": 0.0021820068359375,
+      "scale_max": 0.0181884765625,
+      "scale_mean": 0.005900456570088863,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.13.mlp.down_proj",
+      "shape": [
+        2560,
+        10240
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.000339508056640625,
+      "scale_max": 0.0142822265625,
+      "scale_mean": 0.0030144392512738705,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.13.mlp.gate_proj",
+      "shape": [
+        10240,
+        2560
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.001251220703125,
+      "scale_max": 0.027099609375,
+      "scale_mean": 0.005843290127813816,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.13.mlp.up_proj",
+      "shape": [
+        10240,
+        2560
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.00146484375,
+      "scale_max": 0.02783203125,
+      "scale_mean": 0.005878834053874016,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.13.per_layer_input_gate",
+      "shape": [
+        256,
+        2560
+      ],
+      "parameters": 655360,
+      "scale_min": 0.001708984375,
+      "scale_max": 0.0169677734375,
+      "scale_mean": 0.005082567222416401,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.13.per_layer_projection",
+      "shape": [
+        2560,
+        256
+      ],
+      "parameters": 655360,
+      "scale_min": 0.00093841552734375,
+      "scale_max": 0.08544921875,
+      "scale_mean": 0.015770908445119858,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.13.self_attn.k_proj",
+      "shape": [
+        512,
+        2560
+      ],
+      "parameters": 1310720,
+      "scale_min": 0.001373291015625,
+      "scale_max": 0.02392578125,
+      "scale_mean": 0.005805020220577717,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.13.self_attn.o_proj",
+      "shape": [
+        2560,
+        2048
+      ],
+      "parameters": 5242880,
+      "scale_min": 0.00101470947265625,
+      "scale_max": 0.0289306640625,
+      "scale_mean": 0.006021288689225912,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.13.self_attn.q_proj",
+      "shape": [
+        2048,
+        2560
+      ],
+      "parameters": 5242880,
+      "scale_min": 0.0014801025390625,
+      "scale_max": 0.0216064453125,
+      "scale_mean": 0.005574982147663832,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.13.self_attn.v_proj",
+      "shape": [
+        512,
+        2560
+      ],
+      "parameters": 1310720,
+      "scale_min": 0.0024261474609375,
+      "scale_max": 0.0242919921875,
+      "scale_mean": 0.005731389857828617,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.14.mlp.down_proj",
+      "shape": [
+        2560,
+        10240
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.000446319580078125,
+      "scale_max": 0.01397705078125,
+      "scale_mean": 0.002943633822724223,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.14.mlp.gate_proj",
+      "shape": [
+        10240,
+        2560
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.00167083740234375,
+      "scale_max": 0.026123046875,
+      "scale_mean": 0.005753518547862768,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.14.mlp.up_proj",
+      "shape": [
+        10240,
+        2560
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.0018310546875,
+      "scale_max": 0.0272216796875,
+      "scale_mean": 0.005791829898953438,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.14.per_layer_input_gate",
+      "shape": [
+        256,
+        2560
+      ],
+      "parameters": 655360,
+      "scale_min": 0.00133514404296875,
+      "scale_max": 0.0164794921875,
+      "scale_mean": 0.004706141073256731,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.14.per_layer_projection",
+      "shape": [
+        2560,
+        256
+      ],
+      "parameters": 655360,
+      "scale_min": 0.0005645751953125,
+      "scale_max": 0.0810546875,
+      "scale_mean": 0.017647234722971916,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.14.self_attn.k_proj",
+      "shape": [
+        512,
+        2560
+      ],
+      "parameters": 1310720,
+      "scale_min": 0.00018978118896484375,
+      "scale_max": 0.0247802734375,
+      "scale_mean": 0.005615507252514362,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.14.self_attn.o_proj",
+      "shape": [
+        2560,
+        2048
+      ],
+      "parameters": 5242880,
+      "scale_min": 0.0011444091796875,
+      "scale_max": 0.03125,
+      "scale_mean": 0.006005300674587488,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.14.self_attn.q_proj",
+      "shape": [
+        2048,
+        2560
+      ],
+      "parameters": 5242880,
+      "scale_min": 0.0014190673828125,
+      "scale_max": 0.0260009765625,
+      "scale_mean": 0.0056757209822535515,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.14.self_attn.v_proj",
+      "shape": [
+        512,
+        2560
+      ],
+      "parameters": 1310720,
+      "scale_min": 0.0023345947265625,
+      "scale_max": 0.01385498046875,
+      "scale_mean": 0.005625308491289616,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.15.mlp.down_proj",
+      "shape": [
+        2560,
+        10240
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.0006103515625,
+      "scale_max": 0.01348876953125,
+      "scale_mean": 0.0029324281495064497,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.15.mlp.gate_proj",
+      "shape": [
+        10240,
+        2560
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.0014190673828125,
+      "scale_max": 0.0279541015625,
+      "scale_mean": 0.005944658070802689,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.15.mlp.up_proj",
+      "shape": [
+        10240,
+        2560
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.0016632080078125,
+      "scale_max": 0.02734375,
+      "scale_mean": 0.006017087493091822,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.15.per_layer_input_gate",
+      "shape": [
+        256,
+        2560
+      ],
+      "parameters": 655360,
+      "scale_min": 0.00110626220703125,
+      "scale_max": 0.0150146484375,
+      "scale_mean": 0.003919200040400028,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.15.per_layer_projection",
+      "shape": [
+        2560,
+        256
+      ],
+      "parameters": 655360,
+      "scale_min": 0.00086212158203125,
+      "scale_max": 0.07861328125,
+      "scale_mean": 0.01569836586713791,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.15.self_attn.k_proj",
+      "shape": [
+        512,
+        2560
+      ],
+      "parameters": 1310720,
+      "scale_min": 0.000919342041015625,
+      "scale_max": 0.024658203125,
+      "scale_mean": 0.005627940408885479,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.15.self_attn.o_proj",
+      "shape": [
+        2560,
+        2048
+      ],
+      "parameters": 5242880,
+      "scale_min": 0.0003795623779296875,
+      "scale_max": 0.0289306640625,
+      "scale_mean": 0.005646371282637119,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.15.self_attn.q_proj",
+      "shape": [
+        2048,
+        2560
+      ],
+      "parameters": 5242880,
+      "scale_min": 0.000652313232421875,
+      "scale_max": 0.024658203125,
+      "scale_mean": 0.005613070912659168,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.15.self_attn.v_proj",
+      "shape": [
+        512,
+        2560
+      ],
+      "parameters": 1310720,
+      "scale_min": 0.00238037109375,
+      "scale_max": 0.01953125,
+      "scale_mean": 0.005579207558184862,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.16.mlp.down_proj",
+      "shape": [
+        2560,
+        10240
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.000606536865234375,
+      "scale_max": 0.013671875,
+      "scale_mean": 0.002919878112152219,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.16.mlp.gate_proj",
+      "shape": [
+        10240,
+        2560
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.001007080078125,
+      "scale_max": 0.025634765625,
+      "scale_mean": 0.005551626905798912,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.16.mlp.up_proj",
+      "shape": [
+        10240,
+        2560
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.00127410888671875,
+      "scale_max": 0.0264892578125,
+      "scale_mean": 0.005693080835044384,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.16.per_layer_input_gate",
+      "shape": [
+        256,
+        2560
+      ],
+      "parameters": 655360,
+      "scale_min": 0.00064849853515625,
+      "scale_max": 0.0174560546875,
+      "scale_mean": 0.004299825988709927,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.16.per_layer_projection",
+      "shape": [
+        2560,
+        256
+      ],
+      "parameters": 655360,
+      "scale_min": 0.0004520416259765625,
+      "scale_max": 0.076171875,
+      "scale_mean": 0.017394352704286575,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.16.self_attn.k_proj",
+      "shape": [
+        512,
+        2560
+      ],
+      "parameters": 1310720,
+      "scale_min": 0.001129150390625,
+      "scale_max": 0.0216064453125,
+      "scale_mean": 0.005585200153291225,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.16.self_attn.o_proj",
+      "shape": [
+        2560,
+        2048
+      ],
+      "parameters": 5242880,
+      "scale_min": 0.000522613525390625,
+      "scale_max": 0.029052734375,
+      "scale_mean": 0.005878801457583904,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.16.self_attn.q_proj",
+      "shape": [
+        2048,
+        2560
+      ],
+      "parameters": 5242880,
+      "scale_min": 0.0013580322265625,
+      "scale_max": 0.023193359375,
+      "scale_mean": 0.005591235589236021,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.16.self_attn.v_proj",
+      "shape": [
+        512,
+        2560
+      ],
+      "parameters": 1310720,
+      "scale_min": 0.002197265625,
+      "scale_max": 0.0194091796875,
+      "scale_mean": 0.005689587444067001,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.17.mlp.down_proj",
+      "shape": [
+        2560,
+        10240
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.00083160400390625,
+      "scale_max": 0.0137939453125,
+      "scale_mean": 0.003017107956111431,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.17.mlp.gate_proj",
+      "shape": [
+        10240,
+        2560
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.00130462646484375,
+      "scale_max": 0.0267333984375,
+      "scale_mean": 0.005633565131574869,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.17.mlp.up_proj",
+      "shape": [
+        10240,
+        2560
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.0015106201171875,
+      "scale_max": 0.0262451171875,
+      "scale_mean": 0.005739916115999222,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.17.per_layer_input_gate",
+      "shape": [
+        256,
+        2560
+      ],
+      "parameters": 655360,
+      "scale_min": 0.000682830810546875,
+      "scale_max": 0.01214599609375,
+      "scale_mean": 0.00326284347102046,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.17.per_layer_projection",
+      "shape": [
+        2560,
+        256
+      ],
+      "parameters": 655360,
+      "scale_min": 0.0004444122314453125,
+      "scale_max": 0.08154296875,
+      "scale_mean": 0.013848314993083477,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.17.self_attn.k_proj",
+      "shape": [
+        1024,
+        2560
+      ],
+      "parameters": 2621440,
+      "scale_min": 0.00010347366333007812,
+      "scale_max": 0.0240478515625,
+      "scale_mean": 0.0056176274083554745,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.17.self_attn.o_proj",
+      "shape": [
+        2560,
+        4096
+      ],
+      "parameters": 10485760,
+      "scale_min": 0.000446319580078125,
+      "scale_max": 0.0203857421875,
+      "scale_mean": 0.0041700974106788635,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.17.self_attn.q_proj",
+      "shape": [
+        4096,
+        2560
+      ],
+      "parameters": 10485760,
+      "scale_min": 0.0008087158203125,
+      "scale_max": 0.0252685546875,
+      "scale_mean": 0.00557356420904398,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.17.self_attn.v_proj",
+      "shape": [
+        1024,
+        2560
+      ],
+      "parameters": 2621440,
+      "scale_min": 0.001983642578125,
+      "scale_max": 0.0228271484375,
+      "scale_mean": 0.005872230976819992,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.18.mlp.down_proj",
+      "shape": [
+        2560,
+        10240
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.000377655029296875,
+      "scale_max": 0.01287841796875,
+      "scale_mean": 0.002832577796652913,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.18.mlp.gate_proj",
+      "shape": [
+        10240,
+        2560
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.00141143798828125,
+      "scale_max": 0.027587890625,
+      "scale_mean": 0.0056763337925076485,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.18.mlp.up_proj",
+      "shape": [
+        10240,
+        2560
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.00157928466796875,
+      "scale_max": 0.02685546875,
+      "scale_mean": 0.0057940552942454815,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.18.per_layer_input_gate",
+      "shape": [
+        256,
+        2560
+      ],
+      "parameters": 655360,
+      "scale_min": 0.00081634521484375,
+      "scale_max": 0.0147705078125,
+      "scale_mean": 0.004266474395990372,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.18.per_layer_projection",
+      "shape": [
+        2560,
+        256
+      ],
+      "parameters": 655360,
+      "scale_min": 0.001617431640625,
+      "scale_max": 0.0849609375,
+      "scale_mean": 0.01869143918156624,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.18.self_attn.k_proj",
+      "shape": [
+        512,
+        2560
+      ],
+      "parameters": 1310720,
+      "scale_min": 0.00090789794921875,
+      "scale_max": 0.0255126953125,
+      "scale_mean": 0.006057499907910824,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.18.self_attn.o_proj",
+      "shape": [
+        2560,
+        2048
+      ],
+      "parameters": 5242880,
+      "scale_min": 0.0013427734375,
+      "scale_max": 0.0284423828125,
+      "scale_mean": 0.005745953414589167,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.18.self_attn.q_proj",
+      "shape": [
+        2048,
+        2560
+      ],
+      "parameters": 5242880,
+      "scale_min": 0.0004711151123046875,
+      "scale_max": 0.0255126953125,
+      "scale_mean": 0.006012884434312582,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.18.self_attn.v_proj",
+      "shape": [
+        512,
+        2560
+      ],
+      "parameters": 1310720,
+      "scale_min": 0.002593994140625,
+      "scale_max": 0.0181884765625,
+      "scale_mean": 0.005825984291732311,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.19.mlp.down_proj",
+      "shape": [
+        2560,
+        10240
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.000354766845703125,
+      "scale_max": 0.01385498046875,
+      "scale_mean": 0.002941429615020752,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.19.mlp.gate_proj",
+      "shape": [
+        10240,
+        2560
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.00130462646484375,
+      "scale_max": 0.0272216796875,
+      "scale_mean": 0.005686233751475811,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.19.mlp.up_proj",
+      "shape": [
+        10240,
+        2560
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.000797271728515625,
+      "scale_max": 0.02734375,
+      "scale_mean": 0.005786256864666939,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.19.per_layer_input_gate",
+      "shape": [
+        256,
+        2560
+      ],
+      "parameters": 655360,
+      "scale_min": 0.00083160400390625,
+      "scale_max": 0.0137939453125,
+      "scale_mean": 0.0038163266144692898,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.19.per_layer_projection",
+      "shape": [
+        2560,
+        256
+      ],
+      "parameters": 655360,
+      "scale_min": 0.000377655029296875,
+      "scale_max": 0.0888671875,
+      "scale_mean": 0.014942847192287445,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.19.self_attn.k_proj",
+      "shape": [
+        512,
+        2560
+      ],
+      "parameters": 1310720,
+      "scale_min": 0.000568389892578125,
+      "scale_max": 0.0269775390625,
+      "scale_mean": 0.006179380230605602,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.19.self_attn.o_proj",
+      "shape": [
+        2560,
+        2048
+      ],
+      "parameters": 5242880,
+      "scale_min": 0.00102996826171875,
+      "scale_max": 0.030517578125,
+      "scale_mean": 0.006196861155331135,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.19.self_attn.q_proj",
+      "shape": [
+        2048,
+        2560
+      ],
+      "parameters": 5242880,
+      "scale_min": 0.00090789794921875,
+      "scale_max": 0.027099609375,
+      "scale_mean": 0.005955764092504978,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.19.self_attn.v_proj",
+      "shape": [
+        512,
+        2560
+      ],
+      "parameters": 1310720,
+      "scale_min": 0.0023651123046875,
+      "scale_max": 0.016357421875,
+      "scale_mean": 0.0060602836310863495,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.2.mlp.down_proj",
+      "shape": [
+        2560,
+        10240
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.000904083251953125,
+      "scale_max": 0.01361083984375,
+      "scale_mean": 0.0028928937390446663,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.2.mlp.gate_proj",
+      "shape": [
+        10240,
+        2560
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.001617431640625,
+      "scale_max": 0.0269775390625,
+      "scale_mean": 0.006094844546169043,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.2.mlp.up_proj",
+      "shape": [
+        10240,
+        2560
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.00174713134765625,
+      "scale_max": 0.026611328125,
+      "scale_mean": 0.006047147326171398,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.2.per_layer_input_gate",
+      "shape": [
+        256,
+        2560
+      ],
+      "parameters": 655360,
+      "scale_min": 0.00188446044921875,
+      "scale_max": 0.0201416015625,
+      "scale_mean": 0.005451240576803684,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.2.per_layer_projection",
+      "shape": [
+        2560,
+        256
+      ],
+      "parameters": 655360,
+      "scale_min": 0.000850677490234375,
+      "scale_max": 0.0869140625,
+      "scale_mean": 0.013226720504462719,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.2.self_attn.k_proj",
+      "shape": [
+        512,
+        2560
+      ],
+      "parameters": 1310720,
+      "scale_min": 0.00173187255859375,
+      "scale_max": 0.02490234375,
+      "scale_mean": 0.005855561699718237,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.2.self_attn.o_proj",
+      "shape": [
+        2560,
+        2048
+      ],
+      "parameters": 5242880,
+      "scale_min": 0.001617431640625,
+      "scale_max": 0.030517578125,
+      "scale_mean": 0.006335841957479715,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.2.self_attn.q_proj",
+      "shape": [
+        2048,
+        2560
+      ],
+      "parameters": 5242880,
+      "scale_min": 0.0012054443359375,
+      "scale_max": 0.0230712890625,
+      "scale_mean": 0.005514567717909813,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.2.self_attn.v_proj",
+      "shape": [
+        512,
+        2560
+      ],
+      "parameters": 1310720,
+      "scale_min": 0.0023345947265625,
+      "scale_max": 0.01556396484375,
+      "scale_mean": 0.005581607110798359,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.20.mlp.down_proj",
+      "shape": [
+        2560,
+        10240
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.0004558563232421875,
+      "scale_max": 0.01385498046875,
+      "scale_mean": 0.0031186130363494158,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.20.mlp.gate_proj",
+      "shape": [
+        10240,
+        2560
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.00122833251953125,
+      "scale_max": 0.0272216796875,
+      "scale_mean": 0.005690434016287327,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.20.mlp.up_proj",
+      "shape": [
+        10240,
+        2560
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.00112152099609375,
+      "scale_max": 0.02685546875,
+      "scale_mean": 0.005866851191967726,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.20.per_layer_input_gate",
+      "shape": [
+        256,
+        2560
+      ],
+      "parameters": 655360,
+      "scale_min": 0.0008697509765625,
+      "scale_max": 0.01202392578125,
+      "scale_mean": 0.003288333537057042,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.20.per_layer_projection",
+      "shape": [
+        2560,
+        256
+      ],
+      "parameters": 655360,
+      "scale_min": 0.000537872314453125,
+      "scale_max": 0.0830078125,
+      "scale_mean": 0.012213661335408688,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.20.self_attn.k_proj",
+      "shape": [
+        512,
+        2560
+      ],
+      "parameters": 1310720,
+      "scale_min": 0.000232696533203125,
+      "scale_max": 0.027099609375,
+      "scale_mean": 0.0061835334636271,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.20.self_attn.o_proj",
+      "shape": [
+        2560,
+        2048
+      ],
+      "parameters": 5242880,
+      "scale_min": 0.00055694580078125,
+      "scale_max": 0.03173828125,
+      "scale_mean": 0.005977769382297993,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.20.self_attn.q_proj",
+      "shape": [
+        2048,
+        2560
+      ],
+      "parameters": 5242880,
+      "scale_min": 0.000431060791015625,
+      "scale_max": 0.0284423828125,
+      "scale_mean": 0.005957417190074921,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.20.self_attn.v_proj",
+      "shape": [
+        512,
+        2560
+      ],
+      "parameters": 1310720,
+      "scale_min": 0.002349853515625,
+      "scale_max": 0.018310546875,
+      "scale_mean": 0.006210331805050373,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.21.mlp.down_proj",
+      "shape": [
+        2560,
+        10240
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.0002117156982421875,
+      "scale_max": 0.01373291015625,
+      "scale_mean": 0.0031454283744096756,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.21.mlp.gate_proj",
+      "shape": [
+        10240,
+        2560
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.000926971435546875,
+      "scale_max": 0.0284423828125,
+      "scale_mean": 0.006002024281769991,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.21.mlp.up_proj",
+      "shape": [
+        10240,
+        2560
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.00130462646484375,
+      "scale_max": 0.02734375,
+      "scale_mean": 0.006173395086079836,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.21.per_layer_input_gate",
+      "shape": [
+        256,
+        2560
+      ],
+      "parameters": 655360,
+      "scale_min": 0.00072479248046875,
+      "scale_max": 0.01190185546875,
+      "scale_mean": 0.003414551494643092,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.21.per_layer_projection",
+      "shape": [
+        2560,
+        256
+      ],
+      "parameters": 655360,
+      "scale_min": 0.00070953369140625,
+      "scale_max": 0.08740234375,
+      "scale_mean": 0.012022866867482662,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.21.self_attn.k_proj",
+      "shape": [
+        512,
+        2560
+      ],
+      "parameters": 1310720,
+      "scale_min": 0.00014591217041015625,
+      "scale_max": 0.024169921875,
+      "scale_mean": 0.005644676275551319,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.21.self_attn.o_proj",
+      "shape": [
+        2560,
+        2048
+      ],
+      "parameters": 5242880,
+      "scale_min": 0.000415802001953125,
+      "scale_max": 0.028076171875,
+      "scale_mean": 0.005204987246543169,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.21.self_attn.q_proj",
+      "shape": [
+        2048,
+        2560
+      ],
+      "parameters": 5242880,
+      "scale_min": 0.000705718994140625,
+      "scale_max": 0.024169921875,
+      "scale_mean": 0.0055598970502614975,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.21.self_attn.v_proj",
+      "shape": [
+        512,
+        2560
+      ],
+      "parameters": 1310720,
+      "scale_min": 0.0016326904296875,
+      "scale_max": 0.0189208984375,
+      "scale_mean": 0.0065488629043102264,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.22.mlp.down_proj",
+      "shape": [
+        2560,
+        10240
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.0002346038818359375,
+      "scale_max": 0.012939453125,
+      "scale_mean": 0.002873835153877735,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.22.mlp.gate_proj",
+      "shape": [
+        10240,
+        2560
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.00086212158203125,
+      "scale_max": 0.0267333984375,
+      "scale_mean": 0.00547062000259757,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.22.mlp.up_proj",
+      "shape": [
+        10240,
+        2560
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.000965118408203125,
+      "scale_max": 0.02587890625,
+      "scale_mean": 0.005679734516888857,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.22.per_layer_input_gate",
+      "shape": [
+        256,
+        2560
+      ],
+      "parameters": 655360,
+      "scale_min": 0.00022792816162109375,
+      "scale_max": 0.006256103515625,
+      "scale_mean": 0.0012106401845812798,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.22.per_layer_projection",
+      "shape": [
+        2560,
+        256
+      ],
+      "parameters": 655360,
+      "scale_min": 0.000812530517578125,
+      "scale_max": 0.08544921875,
+      "scale_mean": 0.010235598310828209,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.22.self_attn.k_proj",
+      "shape": [
+        512,
+        2560
+      ],
+      "parameters": 1310720,
+      "scale_min": 5.2928924560546875e-05,
+      "scale_max": 0.025390625,
+      "scale_mean": 0.006113991141319275,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.22.self_attn.o_proj",
+      "shape": [
+        2560,
+        2048
+      ],
+      "parameters": 5242880,
+      "scale_min": 0.0003185272216796875,
+      "scale_max": 0.0299072265625,
+      "scale_mean": 0.006232757121324539,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.22.self_attn.q_proj",
+      "shape": [
+        2048,
+        2560
+      ],
+      "parameters": 5242880,
+      "scale_min": 0.0012969970703125,
+      "scale_max": 0.0269775390625,
+      "scale_mean": 0.006035789847373962,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.22.self_attn.v_proj",
+      "shape": [
+        512,
+        2560
+      ],
+      "parameters": 1310720,
+      "scale_min": 0.001495361328125,
+      "scale_max": 0.0257568359375,
+      "scale_mean": 0.00766013702377677,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.23.mlp.down_proj",
+      "shape": [
+        2560,
+        10240
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.000621795654296875,
+      "scale_max": 0.01287841796875,
+      "scale_mean": 0.002815142972394824,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.23.mlp.gate_proj",
+      "shape": [
+        10240,
+        2560
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.0016326904296875,
+      "scale_max": 0.0272216796875,
+      "scale_mean": 0.0057959347032010555,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.23.mlp.up_proj",
+      "shape": [
+        10240,
+        2560
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.0015869140625,
+      "scale_max": 0.027099609375,
+      "scale_mean": 0.005935847759246826,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.23.per_layer_input_gate",
+      "shape": [
+        256,
+        2560
+      ],
+      "parameters": 655360,
+      "scale_min": 0.00011444091796875,
+      "scale_max": 0.0017547607421875,
+      "scale_mean": 0.00046813470544293523,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.23.per_layer_projection",
+      "shape": [
+        2560,
+        256
+      ],
+      "parameters": 655360,
+      "scale_min": 0.000949859619140625,
+      "scale_max": 0.07958984375,
+      "scale_mean": 0.01878458634018898,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.23.self_attn.k_proj",
+      "shape": [
+        1024,
+        2560
+      ],
+      "parameters": 2621440,
+      "scale_min": 4.649162292480469e-05,
+      "scale_max": 0.0250244140625,
+      "scale_mean": 0.006586828734725714,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.23.self_attn.o_proj",
+      "shape": [
+        2560,
+        4096
+      ],
+      "parameters": 10485760,
+      "scale_min": 0.0009765625,
+      "scale_max": 0.0216064453125,
+      "scale_mean": 0.004344693385064602,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.23.self_attn.q_proj",
+      "shape": [
+        4096,
+        2560
+      ],
+      "parameters": 10485760,
+      "scale_min": 0.0003662109375,
+      "scale_max": 0.0277099609375,
+      "scale_mean": 0.006695274263620377,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.23.self_attn.v_proj",
+      "shape": [
+        1024,
+        2560
+      ],
+      "parameters": 2621440,
+      "scale_min": 0.001708984375,
+      "scale_max": 0.027099609375,
+      "scale_mean": 0.0076364753767848015,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.24.mlp.down_proj",
+      "shape": [
+        2560,
+        10240
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.0005645751953125,
+      "scale_max": 0.0142822265625,
+      "scale_mean": 0.0030442511197179556,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.24.mlp.gate_proj",
+      "shape": [
+        10240,
+        2560
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.00124359130859375,
+      "scale_max": 0.02734375,
+      "scale_mean": 0.005792528390884399,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.24.mlp.up_proj",
+      "shape": [
+        10240,
+        2560
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.001708984375,
+      "scale_max": 0.02685546875,
+      "scale_mean": 0.006032668985426426,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.24.per_layer_input_gate",
+      "shape": [
+        256,
+        2560
+      ],
+      "parameters": 655360,
+      "scale_min": 0.000888824462890625,
+      "scale_max": 0.0137939453125,
+      "scale_mean": 0.003226653439924121,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.24.per_layer_projection",
+      "shape": [
+        2560,
+        256
+      ],
+      "parameters": 655360,
+      "scale_min": 0.000972747802734375,
+      "scale_max": 0.078125,
+      "scale_mean": 0.015968618914484978,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.24.self_attn.o_proj",
+      "shape": [
+        2560,
+        2048
+      ],
+      "parameters": 5242880,
+      "scale_min": 0.0005035400390625,
+      "scale_max": 0.0279541015625,
+      "scale_mean": 0.005883323028683662,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.24.self_attn.q_proj",
+      "shape": [
+        2048,
+        2560
+      ],
+      "parameters": 5242880,
+      "scale_min": 0.00154876708984375,
+      "scale_max": 0.02685546875,
+      "scale_mean": 0.005739019252359867,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.25.mlp.down_proj",
+      "shape": [
+        2560,
+        10240
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.000560760498046875,
+      "scale_max": 0.01312255859375,
+      "scale_mean": 0.002849160460755229,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.25.mlp.gate_proj",
+      "shape": [
+        10240,
+        2560
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.001495361328125,
+      "scale_max": 0.0267333984375,
+      "scale_mean": 0.005672738421708345,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.25.mlp.up_proj",
+      "shape": [
+        10240,
+        2560
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.00174713134765625,
+      "scale_max": 0.0264892578125,
+      "scale_mean": 0.0058118621818721294,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.25.per_layer_input_gate",
+      "shape": [
+        256,
+        2560
+      ],
+      "parameters": 655360,
+      "scale_min": 0.0014495849609375,
+      "scale_max": 0.0184326171875,
+      "scale_mean": 0.0043222131207585335,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.25.per_layer_projection",
+      "shape": [
+        2560,
+        256
+      ],
+      "parameters": 655360,
+      "scale_min": 0.00131988525390625,
+      "scale_max": 0.078125,
+      "scale_mean": 0.017069274559617043,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.25.self_attn.o_proj",
+      "shape": [
+        2560,
+        2048
+      ],
+      "parameters": 5242880,
+      "scale_min": 0.00113677978515625,
+      "scale_max": 0.03076171875,
+      "scale_mean": 0.0063502369448542595,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.25.self_attn.q_proj",
+      "shape": [
+        2048,
+        2560
+      ],
+      "parameters": 5242880,
+      "scale_min": 0.0012054443359375,
+      "scale_max": 0.026123046875,
+      "scale_mean": 0.005497000180184841,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.26.mlp.down_proj",
+      "shape": [
+        2560,
+        10240
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.000606536865234375,
+      "scale_max": 0.01300048828125,
+      "scale_mean": 0.002849458483979106,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.26.mlp.gate_proj",
+      "shape": [
+        10240,
+        2560
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.0012054443359375,
+      "scale_max": 0.0252685546875,
+      "scale_mean": 0.005302675534039736,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.26.mlp.up_proj",
+      "shape": [
+        10240,
+        2560
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.0018310546875,
+      "scale_max": 0.0250244140625,
+      "scale_mean": 0.005408612545579672,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.26.per_layer_input_gate",
+      "shape": [
+        256,
+        2560
+      ],
+      "parameters": 655360,
+      "scale_min": 0.0010528564453125,
+      "scale_max": 0.0184326171875,
+      "scale_mean": 0.0044815074652433395,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.26.per_layer_projection",
+      "shape": [
+        2560,
+        256
+      ],
+      "parameters": 655360,
+      "scale_min": 0.0015106201171875,
+      "scale_max": 0.0830078125,
+      "scale_mean": 0.01767261140048504,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.26.self_attn.o_proj",
+      "shape": [
+        2560,
+        2048
+      ],
+      "parameters": 5242880,
+      "scale_min": 0.00072479248046875,
+      "scale_max": 0.0301513671875,
+      "scale_mean": 0.006385827902704477,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.26.self_attn.q_proj",
+      "shape": [
+        2048,
+        2560
+      ],
+      "parameters": 5242880,
+      "scale_min": 0.00107574462890625,
+      "scale_max": 0.0272216796875,
+      "scale_mean": 0.0057232799008488655,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.27.mlp.down_proj",
+      "shape": [
+        2560,
+        10240
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.00072479248046875,
+      "scale_max": 0.0130615234375,
+      "scale_mean": 0.002842044923454523,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.27.mlp.gate_proj",
+      "shape": [
+        10240,
+        2560
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.00119781494140625,
+      "scale_max": 0.0279541015625,
+      "scale_mean": 0.005745912902057171,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.27.mlp.up_proj",
+      "shape": [
+        10240,
+        2560
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.00168609619140625,
+      "scale_max": 0.02783203125,
+      "scale_mean": 0.005870071705430746,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.27.per_layer_input_gate",
+      "shape": [
+        256,
+        2560
+      ],
+      "parameters": 655360,
+      "scale_min": 0.00101470947265625,
+      "scale_max": 0.0181884765625,
+      "scale_mean": 0.004335993435233831,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.27.per_layer_projection",
+      "shape": [
+        2560,
+        256
+      ],
+      "parameters": 655360,
+      "scale_min": 0.001983642578125,
+      "scale_max": 0.0771484375,
+      "scale_mean": 0.017485233023762703,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.27.self_attn.o_proj",
+      "shape": [
+        2560,
+        2048
+      ],
+      "parameters": 5242880,
+      "scale_min": 0.00109100341796875,
+      "scale_max": 0.02978515625,
+      "scale_mean": 0.006219037808477879,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.27.self_attn.q_proj",
+      "shape": [
+        2048,
+        2560
+      ],
+      "parameters": 5242880,
+      "scale_min": 0.0009765625,
+      "scale_max": 0.026611328125,
+      "scale_mean": 0.005491296295076609,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.28.mlp.down_proj",
+      "shape": [
+        2560,
+        10240
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.00067901611328125,
+      "scale_max": 0.01312255859375,
+      "scale_mean": 0.002872326411306858,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.28.mlp.gate_proj",
+      "shape": [
+        10240,
+        2560
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.0008392333984375,
+      "scale_max": 0.026123046875,
+      "scale_mean": 0.005580018740147352,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.28.mlp.up_proj",
+      "shape": [
+        10240,
+        2560
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.0014495849609375,
+      "scale_max": 0.02734375,
+      "scale_mean": 0.005710004363209009,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.28.per_layer_input_gate",
+      "shape": [
+        256,
+        2560
+      ],
+      "parameters": 655360,
+      "scale_min": 0.000835418701171875,
+      "scale_max": 0.0164794921875,
+      "scale_mean": 0.004116470459848642,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.28.per_layer_projection",
+      "shape": [
+        2560,
+        256
+      ],
+      "parameters": 655360,
+      "scale_min": 0.0014801025390625,
+      "scale_max": 0.07666015625,
+      "scale_mean": 0.01706264540553093,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.28.self_attn.o_proj",
+      "shape": [
+        2560,
+        2048
+      ],
+      "parameters": 5242880,
+      "scale_min": 0.00078582763671875,
+      "scale_max": 0.028564453125,
+      "scale_mean": 0.005901253782212734,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.28.self_attn.q_proj",
+      "shape": [
+        2048,
+        2560
+      ],
+      "parameters": 5242880,
+      "scale_min": 0.000804901123046875,
+      "scale_max": 0.027099609375,
+      "scale_mean": 0.005662541836500168,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.29.mlp.down_proj",
+      "shape": [
+        2560,
+        10240
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.00041961669921875,
+      "scale_max": 0.0135498046875,
+      "scale_mean": 0.003006488084793091,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.29.mlp.gate_proj",
+      "shape": [
+        10240,
+        2560
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.00136566162109375,
+      "scale_max": 0.0277099609375,
+      "scale_mean": 0.0058626518584787846,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.29.mlp.up_proj",
+      "shape": [
+        10240,
+        2560
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.00124359130859375,
+      "scale_max": 0.0286865234375,
+      "scale_mean": 0.005995719227939844,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.29.per_layer_input_gate",
+      "shape": [
+        256,
+        2560
+      ],
+      "parameters": 655360,
+      "scale_min": 0.000652313232421875,
+      "scale_max": 0.010986328125,
+      "scale_mean": 0.0026504460256546736,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.29.per_layer_projection",
+      "shape": [
+        2560,
+        256
+      ],
+      "parameters": 655360,
+      "scale_min": 0.00109100341796875,
+      "scale_max": 0.08447265625,
+      "scale_mean": 0.017784498631954193,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.29.self_attn.o_proj",
+      "shape": [
+        2560,
+        4096
+      ],
+      "parameters": 10485760,
+      "scale_min": 0.0006256103515625,
+      "scale_max": 0.0211181640625,
+      "scale_mean": 0.004101791884750128,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.29.self_attn.q_proj",
+      "shape": [
+        4096,
+        2560
+      ],
+      "parameters": 10485760,
+      "scale_min": 0.0003643035888671875,
+      "scale_max": 0.026123046875,
+      "scale_mean": 0.005477840546518564,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.3.mlp.down_proj",
+      "shape": [
+        2560,
+        10240
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.00089263916015625,
+      "scale_max": 0.013427734375,
+      "scale_mean": 0.0028862899634987116,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.3.mlp.gate_proj",
+      "shape": [
+        10240,
+        2560
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.00131988525390625,
+      "scale_max": 0.0252685546875,
+      "scale_mean": 0.005678014364093542,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.3.mlp.up_proj",
+      "shape": [
+        10240,
+        2560
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.0018768310546875,
+      "scale_max": 0.025634765625,
+      "scale_mean": 0.005658313166350126,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.3.per_layer_input_gate",
+      "shape": [
+        256,
+        2560
+      ],
+      "parameters": 655360,
+      "scale_min": 0.00156402587890625,
+      "scale_max": 0.01556396484375,
+      "scale_mean": 0.004562736488878727,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.3.per_layer_projection",
+      "shape": [
+        2560,
+        256
+      ],
+      "parameters": 655360,
+      "scale_min": 0.000514984130859375,
+      "scale_max": 0.0849609375,
+      "scale_mean": 0.0132431760430336,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.3.self_attn.k_proj",
+      "shape": [
+        512,
+        2560
+      ],
+      "parameters": 1310720,
+      "scale_min": 0.0020294189453125,
+      "scale_max": 0.0260009765625,
+      "scale_mean": 0.005919365677982569,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.3.self_attn.o_proj",
+      "shape": [
+        2560,
+        2048
+      ],
+      "parameters": 5242880,
+      "scale_min": 0.00144195556640625,
+      "scale_max": 0.0289306640625,
+      "scale_mean": 0.00599652249366045,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.3.self_attn.q_proj",
+      "shape": [
+        2048,
+        2560
+      ],
+      "parameters": 5242880,
+      "scale_min": 0.0019683837890625,
+      "scale_max": 0.0201416015625,
+      "scale_mean": 0.005893619265407324,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.3.self_attn.v_proj",
+      "shape": [
+        512,
+        2560
+      ],
+      "parameters": 1310720,
+      "scale_min": 0.0023956298828125,
+      "scale_max": 0.0169677734375,
+      "scale_mean": 0.006288222968578339,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.30.mlp.down_proj",
+      "shape": [
+        2560,
+        10240
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.000736236572265625,
+      "scale_max": 0.0137939453125,
+      "scale_mean": 0.0030615648720413446,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.30.mlp.gate_proj",
+      "shape": [
+        10240,
+        2560
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.00141143798828125,
+      "scale_max": 0.0267333984375,
+      "scale_mean": 0.00567588908597827,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.30.mlp.up_proj",
+      "shape": [
+        10240,
+        2560
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.001678466796875,
+      "scale_max": 0.02587890625,
+      "scale_mean": 0.00582386739552021,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.30.per_layer_input_gate",
+      "shape": [
+        256,
+        2560
+      ],
+      "parameters": 655360,
+      "scale_min": 0.00154876708984375,
+      "scale_max": 0.018798828125,
+      "scale_mean": 0.0039592320099473,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.30.per_layer_projection",
+      "shape": [
+        2560,
+        256
+      ],
+      "parameters": 655360,
+      "scale_min": 0.000335693359375,
+      "scale_max": 0.08154296875,
+      "scale_mean": 0.010819683782756329,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.30.self_attn.o_proj",
+      "shape": [
+        2560,
+        2048
+      ],
+      "parameters": 5242880,
+      "scale_min": 0.000720977783203125,
+      "scale_max": 0.030029296875,
+      "scale_mean": 0.00582966860383749,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.30.self_attn.q_proj",
+      "shape": [
+        2048,
+        2560
+      ],
+      "parameters": 5242880,
+      "scale_min": 0.000732421875,
+      "scale_max": 0.0255126953125,
+      "scale_mean": 0.0054244124330580235,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.31.mlp.down_proj",
+      "shape": [
+        2560,
+        10240
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.000789642333984375,
+      "scale_max": 0.013427734375,
+      "scale_mean": 0.0028594080358743668,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.31.mlp.gate_proj",
+      "shape": [
+        10240,
+        2560
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.0014801025390625,
+      "scale_max": 0.0264892578125,
+      "scale_mean": 0.005372383166104555,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.31.mlp.up_proj",
+      "shape": [
+        10240,
+        2560
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.0011749267578125,
+      "scale_max": 0.025390625,
+      "scale_mean": 0.005488777067512274,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.31.per_layer_input_gate",
+      "shape": [
+        256,
+        2560
+      ],
+      "parameters": 655360,
+      "scale_min": 0.001739501953125,
+      "scale_max": 0.0196533203125,
+      "scale_mean": 0.0047324844636023045,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.31.per_layer_projection",
+      "shape": [
+        2560,
+        256
+      ],
+      "parameters": 655360,
+      "scale_min": 0.00072479248046875,
+      "scale_max": 0.08154296875,
+      "scale_mean": 0.014518043026328087,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.31.self_attn.o_proj",
+      "shape": [
+        2560,
+        2048
+      ],
+      "parameters": 5242880,
+      "scale_min": 0.001678466796875,
+      "scale_max": 0.030029296875,
+      "scale_mean": 0.005965258460491896,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.31.self_attn.q_proj",
+      "shape": [
+        2048,
+        2560
+      ],
+      "parameters": 5242880,
+      "scale_min": 0.00104522705078125,
+      "scale_max": 0.0269775390625,
+      "scale_mean": 0.005640234332531691,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.32.mlp.down_proj",
+      "shape": [
+        2560,
+        10240
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.000682830810546875,
+      "scale_max": 0.01348876953125,
+      "scale_mean": 0.002830939833074808,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.32.mlp.gate_proj",
+      "shape": [
+        10240,
+        2560
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.00124359130859375,
+      "scale_max": 0.0267333984375,
+      "scale_mean": 0.005697551183402538,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.32.mlp.up_proj",
+      "shape": [
+        10240,
+        2560
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.00160980224609375,
+      "scale_max": 0.02685546875,
+      "scale_mean": 0.00580102764070034,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.32.per_layer_input_gate",
+      "shape": [
+        256,
+        2560
+      ],
+      "parameters": 655360,
+      "scale_min": 0.0019989013671875,
+      "scale_max": 0.0220947265625,
+      "scale_mean": 0.00480484077706933,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.32.per_layer_projection",
+      "shape": [
+        2560,
+        256
+      ],
+      "parameters": 655360,
+      "scale_min": 0.000957489013671875,
+      "scale_max": 0.0830078125,
+      "scale_mean": 0.015606900677084923,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.32.self_attn.o_proj",
+      "shape": [
+        2560,
+        2048
+      ],
+      "parameters": 5242880,
+      "scale_min": 0.0018310546875,
+      "scale_max": 0.0301513671875,
+      "scale_mean": 0.006217094603925943,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.32.self_attn.q_proj",
+      "shape": [
+        2048,
+        2560
+      ],
+      "parameters": 5242880,
+      "scale_min": 0.001068115234375,
+      "scale_max": 0.0277099609375,
+      "scale_mean": 0.0056821731850504875,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.33.mlp.down_proj",
+      "shape": [
+        2560,
+        10240
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.00072479248046875,
+      "scale_max": 0.01409912109375,
+      "scale_mean": 0.0029368761461228132,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.33.mlp.gate_proj",
+      "shape": [
+        10240,
+        2560
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.00118255615234375,
+      "scale_max": 0.0267333984375,
+      "scale_mean": 0.005500584840774536,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.33.mlp.up_proj",
+      "shape": [
+        10240,
+        2560
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.00130462646484375,
+      "scale_max": 0.0250244140625,
+      "scale_mean": 0.005603458732366562,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.33.per_layer_input_gate",
+      "shape": [
+        256,
+        2560
+      ],
+      "parameters": 655360,
+      "scale_min": 0.00162506103515625,
+      "scale_max": 0.021240234375,
+      "scale_mean": 0.004775349982082844,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.33.per_layer_projection",
+      "shape": [
+        2560,
+        256
+      ],
+      "parameters": 655360,
+      "scale_min": 0.00081634521484375,
+      "scale_max": 0.08056640625,
+      "scale_mean": 0.016027411445975304,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.33.self_attn.o_proj",
+      "shape": [
+        2560,
+        2048
+      ],
+      "parameters": 5242880,
+      "scale_min": 0.0014801025390625,
+      "scale_max": 0.02978515625,
+      "scale_mean": 0.005780483596026897,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.33.self_attn.q_proj",
+      "shape": [
+        2048,
+        2560
+      ],
+      "parameters": 5242880,
+      "scale_min": 0.00130462646484375,
+      "scale_max": 0.026611328125,
+      "scale_mean": 0.00559420557692647,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.34.mlp.down_proj",
+      "shape": [
+        2560,
+        10240
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.0006256103515625,
+      "scale_max": 0.01373291015625,
+      "scale_mean": 0.002871409058570862,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.34.mlp.gate_proj",
+      "shape": [
+        10240,
+        2560
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.00135040283203125,
+      "scale_max": 0.0272216796875,
+      "scale_mean": 0.005749001633375883,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.34.mlp.up_proj",
+      "shape": [
+        10240,
+        2560
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.00139617919921875,
+      "scale_max": 0.0257568359375,
+      "scale_mean": 0.005862758960574865,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.34.per_layer_input_gate",
+      "shape": [
+        256,
+        2560
+      ],
+      "parameters": 655360,
+      "scale_min": 0.00179290771484375,
+      "scale_max": 0.021728515625,
+      "scale_mean": 0.004787528421729803,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.34.per_layer_projection",
+      "shape": [
+        2560,
+        256
+      ],
+      "parameters": 655360,
+      "scale_min": 0.000621795654296875,
+      "scale_max": 0.08251953125,
+      "scale_mean": 0.015886399894952774,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.34.self_attn.o_proj",
+      "shape": [
+        2560,
+        2048
+      ],
+      "parameters": 5242880,
+      "scale_min": 0.0015716552734375,
+      "scale_max": 0.0308837890625,
+      "scale_mean": 0.00614432618021965,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.34.self_attn.q_proj",
+      "shape": [
+        2048,
+        2560
+      ],
+      "parameters": 5242880,
+      "scale_min": 0.000568389892578125,
+      "scale_max": 0.0269775390625,
+      "scale_mean": 0.0056205010041594505,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.35.mlp.down_proj",
+      "shape": [
+        2560,
+        10240
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.00054931640625,
+      "scale_max": 0.0126953125,
+      "scale_mean": 0.0027183499187231064,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.35.mlp.gate_proj",
+      "shape": [
+        10240,
+        2560
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.00153350830078125,
+      "scale_max": 0.028564453125,
+      "scale_mean": 0.005851802881807089,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.35.mlp.up_proj",
+      "shape": [
+        10240,
+        2560
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.00168609619140625,
+      "scale_max": 0.026611328125,
+      "scale_mean": 0.005915644112974405,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.35.per_layer_input_gate",
+      "shape": [
+        256,
+        2560
+      ],
+      "parameters": 655360,
+      "scale_min": 0.0017547607421875,
+      "scale_max": 0.0220947265625,
+      "scale_mean": 0.004745743237435818,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.35.per_layer_projection",
+      "shape": [
+        2560,
+        256
+      ],
+      "parameters": 655360,
+      "scale_min": 0.00063323974609375,
+      "scale_max": 0.0771484375,
+      "scale_mean": 0.01479088980704546,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.35.self_attn.o_proj",
+      "shape": [
+        2560,
+        4096
+      ],
+      "parameters": 10485760,
+      "scale_min": 0.000682830810546875,
+      "scale_max": 0.021728515625,
+      "scale_mean": 0.0043790144845843315,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.35.self_attn.q_proj",
+      "shape": [
+        4096,
+        2560
+      ],
+      "parameters": 10485760,
+      "scale_min": 0.000301361083984375,
+      "scale_max": 0.0255126953125,
+      "scale_mean": 0.0053416104055941105,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.36.mlp.down_proj",
+      "shape": [
+        2560,
+        10240
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.0006561279296875,
+      "scale_max": 0.01287841796875,
+      "scale_mean": 0.0027016287203878164,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.36.mlp.gate_proj",
+      "shape": [
+        10240,
+        2560
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.0019683837890625,
+      "scale_max": 0.0272216796875,
+      "scale_mean": 0.005889344960451126,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.36.mlp.up_proj",
+      "shape": [
+        10240,
+        2560
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.0019073486328125,
+      "scale_max": 0.02734375,
+      "scale_mean": 0.005952825769782066,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.36.per_layer_input_gate",
+      "shape": [
+        256,
+        2560
+      ],
+      "parameters": 655360,
+      "scale_min": 0.0020599365234375,
+      "scale_max": 0.02294921875,
+      "scale_mean": 0.004888991359621286,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.36.per_layer_projection",
+      "shape": [
+        2560,
+        256
+      ],
+      "parameters": 655360,
+      "scale_min": 0.0002536773681640625,
+      "scale_max": 0.07861328125,
+      "scale_mean": 0.011238399893045425,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.36.self_attn.o_proj",
+      "shape": [
+        2560,
+        2048
+      ],
+      "parameters": 5242880,
+      "scale_min": 0.0016937255859375,
+      "scale_max": 0.0311279296875,
+      "scale_mean": 0.006393251474946737,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.36.self_attn.q_proj",
+      "shape": [
+        2048,
+        2560
+      ],
+      "parameters": 5242880,
+      "scale_min": 0.00064849853515625,
+      "scale_max": 0.0257568359375,
+      "scale_mean": 0.005531343165785074,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.37.mlp.down_proj",
+      "shape": [
+        2560,
+        10240
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.00075531005859375,
+      "scale_max": 0.0130615234375,
+      "scale_mean": 0.002796645276248455,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.37.mlp.gate_proj",
+      "shape": [
+        10240,
+        2560
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.0017852783203125,
+      "scale_max": 0.0255126953125,
+      "scale_mean": 0.0055500417947769165,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.37.mlp.up_proj",
+      "shape": [
+        10240,
+        2560
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.0016326904296875,
+      "scale_max": 0.0252685546875,
+      "scale_mean": 0.0055899955332279205,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.37.per_layer_input_gate",
+      "shape": [
+        256,
+        2560
+      ],
+      "parameters": 655360,
+      "scale_min": 0.00188446044921875,
+      "scale_max": 0.02294921875,
+      "scale_mean": 0.00507709663361311,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.37.per_layer_projection",
+      "shape": [
+        2560,
+        256
+      ],
+      "parameters": 655360,
+      "scale_min": 0.00025177001953125,
+      "scale_max": 0.08251953125,
+      "scale_mean": 0.012661430053412914,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.37.self_attn.o_proj",
+      "shape": [
+        2560,
+        2048
+      ],
+      "parameters": 5242880,
+      "scale_min": 0.00156402587890625,
+      "scale_max": 0.02978515625,
+      "scale_mean": 0.0060777198523283005,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.37.self_attn.q_proj",
+      "shape": [
+        2048,
+        2560
+      ],
+      "parameters": 5242880,
+      "scale_min": 0.00077056884765625,
+      "scale_max": 0.0242919921875,
+      "scale_mean": 0.0052256276831030846,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.38.mlp.down_proj",
+      "shape": [
+        2560,
+        10240
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.000675201416015625,
+      "scale_max": 0.01385498046875,
+      "scale_mean": 0.002838413929566741,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.38.mlp.gate_proj",
+      "shape": [
+        10240,
+        2560
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.001739501953125,
+      "scale_max": 0.025146484375,
+      "scale_mean": 0.005440232809633017,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.38.mlp.up_proj",
+      "shape": [
+        10240,
+        2560
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.0014190673828125,
+      "scale_max": 0.0245361328125,
+      "scale_mean": 0.005489008035510778,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.38.per_layer_input_gate",
+      "shape": [
+        256,
+        2560
+      ],
+      "parameters": 655360,
+      "scale_min": 0.00167083740234375,
+      "scale_max": 0.0230712890625,
+      "scale_mean": 0.0050986395217478275,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.38.per_layer_projection",
+      "shape": [
+        2560,
+        256
+      ],
+      "parameters": 655360,
+      "scale_min": 0.00031280517578125,
+      "scale_max": 0.07958984375,
+      "scale_mean": 0.010075902566313744,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.38.self_attn.o_proj",
+      "shape": [
+        2560,
+        2048
+      ],
+      "parameters": 5242880,
+      "scale_min": 0.00133514404296875,
+      "scale_max": 0.02880859375,
+      "scale_mean": 0.005825257860124111,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.38.self_attn.q_proj",
+      "shape": [
+        2048,
+        2560
+      ],
+      "parameters": 5242880,
+      "scale_min": 0.00083160400390625,
+      "scale_max": 0.025146484375,
+      "scale_mean": 0.005470840726047754,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.39.mlp.down_proj",
+      "shape": [
+        2560,
+        10240
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.000644683837890625,
+      "scale_max": 0.01336669921875,
+      "scale_mean": 0.0028314299415796995,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.39.mlp.gate_proj",
+      "shape": [
+        10240,
+        2560
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.00160980224609375,
+      "scale_max": 0.0281982421875,
+      "scale_mean": 0.005810270085930824,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.39.mlp.up_proj",
+      "shape": [
+        10240,
+        2560
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.00174713134765625,
+      "scale_max": 0.025390625,
+      "scale_mean": 0.005885659251362085,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.39.per_layer_input_gate",
+      "shape": [
+        256,
+        2560
+      ],
+      "parameters": 655360,
+      "scale_min": 0.00186920166015625,
+      "scale_max": 0.022705078125,
+      "scale_mean": 0.0050356462597846985,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.39.per_layer_projection",
+      "shape": [
+        2560,
+        256
+      ],
+      "parameters": 655360,
+      "scale_min": 0.000457763671875,
+      "scale_max": 0.07861328125,
+      "scale_mean": 0.012888481840491295,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.39.self_attn.o_proj",
+      "shape": [
+        2560,
+        2048
+      ],
+      "parameters": 5242880,
+      "scale_min": 0.001068115234375,
+      "scale_max": 0.031005859375,
+      "scale_mean": 0.0062231519259512424,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.39.self_attn.q_proj",
+      "shape": [
+        2048,
+        2560
+      ],
+      "parameters": 5242880,
+      "scale_min": 0.000843048095703125,
+      "scale_max": 0.02490234375,
+      "scale_mean": 0.005354256834834814,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.4.mlp.down_proj",
+      "shape": [
+        2560,
+        10240
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.0007476806640625,
+      "scale_max": 0.0133056640625,
+      "scale_mean": 0.002827097661793232,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.4.mlp.gate_proj",
+      "shape": [
+        10240,
+        2560
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.00133514404296875,
+      "scale_max": 0.0274658203125,
+      "scale_mean": 0.005976530257612467,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.4.mlp.up_proj",
+      "shape": [
+        10240,
+        2560
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.0018157958984375,
+      "scale_max": 0.0267333984375,
+      "scale_mean": 0.005950236693024635,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.4.per_layer_input_gate",
+      "shape": [
+        256,
+        2560
+      ],
+      "parameters": 655360,
+      "scale_min": 0.00157928466796875,
+      "scale_max": 0.017578125,
+      "scale_mean": 0.004792368970811367,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.4.per_layer_projection",
+      "shape": [
+        2560,
+        256
+      ],
+      "parameters": 655360,
+      "scale_min": 0.00171661376953125,
+      "scale_max": 0.08349609375,
+      "scale_mean": 0.014862480573356152,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.4.self_attn.k_proj",
+      "shape": [
+        512,
+        2560
+      ],
+      "parameters": 1310720,
+      "scale_min": 0.00180816650390625,
+      "scale_max": 0.0252685546875,
+      "scale_mean": 0.005765675567090511,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.4.self_attn.o_proj",
+      "shape": [
+        2560,
+        2048
+      ],
+      "parameters": 5242880,
+      "scale_min": 0.0013427734375,
+      "scale_max": 0.029052734375,
+      "scale_mean": 0.005873485468327999,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.4.self_attn.q_proj",
+      "shape": [
+        2048,
+        2560
+      ],
+      "parameters": 5242880,
+      "scale_min": 0.00141143798828125,
+      "scale_max": 0.0255126953125,
+      "scale_mean": 0.005699490662664175,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.4.self_attn.v_proj",
+      "shape": [
+        512,
+        2560
+      ],
+      "parameters": 1310720,
+      "scale_min": 0.002349853515625,
+      "scale_max": 0.015869140625,
+      "scale_mean": 0.0057939523831009865,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.40.mlp.down_proj",
+      "shape": [
+        2560,
+        10240
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.000423431396484375,
+      "scale_max": 0.01385498046875,
+      "scale_mean": 0.0029531687032431364,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.40.mlp.gate_proj",
+      "shape": [
+        10240,
+        2560
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.00124359130859375,
+      "scale_max": 0.027099609375,
+      "scale_mean": 0.005471816286444664,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.40.mlp.up_proj",
+      "shape": [
+        10240,
+        2560
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.0010986328125,
+      "scale_max": 0.0252685546875,
+      "scale_mean": 0.005607488099485636,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.40.per_layer_input_gate",
+      "shape": [
+        256,
+        2560
+      ],
+      "parameters": 655360,
+      "scale_min": 0.0017242431640625,
+      "scale_max": 0.0216064453125,
+      "scale_mean": 0.004900573752820492,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.40.per_layer_projection",
+      "shape": [
+        2560,
+        256
+      ],
+      "parameters": 655360,
+      "scale_min": 0.000385284423828125,
+      "scale_max": 0.083984375,
+      "scale_mean": 0.011145878583192825,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.40.self_attn.o_proj",
+      "shape": [
+        2560,
+        2048
+      ],
+      "parameters": 5242880,
+      "scale_min": 0.0009918212890625,
+      "scale_max": 0.0301513671875,
+      "scale_mean": 0.006138264201581478,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.40.self_attn.q_proj",
+      "shape": [
+        2048,
+        2560
+      ],
+      "parameters": 5242880,
+      "scale_min": 0.00098419189453125,
+      "scale_max": 0.0262451171875,
+      "scale_mean": 0.005672296974807978,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.41.mlp.down_proj",
+      "shape": [
+        2560,
+        10240
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.000644683837890625,
+      "scale_max": 0.0133056640625,
+      "scale_mean": 0.0028785127215087414,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.41.mlp.gate_proj",
+      "shape": [
+        10240,
+        2560
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.00133514404296875,
+      "scale_max": 0.026611328125,
+      "scale_mean": 0.0055191065184772015,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.41.mlp.up_proj",
+      "shape": [
+        10240,
+        2560
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.0015869140625,
+      "scale_max": 0.0262451171875,
+      "scale_mean": 0.0056988089345395565,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.41.per_layer_input_gate",
+      "shape": [
+        256,
+        2560
+      ],
+      "parameters": 655360,
+      "scale_min": 0.000614166259765625,
+      "scale_max": 0.0128173828125,
+      "scale_mean": 0.002747382503002882,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.41.per_layer_projection",
+      "shape": [
+        2560,
+        256
+      ],
+      "parameters": 655360,
+      "scale_min": 0.0011749267578125,
+      "scale_max": 0.08056640625,
+      "scale_mean": 0.017455434426665306,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.41.self_attn.o_proj",
+      "shape": [
+        2560,
+        4096
+      ],
+      "parameters": 10485760,
+      "scale_min": 0.00092315673828125,
+      "scale_max": 0.019287109375,
+      "scale_mean": 0.004006749484688044,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.41.self_attn.q_proj",
+      "shape": [
+        4096,
+        2560
+      ],
+      "parameters": 10485760,
+      "scale_min": 0.000293731689453125,
+      "scale_max": 0.0255126953125,
+      "scale_mean": 0.005544645711779594,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.5.mlp.down_proj",
+      "shape": [
+        2560,
+        10240
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.000720977783203125,
+      "scale_max": 0.0135498046875,
+      "scale_mean": 0.0028295903466641903,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.5.mlp.gate_proj",
+      "shape": [
+        10240,
+        2560
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.00078582763671875,
+      "scale_max": 0.025634765625,
+      "scale_mean": 0.005830624606460333,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.5.mlp.up_proj",
+      "shape": [
+        10240,
+        2560
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.0013275146484375,
+      "scale_max": 0.025390625,
+      "scale_mean": 0.0057666669599711895,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.5.per_layer_input_gate",
+      "shape": [
+        256,
+        2560
+      ],
+      "parameters": 655360,
+      "scale_min": 0.00130462646484375,
+      "scale_max": 0.0147705078125,
+      "scale_mean": 0.004017561674118042,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.5.per_layer_projection",
+      "shape": [
+        2560,
+        256
+      ],
+      "parameters": 655360,
+      "scale_min": 0.0004329681396484375,
+      "scale_max": 0.08740234375,
+      "scale_mean": 0.010010948404669762,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.5.self_attn.k_proj",
+      "shape": [
+        1024,
+        2560
+      ],
+      "parameters": 2621440,
+      "scale_min": 0.00115203857421875,
+      "scale_max": 0.025634765625,
+      "scale_mean": 0.006178857758641243,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.5.self_attn.o_proj",
+      "shape": [
+        2560,
+        4096
+      ],
+      "parameters": 10485760,
+      "scale_min": 0.000926971435546875,
+      "scale_max": 0.0230712890625,
+      "scale_mean": 0.004448756109923124,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.5.self_attn.q_proj",
+      "shape": [
+        4096,
+        2560
+      ],
+      "parameters": 10485760,
+      "scale_min": 0.001373291015625,
+      "scale_max": 0.0250244140625,
+      "scale_mean": 0.005826715379953384,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.5.self_attn.v_proj",
+      "shape": [
+        1024,
+        2560
+      ],
+      "parameters": 2621440,
+      "scale_min": 0.0024261474609375,
+      "scale_max": 0.01544189453125,
+      "scale_mean": 0.005811652634292841,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.6.mlp.down_proj",
+      "shape": [
+        2560,
+        10240
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.00098419189453125,
+      "scale_max": 0.0135498046875,
+      "scale_mean": 0.0028501960914582014,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.6.mlp.gate_proj",
+      "shape": [
+        10240,
+        2560
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.00090789794921875,
+      "scale_max": 0.0269775390625,
+      "scale_mean": 0.006061805412173271,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.6.mlp.up_proj",
+      "shape": [
+        10240,
+        2560
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.001678466796875,
+      "scale_max": 0.0262451171875,
+      "scale_mean": 0.006037484388798475,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.6.per_layer_input_gate",
+      "shape": [
+        256,
+        2560
+      ],
+      "parameters": 655360,
+      "scale_min": 0.00086212158203125,
+      "scale_max": 0.01385498046875,
+      "scale_mean": 0.003894792404025793,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.6.per_layer_projection",
+      "shape": [
+        2560,
+        256
+      ],
+      "parameters": 655360,
+      "scale_min": 0.00087738037109375,
+      "scale_max": 0.08154296875,
+      "scale_mean": 0.012978622689843178,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.6.self_attn.k_proj",
+      "shape": [
+        512,
+        2560
+      ],
+      "parameters": 1310720,
+      "scale_min": 0.0017547607421875,
+      "scale_max": 0.0252685546875,
+      "scale_mean": 0.005773340817540884,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.6.self_attn.o_proj",
+      "shape": [
+        2560,
+        2048
+      ],
+      "parameters": 5242880,
+      "scale_min": 0.000690460205078125,
+      "scale_max": 0.031005859375,
+      "scale_mean": 0.005886610597372055,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.6.self_attn.q_proj",
+      "shape": [
+        2048,
+        2560
+      ],
+      "parameters": 5242880,
+      "scale_min": 0.0016632080078125,
+      "scale_max": 0.025634765625,
+      "scale_mean": 0.005828394088894129,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.6.self_attn.v_proj",
+      "shape": [
+        512,
+        2560
+      ],
+      "parameters": 1310720,
+      "scale_min": 0.002471923828125,
+      "scale_max": 0.0216064453125,
+      "scale_mean": 0.0060888053849339485,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.7.mlp.down_proj",
+      "shape": [
+        2560,
+        10240
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.0009613037109375,
+      "scale_max": 0.01336669921875,
+      "scale_mean": 0.0028586226981133223,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.7.mlp.gate_proj",
+      "shape": [
+        10240,
+        2560
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.00141143798828125,
+      "scale_max": 0.0267333984375,
+      "scale_mean": 0.005964732263237238,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.7.mlp.up_proj",
+      "shape": [
+        10240,
+        2560
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.0018768310546875,
+      "scale_max": 0.0267333984375,
+      "scale_mean": 0.005976508837193251,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.7.per_layer_input_gate",
+      "shape": [
+        256,
+        2560
+      ],
+      "parameters": 655360,
+      "scale_min": 0.001007080078125,
+      "scale_max": 0.01336669921875,
+      "scale_mean": 0.004405721090734005,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.7.per_layer_projection",
+      "shape": [
+        2560,
+        256
+      ],
+      "parameters": 655360,
+      "scale_min": 0.000514984130859375,
+      "scale_max": 0.08837890625,
+      "scale_mean": 0.01340942271053791,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.7.self_attn.k_proj",
+      "shape": [
+        512,
+        2560
+      ],
+      "parameters": 1310720,
+      "scale_min": 0.00168609619140625,
+      "scale_max": 0.0211181640625,
+      "scale_mean": 0.005964343436062336,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.7.self_attn.o_proj",
+      "shape": [
+        2560,
+        2048
+      ],
+      "parameters": 5242880,
+      "scale_min": 0.0013275146484375,
+      "scale_max": 0.03076171875,
+      "scale_mean": 0.006323132663965225,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.7.self_attn.q_proj",
+      "shape": [
+        2048,
+        2560
+      ],
+      "parameters": 5242880,
+      "scale_min": 0.00170135498046875,
+      "scale_max": 0.0257568359375,
+      "scale_mean": 0.006023508496582508,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.7.self_attn.v_proj",
+      "shape": [
+        512,
+        2560
+      ],
+      "parameters": 1310720,
+      "scale_min": 0.0027923583984375,
+      "scale_max": 0.017333984375,
+      "scale_mean": 0.006094607524573803,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.8.mlp.down_proj",
+      "shape": [
+        2560,
+        10240
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.00096893310546875,
+      "scale_max": 0.01336669921875,
+      "scale_mean": 0.0028792505618184805,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.8.mlp.gate_proj",
+      "shape": [
+        10240,
+        2560
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.00142669677734375,
+      "scale_max": 0.0272216796875,
+      "scale_mean": 0.006045845337212086,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.8.mlp.up_proj",
+      "shape": [
+        10240,
+        2560
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.0017242431640625,
+      "scale_max": 0.02685546875,
+      "scale_mean": 0.006041273009032011,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.8.per_layer_input_gate",
+      "shape": [
+        256,
+        2560
+      ],
+      "parameters": 655360,
+      "scale_min": 0.000415802001953125,
+      "scale_max": 0.0047607421875,
+      "scale_mean": 0.0015520004089921713,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.8.per_layer_projection",
+      "shape": [
+        2560,
+        256
+      ],
+      "parameters": 655360,
+      "scale_min": 0.0006561279296875,
+      "scale_max": 0.080078125,
+      "scale_mean": 0.010998769663274288,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.8.self_attn.k_proj",
+      "shape": [
+        512,
+        2560
+      ],
+      "parameters": 1310720,
+      "scale_min": 0.0020751953125,
+      "scale_max": 0.0252685546875,
+      "scale_mean": 0.005929938983172178,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.8.self_attn.o_proj",
+      "shape": [
+        2560,
+        2048
+      ],
+      "parameters": 5242880,
+      "scale_min": 0.00150299072265625,
+      "scale_max": 0.0291748046875,
+      "scale_mean": 0.006043098866939545,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.8.self_attn.q_proj",
+      "shape": [
+        2048,
+        2560
+      ],
+      "parameters": 5242880,
+      "scale_min": 0.00167083740234375,
+      "scale_max": 0.0260009765625,
+      "scale_mean": 0.0058683231472969055,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.8.self_attn.v_proj",
+      "shape": [
+        512,
+        2560
+      ],
+      "parameters": 1310720,
+      "scale_min": 0.0025482177734375,
+      "scale_max": 0.0167236328125,
+      "scale_mean": 0.005989199969917536,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.9.mlp.down_proj",
+      "shape": [
+        2560,
+        10240
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.00064849853515625,
+      "scale_max": 0.0137939453125,
+      "scale_mean": 0.0030515920370817184,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.9.mlp.gate_proj",
+      "shape": [
+        10240,
+        2560
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.001373291015625,
+      "scale_max": 0.02734375,
+      "scale_mean": 0.005973550025373697,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.9.mlp.up_proj",
+      "shape": [
+        10240,
+        2560
+      ],
+      "parameters": 26214400,
+      "scale_min": 0.00115203857421875,
+      "scale_max": 0.028076171875,
+      "scale_mean": 0.0059953127056360245,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.9.per_layer_input_gate",
+      "shape": [
+        256,
+        2560
+      ],
+      "parameters": 655360,
+      "scale_min": 0.00081634521484375,
+      "scale_max": 0.01043701171875,
+      "scale_mean": 0.002740392694249749,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.9.per_layer_projection",
+      "shape": [
+        2560,
+        256
+      ],
+      "parameters": 655360,
+      "scale_min": 0.00048828125,
+      "scale_max": 0.08544921875,
+      "scale_mean": 0.011237842962145805,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.9.self_attn.k_proj",
+      "shape": [
+        512,
+        2560
+      ],
+      "parameters": 1310720,
+      "scale_min": 0.001800537109375,
+      "scale_max": 0.019287109375,
+      "scale_mean": 0.005659040063619614,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.9.self_attn.o_proj",
+      "shape": [
+        2560,
+        2048
+      ],
+      "parameters": 5242880,
+      "scale_min": 0.00124359130859375,
+      "scale_max": 0.0269775390625,
+      "scale_mean": 0.005925792269408703,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.9.self_attn.q_proj",
+      "shape": [
+        2048,
+        2560
+      ],
+      "parameters": 5242880,
+      "scale_min": 0.00193023681640625,
+      "scale_max": 0.0238037109375,
+      "scale_mean": 0.00569896912202239,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.layers.9.self_attn.v_proj",
+      "shape": [
+        512,
+        2560
+      ],
+      "parameters": 1310720,
+      "scale_min": 0.0025177001953125,
+      "scale_max": 0.021728515625,
+      "scale_mean": 0.0058219823986291885,
+      "scale_valid": true
+    },
+    {
+      "name": "model.language_model.per_layer_model_projection",
+      "shape": [
+        10752,
+        2560
+      ],
+      "parameters": 27525120,
+      "scale_min": 4.100799560546875e-05,
+      "scale_max": 0.00051116943359375,
+      "scale_mean": 0.00011520816042320803,
+      "scale_valid": true
+    }
+  ],
+  "floating_tensors": [
+    {
+      "name": "model.language_model.embed_tokens.weight",
+      "shape": [
+        262144,
+        2560
+      ],
+      "parameters": 671088640,
+      "nonfinite": 0,
+      "zero_fraction": 0.11484154611825943,
+      "rms": 0.019432985212473504
+    },
+    {
+      "name": "model.language_model.embed_tokens_per_layer.weight",
+      "shape": [
+        262144,
+        10752
+      ],
+      "parameters": 2818572288,
+      "nonfinite": 0,
+      "zero_fraction": 0.12180350969235103,
+      "rms": 0.061458301698667735
+    },
+    {
+      "name": "model.language_model.layers.0.input_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 11.109734543617083
+    },
+    {
+      "name": "model.language_model.layers.0.layer_scalar",
+      "shape": [
+        1
+      ],
+      "parameters": 1,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.0732421875
+    },
+    {
+      "name": "model.language_model.layers.0.post_attention_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 6.025380644237921
+    },
+    {
+      "name": "model.language_model.layers.0.post_feedforward_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 6.451991496436006
+    },
+    {
+      "name": "model.language_model.layers.0.post_per_layer_input_norm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 4.455962238614458
+    },
+    {
+      "name": "model.language_model.layers.0.pre_feedforward_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 6.669208029328943
+    },
+    {
+      "name": "model.language_model.layers.0.self_attn.k_norm.weight",
+      "shape": [
+        256
+      ],
+      "parameters": 256,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.126953125
+    },
+    {
+      "name": "model.language_model.layers.0.self_attn.q_norm.weight",
+      "shape": [
+        256
+      ],
+      "parameters": 256,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.984375
+    },
+    {
+      "name": "model.language_model.layers.1.input_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 14.214316584914027
+    },
+    {
+      "name": "model.language_model.layers.1.layer_scalar",
+      "shape": [
+        1
+      ],
+      "parameters": 1,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.1689453125
+    },
+    {
+      "name": "model.language_model.layers.1.post_attention_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 4.0004110336114325
+    },
+    {
+      "name": "model.language_model.layers.1.post_feedforward_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 1.1968413404110188
+    },
+    {
+      "name": "model.language_model.layers.1.post_per_layer_input_norm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.29747569366906
+    },
+    {
+      "name": "model.language_model.layers.1.pre_feedforward_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 45.313493422400086
+    },
+    {
+      "name": "model.language_model.layers.1.self_attn.k_norm.weight",
+      "shape": [
+        256
+      ],
+      "parameters": 256,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.1298828125
+    },
+    {
+      "name": "model.language_model.layers.1.self_attn.q_norm.weight",
+      "shape": [
+        256
+      ],
+      "parameters": 256,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.96484375
+    },
+    {
+      "name": "model.language_model.layers.10.input_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 30.586762521270696
+    },
+    {
+      "name": "model.language_model.layers.10.layer_scalar",
+      "shape": [
+        1
+      ],
+      "parameters": 1,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.6328125
+    },
+    {
+      "name": "model.language_model.layers.10.post_attention_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.6221766321001209
+    },
+    {
+      "name": "model.language_model.layers.10.post_feedforward_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 1.2912329177034636
+    },
+    {
+      "name": "model.language_model.layers.10.post_per_layer_input_norm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.614969884500582
+    },
+    {
+      "name": "model.language_model.layers.10.pre_feedforward_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 23.599952006353313
+    },
+    {
+      "name": "model.language_model.layers.10.self_attn.k_norm.weight",
+      "shape": [
+        256
+      ],
+      "parameters": 256,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.1220703125
+    },
+    {
+      "name": "model.language_model.layers.10.self_attn.q_norm.weight",
+      "shape": [
+        256
+      ],
+      "parameters": 256,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 1.0234375
+    },
+    {
+      "name": "model.language_model.layers.11.input_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 43.37006244597668
+    },
+    {
+      "name": "model.language_model.layers.11.layer_scalar",
+      "shape": [
+        1
+      ],
+      "parameters": 1,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.55859375
+    },
+    {
+      "name": "model.language_model.layers.11.post_attention_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.8119263898284332
+    },
+    {
+      "name": "model.language_model.layers.11.post_feedforward_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 1.5376768229978728
+    },
+    {
+      "name": "model.language_model.layers.11.post_per_layer_input_norm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 1.0618153969332669
+    },
+    {
+      "name": "model.language_model.layers.11.pre_feedforward_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 33.36693741954604
+    },
+    {
+      "name": "model.language_model.layers.11.self_attn.k_norm.weight",
+      "shape": [
+        512
+      ],
+      "parameters": 512,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.064453125
+    },
+    {
+      "name": "model.language_model.layers.11.self_attn.q_norm.weight",
+      "shape": [
+        512
+      ],
+      "parameters": 512,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.97265625
+    },
+    {
+      "name": "model.language_model.layers.12.input_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 39.07619118474916
+    },
+    {
+      "name": "model.language_model.layers.12.layer_scalar",
+      "shape": [
+        1
+      ],
+      "parameters": 1,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.73046875
+    },
+    {
+      "name": "model.language_model.layers.12.post_attention_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.7512527065517902
+    },
+    {
+      "name": "model.language_model.layers.12.post_feedforward_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 1.1143830214165023
+    },
+    {
+      "name": "model.language_model.layers.12.post_per_layer_input_norm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.4113234786934156
+    },
+    {
+      "name": "model.language_model.layers.12.pre_feedforward_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 38.10522691631831
+    },
+    {
+      "name": "model.language_model.layers.12.self_attn.k_norm.weight",
+      "shape": [
+        256
+      ],
+      "parameters": 256,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.1201171875
+    },
+    {
+      "name": "model.language_model.layers.12.self_attn.q_norm.weight",
+      "shape": [
+        256
+      ],
+      "parameters": 256,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 1.0390625
+    },
+    {
+      "name": "model.language_model.layers.13.input_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 42.096008265338966
+    },
+    {
+      "name": "model.language_model.layers.13.layer_scalar",
+      "shape": [
+        1
+      ],
+      "parameters": 1,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.69921875
+    },
+    {
+      "name": "model.language_model.layers.13.post_attention_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.5321895445103436
+    },
+    {
+      "name": "model.language_model.layers.13.post_feedforward_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 1.44259328982739
+    },
+    {
+      "name": "model.language_model.layers.13.post_per_layer_input_norm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.5736217646603197
+    },
+    {
+      "name": "model.language_model.layers.13.pre_feedforward_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 17.25726982223281
+    },
+    {
+      "name": "model.language_model.layers.13.self_attn.k_norm.weight",
+      "shape": [
+        256
+      ],
+      "parameters": 256,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.1220703125
+    },
+    {
+      "name": "model.language_model.layers.13.self_attn.q_norm.weight",
+      "shape": [
+        256
+      ],
+      "parameters": 256,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 1.0234375
+    },
+    {
+      "name": "model.language_model.layers.14.input_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 25.663441711767685
+    },
+    {
+      "name": "model.language_model.layers.14.layer_scalar",
+      "shape": [
+        1
+      ],
+      "parameters": 1,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.66015625
+    },
+    {
+      "name": "model.language_model.layers.14.post_attention_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.6557643089185725
+    },
+    {
+      "name": "model.language_model.layers.14.post_feedforward_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 1.7739438062052169
+    },
+    {
+      "name": "model.language_model.layers.14.post_per_layer_input_norm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.2582850484443626
+    },
+    {
+      "name": "model.language_model.layers.14.pre_feedforward_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 4.8306442141653285
+    },
+    {
+      "name": "model.language_model.layers.14.self_attn.k_norm.weight",
+      "shape": [
+        256
+      ],
+      "parameters": 256,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.12109375
+    },
+    {
+      "name": "model.language_model.layers.14.self_attn.q_norm.weight",
+      "shape": [
+        256
+      ],
+      "parameters": 256,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 1.03125
+    },
+    {
+      "name": "model.language_model.layers.15.input_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 13.029108798774384
+    },
+    {
+      "name": "model.language_model.layers.15.layer_scalar",
+      "shape": [
+        1
+      ],
+      "parameters": 1,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.55859375
+    },
+    {
+      "name": "model.language_model.layers.15.post_attention_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.9495911654739195
+    },
+    {
+      "name": "model.language_model.layers.15.post_feedforward_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 2.0653660795095887
+    },
+    {
+      "name": "model.language_model.layers.15.post_per_layer_input_norm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 1.0323563901074804
+    },
+    {
+      "name": "model.language_model.layers.15.pre_feedforward_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 2.9283732913880276
+    },
+    {
+      "name": "model.language_model.layers.15.self_attn.k_norm.weight",
+      "shape": [
+        256
+      ],
+      "parameters": 256,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.126953125
+    },
+    {
+      "name": "model.language_model.layers.15.self_attn.q_norm.weight",
+      "shape": [
+        256
+      ],
+      "parameters": 256,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.984375
+    },
+    {
+      "name": "model.language_model.layers.16.input_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 15.09929498580309
+    },
+    {
+      "name": "model.language_model.layers.16.layer_scalar",
+      "shape": [
+        1
+      ],
+      "parameters": 1,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.6328125
+    },
+    {
+      "name": "model.language_model.layers.16.post_attention_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.8323765229146372
+    },
+    {
+      "name": "model.language_model.layers.16.post_feedforward_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 1.8613730311227834
+    },
+    {
+      "name": "model.language_model.layers.16.post_per_layer_input_norm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.5308560851337559
+    },
+    {
+      "name": "model.language_model.layers.16.pre_feedforward_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 1.1937905100572066
+    },
+    {
+      "name": "model.language_model.layers.16.self_attn.k_norm.weight",
+      "shape": [
+        256
+      ],
+      "parameters": 256,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.1259765625
+    },
+    {
+      "name": "model.language_model.layers.16.self_attn.q_norm.weight",
+      "shape": [
+        256
+      ],
+      "parameters": 256,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.99609375
+    },
+    {
+      "name": "model.language_model.layers.17.input_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 7.403646034690666
+    },
+    {
+      "name": "model.language_model.layers.17.layer_scalar",
+      "shape": [
+        1
+      ],
+      "parameters": 1,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.42578125
+    },
+    {
+      "name": "model.language_model.layers.17.post_attention_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 1.441378762457479
+    },
+    {
+      "name": "model.language_model.layers.17.post_feedforward_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 3.002568064927039
+    },
+    {
+      "name": "model.language_model.layers.17.post_per_layer_input_norm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 1.1767820185101812
+    },
+    {
+      "name": "model.language_model.layers.17.pre_feedforward_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.9915260651302695
+    },
+    {
+      "name": "model.language_model.layers.17.self_attn.k_norm.weight",
+      "shape": [
+        512
+      ],
+      "parameters": 512,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.062255859375
+    },
+    {
+      "name": "model.language_model.layers.17.self_attn.q_norm.weight",
+      "shape": [
+        512
+      ],
+      "parameters": 512,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 1.0078125
+    },
+    {
+      "name": "model.language_model.layers.18.input_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 9.771381770008349
+    },
+    {
+      "name": "model.language_model.layers.18.layer_scalar",
+      "shape": [
+        1
+      ],
+      "parameters": 1,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.53515625
+    },
+    {
+      "name": "model.language_model.layers.18.post_attention_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 1.0387419235361366
+    },
+    {
+      "name": "model.language_model.layers.18.post_feedforward_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 2.3760770359104186
+    },
+    {
+      "name": "model.language_model.layers.18.post_per_layer_input_norm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.2172341834008006
+    },
+    {
+      "name": "model.language_model.layers.18.pre_feedforward_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 1.528144339646785
+    },
+    {
+      "name": "model.language_model.layers.18.self_attn.k_norm.weight",
+      "shape": [
+        256
+      ],
+      "parameters": 256,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.12158203125
+    },
+    {
+      "name": "model.language_model.layers.18.self_attn.q_norm.weight",
+      "shape": [
+        256
+      ],
+      "parameters": 256,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 1.03125
+    },
+    {
+      "name": "model.language_model.layers.19.input_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 7.787156793446638
+    },
+    {
+      "name": "model.language_model.layers.19.layer_scalar",
+      "shape": [
+        1
+      ],
+      "parameters": 1,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.515625
+    },
+    {
+      "name": "model.language_model.layers.19.post_attention_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 1.0237977534922764
+    },
+    {
+      "name": "model.language_model.layers.19.post_feedforward_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 2.497492107025144
+    },
+    {
+      "name": "model.language_model.layers.19.post_per_layer_input_norm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.15924492782976601
+    },
+    {
+      "name": "model.language_model.layers.19.pre_feedforward_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 2.2514579327391826
+    },
+    {
+      "name": "model.language_model.layers.19.self_attn.k_norm.weight",
+      "shape": [
+        256
+      ],
+      "parameters": 256,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.1240234375
+    },
+    {
+      "name": "model.language_model.layers.19.self_attn.q_norm.weight",
+      "shape": [
+        256
+      ],
+      "parameters": 256,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 1.0078125
+    },
+    {
+      "name": "model.language_model.layers.2.input_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 45.88964314556541
+    },
+    {
+      "name": "model.language_model.layers.2.layer_scalar",
+      "shape": [
+        1
+      ],
+      "parameters": 1,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.83203125
+    },
+    {
+      "name": "model.language_model.layers.2.post_attention_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.41706183913345946
+    },
+    {
+      "name": "model.language_model.layers.2.post_feedforward_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.7036764204486038
+    },
+    {
+      "name": "model.language_model.layers.2.post_per_layer_input_norm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.09908437578250094
+    },
+    {
+      "name": "model.language_model.layers.2.pre_feedforward_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 29.936705457679118
+    },
+    {
+      "name": "model.language_model.layers.2.self_attn.k_norm.weight",
+      "shape": [
+        256
+      ],
+      "parameters": 256,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.1318359375
+    },
+    {
+      "name": "model.language_model.layers.2.self_attn.q_norm.weight",
+      "shape": [
+        256
+      ],
+      "parameters": 256,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.94921875
+    },
+    {
+      "name": "model.language_model.layers.20.input_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 6.685896676039865
+    },
+    {
+      "name": "model.language_model.layers.20.layer_scalar",
+      "shape": [
+        1
+      ],
+      "parameters": 1,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.439453125
+    },
+    {
+      "name": "model.language_model.layers.20.post_attention_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 1.1697795851680963
+    },
+    {
+      "name": "model.language_model.layers.20.post_feedforward_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 3.0018331527359807
+    },
+    {
+      "name": "model.language_model.layers.20.post_per_layer_input_norm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.727032616204386
+    },
+    {
+      "name": "model.language_model.layers.20.pre_feedforward_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 3.495539956695183
+    },
+    {
+      "name": "model.language_model.layers.20.self_attn.k_norm.weight",
+      "shape": [
+        256
+      ],
+      "parameters": 256,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.125
+    },
+    {
+      "name": "model.language_model.layers.20.self_attn.q_norm.weight",
+      "shape": [
+        256
+      ],
+      "parameters": 256,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 1.0
+    },
+    {
+      "name": "model.language_model.layers.21.input_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 7.419463864440774
+    },
+    {
+      "name": "model.language_model.layers.21.layer_scalar",
+      "shape": [
+        1
+      ],
+      "parameters": 1,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.4609375
+    },
+    {
+      "name": "model.language_model.layers.21.post_attention_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 1.0024384634456005
+    },
+    {
+      "name": "model.language_model.layers.21.post_feedforward_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 2.916917839642276
+    },
+    {
+      "name": "model.language_model.layers.21.post_per_layer_input_norm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.4036032236612159
+    },
+    {
+      "name": "model.language_model.layers.21.pre_feedforward_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 7.824827377612728
+    },
+    {
+      "name": "model.language_model.layers.21.self_attn.k_norm.weight",
+      "shape": [
+        256
+      ],
+      "parameters": 256,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.1279296875
+    },
+    {
+      "name": "model.language_model.layers.21.self_attn.q_norm.weight",
+      "shape": [
+        256
+      ],
+      "parameters": 256,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.98046875
+    },
+    {
+      "name": "model.language_model.layers.22.input_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 10.207361540016473
+    },
+    {
+      "name": "model.language_model.layers.22.layer_scalar",
+      "shape": [
+        1
+      ],
+      "parameters": 1,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.1728515625
+    },
+    {
+      "name": "model.language_model.layers.22.post_attention_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.8832281637693398
+    },
+    {
+      "name": "model.language_model.layers.22.post_feedforward_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 7.425275458443231
+    },
+    {
+      "name": "model.language_model.layers.22.post_per_layer_input_norm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 2.759264616572488
+    },
+    {
+      "name": "model.language_model.layers.22.pre_feedforward_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 7.735044859468604
+    },
+    {
+      "name": "model.language_model.layers.22.self_attn.k_norm.weight",
+      "shape": [
+        256
+      ],
+      "parameters": 256,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.1259765625
+    },
+    {
+      "name": "model.language_model.layers.22.self_attn.q_norm.weight",
+      "shape": [
+        256
+      ],
+      "parameters": 256,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.9921875
+    },
+    {
+      "name": "model.language_model.layers.23.input_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 12.63250905084969
+    },
+    {
+      "name": "model.language_model.layers.23.layer_scalar",
+      "shape": [
+        1
+      ],
+      "parameters": 1,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.06591796875
+    },
+    {
+      "name": "model.language_model.layers.23.post_attention_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 5.755241371679598
+    },
+    {
+      "name": "model.language_model.layers.23.post_feedforward_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 26.59786067111095
+    },
+    {
+      "name": "model.language_model.layers.23.post_per_layer_input_norm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 8.176358623475757
+    },
+    {
+      "name": "model.language_model.layers.23.pre_feedforward_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 3.7903039179556846
+    },
+    {
+      "name": "model.language_model.layers.23.self_attn.k_norm.weight",
+      "shape": [
+        512
+      ],
+      "parameters": 512,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.06103515625
+    },
+    {
+      "name": "model.language_model.layers.23.self_attn.q_norm.weight",
+      "shape": [
+        512
+      ],
+      "parameters": 512,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 1.0234375
+    },
+    {
+      "name": "model.language_model.layers.24.input_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 11.36839457555835
+    },
+    {
+      "name": "model.language_model.layers.24.layer_scalar",
+      "shape": [
+        1
+      ],
+      "parameters": 1,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.5234375
+    },
+    {
+      "name": "model.language_model.layers.24.post_attention_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 1.2769187290212838
+    },
+    {
+      "name": "model.language_model.layers.24.post_feedforward_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 2.7320549487447665
+    },
+    {
+      "name": "model.language_model.layers.24.post_per_layer_input_norm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.7343683461624649
+    },
+    {
+      "name": "model.language_model.layers.24.pre_feedforward_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 2.0304549760204975
+    },
+    {
+      "name": "model.language_model.layers.24.self_attn.q_norm.weight",
+      "shape": [
+        256
+      ],
+      "parameters": 256,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.9921875
+    },
+    {
+      "name": "model.language_model.layers.25.input_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 8.349425008244115
+    },
+    {
+      "name": "model.language_model.layers.25.layer_scalar",
+      "shape": [
+        1
+      ],
+      "parameters": 1,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.7109375
+    },
+    {
+      "name": "model.language_model.layers.25.post_attention_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.8041914073508344
+    },
+    {
+      "name": "model.language_model.layers.25.post_feedforward_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 1.6151247135597977
+    },
+    {
+      "name": "model.language_model.layers.25.post_per_layer_input_norm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.4948312480141113
+    },
+    {
+      "name": "model.language_model.layers.25.pre_feedforward_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.5719914406063802
+    },
+    {
+      "name": "model.language_model.layers.25.self_attn.q_norm.weight",
+      "shape": [
+        256
+      ],
+      "parameters": 256,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.9921875
+    },
+    {
+      "name": "model.language_model.layers.26.input_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 6.4004211480929385
+    },
+    {
+      "name": "model.language_model.layers.26.layer_scalar",
+      "shape": [
+        1
+      ],
+      "parameters": 1,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.71875
+    },
+    {
+      "name": "model.language_model.layers.26.post_attention_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.6878471586728663
+    },
+    {
+      "name": "model.language_model.layers.26.post_feedforward_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 1.6023955369473666
+    },
+    {
+      "name": "model.language_model.layers.26.post_per_layer_input_norm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.5345774343979359
+    },
+    {
+      "name": "model.language_model.layers.26.pre_feedforward_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.6618925611707597
+    },
+    {
+      "name": "model.language_model.layers.26.self_attn.q_norm.weight",
+      "shape": [
+        256
+      ],
+      "parameters": 256,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.9921875
+    },
+    {
+      "name": "model.language_model.layers.27.input_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 6.061613663053677
+    },
+    {
+      "name": "model.language_model.layers.27.layer_scalar",
+      "shape": [
+        1
+      ],
+      "parameters": 1,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.68359375
+    },
+    {
+      "name": "model.language_model.layers.27.post_attention_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.7192681266795574
+    },
+    {
+      "name": "model.language_model.layers.27.post_feedforward_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 1.7821072836166238
+    },
+    {
+      "name": "model.language_model.layers.27.post_per_layer_input_norm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.4748213969735475
+    },
+    {
+      "name": "model.language_model.layers.27.pre_feedforward_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.7497360291462473
+    },
+    {
+      "name": "model.language_model.layers.27.self_attn.q_norm.weight",
+      "shape": [
+        256
+      ],
+      "parameters": 256,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.9921875
+    },
+    {
+      "name": "model.language_model.layers.28.input_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 6.208793456246331
+    },
+    {
+      "name": "model.language_model.layers.28.layer_scalar",
+      "shape": [
+        1
+      ],
+      "parameters": 1,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.6171875
+    },
+    {
+      "name": "model.language_model.layers.28.post_attention_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.7488389660601555
+    },
+    {
+      "name": "model.language_model.layers.28.post_feedforward_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 2.032365321054832
+    },
+    {
+      "name": "model.language_model.layers.28.post_per_layer_input_norm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.8180457142377872
+    },
+    {
+      "name": "model.language_model.layers.28.pre_feedforward_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.9736483862620406
+    },
+    {
+      "name": "model.language_model.layers.28.self_attn.q_norm.weight",
+      "shape": [
+        256
+      ],
+      "parameters": 256,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.9921875
+    },
+    {
+      "name": "model.language_model.layers.29.input_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 4.909880773180561
+    },
+    {
+      "name": "model.language_model.layers.29.layer_scalar",
+      "shape": [
+        1
+      ],
+      "parameters": 1,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.423828125
+    },
+    {
+      "name": "model.language_model.layers.29.post_attention_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 1.0855060926130797
+    },
+    {
+      "name": "model.language_model.layers.29.post_feedforward_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 2.852044757404964
+    },
+    {
+      "name": "model.language_model.layers.29.post_per_layer_input_norm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.8905060829858067
+    },
+    {
+      "name": "model.language_model.layers.29.pre_feedforward_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.7247949102983559
+    },
+    {
+      "name": "model.language_model.layers.29.self_attn.q_norm.weight",
+      "shape": [
+        512
+      ],
+      "parameters": 512,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 1.0234375
+    },
+    {
+      "name": "model.language_model.layers.3.input_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 40.11142729740432
+    },
+    {
+      "name": "model.language_model.layers.3.layer_scalar",
+      "shape": [
+        1
+      ],
+      "parameters": 1,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.70703125
+    },
+    {
+      "name": "model.language_model.layers.3.post_attention_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.5776544143360074
+    },
+    {
+      "name": "model.language_model.layers.3.post_feedforward_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.9997523360568676
+    },
+    {
+      "name": "model.language_model.layers.3.post_per_layer_input_norm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.09728669922696893
+    },
+    {
+      "name": "model.language_model.layers.3.pre_feedforward_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 33.4415956216238
+    },
+    {
+      "name": "model.language_model.layers.3.self_attn.k_norm.weight",
+      "shape": [
+        256
+      ],
+      "parameters": 256,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.12255859375
+    },
+    {
+      "name": "model.language_model.layers.3.self_attn.q_norm.weight",
+      "shape": [
+        256
+      ],
+      "parameters": 256,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 1.0234375
+    },
+    {
+      "name": "model.language_model.layers.30.input_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 5.421744781491453
+    },
+    {
+      "name": "model.language_model.layers.30.layer_scalar",
+      "shape": [
+        1
+      ],
+      "parameters": 1,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.70703125
+    },
+    {
+      "name": "model.language_model.layers.30.post_attention_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.7630081317937184
+    },
+    {
+      "name": "model.language_model.layers.30.post_feedforward_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 1.5824054938118355
+    },
+    {
+      "name": "model.language_model.layers.30.post_per_layer_input_norm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.20522929288821276
+    },
+    {
+      "name": "model.language_model.layers.30.pre_feedforward_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 1.0582998062319713
+    },
+    {
+      "name": "model.language_model.layers.30.self_attn.q_norm.weight",
+      "shape": [
+        256
+      ],
+      "parameters": 256,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.9921875
+    },
+    {
+      "name": "model.language_model.layers.31.input_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 6.604327873364359
+    },
+    {
+      "name": "model.language_model.layers.31.layer_scalar",
+      "shape": [
+        1
+      ],
+      "parameters": 1,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.8203125
+    },
+    {
+      "name": "model.language_model.layers.31.post_attention_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.6196793130776302
+    },
+    {
+      "name": "model.language_model.layers.31.post_feedforward_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 1.156501034084973
+    },
+    {
+      "name": "model.language_model.layers.31.post_per_layer_input_norm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.25346380551646913
+    },
+    {
+      "name": "model.language_model.layers.31.pre_feedforward_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.9237229254828083
+    },
+    {
+      "name": "model.language_model.layers.31.self_attn.q_norm.weight",
+      "shape": [
+        256
+      ],
+      "parameters": 256,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.9921875
+    },
+    {
+      "name": "model.language_model.layers.32.input_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 6.233116298184832
+    },
+    {
+      "name": "model.language_model.layers.32.layer_scalar",
+      "shape": [
+        1
+      ],
+      "parameters": 1,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.84765625
+    },
+    {
+      "name": "model.language_model.layers.32.post_attention_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.4882613823663421
+    },
+    {
+      "name": "model.language_model.layers.32.post_feedforward_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 1.0983108468269274
+    },
+    {
+      "name": "model.language_model.layers.32.post_per_layer_input_norm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.2320605808481622
+    },
+    {
+      "name": "model.language_model.layers.32.pre_feedforward_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 1.1450951344099944
+    },
+    {
+      "name": "model.language_model.layers.32.self_attn.q_norm.weight",
+      "shape": [
+        256
+      ],
+      "parameters": 256,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.9921875
+    },
+    {
+      "name": "model.language_model.layers.33.input_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 4.905199813214308
+    },
+    {
+      "name": "model.language_model.layers.33.layer_scalar",
+      "shape": [
+        1
+      ],
+      "parameters": 1,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.828125
+    },
+    {
+      "name": "model.language_model.layers.33.post_attention_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.6192599214940743
+    },
+    {
+      "name": "model.language_model.layers.33.post_feedforward_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 1.1276594657366064
+    },
+    {
+      "name": "model.language_model.layers.33.post_per_layer_input_norm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.24518182424422424
+    },
+    {
+      "name": "model.language_model.layers.33.pre_feedforward_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 1.1451627228603627
+    },
+    {
+      "name": "model.language_model.layers.33.self_attn.q_norm.weight",
+      "shape": [
+        256
+      ],
+      "parameters": 256,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.9921875
+    },
+    {
+      "name": "model.language_model.layers.34.input_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 5.996849552197952
+    },
+    {
+      "name": "model.language_model.layers.34.layer_scalar",
+      "shape": [
+        1
+      ],
+      "parameters": 1,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.83984375
+    },
+    {
+      "name": "model.language_model.layers.34.post_attention_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.42815443309200274
+    },
+    {
+      "name": "model.language_model.layers.34.post_feedforward_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 1.1577307343140892
+    },
+    {
+      "name": "model.language_model.layers.34.post_per_layer_input_norm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.21932771041401578
+    },
+    {
+      "name": "model.language_model.layers.34.pre_feedforward_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 1.0242527533011767
+    },
+    {
+      "name": "model.language_model.layers.34.self_attn.q_norm.weight",
+      "shape": [
+        256
+      ],
+      "parameters": 256,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.9921875
+    },
+    {
+      "name": "model.language_model.layers.35.input_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 5.8368756419834105
+    },
+    {
+      "name": "model.language_model.layers.35.layer_scalar",
+      "shape": [
+        1
+      ],
+      "parameters": 1,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.84375
+    },
+    {
+      "name": "model.language_model.layers.35.post_attention_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.6418204925449746
+    },
+    {
+      "name": "model.language_model.layers.35.post_feedforward_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 1.0445496898272097
+    },
+    {
+      "name": "model.language_model.layers.35.post_per_layer_input_norm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.23625650748495686
+    },
+    {
+      "name": "model.language_model.layers.35.pre_feedforward_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.7278487132992518
+    },
+    {
+      "name": "model.language_model.layers.35.self_attn.q_norm.weight",
+      "shape": [
+        512
+      ],
+      "parameters": 512,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 1.0234375
+    },
+    {
+      "name": "model.language_model.layers.36.input_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 7.504544510472937
+    },
+    {
+      "name": "model.language_model.layers.36.layer_scalar",
+      "shape": [
+        1
+      ],
+      "parameters": 1,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.8671875
+    },
+    {
+      "name": "model.language_model.layers.36.post_attention_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.5782147011272532
+    },
+    {
+      "name": "model.language_model.layers.36.post_feedforward_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.9156061997007764
+    },
+    {
+      "name": "model.language_model.layers.36.post_per_layer_input_norm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.19561240942946362
+    },
+    {
+      "name": "model.language_model.layers.36.pre_feedforward_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.6524087229278163
+    },
+    {
+      "name": "model.language_model.layers.36.self_attn.q_norm.weight",
+      "shape": [
+        256
+      ],
+      "parameters": 256,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.9921875
+    },
+    {
+      "name": "model.language_model.layers.37.input_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 13.565783111206226
+    },
+    {
+      "name": "model.language_model.layers.37.layer_scalar",
+      "shape": [
+        1
+      ],
+      "parameters": 1,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.890625
+    },
+    {
+      "name": "model.language_model.layers.37.post_attention_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.40414633785089327
+    },
+    {
+      "name": "model.language_model.layers.37.post_feedforward_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.8456951097383282
+    },
+    {
+      "name": "model.language_model.layers.37.post_per_layer_input_norm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.20246934287310903
+    },
+    {
+      "name": "model.language_model.layers.37.pre_feedforward_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.5781778174886143
+    },
+    {
+      "name": "model.language_model.layers.37.self_attn.q_norm.weight",
+      "shape": [
+        256
+      ],
+      "parameters": 256,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.9921875
+    },
+    {
+      "name": "model.language_model.layers.38.input_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 8.263141545999833
+    },
+    {
+      "name": "model.language_model.layers.38.layer_scalar",
+      "shape": [
+        1
+      ],
+      "parameters": 1,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.88671875
+    },
+    {
+      "name": "model.language_model.layers.38.post_attention_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.3687182389389859
+    },
+    {
+      "name": "model.language_model.layers.38.post_feedforward_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.8599806136689679
+    },
+    {
+      "name": "model.language_model.layers.38.post_per_layer_input_norm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.18124605068486546
+    },
+    {
+      "name": "model.language_model.layers.38.pre_feedforward_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.5461184392658908
+    },
+    {
+      "name": "model.language_model.layers.38.self_attn.q_norm.weight",
+      "shape": [
+        256
+      ],
+      "parameters": 256,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.9921875
+    },
+    {
+      "name": "model.language_model.layers.39.input_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 10.798986874850499
+    },
+    {
+      "name": "model.language_model.layers.39.layer_scalar",
+      "shape": [
+        1
+      ],
+      "parameters": 1,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.87109375
+    },
+    {
+      "name": "model.language_model.layers.39.post_attention_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.3884313052935712
+    },
+    {
+      "name": "model.language_model.layers.39.post_feedforward_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.9636269440028585
+    },
+    {
+      "name": "model.language_model.layers.39.post_per_layer_input_norm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.24231391540440697
+    },
+    {
+      "name": "model.language_model.layers.39.pre_feedforward_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.4871224069525618
+    },
+    {
+      "name": "model.language_model.layers.39.self_attn.q_norm.weight",
+      "shape": [
+        256
+      ],
+      "parameters": 256,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.9921875
+    },
+    {
+      "name": "model.language_model.layers.4.input_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 29.92312332582333
+    },
+    {
+      "name": "model.language_model.layers.4.layer_scalar",
+      "shape": [
+        1
+      ],
+      "parameters": 1,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.609375
+    },
+    {
+      "name": "model.language_model.layers.4.post_attention_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.6729944594552597
+    },
+    {
+      "name": "model.language_model.layers.4.post_feedforward_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 1.2342121339129484
+    },
+    {
+      "name": "model.language_model.layers.4.post_per_layer_input_norm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 1.0735665790125162
+    },
+    {
+      "name": "model.language_model.layers.4.pre_feedforward_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 38.76582429783986
+    },
+    {
+      "name": "model.language_model.layers.4.self_attn.k_norm.weight",
+      "shape": [
+        256
+      ],
+      "parameters": 256,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.1259765625
+    },
+    {
+      "name": "model.language_model.layers.4.self_attn.q_norm.weight",
+      "shape": [
+        256
+      ],
+      "parameters": 256,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.9921875
+    },
+    {
+      "name": "model.language_model.layers.40.input_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 8.854557289632252
+    },
+    {
+      "name": "model.language_model.layers.40.layer_scalar",
+      "shape": [
+        1
+      ],
+      "parameters": 1,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.8359375
+    },
+    {
+      "name": "model.language_model.layers.40.post_attention_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.4883547627994171
+    },
+    {
+      "name": "model.language_model.layers.40.post_feedforward_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 1.098895535522465
+    },
+    {
+      "name": "model.language_model.layers.40.post_per_layer_input_norm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.23716198631910698
+    },
+    {
+      "name": "model.language_model.layers.40.pre_feedforward_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.5592760673869406
+    },
+    {
+      "name": "model.language_model.layers.40.self_attn.q_norm.weight",
+      "shape": [
+        256
+      ],
+      "parameters": 256,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.9921875
+    },
+    {
+      "name": "model.language_model.layers.41.input_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 8.340578712400685
+    },
+    {
+      "name": "model.language_model.layers.41.layer_scalar",
+      "shape": [
+        1
+      ],
+      "parameters": 1,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.48046875
+    },
+    {
+      "name": "model.language_model.layers.41.post_attention_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.604084124900828
+    },
+    {
+      "name": "model.language_model.layers.41.post_feedforward_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 1.4257157828658988
+    },
+    {
+      "name": "model.language_model.layers.41.post_per_layer_input_norm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.6682995512789287
+    },
+    {
+      "name": "model.language_model.layers.41.pre_feedforward_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.6245727187154524
+    },
+    {
+      "name": "model.language_model.layers.41.self_attn.q_norm.weight",
+      "shape": [
+        512
+      ],
+      "parameters": 512,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 1.0234375
+    },
+    {
+      "name": "model.language_model.layers.5.input_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 48.329251427686096
+    },
+    {
+      "name": "model.language_model.layers.5.layer_scalar",
+      "shape": [
+        1
+      ],
+      "parameters": 1,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.59375
+    },
+    {
+      "name": "model.language_model.layers.5.post_attention_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 1.0762233835307333
+    },
+    {
+      "name": "model.language_model.layers.5.post_feedforward_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 1.4320529094007477
+    },
+    {
+      "name": "model.language_model.layers.5.post_per_layer_input_norm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.048455757623623065
+    },
+    {
+      "name": "model.language_model.layers.5.pre_feedforward_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 126.9036142271677
+    },
+    {
+      "name": "model.language_model.layers.5.self_attn.k_norm.weight",
+      "shape": [
+        512
+      ],
+      "parameters": 512,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.06103515625
+    },
+    {
+      "name": "model.language_model.layers.5.self_attn.q_norm.weight",
+      "shape": [
+        512
+      ],
+      "parameters": 512,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 1.0234375
+    },
+    {
+      "name": "model.language_model.layers.6.input_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 61.879679133783554
+    },
+    {
+      "name": "model.language_model.layers.6.layer_scalar",
+      "shape": [
+        1
+      ],
+      "parameters": 1,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.56640625
+    },
+    {
+      "name": "model.language_model.layers.6.post_attention_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 1.5048469819809005
+    },
+    {
+      "name": "model.language_model.layers.6.post_feedforward_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 1.2336925135664298
+    },
+    {
+      "name": "model.language_model.layers.6.post_per_layer_input_norm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.37291305941628333
+    },
+    {
+      "name": "model.language_model.layers.6.pre_feedforward_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 95.47630793606783
+    },
+    {
+      "name": "model.language_model.layers.6.self_attn.k_norm.weight",
+      "shape": [
+        256
+      ],
+      "parameters": 256,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.1220703125
+    },
+    {
+      "name": "model.language_model.layers.6.self_attn.q_norm.weight",
+      "shape": [
+        256
+      ],
+      "parameters": 256,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 1.0234375
+    },
+    {
+      "name": "model.language_model.layers.7.input_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 85.1391058054525
+    },
+    {
+      "name": "model.language_model.layers.7.layer_scalar",
+      "shape": [
+        1
+      ],
+      "parameters": 1,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.6640625
+    },
+    {
+      "name": "model.language_model.layers.7.post_attention_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.5599823661515465
+    },
+    {
+      "name": "model.language_model.layers.7.post_feedforward_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 1.3313975676760075
+    },
+    {
+      "name": "model.language_model.layers.7.post_per_layer_input_norm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.18003306498334085
+    },
+    {
+      "name": "model.language_model.layers.7.pre_feedforward_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 59.766357765220825
+    },
+    {
+      "name": "model.language_model.layers.7.self_attn.k_norm.weight",
+      "shape": [
+        256
+      ],
+      "parameters": 256,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.126953125
+    },
+    {
+      "name": "model.language_model.layers.7.self_attn.q_norm.weight",
+      "shape": [
+        256
+      ],
+      "parameters": 256,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.98046875
+    },
+    {
+      "name": "model.language_model.layers.8.input_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 75.55444588021521
+    },
+    {
+      "name": "model.language_model.layers.8.layer_scalar",
+      "shape": [
+        1
+      ],
+      "parameters": 1,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.23828125
+    },
+    {
+      "name": "model.language_model.layers.8.post_attention_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.674165218669565
+    },
+    {
+      "name": "model.language_model.layers.8.post_feedforward_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 3.6513878946151648
+    },
+    {
+      "name": "model.language_model.layers.8.post_per_layer_input_norm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.15589285620277216
+    },
+    {
+      "name": "model.language_model.layers.8.pre_feedforward_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 21.87668493205914
+    },
+    {
+      "name": "model.language_model.layers.8.self_attn.k_norm.weight",
+      "shape": [
+        256
+      ],
+      "parameters": 256,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.1201171875
+    },
+    {
+      "name": "model.language_model.layers.8.self_attn.q_norm.weight",
+      "shape": [
+        256
+      ],
+      "parameters": 256,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 1.0390625
+    },
+    {
+      "name": "model.language_model.layers.9.input_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 37.21361108536696
+    },
+    {
+      "name": "model.language_model.layers.9.layer_scalar",
+      "shape": [
+        1
+      ],
+      "parameters": 1,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.421875
+    },
+    {
+      "name": "model.language_model.layers.9.post_attention_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.49098334077645334
+    },
+    {
+      "name": "model.language_model.layers.9.post_feedforward_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 2.020481634743446
+    },
+    {
+      "name": "model.language_model.layers.9.post_per_layer_input_norm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.2909574024898425
+    },
+    {
+      "name": "model.language_model.layers.9.pre_feedforward_layernorm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 15.628521295965422
+    },
+    {
+      "name": "model.language_model.layers.9.self_attn.k_norm.weight",
+      "shape": [
+        256
+      ],
+      "parameters": 256,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.12109375
+    },
+    {
+      "name": "model.language_model.layers.9.self_attn.q_norm.weight",
+      "shape": [
+        256
+      ],
+      "parameters": 256,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 1.03125
+    },
+    {
+      "name": "model.language_model.norm.weight",
+      "shape": [
+        2560
+      ],
+      "parameters": 2560,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 8.006260163160418
+    },
+    {
+      "name": "model.language_model.per_layer_projection_norm.weight",
+      "shape": [
+        256
+      ],
+      "parameters": 256,
+      "nonfinite": 0,
+      "zero_fraction": 0.0,
+      "rms": 0.8946467224600202
+    }
+  ],
+  "interpretation": "Checks layout, scales and finiteness. Does not prove semantics, correct quantization, or SWE ability.",
+  "weights_sha256": "19d89d2a4b3e401a3eae75ec08ab112810421a036c91d8c8226b686be7fe0c5d",
+  "tied_head_equal_to_embedding": true
+}

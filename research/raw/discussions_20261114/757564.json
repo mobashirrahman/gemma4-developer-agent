@@ -1,0 +1,16 @@
+{
+  "topic": {
+    "id": 757564,
+    "title": "Is in-sandbox testing (enable_sandbox_testing) on during scoring?",
+    "url": "/competitions/gemma-4-developer-agent/discussion/757564",
+    "postDate": "2026-11-10T01:38:19.446665100Z",
+    "authorName": "Chris",
+    "authorUrl": "https://www.kaggle.com/clanevil",
+    "votes": 1,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Hi <a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a>,</p>\n<p>The harness README says that by default <code>enable_sandbox_testing = True</code>, so pytest and unittest are available inside Container A and instruction 3 reads \"Verify your implementation using targeted tests or inline assertions before submitting\". The code agrees: in swegemma 0.2.11 the default is True and the test-runner mask is only applied when it is False.</p>\n<p>Could you confirm what the scoring run uses?</p>\n<ol>\n<li>On the scorer, is <code>enable_sandbox_testing</code> left at its default, so the agent can run a targeted test file such as <code>python -m pytest tests/test_x.py -q</code> in Container A?</li>\n<li>If so, is running a few of the repository's existing test files in a targeted, time-bounded way (never the full suite) intended use, as instruction 3 suggests?</li>\n</ol>\n<p>Knowing this lets local evaluation match the scorer. Thanks!</p>"
+  },
+  "comments": [],
+  "next_page_token": ""
+}

@@ -1,0 +1,74 @@
+{
+  "topic": {
+    "id": 747740,
+    "title": "Submission stuck in \"Pending/Running\" for 26+ hours, blocking new submissions (pending limit)",
+    "url": "/competitions/gemma-4-developer-agent/discussion/747740",
+    "postDate": "2026-10-09T13:25:02.098990700Z",
+    "authorName": "kkm121121",
+    "authorUrl": "https://www.kaggle.com/kkm121121",
+    "votes": 7,
+    "commentCount": 9,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Hi <a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a> and the Kaggle team,</p>\n<p>I have a submission that has been stuck in \"Pending / Scoring\" for over 26 hours, and due to the pending submission limit, our team is completely blocked from making any new submissions.</p>\n<h3>Details:</h3>\n<ul>\n<li><strong>Team Name / Account</strong>: <code>kkm121121</code></li>\n<li><strong>Submission ID</strong>: <code>56950980</code></li>\n<li><strong>Submitted</strong>: <code>2026-10-08 11:15:33 UTC</code> (26+ hours ago)</li>\n<li><strong>Status in API</strong>: <code>PENDING</code> (totalBytes: <code>0</code>)</li>\n<li><strong>API Error when resubmitting</strong>:\n<code>FAILED_PRECONDITION: Submission not allowed: Your team already has 1 pending submissions; please wait for one to finish scoring.</code></li>\n</ul>\n<p>Could you please look into this submission and fix it so our team's pending submission slot can be released?</p>\n<p>Thank you for your help and support with the competition queue!\n<img src=\"https://www.googleapis.com/download/storage/v1/b/kaggle-forum-message-attachments/o/inbox%2F31682962%2Fc68372c0056205ccdfa0edaacc3f769e%2FScreenshot%202026-10-09%20185426.png?generation=1791552458051102&amp;alt=media\" alt=\"\"></p>"
+  },
+  "comments": [
+    {
+      "id": 3536242,
+      "authorName": "Han steph",
+      "postDate": "2026-10-10T01:39:35.190Z",
+      "content": "<p>Same, I've pending for 2 days :(</p>",
+      "votes": 1
+    },
+    {
+      "id": 3536219,
+      "authorName": "hsiaosuan",
+      "postDate": "2026-10-10T00:16:50.180Z",
+      "content": "<p>Submission is effectively suspended for all of us until they resolve the GPU shortage issue : (</p>",
+      "votes": 2
+    },
+    {
+      "id": 3536267,
+      "authorName": "songhahaha66",
+      "postDate": "2026-10-10T02:54:21.330Z",
+      "content": "<p>Same here. I've been stuck for two days.</p>"
+    },
+    {
+      "id": 3536260,
+      "authorName": "Junliang Ye",
+      "postDate": "2026-10-10T02:29:13.763Z",
+      "content": "<p>Same, I've pending for 2 days</p>"
+    },
+    {
+      "id": 3536253,
+      "authorName": "kkm121121",
+      "postDate": "2026-10-10T02:04:48.277Z",
+      "content": "<p>Same for me it is now running for more than 2 days</p>"
+    },
+    {
+      "id": 3536250,
+      "authorName": "Sylvite",
+      "postDate": "2026-10-10T01:56:53.937Z",
+      "content": "<p>Yep, me too. I guess that's one way to enforce the \"one submission per day\" restriction -- make each submission take &gt;1 day to run.</p>"
+    },
+    {
+      "id": 3536226,
+      "authorName": "Whisper Last",
+      "postDate": "2026-10-10T00:38:18.930Z",
+      "content": "<p>Would it be possible to share a bit more status info? At least let us know whether we're currently queued or running. If we're queued, how many are ahead of us? If it's running, roughly how much longer will it take? A lot of people have been waiting for over 24 hours, so any update would really help.</p>"
+    },
+    {
+      "id": 3536212,
+      "authorName": "MY",
+      "postDate": "2026-10-09T23:51:15.143Z",
+      "content": "<p>Same\n(◡︵◡)</p>"
+    },
+    {
+      "id": 3535968,
+      "authorName": "Aditya Vishwakarma",
+      "postDate": "2026-10-09T14:02:56.617Z",
+      "content": "<p>I am facing the same problem</p>"
+    }
+  ],
+  "next_page_token": ""
+}

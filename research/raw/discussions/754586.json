@@ -1,0 +1,16 @@
+{
+  "topic": {
+    "id": 754586,
+    "title": "Which public tasks cannot pass in the scorer's sandbox? Four questions about the grading image",
+    "url": "/competitions/gemma-4-developer-agent/discussion/754586",
+    "postDate": "2026-10-31T16:42:10.674490500Z",
+    "authorName": "Luxshan Thavarasa",
+    "authorUrl": "https://www.kaggle.com/luxluxshan",
+    "votes": -2,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>I ran the public tasks with their own gold patches through the harness (Docker backend, <code>network_mode none</code>, <code>python:3.13-slim</code>). Once the test dependencies are in place most of them pass, but a fixed set never does, and the failures come in three kinds. I want to know whether the scorer behaves the same way, so everyone can measure against the same set of tasks.</p>\n<h2>Tasks that fail with the gold patch</h2>\n<table>\n<thead>\n<tr>\n<th>Tasks</th>\n<th>Log line</th>\n<th>What I think is going on</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>requests_6589, 6592, 6629, 6757, 7328, 7433, 7502, 7505</td>\n<td><code>OSError: [Errno 101] Network is unreachable</code></td>\n<td>The tests open a connection to an outside address and expect a timeout. With no network the connect fails at once.</td>\n</tr>\n<tr>\n<td>fastapi_14186</td>\n<td>one required test is <code>@needs_pydanticv1</code>, the other <code>@needs_pydanticv2</code></td>\n<td>Both come from the test patch, and they cannot run in the same environment. A skipped required test counts as a fail.</td>\n</tr>\n<tr>\n<td>rich_3486</td>\n<td>one required test has <code>skipif &lt; 3.11</code>, the other <code>skipif &gt;= 3.11</code></td>\n<td>Same situation.</td>\n</tr>\n<tr>\n<td>rich_3472</td>\n<td><code>assert 'Foo(\\n    ba...' == 'Foo(bar=Attr...'</code></td>\n<td>Python 3.13 formats the <code>AttributeError</code> message differently from 3.12.</td>\n</tr>\n</tbody>\n</table>\n<h2>Questions for the organisers</h2>\n<ol>\n<li>Which pytest version is in the pre-seeded scoring image? <code>Dockerfile.sandbox</code> installs pytest without a pin, so the version depends on the build date. A <code>pip freeze</code> of the image, or a pinned digest, would settle this.</li>\n<li>Does scoring use the Docker backend with <code>network_mode none</code>, or the subprocess backend? The two differ on exactly the requests cases above.</li>\n<li>Do the hidden tasks carry <code>FAIL_TO_PASS</code> and <code>PASS_TO_PASS</code> lists, or are the required tests taken from the test patch as in the public code? This decides whether a skipped required test fails a task.</li>\n<li>Can you confirm that the tasks above cannot pass in the scorer's environment, or publish the list of public tasks that your own gold run passes? You have said the hidden set validates at 100%. The same list for the public set would give everyone the same local denominator.</li>\n</ol>\n<p>Thanks. I can share the per-task logs if that helps.</p>"
+  },
+  "comments": [],
+  "next_page_token": ""
+}

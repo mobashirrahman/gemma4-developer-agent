@@ -1,0 +1,16 @@
+{
+  "id": "mdmobashirrahman/gemma-4-submit-patchsmith022-baseline",
+  "title": "Gemma 4 Submit Patchsmith022 Baseline",
+  "code_file": "baseline.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": false,
+  "competition_sources": [
+    "gemma-4-developer-agent"
+  ],
+  "dataset_sources": [],
+  "kernel_sources": [],
+  "model_sources": []
+}

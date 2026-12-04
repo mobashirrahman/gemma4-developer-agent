@@ -1,0 +1,37 @@
+{
+  "topic": {
+    "id": 748890,
+    "title": "[Fixed] Unable to download data.",
+    "url": "/competitions/gemma-4-developer-agent/discussion/748890",
+    "postDate": "2026-10-13T13:31:53.561419600Z",
+    "authorName": "WinDerek",
+    "authorUrl": "https://www.kaggle.com/derekdick",
+    "commentCount": 3,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>I tried both Kaggle CLI and the webpage download zip button, and both failed.</p>\n<p>Kaggle CLI:</p>\n<pre><code>$ kaggle competitions download -c gemma-4-developer-agent\n404 Client Error: Not Found for url: https://api.kaggle.com/v1/competitions.CompetitionApiService/DownloadDataFiles\n</code></pre>\n<p>Download zip button will redirect to this page:\n<img src=\"https://www.googleapis.com/download/storage/v1/b/kaggle-forum-message-attachments/o/inbox%2F809190%2F2ed7946b6b6b5b65c51f61d0c5e72ffe%2FScreenshot%20from%202026-10-13%2021-28-48%20exif%20removed.png?generation=1791898259893224&amp;alt=media\" alt=\"\"></p>\n<p>Could anyone help fix data downloading? This issue is blocking multiple participants.</p>"
+  },
+  "comments": [
+    {
+      "id": 3538061,
+      "authorName": "Ryan Holbrook",
+      "postDate": "2026-10-13T16:27:23.540Z",
+      "content": "<p>Please check again. I reuploaded the data, and I think it's working now.</p>",
+      "replies": [
+        {
+          "id": 3538317,
+          "authorName": "WinDerek",
+          "postDate": "2026-10-14T01:06:26.310Z",
+          "content": "<p>Thank you Ryan, it is working now!</p>"
+        }
+      ]
+    },
+    {
+      "id": 3537987,
+      "authorName": "Ramdan Ibrahim",
+      "postDate": "2026-10-13T13:44:57.760Z",
+      "content": "<p>The full-bundle endpoint fails for me too, but per-file downloads work (I pulled tasks.jsonl, the harness README and the sample submission this way today):</p>\n<pre><code># list files (paginated, ~640 entries)\nkaggle competitions files gemma-4-developer-agent --page-size 200\n# download one file at a time\nkaggle competitions download gemma-4-developer-agent -f tasks.jsonl -p data/\nkaggle competitions download gemma-4-developer-agent -f HARNESS_README.md -p data/\n</code></pre>\n<p>Note the full dataset is ~22 GB, almost all of it <code>snapshots/</code> (~21.5 GB), so unless you need every repo snapshot locally, it's easier to attach the competition data to a Kaggle notebook (Add Input -&gt; Competitions). It mounts at <code>/kaggle/input/competitions/gemma-4-developer-agent/</code> with nothing to download.</p>"
+    }
+  ],
+  "next_page_token": ""
+}

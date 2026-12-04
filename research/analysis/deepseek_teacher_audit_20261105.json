@@ -1,0 +1,112 @@
+{
+  "checked_at_utc": "2026-11-05",
+  "model": "opencode/deepseek-v4.1-flash-free",
+  "planned": {
+    "total": 314,
+    "r1_tasks": 86,
+    "r1_samples": 2,
+    "synth_tasks": 142,
+    "heldout_overlap": 0
+  },
+  "results": {
+    "pairs_with_any_result": 314,
+    "missing_pairs": 0,
+    "missing_pair_sample": [],
+    "resolved_pairs": 228,
+    "unresolved_pairs": 86,
+    "unresolved_by_kind": {
+      "r1": {
+        "failed:tests_fail": 55,
+        "failed:throttled": 21,
+        "failed:used_builtin_tool": 3,
+        "failed:no_patch": 1
+      },
+      "synth": {
+        "failed:tests_fail": 6
+      }
+    },
+    "resolved_unique_tasks": 185,
+    "resolved_by_kind": {
+      "r1": {
+        "planned_pairs": 172,
+        "resolved_pairs": 92,
+        "resolved_unique_tasks": 49
+      },
+      "synth": {
+        "planned_pairs": 142,
+        "resolved_pairs": 136,
+        "resolved_unique_tasks": 136
+      }
+    }
+  },
+  "export": {
+    "files": [
+      {
+        "file": "research/analysis/trajectories/round1_teacher_r1_s0.jsonl",
+        "rows": 36,
+        "unique_tasks": 36
+      },
+      {
+        "file": "research/analysis/trajectories/round1_teacher_r1_s1.jsonl",
+        "rows": 41,
+        "unique_tasks": 41
+      },
+      {
+        "file": "research/analysis/trajectories/round1_teacher_synth_s0.jsonl",
+        "rows": 102,
+        "unique_tasks": 102
+      }
+    ],
+    "rows": 179,
+    "unique_tasks": 149,
+    "quality": {
+      "resolved": 179,
+      "grounding_ok": 179,
+      "memorization_flagged": 0,
+      "source_deepseek": 179
+    },
+    "resolved_unique_tasks_not_exported": 36,
+    "unexported_sample": [
+      "httpx_2723",
+      "rich_2923",
+      "synth_fastapi_2569c1b0",
+      "synth_fastapi_527edddc",
+      "synth_fastapi_8303fac0",
+      "synth_fastapi_85c9ab25",
+      "synth_fastapi_978e87d6",
+      "synth_fastapi_d73ae376",
+      "synth_httpx_03aebfe9",
+      "synth_httpx_3b86a6f3",
+      "synth_httpx_54beca39",
+      "synth_httpx_57e38d5c",
+      "synth_httpx_65449976",
+      "synth_httpx_6ac6cb0e",
+      "synth_httpx_7d781082",
+      "synth_httpx_808eb8cc",
+      "synth_httpx_989dd997",
+      "synth_httpx_a52b76a8",
+      "synth_httpx_aa6dcfd0",
+      "synth_requests_080d65a4"
+    ]
+  },
+  "v1_A": {
+    "windows": 299,
+    "tokens_total": 2066868,
+    "teacher_windows": 156,
+    "teacher_tokens": 1037354,
+    "teacher_trajectories": "156 teacher windows from 81 trajectories (3 files); dropped {'over_token_cap': 98}",
+    "dropped": {
+      "unresolved_or_infra": 91,
+      "rejected>3": 4,
+      "mid_conversation_user_msg(continuation_nudge)": 1,
+      "near_identical_patch": 20,
+      "over_per_task_cap": 1,
+      "trajectories_with_unit_over_window": 8
+    }
+  },
+  "synth_build": {
+    "tasks_file_rows": 142,
+    "report_n_tasks": 150,
+    "difference": 8
+  }
+}

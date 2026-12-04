@@ -1,0 +1,16 @@
+{
+  "topic": {
+    "id": 757223,
+    "title": "Are LLM chat tools allowed for annotating our own agent trajectories?",
+    "url": "/competitions/gemma-4-developer-agent/discussion/757223",
+    "postDate": "2026-11-09T08:42:20.670784Z",
+    "authorName": "Brejesh Balakrishnan",
+    "authorUrl": "https://www.kaggle.com/brejeshbalakrishnan",
+    "votes": 1,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Rule 2.4.b says we must not \"transmit, duplicate, publish, redistribute or otherwise provide or make available the Competition Data to any party not participating in the Competition\".</p>\n<p>We want to hand-check how our agent fails on the public training tasks. Two questions for the hosts:</p>\n<ol>\n<li><p>Does pasting excerpts of training-set material (issue text, patches, test output, or our agent's own tool calls on those tasks) into a third-party hosted LLM service count as providing Competition Data to a non-participant?</p></li>\n<li><p>If yes, is there an approved way to use an external model for annotation (for example one running inside a Kaggle notebook on our own quota)?</p></li>\n</ol>\n<p>Also: do the answers differ for derived data, such as counts or labels computed from our runs, when those are published in a paper-track writeup?</p>\n<p>Thanks.</p>"
+  },
+  "comments": [],
+  "next_page_token": ""
+}

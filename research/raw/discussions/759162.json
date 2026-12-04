@@ -1,0 +1,37 @@
+{
+  "topic": {
+    "id": 759162,
+    "title": "Submission stuck in PENDING for 5 days — please help unblock (Ref: 58167516)",
+    "url": "/competitions/gemma-4-developer-agent/discussion/759162",
+    "postDate": "2026-11-14T03:41:06.857171400Z",
+    "authorName": "zoro-in-action",
+    "authorUrl": "https://www.kaggle.com/vijaikm",
+    "votes": 5,
+    "commentCount": 3,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Hi <a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a> / Kaggle Team,</p>\n<p>My submission has been stuck in PENDING / Notebook Running for nearly 5 days (submitted on Nov 9, 2026, 14:31 UTC):</p>\n<p>Competition: Google – The Gemma 4 Developer Agent\nSubmission Ref ID: 58167516\nNotebook / Version: g4-agent-submit - Version 8\nAccount / Team: vijaikm</p>\n<p>Because of the 1 pending submission limit, my team is completely blocked from making any new submissions. Could an admin please check, terminate, or unblock this submission slot? Thank you!</p>"
+  },
+  "comments": [
+    {
+      "id": 3554907,
+      "authorName": "Yurnero",
+      "postDate": "2026-11-14T04:56:39.043Z",
+      "content": "<p>I guess something happened on 9th Nov. Its really frustrating</p>",
+      "votes": 1
+    },
+    {
+      "id": 3554925,
+      "authorName": "J.",
+      "postDate": "2026-11-14T06:09:16.583Z",
+      "content": "<p>I have the same problem :( it's very frustrating</p>"
+    },
+    {
+      "id": 3554919,
+      "authorName": "Navneet",
+      "postDate": "2026-11-14T05:24:39.853Z",
+      "content": "<p>All the best for Submission <a href=\"/vijaikm\" target=\"_blank\">@vijaikm</a> </p>"
+    }
+  ],
+  "next_page_token": ""
+}

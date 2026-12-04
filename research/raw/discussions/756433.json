@@ -1,0 +1,16 @@
+{
+  "topic": {
+    "id": 756433,
+    "title": "Public code: configs, trajectories and analysis scripts for a Gemma 4 E2B agent failure study",
+    "url": "/competitions/gemma-4-developer-agent/discussion/756433",
+    "postDate": "2026-11-06T08:38:44.229320600Z",
+    "authorName": "kamenriderFAKCHION",
+    "authorUrl": "https://www.kaggle.com/kamenriderfakchion",
+    "votes": 3,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Sharing publicly, per the competition's code-sharing rule, the code behind our Paper Track writeup <strong>Finds the File, Cannot Change It: Why a 2B Coding Agent Fails</strong>.</p>\n<p>Repo (Apache-2.0): <a href=\"https://github.com/sigongjoa/gemma4-e2b-edit-failure\" target=\"_blank\">https://github.com/sigongjoa/gemma4-e2b-edit-failure</a></p>\n<ul>\n<li>ADK agent configs A–K for Gemma 4 E2B: recovery instructions, rules distilled from <code>rich</code> review comments, tool removal, reasoning/temperature changes, an editor sub-agent</li>\n<li>Trajectories, patches and logs of every local run (task problem statements removed; no competition data included)</li>\n<li>Scripts that measure where the agent fails (read the right file / edit it / edit accepted), repeated vs distinct <code>edit_file</code> failures, and a replay of edit calls on snapshots</li>\n</ul>\n<p>Main finding: E2B usually reads the right file, but about three quarters of failed <code>edit_file</code> calls repeat an earlier failed call verbatim, and most distinct failures put intended or absent code into <code>old_string</code> rather than miscopying. None of the harness changes we tried resolved a task.</p>\n<p>Writeup: <a href=\"https://www.kaggle.com/competitions/gemma-4-developer-agent-paper/writeups/finds-the-file-cannot-change-it-why-a-2b-coding\" target=\"_blank\">https://www.kaggle.com/competitions/gemma-4-developer-agent-paper/writeups/finds-the-file-cannot-change-it-why-a-2b-coding</a></p>"
+  },
+  "comments": [],
+  "next_page_token": ""
+}

@@ -1,0 +1,16 @@
+{
+  "topic": {
+    "id": 753488,
+    "title": "want to fine tune the gemma 4 31B model but need computing no worrires ",
+    "url": "/competitions/gemma-4-developer-agent/discussion/753488",
+    "postDate": "2026-10-28T08:59:10.398888300Z",
+    "authorName": "Naga Bhanuja",
+    "authorUrl": "https://www.kaggle.com/nagabhanuja",
+    "votes": -3,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Hey guys! I just built a project called OjasX (<a href=\"https://github.com/mkrishna793/OjasX-open-source-CUDA.git)—a\" target=\"_blank\">https://github.com/mkrishna793/OjasX-open-source-CUDA.git)—a</a> math compiler that lets you train a massive 31B model on just 14.6 GB of RAM.\nIt lets you locally train and fine-tune any kind of large model (not just Gemma) with way less RAM and no crazy computing power needed. Check it out and let me know if you run into any confusion.\nQuick tip: If you ask an AI to help you write a script for it, it might tell you it's \"impossible\" to train a model in that little space. Don't worry—I literally used this to fine-tune Gemma 4 for a competition. When I forced the AI to try anyway, it admitted it is possible. Dig deep into the repository beyond just the README and try training your models with it!</p>"
+  },
+  "comments": [],
+  "next_page_token": ""
+}

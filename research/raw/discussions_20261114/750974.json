@@ -1,0 +1,16 @@
+{
+  "topic": {
+    "id": 750974,
+    "title": "31B vs 12B vs E4B with the same agent files: a local comparison",
+    "url": "/competitions/gemma-4-developer-agent/discussion/750974",
+    "postDate": "2026-10-20T11:01:52.730425400Z",
+    "authorName": "Dmitrii Gluzdov",
+    "authorUrl": "https://www.kaggle.com/dmitriigluzdov",
+    "votes": 1,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Since the 12B, E4B and E2B models were added, I wanted to know whether a smaller, faster model could do better within the time budget. I ran the same agent files (the public <a href=\"https://www.kaggle.com/code/verracodeguacas/gemma-4-agent-budget-fit-single-agent\" target=\"_blank\">Budget-Fit configuration</a> by verracodeguacas) on the permitted models and changed only the model and the time limit per task.</p>\n<p><strong>Setup:</strong> 31 tasks from four public repositories I had not used before, the official serving stack, one A100.</p>\n<table>\n<thead>\n<tr>\n<th>Model and setup</th>\n<th>Tasks solved (of 31)</th>\n<th>Average time per task</th>\n<th>Runs that submitted a patch</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>31B, 8-minute limit per task (as published)</td>\n<td>9 and 11 (two runs)</td>\n<td>5.4 min</td>\n<td>81–84%</td>\n</tr>\n<tr>\n<td>12B, 8-minute limit</td>\n<td>4</td>\n<td>6.2 min</td>\n<td>42%</td>\n</tr>\n<tr>\n<td>12B, 5-minute limit</td>\n<td>4 and 4 (two runs)</td>\n<td>4.5 min</td>\n<td>26%</td>\n</tr>\n<tr>\n<td>12B, 5-minute limit, more tool calls and thinking</td>\n<td>4</td>\n<td>4.8 min</td>\n<td>16%</td>\n</tr>\n<tr>\n<td>12B coder + 12B reviewer, 5-minute limit</td>\n<td>3</td>\n<td>5.0 min</td>\n<td>3%</td>\n</tr>\n<tr>\n<td>E4B, 5-minute limit</td>\n<td>0</td>\n<td>1.8 min</td>\n<td>97%</td>\n</tr>\n</tbody>\n</table>\n<p><strong>What I take from it</strong></p>\n<ul>\n<li>The 12B solved less than half as many tasks as the 31B in every setting I tried.</li>\n<li>The 12B was not faster in practice. It writes about twice as fast, but it writes about three times as much per task, so a task takes longer, not shorter. At the 5-minute limit most of its runs simply ran out of time. When I submitted the 12B with the 8-minute limit, the leaderboard run did not finish within 12 hours and got no score.</li>\n<li>A second 12B as a reviewer did not help. E4B finished quickly but solved none of these tasks.</li>\n</ul>\n<p><strong>Limits:</strong> 31 tasks from four repositories, one or two runs per setting, timing on an A100 rather than the scorer's four L4 GPUs. Differences of one or two tasks would be noise here; the gap between 31B and 12B was the same in both runs.</p>\n<p>Per-task results are in <a href=\"https://www.kaggle.com/datasets/dmitriigluzdov/gemma-4-task-soundness-and-local-results\" target=\"_blank\">Gemma 4 Task Soundness and Local Results</a>; speed measurements are in <a href=\"https://www.kaggle.com/datasets/dmitriigluzdov/gemma-4-serving-and-lora-verification-kit\" target=\"_blank\">Gemma 4 Serving and LoRA Verification Kit</a>. Happy to hear if anyone has seen the 12B do better with a different prompt or budget.</p>"
+  },
+  "comments": [],
+  "next_page_token": ""
+}

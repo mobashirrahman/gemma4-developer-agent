@@ -1,0 +1,16 @@
+{
+  "topic": {
+    "id": 751944,
+    "title": "training datasets for SWE agents",
+    "url": "/competitions/gemma-4-developer-agent/discussion/751944",
+    "postDate": "2026-10-23T06:05:23.483874200Z",
+    "authorName": "yashraj2308",
+    "authorUrl": "https://www.kaggle.com/yashraj2308",
+    "votes": 2,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>can anybody share links for some good datasets for training on huggingface…SWE agent trajectories</p>"
+  },
+  "comments": [],
+  "next_page_token": ""
+}

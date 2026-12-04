@@ -1,0 +1,33 @@
+{
+  "topic": {
+    "id": 755527,
+    "title": "The queue time should improve once the ARC-2 backlogs are cleared",
+    "url": "/competitions/gemma-4-developer-agent/discussion/755527",
+    "postDate": "2026-11-03T21:14:58.652580800Z",
+    "authorName": "xz",
+    "authorUrl": "https://www.kaggle.com/xiaoz259",
+    "votes": 2,
+    "commentCount": 2,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Just in case you are wondering why the submissions are taking 30+ hours.</p>"
+  },
+  "comments": [
+    {
+      "id": 3549696,
+      "authorName": "hsiaosuan",
+      "postDate": "2026-11-04T02:56:12.170Z",
+      "content": "<p>I just started an e4b submission. will update on the queuee situation once it finishes</p>",
+      "votes": 1,
+      "replies": [
+        {
+          "id": 3550125,
+          "authorName": "xz",
+          "postDate": "2026-11-04T20:05:06.123Z",
+          "content": "<p>I might be wrong :(</p>"
+        }
+      ]
+    }
+  ],
+  "next_page_token": ""
+}

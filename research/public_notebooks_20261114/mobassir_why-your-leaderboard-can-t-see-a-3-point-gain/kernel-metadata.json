@@ -1,0 +1,24 @@
+{
+  "id": "mobassir/why-your-leaderboard-can-t-see-a-3-point-gain",
+  "id_no": 143543048,
+  "title": "Why Your Leaderboard Can't See a 3-Point Gain",
+  "code_file": "why-your-leaderboard-can-t-see-a-3-point-gain.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [],
+  "dataset_sources": [
+    "mobassir/swe-agent-eval-validity-gemma4"
+  ],
+  "kernel_sources": [],
+  "competition_sources": [
+    "gemma-4-developer-agent",
+    "gemma-4-developer-agent-paper"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:0717e81990be591f8c5f98f033d29ab23e9ffde057e5b3a6bd4371f93969e962",
+  "machine_shape": "None"
+}

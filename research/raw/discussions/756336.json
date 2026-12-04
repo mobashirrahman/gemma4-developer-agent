@@ -1,0 +1,16 @@
+{
+  "topic": {
+    "id": 756336,
+    "title": "swegemma, which is built on Google’s ADK",
+    "url": "/competitions/gemma-4-developer-agent/discussion/756336",
+    "postDate": "2026-11-06T00:40:01.183998600Z",
+    "authorName": "murece rickman",
+    "authorUrl": "https://www.kaggle.com/murecerickman",
+    "votes": -1,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>harness summarize the conversation mid-task. It kicks in at 14,336 tokens, keeps only the last 5 events, and replaces the rest with its own generic summary. Every context reset in our cycle 2 logs came from this, never from our design.\nSome of its nudges work against good reasoning. After a cut-off turn it tells the model to “keep reasoning under a few sentences”.\nIt can’t be overridden. Our submission can’t add code hooks, change the summarizing, or end a round from a tool.\nIts task message conflicts with multi-round designs. It says a text reply terminates the session.</p>"
+  },
+  "comments": [],
+  "next_page_token": ""
+}

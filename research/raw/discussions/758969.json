@@ -1,0 +1,16 @@
+{
+  "topic": {
+    "id": 758969,
+    "title": "Three lessons from 22 submissions: a zip bug, LB noise, and E4B quitting early",
+    "url": "/competitions/gemma-4-developer-agent/discussion/758969",
+    "postDate": "2026-11-13T05:54:42.702432400Z",
+    "authorName": "Muhammad Akhtar Quddus",
+    "authorUrl": "https://www.kaggle.com/muhammadakhtarquddus",
+    "votes": 2,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>I'm a data engineer new to agent competitions. Here is what I learned from 22 submissions, in case it saves someone a few days.</p>\n<p><strong>1. \"Notebook Threw Exception\"? Check your zip for a second agent.</strong>\nTwo of my 31B submissions failed with no error details. The cause was mine: an old folder from an earlier E4B version was still inside the zip, with its own <code>agent.yaml</code> using <code>gemma-4-e4b-it-qat-w4a16-ct</code>. The rules say every agent and sub-agent must use the same model. After removing the folder, the same config scored 0.17.\nQuick check before submitting: list the zip and print every <code>model:</code> line in every <code>.yaml</code> file. You should see one model only.</p>\n<p><strong>2. The public LB swings by about ±3 tasks between identical runs.</strong></p>\n<ul>\n<li>Budget-Fit (31B, 4 min/task): 0.17, then 0.12 for a byte-identical repeat (only a comment changed). A 5-min version scored 0.13.</li>\n<li>Budget-Aware v2 (31B, unchanged): 0.17 and 0.17 (the public notebook shows 0.22).</li>\n<li>Budget-Aware v2 with 40 calls / 5.5 min: 0.15, so no gain from more calls in my runs.\nWith 58 public tasks, one task is about 0.017. I now treat any single-run difference under ~0.05 as noise, and I choose finals by average over repeats.</li>\n</ul>\n<p><strong>3. E4B gives up early, and a test-loop prompt helped a little.</strong>\nA public comparison showed E4B finishing tasks in ~1.8 of 5 minutes. Starting from the official sample agent on E4B (0.05):</p>\n<ul>\n<li>Adding a \"run the related test; if it fails, read the error and fix again; only then submit\" section, with 80 calls / 150 turns / 5 min: 0.08, then 0.05 on a repeat (~0.065 average).</li>\n<li>Forcing \"no submit in the first 3 minutes\": 0.01. Making it work longer without a reason hurt.</li>\n<li>Temperature 0.6, removing graph tools, or long 31B-style prompts: all 0.03.\nSo for E4B, a feedback loop helped slightly; more instructions or more time did not.</li>\n</ul>\n<p>Credits: Budget-Fit (verracodeguacas) and Budget-Aware v2 (Igor Zharov, based on matterhorn3838's SuperAgent), both Apache 2.0. Thanks also to Ayush Thakur for the public ablations.</p>\n<p>My paper-track entry tests a related question on Oracle PL/SQL: does the database's own dependency graph help a small local Gemma 4 agent find and fix bugs? <a href=\"https://www.kaggle.com/competitions/gemma-4-developer-agent-paper/writeups/plsql-fix-does-oracles-dependency-graph-help-a-l\" target=\"_blank\">https://www.kaggle.com/competitions/gemma-4-developer-agent-paper/writeups/plsql-fix-does-oracles-dependency-graph-help-a-l</a></p>\n<p>Happy to answer questions.</p>"
+  },
+  "comments": [],
+  "next_page_token": ""
+}

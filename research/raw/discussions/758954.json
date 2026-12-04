@@ -1,0 +1,16 @@
+{
+  "topic": {
+    "id": 758954,
+    "title": "Scorer minutes: a toolkit to convert time caps between GPUs and measure run to run noise",
+    "url": "/competitions/gemma-4-developer-agent/discussion/758954",
+    "postDate": "2026-11-13T03:32:57.604045600Z",
+    "authorName": "Akanksha Pathak",
+    "authorUrl": "https://www.kaggle.com/akanksha2804",
+    "votes": 1,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Hi all,</p>\n<p>Sharing a small toolkit I built while working on this competition, in case it helps others who test on hardware that differs from the scoring machine.</p>\n<p>The problem: a time cap per task buys a different amount of model work on every setup. In my runs the same 31B model generated between 13 and 52 tokens per second per session, depending on the GPU and on how many sessions ran in parallel. The scoring hardware itself, four L4 GPUs, was 2.1 to 2.6 times slower per session when I ran 10 sessions at once than when I ran one at a time as the scorer does.</p>\n<p>What the toolkit does:</p>\n<p><strong>calibrate</strong> computes a speed factor f for your run from the model server logs, and the cap you should set so that your local budget matches the scorer.</p>\n<p><strong>timing</strong> checks whether one factor is enough, by measuring how much of each session goes to model calls, prefill and tools.</p>\n<p><strong>noise</strong> and <strong>draws</strong> estimate the spread between identical runs, how many runs you need to trust a gain, and the interval around a single leaderboard score.</p>\n<p>Two results that may be useful to you:</p>\n<p>With converted caps, four different setups landed within one task of the scorer setup on 55 tasks. With the unconverted cap on a slow setup, 37 of 55 sessions timed out.</p>\n<p>Identical runs differ by one to two tasks out of 55. With one run per agent, a real two task gain is ranked the wrong way 11 to 20 percent of the time.</p>\n<p>It is plain Python with no dependencies and reads OpenAI, LiteLLM or vLLM logs. The repo also has the aggregate data from 106 runs. Task ids are anonymized and no task content is included.</p>\n<p>Repo (Apache 2.0): <a href=\"https://github.com/akanksha28pathak/scorer-minutes-paper\" target=\"_blank\">https://github.com/akanksha28pathak/scorer-minutes-paper</a></p>\n<p>Writeup in the paper track: <a href=\"https://www.kaggle.com/competitions/gemma-4-developer-agent-paper/writeups/training-gemma-4-with-curated-developer-data\" target=\"_blank\">https://www.kaggle.com/competitions/gemma-4-developer-agent-paper/writeups/training-gemma-4-with-curated-developer-data</a></p>\n<p>Feedback and corrections are welcome, especially from anyone who has measured speed on other setups.</p>"
+  },
+  "comments": [],
+  "next_page_token": ""
+}

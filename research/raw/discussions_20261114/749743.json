@@ -1,0 +1,21 @@
+{
+  "topic": {
+    "id": 749743,
+    "title": "Supported isolation backend for Kaggle notebook development",
+    "url": "/competitions/gemma-4-developer-agent/discussion/749743",
+    "postDate": "2026-10-15T21:53:51.805445100Z",
+    "authorName": "zizzi",
+    "authorUrl": "https://www.kaggle.com/zihanhu88",
+    "commentCount": 1,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>I want to run controlled development experiments on Kaggle’s L4×4 GPUs while keeping reference patches, verification tests and held-out tasks inaccessible to the solving agent.</p>\n<p>In my tested runtime, Docker and its daemon socket are absent, Bubblewrap is absent, and user namespace creation fails with EPERM.</p>\n<p>Is there an officially supported sandbox executor or sanitized development-only notebook template that retains L4×4 access? If so, could you share the exact setup?</p>"
+  },
+  "comments": [
+    {
+      "id": 3539478,
+      "postDate": "2026-10-16T02:14:16.763Z"
+    }
+  ],
+  "next_page_token": ""
+}

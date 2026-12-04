@@ -1,0 +1,7 @@
+{
+  "old_sha256": "69642a13145151040fb96b483170f96cc7cff1d509851d21d08bc7a0ad3ef371",
+  "new_sha256": "f156f0bd84580ccb9334726d114d7a5481f16d3a6e2887cc4d276ced0ef8d99d",
+  "changed_members": [],
+  "same_member_names": true,
+  "note": "No Python changes; archive metadata repack. Inspected before updating frozen pin."
+}

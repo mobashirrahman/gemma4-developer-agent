@@ -1,0 +1,170 @@
+{
+  "topic": {
+    "id": 744807,
+    "title": "Submission errors after the Sep 30 wheelhouse update",
+    "url": "/competitions/gemma-4-developer-agent/discussion/744807",
+    "postDate": "2026-10-01T02:01:14.842503600Z",
+    "authorName": "Asim Ersoy",
+    "authorUrl": "https://www.kaggle.com/asemokby",
+    "votes": 20,
+    "commentCount": 22,
+    "forumName": "Google - The Gemma 4 Developer Agent Competition",
+    "forumId": 11630393,
+    "content": "<p>Hello <a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a>, </p>\n<p>My submission, 56722615, stopped after about 20 minutes with \"Your notebook hit an unhandled error while rerunning your code.\" It's my first upload since the September 30 wheelhouse update. My earlier submissions scored normally, and this one validates and runs fine locally. Any idea what went wrong? </p>"
+  },
+  "comments": [
+    {
+      "id": 3531130,
+      "authorName": "Ayush Thakur",
+      "postDate": "2026-10-01T10:33:59.770Z",
+      "content": "<p>Yes this is an issue. My submission id: 56747946</p>\n<p>Also I think if the daily submission limit is 1, we should only count it towards a successful submission. Anything that's infra related should not be counted towards a submission.</p>\n<p>2ndly It would be nice to know what's the underlying stack that's running:</p>\n<ul>\n<li>does inference recover itself in case it goes down?</li>\n<li>does sandboxes have retries as well?</li>\n</ul>\n<p>I think a bit more clarity on how the infrastructure is designed/wired together will help.</p>",
+      "votes": 5
+    },
+    {
+      "id": 3530948,
+      "authorName": "Lasme",
+      "postDate": "2026-10-01T03:57:48.207Z",
+      "content": "<p>Same here: submission 56726945 (2026-10-01 00:06 UTC) ended with \"Your notebook hit an unhandled error while rerunning your code\" and no score. It validates locally with the Sep 30 wheelhouse.</p>\n<p><a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a> could you check what raised, and let us know when it is safe to resubmit? Thanks!</p>",
+      "votes": 3
+    },
+    {
+      "id": 3531117,
+      "authorName": "Radek Maciaszek",
+      "postDate": "2026-10-01T10:02:34.347Z",
+      "content": "<p>Same here.</p>\n<p>I re-uploaded a byte-identical submission for rescoring: same four files, verified by sha256 per file against the archive that scored normally on 25 Sep. Nothing changed on my side.</p>\n<p>Since you offered to rerun the affected submissions in #743683 so people wouldn't lose a slot, would the same apply to these? </p>\n<p>Happy to supply submission ids or anything else useful.</p>",
+      "votes": 1
+    },
+    {
+      "id": 3531111,
+      "authorName": "Chandram Dutta",
+      "postDate": "2026-10-01T09:55:44.573Z",
+      "content": "<p><a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a>, could you check what broke? If it’s on the scorer side, could 56745031 be rerun or the daily allowance restored? And please let us know when it’s safe to resubmit. Thanks!</p>",
+      "votes": 1
+    },
+    {
+      "id": 3531107,
+      "authorName": "Pavel Nasovich",
+      "postDate": "2026-10-01T09:44:35.153Z",
+      "content": "<p>Same here: submission 56732762 (2026-10-01 00:17 UTC) ended with \"Notebook Threw Exception\" about 5 minutes after submitting, with no score.</p>\n<p>It is byte-identical to our submission 56574678 (same zip, sha256 e4e62d2d…), which scored 0.10 on 2026-09-26. The packaging notebook is a CPU script that writes an embedded 4-file zip (agent.yaml, prompt, sampling, eval_config; no adapters or skills) and reads nothing from /kaggle/input.</p>\n<p>The same zip runs fine on 4x L4 with the current wheelhouse (adk-submission 0.2.12): vLLM 0.19.1 starts with the new --reasoning-config and --no-scheduler-reserve-full-isl flags in about 340 s, and the agent jobs complete. So the failure seems to happen earlier in the scoring pipeline.</p>\n<p><a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a> could you check what raised, rerun it or restore the daily allowance, and let us know when it is safe to resubmit? Thanks!</p>",
+      "votes": 1
+    },
+    {
+      "id": 3531054,
+      "authorName": "Ahmed Almarwani",
+      "postDate": "2026-10-01T08:10:18.653Z",
+      "content": "<p>Same issue: submission 56746524 (2026-10-01 07:39 UTC) ended after ~12 minutes with \"Notebook Threw Exception\". The same zip ran cleanly in an offline 4xL4 notebook with the current wheelhouse a few hours earlier.\n<a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a> could you check what raised and, if it's on the scorer side, rerun it or restore the allowance? Thanks!</p>",
+      "votes": 1
+    },
+    {
+      "id": 3531033,
+      "authorName": "yuchen1g hu",
+      "postDate": "2026-10-01T07:28:36.730Z",
+      "content": "<p>Hi <a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a>, I am also experiencing this issue with submission 56740062, submitted on Oct 1 at 01:04:37 UTC. It ended with “Notebook Threw Exception” and no score.</p>\n<p>My packaging notebook (version 10) completed normally. I downloaded the actual submitted ZIP and confirmed that it is byte-identical to the bundle tested with the official Evaluator on Kaggle 4×L4. Both public development cases passed verification, with 40 tests passing in total.</p>\n<p>The bundle uses the required Gemma model and no LoRA adapters. The packaging notebook only writes an embedded ZIP; it does not run inference or read task data. It uses CPU and a 300-second session timeout. I have not established the root cause of the scoring failure.</p>\n<p>Could you inspect the underlying exception for submission 56740062? If this was a scoring infrastructure issue, could the submission be rerun or the daily allowance restored? This failed submission used my only allowance today.</p>\n<p>Please also let us know when it is safe to resubmit. Thank you!</p>",
+      "votes": 1
+    },
+    {
+      "id": 3531010,
+      "authorName": "GopalKAI",
+      "postDate": "2026-10-01T06:52:04.637Z",
+      "content": "<p>Hi, my submission also failed with \"Notebook Threw Exception\" today (submitted around 04:45 UTC on 1 Oct). The same agent.yaml and prompt scored 0.05 on 30 Sep. Only eval_config.yaml values changed (max_time_minutes 10, max_tool_calls 60).</p>\n<p>Two questions:</p>\n<p>Is the wheelhouse issue fixed now, so new submissions will run normally?\nWill daily submission slots lost to this error be restored?</p>",
+      "votes": 1
+    },
+    {
+      "id": 3530976,
+      "authorName": "parmanu",
+      "postDate": "2026-10-01T05:29:50.567Z",
+      "content": "<p>hello <a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a>,\nSame issue facing with my latest submission <code>id:56741974</code>, getting status as failed. It is passing in local bench like previous submission.</p>",
+      "votes": 1
+    },
+    {
+      "id": 3530975,
+      "authorName": "Yehuda Rubin",
+      "postDate": "2026-10-01T05:29:33.487Z",
+      "content": "<p>It happened to me too, and it cancelled my submission.</p>",
+      "votes": 1
+    },
+    {
+      "id": 3530925,
+      "authorName": "Hira Norm",
+      "postDate": "2026-10-01T02:28:41.063Z",
+      "content": "<p>Same issue with submission 56722759. The only change from my previous submission, which scored normally before the wheelhouse update, was the time budget in eval_config.yaml.</p>",
+      "votes": 1
+    },
+    {
+      "id": 3531241,
+      "authorName": "Ryan Holbrook",
+      "postDate": "2026-10-01T14:45:21.513Z",
+      "content": "<p>We had a GPU outage overnight. Resolved now, and submissions should be working again.</p>",
+      "votes": 2,
+      "replies": [
+        {
+          "id": 3531299,
+          "authorName": "Chandram Dutta",
+          "postDate": "2026-10-01T16:37:35.270Z",
+          "content": "<p>would be great if the failed runs are started again or the daily limit be reset!</p>",
+          "votes": 6
+        },
+        {
+          "id": 3532001,
+          "authorName": "Neo Juan",
+          "postDate": "2026-10-03T01:43:27.737Z",
+          "content": "<p>Hi <a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a>, same issue on Oct 3. Both notebooks ran COMPLETE (344s / 679s, local validator passed, model <code>gemma-4-31b-it-qat-w4a16-ct</code>), but both submissions ended as <code>SubmissionStatus.ERROR</code> with only the generic \"A system error. Please try resubmitting to resolve the error and contact Kaggle Support if it persists.\" and no score:</p>\n<ul>\n<li>56784230 (Getting Started notebook, 2026-10-03T00:00:13Z)</li>\n<li>56785158 (Gemma 4 SuperAgent, 2026-10-03T00:16:03Z)\nBundles validate locally (UTF-8 clean, no BOM, agent.yaml at zip root). Could you please check if these were hit by the same backend issue, and rerun them / restore the daily slot if so? Thanks!</li>\n</ul>"
+        }
+      ]
+    },
+    {
+      "id": 3530939,
+      "authorName": "David Martinez",
+      "postDate": "2026-10-01T03:09:23.087Z",
+      "content": "<p>Same here — submission 56739457 (Oct 1, 00:30 UTC): a prompt-only bundle (no adapters), validated locally against the official harness + wheelhouse on all 129 public tasks. It died with \"Notebook Threw Exception\". Our previous prompt-only submission (Sep 30, 04:21 UTC) scored normally (0.10), so nothing on our side changed except the scoring environment. Thanks for looking into it!</p>",
+      "votes": 2
+    },
+    {
+      "id": 3530933,
+      "authorName": "Noah Sabaj",
+      "postDate": "2026-10-01T02:49:28.260Z",
+      "content": "<p>Same error here. Submission 56741570 (Oct 1, 02:33 UTC) failed about 7 minutes after submitting with \"Your notebook hit an unhandled error while rerunning your code\". The notebook only writes a 4-file submission.zip (agent.yaml, prompts/system.md, configs/sampling.yaml, eval_config.yaml; no adapters or skills) from strings embedded in the notebook, and reads nothing from /kaggle/input. The same agent files ran without errors on 40 public tasks in an eval notebook on the 4x L4 machine, with the wheelhouse dataset attached on Oct 1. Our earlier submission 56719705 (Sep 30, 21:57 UTC) failed with the same message.</p>",
+      "votes": 2
+    },
+    {
+      "id": 3530923,
+      "authorName": "hsiaosuan",
+      "postDate": "2026-10-01T02:19:19.413Z",
+      "content": "<p>Similar issues with submission 56740906. Previous uploads before the wheelhouse update was all working fine</p>",
+      "votes": 2,
+      "replies": [
+        {
+          "id": 3531610,
+          "authorName": "hsiaosuan",
+          "postDate": "2026-10-02T08:01:36.773Z",
+          "content": "<p>The submission was made with the kaggle CLI uploading a submission.zip containing an agent.yaml, subagents and role divisions, configs,.yaml files, no lora adapters yet. other participants are seeing the same issue, this might not be isolated. </p>"
+        }
+      ]
+    },
+    {
+      "id": 3535351,
+      "authorName": "roll0ver",
+      "postDate": "2026-10-08T16:31:52.360Z",
+      "content": "<p>Same \"A system error. Please try resubmitting…\" on two consecutive submissions: 56909631 (2026-10-07 11:41 UTC) and 56925838 (2026-10-08 00:18 UTC). 56925838 is the unchanged public 0.18 budget-fit bundle (4 files, prompt-only, no adapters), verified against the official 0930 harness with real-model request traces. <a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a> could these be rerun or the allowance restored? Thanks!</p>"
+    },
+    {
+      "id": 3531348,
+      "authorName": "Med Mongi Benyaiche",
+      "postDate": "2026-10-01T17:59:31.803Z",
+      "content": "<p>Hi <a href=\"/ryanholbrook\" target=\"_blank\">@ryanholbrook</a>, thanks for confirming the GPU outage was resolved.</p>\n<p>Our submission 56747846 (2026-10-01 08:52 UTC, prompt-only bundle, no adapters, same Gemma model) ended after about 5 minutes with \"Your notebook hit an unhandled error while rerunning your code\" and no score. The same archive ran 20 public tasks cleanly on a 4×L4 notebook with the current wheelhouse a few hours earlier, so we believe the failure was the overnight outage, not the submission.</p>\n<p>That failure used our daily allowance (a retry today is refused: \"daily Submission allowance (1) used\"). Could it be rerun, or the allowance restored for the affected submissions? Thanks!</p>"
+    },
+    {
+      "id": 3531188,
+      "authorName": "Hamed Seyed-allaei",
+      "postDate": "2026-10-01T13:04:28.843Z",
+      "content": "<p>Same here, and it was my first submission :/</p>"
+    },
+    {
+      "id": 3531184,
+      "authorName": "Avery Wright",
+      "postDate": "2026-10-01T12:59:46.703Z",
+      "content": "<p>Same. My submission 56740087 (2026-10-01 01:06 UTC) ended with \"Notebook Threw Exception\" and no score. It's a prompt-only bundle (no adapters) that differs from my previous submission 56691354 only in max_output_tokens </p>"
+    }
+  ],
+  "next_page_token": ""
+}
